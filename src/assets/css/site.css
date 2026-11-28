@@ -112,6 +112,12 @@ h1 em{color:var(--gold-light);font-weight:400}
 .priority-card p,.map-card p{margin:0;color:var(--body);font-size:14px}
 .status{--status-color:var(--muted);display:inline-flex;align-items:center;gap:7px;padding:4px 10px;border:1px solid var(--status-color);border-radius:99px;background:rgba(10,17,12,.42);color:var(--status-color);font-size:12px;font-weight:700;letter-spacing:.025em}
 .status:before{content:"•";font-size:15px;line-height:1}
+.status-working:before{content:"✓"}
+.status-proposal:before{content:"◇"}
+.status-hypothesis:before{content:"?"}
+.status-open:before{content:"!"}
+.status-canon:before{content:"✦"}
+.status-rejected:before{content:"×"}
 .status-working{--status-color:var(--working)}
 .status-proposal{--status-color:var(--proposal)}
 .status-hypothesis{--status-color:var(--hypothesis)}

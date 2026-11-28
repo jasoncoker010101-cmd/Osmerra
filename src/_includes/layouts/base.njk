@@ -24,7 +24,7 @@
         <a href="{{ '/' | url }}" {% if page.url == '/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">⌂</span>Home</a>
         <a href="{{ '/lore/' | url }}" {% if page.url == '/lore/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">✧</span>Lore Library</a>
         {% for item in site.loreSections %}
-        <a class="subnav-link" href="{{ item.url | url }}" {% if page.url == item.url + 'index.html' %}aria-current="page"{% endif %}><span class="nav-dot"></span>{{ item.title }}</a>
+        <a class="subnav-link" href="{{ item.url | url }}" {% if page.url == (item.url + 'index.html') %}aria-current="page"{% endif %}><span class="nav-dot"></span>{{ item.title }}</a>
         {% endfor %}
         <a href="{{ '/search/' | url }}" {% if page.url == '/search/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">⌕</span>Search</a>
         <a href="{{ '/records/' | url }}" {% if page.url == '/records/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">▤</span>Records</a>
@@ -39,7 +39,7 @@
           <a class="header-search" href="{{ '/search/' | url }}"><span aria-hidden="true">⌕</span> Search the archive</a>
         </div>
       </header>
-      <main id="main" class="wrap">{{ content | safe }}</main>
+      <main id="main" class="wrap" data-pagefind-body>{{ content | safe }}</main>
       <footer class="site-footer">
         <div class="footer-inner"><span>{{ site.footerText }}</span><span>Working archive · Not all recorded material is approved lore</span></div>
       </footer>
