@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Lore Library
+description: Subject index for the Osmerra worldbuilding archive.
+permalink: /lore/index.html
+---
+<section class="page-intro">
+  <p class="eyebrow">World reference</p>
+  <h1>Lore Library</h1>
+  <p class="hero-intro">Choose a subject area to browse. Sections not yet restored are clearly marked rather than filled with invented lore.</p>
+</section>
+<section class="section" aria-labelledby="subjects-title">
+  <h2 id="subjects-title">Subject areas</h2>
+  <div class="lore-grid">
+    {% for item in site.loreSections %}
+      <a class="lore-card" href="{{ item.url | url }}"><span class="lore-card-mark" aria-hidden="true">✧</span><h3>{{ item.title }}</h3><span class="card-arrow" aria-hidden="true">→</span></a>
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,164 @@
+const fs = require("node:fs");
+const path = require("node:path");
+
+function validateMaster() {
+  const home = require("../src/_data/home.js");
+  const masterPath = path.join(__dirname, "..", "world-bible", "Osmerra_World_Bible_Master.md");
+  const markdown = fs.readFileSync(masterPath, "utf8");
+
+  // Update these expected values in the same commit as any master status-count change.
+  // The build fails rather than allowing stale dashboard counts or incomplete entries.
+  const expected = {
+    WORKING: 47,
+    PROPOSAL: 29,
+    HYPOTHESIS: 6,
+    OPEN: 19,
+    CANON: 0,
+    REJECTED: 0,
+    total: 101
+  };
+
+  const allowed = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
+  const lines = markdown.split(/\r?\n/);
+  const headingPattern = /^#{1,6}\s+(.+?)\s*#*\s*$/;
+  const statusPattern = /^\*\*Status:\*\*\s*(.*?)\s*$/;
+  const labels = ["**Depends on:**", "**Reasoning:**", "**Provenance:**"];
+  const entries = [];
+  const headings = [];
+  let currentHeading = null;
+
+  function slugify(value) {
+    return value.toLowerCase().normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9\s-]/g, "")
+      .trim().replace(/\s+/g, "-").replace(/-+/g, "-");
+  }
+
+  for (let i = 0; i < lines.length; i += 1) {
+    const headingMatch = lines[i].match(headingPattern);
+    if (headingMatch) {
+      currentHeading = { title: headingMatch[1], line: i + 1, block: [] };
+      headings.push(currentHeading);
+      continue;
+    }
+    if (currentHeading) currentHeading.block.push(lines[i]);
+
+    if (lines[i].startsWith("**Status:**")) {
+      const statusMatch = lines[i].match(statusPattern);
+      const status = statusMatch ? statusMatch[1] : "";
+      if (!statusMatch || !allowed.has(status)) {
+        throw new Error("Unknown or malformed Status field at master line " + (i + 1) + ": " + lines[i]);
+      }
+      if (!currentHeading) throw new Error("Status field without a preceding heading at line " + (i + 1));
+
+      const block = [];
+      for (let j = i + 1; j < lines.length && !headingPattern.test(lines[j]); j += 1) block.push(lines[j]);
+      for (const label of labels) {
+        if (!block.some((line) => line.startsWith(label))) {
+          throw new Error("Missing " + label + " for entry '" + currentHeading.title + "' near line " + (i + 1));
+        }
+      }
+      entries.push({ title: currentHeading.title, status });
+    }
+  }
+
+  for (const heading of headings) {
+    const text = heading.block.join("\n");
+    const hasMetadata = labels.some((label) => text.includes(label));
+    const hasStatus = text.split("\n").some((line) => line.startsWith("**Status:**"));
+    if (hasMetadata && !hasStatus) throw new Error("Entry heading is missing Status: '" + heading.title + "' at line " + heading.line);
+  }
+
+  const slugs = new Map();
+  for (const entry of entries) {
+    const slug = slugify(entry.title);
+    if (slugs.has(slug)) throw new Error("Duplicate generated anchor '" + slug + "' for '" + slugs.get(slug) + "' and '" + entry.title + "'");
+    slugs.set(slug, entry.title);
+  }
+
+  const actual = Object.fromEntries([...allowed].map((status) => [status, 0]));
+  for (const entry of entries) actual[entry.status] += 1;
+  if (entries.length !== expected.total || home.entryCount !== entries.length) {
+    throw new Error("Status-bearing total mismatch: expected " + expected.total + ", master " + entries.length + ", Home " + home.entryCount);
+  }
+  for (const status of allowed) {
+    if (actual[status] !== expected[status]) throw new Error(status + " count mismatch: expected " + expected[status] + ", found " + actual[status]);
+    const homeCount = home.statusCounts.find((item) => item.title === status);
+    if (!homeCount || homeCount.value !== actual[status]) throw new Error("Temporary Home count mismatch for " + status);
+  }
+
+  const areas = home.progressGroups.flatMap((group) => group.areas);
+  if (areas.length !== 11) throw new Error("Expected 11 progress areas, found " + areas.length);
+  if (home.recentAdditions.some((item) => item.status !== "PROPOSAL")) throw new Error("A recent addition is not marked PROPOSAL.");
+
+  console.log("PASS — " + entries.length + " status-bearing entries; six status counts match master and temporary Home data.");
+  console.log("PASS — each status-bearing entry has Status, Depends on, Reasoning, and Provenance.");
+  console.log("PASS — " + slugs.size + " generated entry anchors are unique.");
+  console.log("PASS — all 11 progress areas retained; recent additions remain PROPOSAL.");
+}
+
+function checkGeneratedLinks() {
+  const siteDir = path.resolve(__dirname, "..", "_site");
+  const basePath = "/Osmerra/";
+  if (!fs.existsSync(siteDir)) throw new Error("_site/ does not exist. Run the build first.");
+
+  function collectHtml(directory) {
+    const found = [];
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      const full = path.join(directory, entry.name);
+      if (entry.isDirectory()) found.push(...collectHtml(full));
+      else if (entry.isFile() && entry.name.endsWith(".html")) found.push(full);
+    }
+    return found;
+  }
+
+  function resolveTarget(raw, htmlFile) {
+    let target = raw.split(/[?#]/, 1)[0];
+    if (!target || target.startsWith("#")) return null;
+    try { target = decodeURIComponent(target); } catch { return { error: "invalid URL encoding" }; }
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(target)) return null;
+
+    let targetPath;
+    if (target.startsWith("/")) {
+      if (!target.startsWith(basePath)) return { error: "missing base path " + basePath };
+      targetPath = path.join(siteDir, target.slice(basePath.length));
+    } else {
+      targetPath = path.resolve(path.dirname(htmlFile), target);
+    }
+
+    const candidates = [targetPath];
+    if (!path.extname(targetPath)) {
+      candidates.push(targetPath + ".html", path.join(targetPath, "index.html"));
+    }
+    const exists = candidates.some((candidate) => {
+      try { return fs.statSync(candidate).isFile(); } catch { return false; }
+    });
+    return exists ? null : { error: "target file does not exist" };
+  }
+
+  const htmlFiles = collectHtml(siteDir);
+  const failures = [];
+  let checked = 0;
+  const attributes = /\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi;
+  for (const htmlFile of htmlFiles) {
+    const html = fs.readFileSync(htmlFile, "utf8");
+    let match;
+    while ((match = attributes.exec(html)) !== null) {
+      const target = match[2].trim();
+      const result = resolveTarget(target, htmlFile);
+      if (result === null) continue;
+      checked += 1;
+      if (result.error) failures.push(path.relative(siteDir, htmlFile) + " -> " + target + " (" + result.error + ")");
+    }
+  }
+  if (failures.length) {
+    console.error("FAIL — " + failures.length + " broken internal href/src references:");
+    for (const failure of failures) console.error("  " + failure);
+    process.exit(1);
+  }
+  console.log("PASS — checked " + checked + " internal href/src references across " + htmlFiles.length + " generated HTML files; no missing targets.");
+}
+
+if (process.argv[2] === "master") validateMaster();
+else if (process.argv[2] === "links") checkGeneratedLinks();
+else throw new Error("Usage: node scripts/verify.js master|links");

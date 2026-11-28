@@ -68,3 +68,4 @@ Never claim that a file, audit, or repository update is complete until the actua
 - Do not claim a full-document audit when only selected sections were checked.
 - Preserve the source document's approval statuses during formatting, migration, or reorganization.
 - Treat the master world bible as the primary continuity reference. Supporting files must not silently contradict it.
+- When master status-bearing entries change, update the validator's expected status counts and total in the same commit; do not rewrite historical audit counts.

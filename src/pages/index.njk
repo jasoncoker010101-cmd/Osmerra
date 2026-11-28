@@ -1,0 +1,79 @@
+---
+layout: layouts/base.njk
+title: Home
+description: An introduction to the Osmerra worldbuilding project and its developing encyclopedia.
+permalink: /index.html
+---
+<section class="hero" aria-labelledby="page-title">
+  <div class="hero-copy">
+    <p class="eyebrow">A living worldbuilding archive</p>
+    <h1 id="page-title">A World in the Making</h1>
+    <p class="hero-intro">Explore the geography, histories, settlements, peoples, and systems of a world still taking shape.</p>
+    <div class="hero-meta"><span class="pill">Worldbuilding project</span><span>Updated {{ home.updated }}</span></div>
+    <a class="primary-link" href="{{ '/lore/' | url }}">Explore the lore <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="overall-progress">
+    <div class="progress-ring" role="img" aria-label="Overall progress: approximately {{ home.overallProgress }} percent" style="--progress: {{ home.overallProgress }}">
+      <span aria-hidden="true">{{ home.overallProgress }}%</span>
+    </div>
+    <div><h2>Overall progress</h2><p>{{ home.overallDisclaimer }}</p></div>
+  </div>
+</section>
+<section class="section" aria-labelledby="lore-title">
+  <div class="section-heading"><div><p class="eyebrow">Explore the world</p><h2 id="lore-title">The Lore Library</h2><p class="section-intro">Browse the major subject areas of the developing world.</p></div></div>
+  <div class="lore-grid">
+    {% for item in site.loreSections %}
+      <a class="lore-card" href="{{ item.url | url }}"><span class="lore-card-mark" aria-hidden="true">✧</span><h3>{{ item.title }}</h3><span class="card-arrow" aria-hidden="true">→</span></a>
+    {% endfor %}
+  </div>
+</section>
+<section class="section" aria-labelledby="progress-title">
+  <div class="section-heading"><div><p class="eyebrow">Project overview</p><h2 id="progress-title">Development Progress</h2><p class="section-intro">{{ home.progressDisclaimer }}</p></div></div>
+  {% for group in home.progressGroups %}
+    <div class="progress-group">
+      <h3 class="group-title">{{ group.title }}</h3>
+      <div class="progress-grid">
+        {% for area in group.areas %}
+          <article class="progress-card">
+            <div class="progress-card-heading"><h4>{{ area.title }}</h4><div class="estimate-value"><span class="estimate-label">Rough estimate</span><span class="percentage">{{ area.value }}%</span></div></div>
+            <div class="progress-track" role="progressbar" aria-label="{{ area.title }} rough planning estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ area.value }}"><span class="progress-fill" style="--value: {{ area.value }}%"></span></div>
+            <p>{{ area.description }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+  <div class="method-note"><strong>How to read these figures:</strong> These percentages are approximate planning estimates of development within each area, not a count of documents. A recorded proposal is not an approved decision. Unresolved questions and missing source material remain unfinished work.</div>
+</section>
+<section class="section" aria-labelledby="priorities-title">
+  <div class="section-heading"><div><p class="eyebrow">Current project state</p><h2 id="priorities-title">Current Priorities</h2><p class="section-intro">The next work areas recorded in the public Project State.</p></div></div>
+  <div class="priority-grid">
+    {% for item in home.currentPriorities %}
+      <article class="priority-card"><span class="priority-label">{{ item.label }}</span><h3>{{ item.title }}</h3><p>{{ item.description }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section" aria-labelledby="recent-title">
+  <div class="section-heading"><div><p class="eyebrow">Master record</p><h2 id="recent-title">Recent Additions</h2><p class="section-intro">Newly recorded entries and their current approval status.</p></div></div>
+  <div class="recent-list">
+    {% for item in home.recentAdditions %}
+      <article class="recent-item"><h3>{{ item.title }}</h3><span class="status status-{{ item.status | lower }}">{{ item.status }}</span></article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section" aria-labelledby="map-title">
+  <div class="section-heading"><div><p class="eyebrow">Long-term project</p><h2 id="map-title">The Paired-Map Project</h2><p class="section-intro">A future record of Osmerra before and after the planetary shift.</p></div></div>
+  <div class="map-grid">
+    {% for item in home.mapProject %}
+      <article class="map-card"><h3>{{ item.title }}</h3><span class="status">{{ item.status }}</span><p>{{ item.description }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section" aria-labelledby="records-title">
+  <div class="section-heading"><div><p class="eyebrow">Public working records</p><h2 id="records-title">World Bible Status</h2><p class="section-intro">These are working project records, not a finished in-world encyclopedia or a claim that all recorded material is approved lore.</p></div></div>
+  <p class="record-total">{{ home.entryCount }} status-bearing entries in the current master record.</p>
+  <div class="status-grid">
+    {% for item in home.statusCounts %}<div class="status-card"><strong>{{ item.value }}</strong><span>{{ item.title }}</span></div>{% endfor %}
+  </div>
+  <a class="text-link" href="{{ '/records/' | url }}">View project records →</a>
+</section>

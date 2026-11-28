@@ -1,0 +1,68 @@
+name: Osmerra Phase 2 Build Review
+
+on:
+  push:
+    branches:
+      - osmerra/phase2-build-review
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/osmerra/phase2-build-review'
+    name: Build and verify Phase 2
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out review branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js 24.22.3
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Verify exact runtime
+        run: |
+          node --version
+          npm --version
+          test "$(node --version)" = "v24.22.3"
+      - name: Create a temporary lockfile if the lockfile workflow is still running
+        run: |
+          if [ ! -f package-lock.json ]; then
+            npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          fi
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Validate master data and temporary Home counts
+        run: npm run validate
+      - name: Build static site
+        run: npm run build
+      - name: Verify generated links and assets
+        run: npm run check:links
+      - name: Verify generated Home and base-path destinations
+        run: |
+          test -f _site/index.html
+          grep -q 'href="/Osmerra/assets/css/site.css"' _site/index.html
+          grep -q 'href="/Osmerra/lore/"' _site/index.html
+          grep -q 'A World in the Making' _site/index.html
+          test -f _site/lore/index.html
+          test -f _site/lore/atlas/index.html
+          test -f _site/lore/climate-waters/index.html
+          test -f _site/lore/settlements/index.html
+          test -f _site/lore/history/index.html
+          test -f _site/lore/peoples/index.html
+          test -f _site/records/index.html
+      - name: Upload generated site and lockfile for review
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: osmerra-phase2-site-and-lockfile
+          path: |
+            _site/
+            package-lock.json
+          if-no-files-found: error
+          retention-days: 7
