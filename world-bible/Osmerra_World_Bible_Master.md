@@ -35,7 +35,7 @@ Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit app
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current Draft 2.4 record, all 92 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current Draft 2.4 record, all 94 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -988,6 +988,8 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 44. Earlier Southern Ocean and Eastern Ocean connection conflict: added one OPEN entry recording the earlier Narrows descriptions, the recovered but independently unverified report of an approximately 06:54 UTC Eastern Ocean connection approval, and the later-recovered Eastern Gulf no-direct-outlet decision at approximately 08:02 UTC. Recorded that the Gate two-layer exchange and Inner Sea evaporation-dominated balance are recovered user-approved decisions not yet restored as dedicated master entries, and that neither establishes the Gate's geographical connection. The entry preserves the conflict without resolving geography, changing any existing status, or promoting any proposal.
 
+45. Restored the recovered Inner Sea evaporation-dominated water-balance description and Gate two-layer exchange description as separate OPEN entries because the original approval source could not be independently verified. Removed the unsupported “saltier” inference; retained the river-source details and the Gate/Narrows geographical arrangement, Outer Ocean identity, and island wording as unverified source notes only. No new WORKING decision was made, the existing two-island WORKING entry was left unchanged, and the Southern Ocean/Eastern Ocean conflict remains OPEN.
+
 # F. Draft 2.4 completeness and verification note
 
 Draft 2.4 is a consolidated working record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Absence from this document is not evidence that a subject has no established canon.
@@ -1189,6 +1191,38 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 **Provenance:** Restored from earlier notes; source not checked.
 
 
+
+## Inner Sea water balance — recovered, approval unverified
+
+**Status:** OPEN
+
+**Depends on:** Freshwater inputs, precipitation, evaporation, basin geography, and final river catchments.
+
+**Reasoning:** Recovered earlier conversation material describes the Inner Sea as evaporation-dominated, with evaporation generally exceeding freshwater replacement. The recovered material suggests this may have been approved as a working decision, but the original user approval has not been independently retrieved in full. The entry therefore records the recovered model without treating its approval as verified. No numerical annual deficit, salinity value, evaporation rate, or detailed circulation pattern is established by the recovered wording.
+
+**Provenance:** Recovered from earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The available context does not establish whether the source was an explicit user approval following an assistant proposal or a user-authored continuity summary. The original message and draft number have not been independently restored. Awaiting user confirmation.
+
+## Gate two-layer exchange — recovered, approval unverified
+
+**Status:** OPEN
+
+**Depends on:** Gate channel geometry, bathymetry, Inner Sea water balance, and the physical relationship between the Gate and surrounding waters.
+
+**Reasoning:** Recovered earlier conversation material describes a two-layer water exchange at the Gate: surface inflow and deeper return flow. The recovered material suggests this may have been approved as a working decision, but the original user approval has not been independently retrieved in full. The entry therefore records the recovered model without treating its approval as verified. This description does not establish current speeds, numerical exchange rates, channel-by-channel flow distribution, tidal range, or a detailed basin-wide circulation pattern.
+
+**Provenance:** Recovered from earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The available context does not establish whether the source was an explicit user approval following an assistant proposal or a user-authored continuity summary. The original message and draft number have not been independently restored. Awaiting user confirmation.
+
+## Recovered Gate, Narrows, and river details — unverified source notes
+
+The following material is retained as a research lead only. It is not a geographical or hydrological decision, does not create a status-bearing entry, and must not be used to alter existing WORKING entries.
+
+- A recovered continuity summary reports the Gate northwest of the Inner Sea and the Narrows southeast of it. The authorship and approval status of that summary are unresolved. This arrangement is not adopted as a decision.
+- The same summary describes the Gate as a broad passage with multiple navigable channels and refers to two or three associated islands. The wording is unverified and does not amend the existing WORKING entry for two large islands.
+- The summary places an “Outer Ocean” outside the Gate and the Inner Sea inside. Whether “Outer Ocean” is identical to the Eastern Ocean is unknown. This note does not resolve or modify the OPEN Southern Ocean/Eastern Ocean connection conflict.
+- Other recovered material mentions the Northern River, short Eastern Shore rivers, exclusion of the Southern River from Inner Sea freshwater supply, and an undecided Fringe River mouth/drainage assignment. These river details have not been tied to a verified master entry or independently retrieved user approval and remain unverified source notes.
+
+**Provenance:** Recovered from earlier conversation context dated 28 November 2026. The Gate/Narrows arrangement and Outer Ocean wording survive in a continuity summary whose authorship and approval status have not been established. The island and river details are retained as unverified recovered material. Original source messages and source documents have not been independently restored.
+
 # H. Draft 2.4 package verification
 
 The Draft 2.4 package was checked after the in-place corrections, the addition of the three Gulf Margin proposals, and the approved legacy Provenance batch fill. The audit separately tested status validity, required-field completeness in the revised consolidated sections A–C and G, paragraph separation, missing-field placeholders, current-version labels, and image/package references. Across the full document, all 89 status-bearing entries have a Provenance field. The legacy body contains 50 entries labelled “Legacy entry; origin not recorded”: the previously updated Fringe subregions entry plus the 49 entries covered by the approved batch fill. No legacy status-bearing entry remains without Provenance. Legacy material outside the revised sections has not been certified as substantively complete.
@@ -1292,7 +1326,7 @@ Finalization addendum — 28 November 2026: the Gulf Margin names were split int
 
 Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
 
-PASS — Current status-bearing entry count: 92.
-PASS — Current status counts: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 18 OPEN, 0 CANON, and 0 REJECTED.
+PASS — Current status-bearing entry count: 94.
+PASS — Current status counts: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
 PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
