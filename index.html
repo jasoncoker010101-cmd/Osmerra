@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101713">
+<meta name="description" content="Osmerra worldbuilding project progress dashboard.">
+<title>Osmerra — Project Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#101713;--panel:#18231d;--panel2:#1d2a22;--line:#304237;--text:#edf1e9;--muted:#a9b6a9;--gold:#d8b879;--green:#8eb49a;--track:#34443a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#2b3b2d 0,transparent 48%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{width:min(1040px,calc(100% - 36px));margin:0 auto;padding:48px 0 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:34px}
+.brand{font-family:Georgia,serif;letter-spacing:.22em;font-size:15px;color:var(--gold)}
+.updated{font-size:12px;color:var(--muted)}
+h1{font:clamp(34px,6vw,54px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:0 0 10px}
+.intro{color:var(--muted);margin:0;max-width:620px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(216,184,121,.09),transparent 58%),var(--panel);margin-bottom:22px}
+.overall{display:flex;align-items:center;gap:20px}
+.ring{--p:30;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) calc(var(--p)*1%),var(--track) 0);position:relative;flex:none}
+.ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--panel)}
+.ring strong{position:relative;font:30px Georgia,serif;color:var(--gold)}
+.hero h2{font:22px Georgia,serif;margin:0 0 5px}.hero p{margin:0;color:var(--muted);font-size:14px;max-width:510px}
+.section{margin-top:34px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:14px}
+h2{font:24px Georgia,serif;margin:0}.hint{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px 18px}
+.item-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:10px}
+.item h3{font-size:15px;font-weight:600;margin:0}.pct{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:650}
+.track{height:7px;border-radius:99px;background:var(--track);overflow:hidden}.fill{height:100%;width:var(--value);border-radius:99px;background:linear-gradient(90deg,#789b7e,var(--gold))}
+.note{font-size:12px;color:var(--muted);margin:9px 0 0}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 12px;text-align:center}
+.stat strong{display:block;font:25px Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}.stat span{font-size:11px;color:var(--muted)}
+.footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+@media(max-width:700px){main{padding-top:28px}.hero{grid-template-columns:1fr;padding:22px}.overall{gap:15px}.ring{width:94px;height:94px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}header{align-items:flex-start;flex-direction:column;gap:4px}.section-head{align-items:flex-start;flex-direction:column;gap:3px}}
+@media(prefers-reduced-motion:no-preference){.fill{animation:grow .8s ease-out both}@keyframes grow{from{width:0}to{width:var(--value)}}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">OSMERRA</div><div class="updated">PROJECT DASHBOARD · 28 NOV 2026</div></header>
+<section class="hero" aria-labelledby="page-title">
+<div><h1 id="page-title">Worldbuilding progress</h1><p class="intro">A clear snapshot of what has been developed, what remains in progress, and where the next work is focused.</p></div>
+<div class="overall"><div class="ring" role="img" aria-label="30 percent complete"><strong>30%</strong></div><div><h2>Overall completion</h2><p>Approximate planning estimate across the full project. Not a measured completion score.</p></div></div>
+</section>
+<section class="section" aria-labelledby="areas-title">
+<div class="section-head"><h2 id="areas-title">Project areas</h2><span class="hint">Estimated completion by area</span></div>
+<div class="grid">
+<article class="item"><div class="item-top"><h3>Geography</h3><span class="pct">50%</span></div><div class="track"><div class="fill" style="--value:50%"></div></div><p class="note">Major land and sea arrangements exist; detailed coastlines and the Gate–Narrows route remain open.</p></article>
+<article class="item"><div class="item-top"><h3>Climate, winds & currents</h3><span class="pct">25%</span></div><div class="track"><div class="fill" style="--value:25%"></div></div><p class="note">Basic seasonal wind patterns are recorded; circulation and harbor exposure need further work.</p></article>
+<article class="item"><div class="item-top"><h3>Hydrology & drainage</h3><span class="pct">45%</span></div><div class="track"><div class="fill" style="--value:45%"></div></div><p class="note">Several drainage arrangements are established; watershed divides and river details remain unresolved.</p></article>
+<article class="item"><div class="item-top"><h3>Settlements, ports & trade</h3><span class="pct">40%</span></div><div class="track"><div class="fill" style="--value:40%"></div></div><p class="note">Some ports and coastal order are established; Gate harbor restoration and routes remain proposals or open work.</p></article>
+<article class="item"><div class="item-top"><h3>Cosmology & ancient history</h3><span class="pct">15%</span></div><div class="track"><div class="fill" style="--value:15%"></div></div><p class="note">A few foundational facts survive; the larger account still needs restoration and development.</p></article>
+<article class="item"><div class="item-top"><h3>Politics & government</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">Major political structures and relationships remain to be developed.</p></article>
+<article class="item"><div class="item-top"><h3>Cultures & societies</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">Regional cultures, customs, and social structures need substantial development.</p></article>
+<article class="item"><div class="item-top"><h3>Magic</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">The existence of magic is established in the record; its systems and rules need restoration.</p></article>
+<article class="item"><div class="item-top"><h3>Creatures & evolution</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">The broad system is known to exist; its mechanics and creature records remain largely undeveloped.</p></article>
+<article class="item"><div class="item-top"><h3>Maps & atlas</h3><span class="pct">15%</span></div><div class="track"><div class="fill" style="--value:15%"></div></div><p class="note">The map project is planned; detailed geography and the before/after planetary-shift maps remain unfinished.</p></article>
+<article class="item"><div class="item-top"><h3>Continuity & records</h3><span class="pct">85%</span></div><div class="track"><div class="fill" style="--value:85%"></div></div><p class="note">The master record, status system, provenance, and change history are well established.</p></article>
+</div>
+</section>
+<section class="section" aria-labelledby="record-title">
+<div class="section-head"><h2 id="record-title">World bible status</h2><span class="hint">99 recorded entries</span></div>
+<div class="stats">
+<div class="stat"><strong>47</strong><span>WORKING</span></div>
+<div class="stat"><strong>27</strong><span>PROPOSAL</span></div>
+<div class="stat"><strong>6</strong><span>HYPOTHESIS</span></div>
+<div class="stat"><strong>19</strong><span>OPEN</span></div>
+<div class="stat"><strong>0</strong><span>CANON</span></div>
+<div class="stat"><strong>0</strong><span>REJECTED</span></div>
+</div>
+</section>
+<footer class="footer"><span>Progress figures are planning estimates and will change as sections are reviewed.</span><span><a href="world-bible/Osmerra_World_Bible_Master.md">Master world bible</a> · <a href="continuity/PROJECT_STATE.md">Project state</a> · <a href="change-log/REPOSITORY_CHANGE_LOG.md">Change log</a></span></footer>
+</main>
+</body>
+</html>
