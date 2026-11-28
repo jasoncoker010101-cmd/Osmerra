@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="{{ description or site.description }}">
+  <title>{% if title %}{{ title }} — {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | url }}" aria-label="Osmerra home">
+        <span class="brand-mark" aria-hidden="true">✧</span>
+        <span>OSMERRA</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        {% for item in site.navigation %}
+          <a href="{{ item.url | url }}"
+             {% if page.url == item.url or (item.url == '/' and page.url == '/index.html') %}aria-current="page"{% endif %}>
+            {{ item.title }}
+          </a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">{{ content | safe }}</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>{{ site.footerText }}</span>
+      <a href="{{ '/' | url }}">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>
