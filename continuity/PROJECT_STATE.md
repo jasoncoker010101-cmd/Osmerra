@@ -1,12 +1,12 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `cd019d0ea50dca4d6de20eed12af16eb40224eef`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `0d687675d114277a5588ab5abe646f99ebdba191`, blob SHA `f305487821e3da23d17a89a5a1c31dc1087fb86c`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The master contains 99 status-bearing entries: 47 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
-- The master preserves the six approved status labels and separate provenance fields. All 99 status-bearing entries have a Provenance field.
+- The master contains 101 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
+- All 101 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
@@ -19,13 +19,17 @@
 - The Southern Ocean/Eastern Ocean connection conflict remains OPEN. The direct-connection statement 5a was not adopted; the broader same-global-ocean-system statement 5b was adopted. The exact route, Outer Ocean identity, and physical Gate–Narrows relationship remain unresolved.
 - The Eastern Gulf remains connected to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean.
 - The Gate contains two large islands. Island B commands the middle channel and hosts Island Port. The northern channel is deep and valuable to large vessels, but it has not been established as the deepest channel.
-- Three new PROPOSAL entries have been added:
+- Five PROPOSAL entries are now recorded:
   - Regional wind-system framework.
+  - Seasonal wind behavior by annual stage.
   - Seasonal surface-current and tidal framework.
   - Gate peninsula, coastline, and harbor restoration.
-- The wind proposal retains the existing northern westerlies and southern seasonal opposition. It does not classify the southern pattern as a monsoon or resolve the relationship between summer and the moist season.
-- The current proposal preserves the existing WORKING two-layer Gate exchange. Basin-wide circulation, numerical current speeds, tidal range, and Narrows exchange remain unresolved.
+  - Gate harbor seasonal exposure assessment.
+- The regional wind proposal retains the existing northern westerlies and southern seasonal opposition. It does not classify the southern pattern as a monsoon or resolve the relationship between summer and the moist season.
+- The seasonal wind behavior proposal organizes the four-stage annual cycle without assigning unsupported compass directions or season lengths. Its snowmelt reference is tied to the existing WORKING Annual seasonal cycle entry. Cooling-transition wind variability is explicitly a proposed treatment, not an established condition.
+- The seasonal current and tidal proposal preserves the existing WORKING two-layer Gate exchange. Basin-wide circulation, numerical current speeds, tidal range, and Narrows exchange remain unresolved.
 - The Gate restoration proposal separates existing WORKING island and channel decisions from new coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are a new proposal; no Gate harbor has been assigned a shelter rating.
+- The Gate harbor seasonal exposure proposal establishes an assessment method only. Island Port's entrance direction and seasonal shelter remain unknown. No harbor receives a Reliable, Seasonal, or Emergency rating, and Northern Shore shelter ratings are not transferred to Gate harbors.
 - The planetary-shift and paired-map project goal is OPEN. The goal is to maintain maps representing Osmerra before and after a planetary shift, alongside in-world government and town documents. The shift remains undefined; the current map is not assigned to either state, and the second map and shift-dependent documents are deferred.
 - Gate/Narrows relative geography beyond the adopted broad ocean-system relationship, Outer Ocean identity, and river-source details remain unresolved or recorded only as unverified source notes.
 - The Great Continent remains one connected landmass (WORKING).
@@ -33,12 +37,13 @@
 
 ## Immediate priority
 
-Continue the winds-and-currents assessment. The regional wind and surface-current frameworks are now recorded as PROPOSAL entries, not approved models.
+Continue the seasonal wind assessment. The regional wind-system framework and seasonal wind behavior by annual stage are recorded as PROPOSAL entries, not approved models. Preserve the distinction between summer and the moist season. Do not assign unsupported compass directions or season lengths. The cooling-transition variability statement remains a proposed treatment.
 
-Next, examine seasonal wind behavior and Gate harbor exposure as proposals only. Do not assign final harbor shelter ratings, establish shipping routes, or promote the frameworks to WORKING until their dependencies and uncertainties have been reviewed.
+Next, assess Gate harbor exposure as a method proposal only. Do not assign final harbor shelter ratings, invent harbor geometry, or transfer Northern Shore ratings to Gate harbors.
 
 ## Other outstanding work
 
+- Continue the seasonal surface-current and tidal assessment without inventing speeds, routes, exchange rates, or basin-wide circulation.
 - Continue restoring missing world material: cosmology, fuller Gate and Narrows geography, full Southern and Eastern basin records, politics, cultures, history, magic, creatures, and the evolution system.
 - Continue detailed geography and watershed mapping without changing the Great Continent's overall outline or reversing accepted WORKING decisions.
 - Keep unresolved river divides, catchments, exact coastline geometry, and the Gate–Narrows physical relationship explicitly open until their dependencies are mapped.
@@ -52,7 +57,7 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 ## Next-step order
 
-1. Continue the regional wind assessment, keeping all new conclusions at PROPOSAL status.
+1. Continue the seasonal wind assessment, keeping all new conclusions at PROPOSAL status.
 2. Examine Gate harbor exposure and possible shelter conditions as proposals only.
 3. Refine the seasonal current and tidal framework without inventing speeds, routes, or exchange rates.
 4. Use the reviewed seasonal model to evaluate shipping-route options later.
