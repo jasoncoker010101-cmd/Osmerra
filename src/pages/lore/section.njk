@@ -9,10 +9,17 @@ eleventyComputed:
   title: "{{ section.title }}"
   description: "{{ section.title }} section of the Osmerra worldbuilding archive."
 ---
-<section class="page-intro">
-  <p class="eyebrow">Lore Library / {{ section.title }}</p>
-  <h1>{{ section.title }}</h1>
-  <span class="status">Not yet restored</span>
-  <p class="section-intro placeholder-copy">This section has not yet been populated from the master world bible. No placeholder text here should be treated as established lore.</p>
-  <a class="text-link" href="{{ '/lore/' | url }}">← Back to the Lore Library</a>
-</section>
+<div class="lore-layout">
+  <div class="lore-content">
+    <section class="page-intro" id="section-overview">
+      <p class="eyebrow">Lore Library / {{ section.title }}</p>
+      <span class="section-number">ARCHIVE 0{{ pagination.pageNumber + 1 }}</span>
+      <h1>{{ section.title }}</h1>
+      <span class="status status-open">Not yet restored</span>
+      <p class="section-intro placeholder-copy">This section has not yet been populated from the master world bible. No placeholder text here should be treated as established lore.</p>
+      <a class="text-link" href="{{ '/lore/' | url }}">← Back to the Lore Library</a>
+    </section>
+    <section class="empty-archive" aria-label="Archive restoration status"><span class="empty-archive-mark" aria-hidden="true">✧</span><h2>Archive awaiting restoration</h2><p>Source material will appear here after it has been checked against the master world bible.</p></section>
+  </div>
+  <aside class="contents-panel"><details class="contents-details" open><summary>On this page</summary><nav aria-label="Page contents"><a href="#section-overview">Section overview</a><a href="{{ '/lore/' | url }}">All subject areas</a></nav></details></aside>
+</div>

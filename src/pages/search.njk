@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+title: Search the Archive
+description: Search the Osmerra worldbuilding archive.
+permalink: /search/index.html
+---
+<section class="page-intro search-intro"><p class="eyebrow">Find your way</p><h1>Search the Archive</h1><p class="hero-intro">Search the published Osmerra archive for places, people, systems, and recorded decisions.</p></section>
+<section class="search-panel" aria-label="Archive search"><div id="pagefind-search"></div><noscript><p>Search requires JavaScript. You can still browse the Lore Library and Project Records using the navigation.</p></noscript></section>
+<script src="{{ '/pagefind/pagefind-ui.js' | url }}"></script>
+<script>window.addEventListener("DOMContentLoaded", function () { if (window.PagefindUI) new PagefindUI({ element: "#pagefind-search", showSubResults: true, showImages: false, baseUrl: "/Osmerra/" }); });</script>
