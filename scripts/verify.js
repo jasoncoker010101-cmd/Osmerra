@@ -120,9 +120,9 @@ function validateMaster() {
     const parsedCount = records.statusCounts.find((item) => item.title === status);
     if (!parsedCount || parsedCount.value !== actual[status]) throw new Error("Parsed archive " + status + " count does not match the master.");
   }
-  if (records.categories["open-questions"].length !== actual.OPEN) throw new Error("Open Questions must contain every OPEN entry.");
-  const assignedCount = Object.values(records.categories).reduce((sum, group) => sum + group.length, 0);
-  if (assignedCount !== entries.length) throw new Error("One or more master entries have not been assigned to an archive.");
+  if (records.openQuestions.length !== actual.OPEN) throw new Error("Open Questions must contain every OPEN entry.");
+  const assignedCount = records.primaryCategoryKeys.reduce((sum, key) => sum + records.categories[key].length, 0);
+  if (assignedCount !== entries.length) throw new Error("One or more master entries have not been assigned to a subject archive or Other records.");
   const areas = home.progressGroups.flatMap((group) => group.areas);
   if (areas.length !== 11) throw new Error("Expected 11 progress areas, found " + areas.length);
   if (home.recentAdditions.some((item) => item.status !== "PROPOSAL")) throw new Error("A recent addition is not marked PROPOSAL.");
@@ -214,28 +214,37 @@ function checkGeneratedEntries() {
     return found;
   }
   const htmlFiles = collectHtml(siteDir);
-  const rendered = new Map();
+  const primaryRendered = new Map();
+  const openRendered = new Map();
   const renderedStatuses = Object.fromEntries(["WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "CANON", "REJECTED"].map((status) => [status, 0]));
   for (const file of htmlFiles) {
     const html = fs.readFileSync(file, "utf8");
+    const isOpenRegister = file.endsWith(path.join("lore", "open-questions", "index.html"));
+    const destination = isOpenRegister ? openRendered : primaryRendered;
     const cards = html.matchAll(/<article\b(?=[^>]*\bdata-entry-card\b)([^>]*)>/g);
     for (const match of cards) {
       const attributes = match[1];
       const id = (attributes.match(/\bid="([^"]+)"/) || [])[1];
       const status = (attributes.match(/\bdata-status="([^"]+)"/) || [])[1];
       if (!id || !status) throw new Error("Generated entry card is missing its id or status in " + file);
-      if (rendered.has(id)) throw new Error("Duplicate generated entry card: " + id);
-      rendered.set(id, status);
-      if (Object.prototype.hasOwnProperty.call(renderedStatuses, status)) renderedStatuses[status] += 1;
-      else throw new Error("Unknown generated entry status: " + status);
+      if (destination.has(id)) throw new Error("Duplicate generated entry card in its archive: " + id);
+      destination.set(id, status);
+      if (!isOpenRegister) {
+        if (Object.prototype.hasOwnProperty.call(renderedStatuses, status)) renderedStatuses[status] += 1;
+        else throw new Error("Unknown generated entry status: " + status);
+      }
     }
   }
-  if (rendered.size !== records.entries.length) throw new Error("Generated entry count mismatch: expected " + records.entries.length + ", found " + rendered.size);
+  if (primaryRendered.size !== records.entries.length) throw new Error("Primary archive count mismatch: expected " + records.entries.length + ", found " + primaryRendered.size);
   for (const entry of records.entries) {
-    if (rendered.get(entry.slug) !== entry.status) throw new Error("Missing or status-mismatched generated entry: " + entry.title);
+    if (primaryRendered.get(entry.slug) !== entry.status) throw new Error("Missing or status-mismatched subject entry: " + entry.title);
+  }
+  if (openRendered.size !== records.openQuestions.length) throw new Error("Open Questions count mismatch: expected " + records.openQuestions.length + ", found " + openRendered.size);
+  for (const entry of records.openQuestions) {
+    if (openRendered.get(entry.slug) !== "OPEN") throw new Error("Missing OPEN entry from the Open Questions register: " + entry.title);
   }
   for (const item of records.statusCounts) {
-    if (renderedStatuses[item.title] !== item.value) throw new Error("Generated " + item.title + " count mismatch: expected " + item.value + ", found " + renderedStatuses[item.title]);
+    if (renderedStatuses[item.title] !== item.value) throw new Error("Subject archive " + item.title + " count mismatch: expected " + item.value + ", found " + renderedStatuses[item.title]);
   }
   let crosslinkCount = 0;
   for (const file of htmlFiles) {
@@ -261,9 +270,9 @@ function checkGeneratedEntries() {
       crosslinkCount += 1;
     }
   }
-  console.log("PASS — all " + rendered.size + " master entries rendered once with matching status counts.");
-  console.log("PASS — all seven archive pages generated; all " + renderedStatuses.OPEN + " OPEN entries are in Open Questions.");
-  console.log("PASS — " + crosslinkCount + " exact-title cross-links resolve to generated entry anchors.");
+  console.log("PASS — all " + primaryRendered.size + " entries appear once in their subject archive or Other records.");
+  console.log("PASS — all " + openRendered.size + " OPEN entries also appear in the separate Open Questions register.");
+  console.log("PASS — all seven archive pages generated; status totals and exact-title cross-links match.");
 }
 if (process.argv[2] === "master") validateMaster();
 else if (process.argv[2] === "links") checkGeneratedLinks();

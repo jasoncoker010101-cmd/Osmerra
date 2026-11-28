@@ -9,7 +9,11 @@ eleventyComputed:
   title: "{{ section.title }}"
   description: "{{ section.title }} section of the Osmerra worldbuilding archive."
 ---
+{% if section.key == "open-questions" %}
+{% set sectionEntries = records.openQuestions %}
+{% else %}
 {% set sectionEntries = records.categories[section.key] %}
+{% endif %}
 <div class="lore-layout">
   <div class="lore-content">
     <section class="page-intro" id="section-overview">
@@ -29,7 +33,7 @@ eleventyComputed:
         </select></div>
       </div>
       <p class="entry-count" data-entry-count aria-live="polite">Showing {{ sectionEntries | length }} of {{ sectionEntries | length }} entries</p>
-      <div class="entry-list">
+      <div class="entry-list" {% if section.key == "open-questions" %}data-pagefind-ignore{% endif %}>
         {% for entry in sectionEntries %}
         <article id="{{ entry.slug }}" class="entry-card entry-status-{{ entry.status | lower }}" data-entry-card data-status="{{ entry.status }}">
           <header class="entry-card-heading"><h3>{{ entry.title }}</h3><span class="status status-{{ entry.status | lower }}" data-pagefind-filter="status">{{ entry.status }}</span></header>

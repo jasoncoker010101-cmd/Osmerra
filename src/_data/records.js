@@ -4,14 +4,14 @@ const masterPath = path.join(__dirname, "..", "..", "world-bible", "Osmerra_Worl
 const lines = fs.readFileSync(masterPath, "utf8").split(/\r?\n/);
 const headingPattern = /^(#{1,6})\s+(.+?)\s*#*\s*$/;
 const allowedStatuses = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
-const categoryKeys = ["atlas", "climate-waters", "settlements", "history", "peoples", "open-questions", "other-records"];
+const primaryCategoryKeys = ["atlas", "climate-waters", "settlements", "history", "peoples", "other-records"];
+const categoryKeys = primaryCategoryKeys.concat(["open-questions"]);
 
 function slugify(value) {
   return value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9\s-]/g, "").trim().replace(/\s+/g, "-").replace(/-+/g, "-");
 }
-function categoryFor(status, rootTitle, title) {
-  if (status === "OPEN") return "open-questions";
+function categoryFor(rootTitle, title) {
   const root = rootTitle || "";
   const value = title.toLowerCase();
   if (root.startsWith("1.")) {
@@ -19,7 +19,11 @@ function categoryFor(status, rootTitle, title) {
     if (/politic|culture|societ|people/.test(value)) return "peoples";
     return "other-records";
   }
-  if (root.startsWith("2.") || root.startsWith("A.") || root.startsWith("B.")) return "atlas";
+  if (root.startsWith("2.") || root.startsWith("A.")) return "atlas";
+  if (root.startsWith("B.")) {
+    if (/river|watershed|water balance|circulation|tide|salinity/.test(value)) return "climate-waters";
+    return "atlas";
+  }
   if (root.startsWith("3.")) {
     if (/stream/.test(value)) return "climate-waters";
     if (/harbor|port|road|dredging|authority|navigation|dues/.test(value)) return "settlements";
@@ -27,9 +31,12 @@ function categoryFor(status, rootTitle, title) {
     return "atlas";
   }
   if (root.startsWith("4.") || root.startsWith("C.")) return "climate-waters";
-  if (root.startsWith("5.")) return /seasonal exposure|wind|current|tide|water/.test(value) ? "climate-waters" : "settlements";
+  if (root.startsWith("5.")) {
+    if (/seasonal exposure|wind|current|tide|water|shelter ratings/.test(value)) return "climate-waters";
+    return "settlements";
+  }
   if (root.startsWith("6.")) {
-    if (value === "eastern shore") return "atlas";
+    if (/eastern shore|southern shore|southern basin|inner sea isles|frostlands|southern delta|northern ridges|eastern ocean coast/.test(value)) return "atlas";
     if (/politic|culture|societ|people/.test(value)) return "peoples";
     if (/history|cosmology/.test(value)) return "history";
     return "other-records";
@@ -68,8 +75,8 @@ for (let index = 0; index < headings.length; index += 1) {
     if (!bodyLines.some((line) => line.startsWith(label))) throw new Error("Entry '" + heading.title + "' is missing " + label);
   }
   const rootHeading = headings.slice(0, index).reverse().find((item) => item.level === 1);
-  const category = categoryFor(status, rootHeading ? rootHeading.title : "", heading.title);
-  if (!categoryKeys.includes(category)) throw new Error("Entry '" + heading.title + "' has an unknown archive category: " + category);
+  const category = categoryFor(rootHeading ? rootHeading.title : "", heading.title);
+  if (!primaryCategoryKeys.includes(category)) throw new Error("Entry '" + heading.title + "' has an invalid primary category: " + category);
   entries.push({
     title: heading.title, slug: slugify(heading.title), status, category,
     rootSection: rootHeading ? rootHeading.title : "", sourceHeadingLevel: heading.level,
@@ -82,11 +89,13 @@ for (const entry of entries) {
   if (seenSlugs.has(entry.slug)) throw new Error("Duplicate generated anchor: " + entry.slug);
   seenSlugs.add(entry.slug);
 }
-const categories = Object.fromEntries(categoryKeys.map((key) => [key, entries.filter((entry) => entry.category === key)]));
+const openQuestions = entries.filter((entry) => entry.status === "OPEN");
+const categories = Object.fromEntries(primaryCategoryKeys.map((key) => [key, entries.filter((entry) => entry.category === key)]));
+categories["open-questions"] = openQuestions;
 const statusCounts = ["WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "CANON", "REJECTED"].map((status) => ({
   title: status, value: entries.filter((entry) => entry.status === status).length
 }));
-if (categories["open-questions"].length !== entries.filter((entry) => entry.status === "OPEN").length) {
-  throw new Error("Every OPEN entry must be assigned to Open Questions.");
-}
-module.exports = { entries, categories, statusCounts, entryCount: entries.length, categoryKeys };
+module.exports = {
+  entries, categories, openQuestions, statusCounts, entryCount: entries.length,
+  primaryCategoryKeys, categoryKeys
+};
