@@ -70,7 +70,7 @@ h1 { margin-bottom: 12px; font: clamp(36px, 5.8vw, 58px)/1.06 var(--serif); lett
 .estimate-label { color: var(--body); font: 12px/1.2 var(--sans); letter-spacing: 0.04em; }
 .percentage { color: var(--gold-light); font: 600 18px var(--serif); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .progress-track { height: 9px; overflow: hidden; border-radius: 99px; background: var(--track); }
-.progress-fill { display: block; width: var(--value); height: 100%; border-radius: 99px; background: linear-gradient(90deg, #9b9b69, var(--gold)); }
+.progress-fill { display: block; width: var(--value); height: 100%; border-radius: 99px; background: linear-gradient(90deg, #baba8e, var(--gold)); }
 .progress-card p { margin: 10px 0 0; color: var(--body); font-size: 14px; line-height: 1.5; }
 .method-note { margin-top: 17px; padding: 15px 17px; border: 1px solid var(--line-soft); border-radius: 10px; background: rgba(28, 42, 33, 0.62); color: var(--body); font-size: 14px; }
 .method-note strong { color: var(--gold-light); }
