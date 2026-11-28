@@ -133,7 +133,7 @@ function checkGeneratedLinks() {
     const exists = candidates.some((candidate) => {
       try { return fs.statSync(candidate).isFile(); } catch { return false; }
     });
-    return exists ? null : { error: "target file does not exist" };
+    return exists ? { ok: true } : { error: "target file does not exist" };
   }
 
   const htmlFiles = collectHtml(siteDir);
