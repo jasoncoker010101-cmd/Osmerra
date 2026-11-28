@@ -62,11 +62,38 @@ function validateMaster() {
     }
   }
 
+  // This research note is deliberately retained outside the status-bearing entry system.
+  // If it is renamed, removed, or promoted, update this exact allowlist in the same master-data review.
+  const statuslessHeadingAllowlist = new Set([
+    "Recovered Gate, Narrows, and river details — unverified source notes"
+  ]);
+  const seenStatuslessHeadings = new Set();
+
   for (const heading of headings) {
     const text = heading.block.join("\n");
-    const hasMetadata = labels.slice(0, 2).some((label) => text.includes(label));
+    const hasMetadata = labels.some((label) => text.includes(label));
     const hasStatus = text.split("\n").some((line) => line.startsWith("**Status:**"));
-    if (hasMetadata && !hasStatus) throw new Error("Entry heading is missing Status: '" + heading.title + "' at line " + heading.line);
+
+    if (statuslessHeadingAllowlist.has(heading.title)) {
+      if (hasStatus) {
+        throw new Error("Allowlisted research note unexpectedly has Status: '" + heading.title + "'");
+      }
+      if (!text.split("\n").some((line) => line.startsWith("**Provenance:**"))) {
+        throw new Error("Allowlisted research note is missing Provenance: '" + heading.title + "'");
+      }
+      seenStatuslessHeadings.add(heading.title);
+      continue;
+    }
+
+    if (hasMetadata && !hasStatus) {
+      throw new Error("Entry heading is missing Status: '" + heading.title + "' at line " + heading.line);
+    }
+  }
+
+  for (const title of statuslessHeadingAllowlist) {
+    if (!seenStatuslessHeadings.has(title)) {
+      throw new Error("Expected statusless research-note heading was not found: '" + title + "'");
+    }
   }
 
   const slugs = new Map();
