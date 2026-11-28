@@ -35,7 +35,7 @@ Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit app
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current Draft 2.4 record, all 99 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current Draft 2.4 record, all 101 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -454,6 +454,25 @@ Local relief, headlands, mountain gaps, and land–sea temperature differences m
 
 **Provenance:** Assistant-derived proposal in the current session; builds on existing WORKING entries; unapproved.
 
+### Seasonal wind behavior by annual stage
+
+**Status:** PROPOSAL
+
+**Depends on:** Regional wind-system framework, annual seasonal cycle, basin orientation, seasonal pressure patterns, and final coastline and relief.
+
+**Reasoning:** This proposal organizes the existing wind information around the four-stage annual cycle without assigning unsupported compass directions or season lengths.
+
+- **Colder/drier season:** Northern basin westerlies are stronger and steadier. This is the clearest established seasonal wind condition.
+- **Warming transition:** The existing WORKING entry "Annual seasonal cycle" states that snowmelt contributes to river rise late in the colder/drier season and into the warming transition. This is a reference to the established river cycle, not a newly established wind direction.
+- **Moist season:** Humid-season southerlies draw moisture across the Eastern Gulf and Southern Coast. This does not establish that the entire Northern Shore shares the same rainfall or wind regime.
+- **Cooling transition:** For planning purposes, this proposal treats winds as variable during the transition. This is a proposed treatment, not an established wind condition. Exact prevailing directions and storm behavior remain unresolved.
+
+The separate WORKING statement that northern westerlies weaken during summer remains in force. Summer must not automatically be equated with the moist season. The southern basin's opposing seasonal wind directions remain WORKING, but the exact compass directions are OPEN.
+
+Seasonal rainfall, prevailing wind direction, and local coastal exposure must be assessed separately. Local terrain and coastline geometry may alter conditions, but specific wind corridors have not been established.
+
+**Provenance:** Assistant-derived proposal based on the master entries Northern-basin westerlies — year-round and colder-season strength, Northern-basin westerlies — summer weakening, Annual seasonal cycle, Southern humid-season moisture source, Southern basin seasonal winds, and Regional wind-system framework. Snowmelt is explicitly supported by the WORKING Annual seasonal cycle entry. Cooling-transition variability is a proposed treatment only. Original provenance of the legacy entries remains as recorded. Reviewer-approved for inclusion with corrections; remains unapproved as a settled model.
+
 ### Seasonal surface-current and tidal framework
 
 **Status:** PROPOSAL
@@ -569,6 +588,33 @@ No Gate harbor is assigned one of these categories by this entry. Actual shelter
 This proposal does not establish the Gate's precise alignment, the route connecting it geographically to the Narrows, the identity of the Outer Ocean, or comparative channel depths.
 
 **Provenance:** Assistant-derived proposal; some elements may match earlier discussions, source not recovered. New coastline, harbor, port-role, and anchorage-classification suggestions are unapproved.
+
+### Gate harbor seasonal exposure assessment
+
+**Status:** PROPOSAL
+
+**Depends on:** Gate harbor shelter ratings, seasonal wind behavior, complete Gate coastline, harbor entrance orientations, island and headland geometry, and wave exposure.
+
+**Reasoning:** Gate harbor shelter must be assessed separately for each seasonal wind condition. The existence of a harbor, island, or headland does not automatically establish reliable shelter.
+
+The assessment should consider:
+
+- Exposure to the established westerlies.
+- Harbor entrance direction and the approach taken by incoming vessels.
+- Whether islands or headlands provide shelter from a particular wind and wave direction.
+- Whether the inner basin is better sheltered than the outer approach.
+- Exposure during the moist season and both annual transitions.
+- Whether shelter is dependable throughout the year or only during particular conditions.
+
+The existing WORKING information establishes that Island B commands the middle channel and hosts Island Port. It does not establish Island Port's entrance direction or its seasonal shelter.
+
+Peninsula Port and Gate Fortress-City appear in the separate Gate restoration PROPOSAL. Their precise locations, harbor orientations, and physical relationships to surrounding headlands have not been recovered or established.
+
+The Northern Shore bay shelter record demonstrates that exposure can vary considerably by season, but its individual shelter ratings must not be transferred to Gate harbors.
+
+No harbor receives a Reliable, Seasonal, or Emergency classification through this entry. Those categories remain a proposed assessment system, not established ratings.
+
+**Provenance:** Assistant-derived proposal based on Gate harbor shelter ratings (OPEN), Gate islands and channel roles (WORKING), Gate peninsula, coastline, and harbor restoration (PROPOSAL), and the established seasonal wind and Northern Shore shelter entries. Exact Gate harbor geometry and original source material for some legacy descriptions remain unavailable or unverified. Reviewer-approved for inclusion; remains a PROPOSAL.
 
 ### Narrows ports
 
@@ -1087,6 +1133,7 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 49. Lead worldbuilder designation: recorded the user's designation of both AI collaborators as the project's lead worldbuilders. Both may make routine worldbuilding, continuity, and wording decisions between them and record delegated design decisions with appropriate provenance. The user's final veto remains in force. Major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision. Item 48 was not rewritten.
 50. Winds, currents, and Gate restoration proposals: added three PROPOSAL entries covering the regional wind-system framework, seasonal surface-current and tidal framework, and Gate peninsula, coastline, and harbor restoration. The wind proposal retains the existing northern westerlies and southern seasonal opposition without introducing a monsoon classification or resolving the summer/moist-season relationship. The current proposal leaves basin-wide circulation, current speeds, tidal range, and Narrows exchange unresolved and preserves the existing WORKING Gate two-layer exchange. The Gate proposal separates the existing WORKING two-island, Island B, Island Port, and channel decisions from new, unapproved coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are explicitly identified as a new proposal; no Gate harbor receives a shelter rating. No illustrative images were added. No existing WORKING, HYPOTHESIS, or OPEN decision was changed.
+51. Seasonal wind behavior and Gate harbor exposure proposals: added two PROPOSAL entries. Seasonal wind behavior organizes the existing four-stage annual cycle without assigning unsupported compass directions or season lengths. The snowmelt reference is tied explicitly to the existing WORKING Annual seasonal cycle entry. Cooling-transition wind variability is identified as a proposed treatment, not an established condition. Gate harbor seasonal exposure establishes an assessment method without assigning shelter ratings or inventing harbor geometry. Island Port's entrance and shelter remain unresolved. Northern Shore shelter ratings are not transferred to Gate harbors. No existing WORKING, HYPOTHESIS, or OPEN decision was changed.
 
 
 # F. Draft 2.4 completeness and verification note
@@ -1425,7 +1472,7 @@ Finalization addendum — 28 November 2026: the Gulf Margin names were split int
 
 Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
 
-PASS — Current status-bearing entry count: 99.
-PASS — Current status counts: 47 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
+PASS — Current status-bearing entry count: 101.
+PASS — Current status counts: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
 PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
 PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
