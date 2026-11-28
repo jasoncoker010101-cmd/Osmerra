@@ -35,7 +35,7 @@ Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit app
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current Draft 2.4 record, all 96 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current Draft 2.4 record, all 99 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -440,6 +440,32 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Provenance:** Legacy entry; origin not recorded.
 
+### Regional wind-system framework
+
+**Status:** PROPOSAL
+
+**Depends on:** Seasonal pressure patterns, the four-stage annual cycle, basin orientation, surrounding relief, and the unresolved relationship between summer and the moist season.
+
+**Reasoning:** The regional wind framework is provisionally divided into three interacting areas. The northern basin retains its WORKING year-round westerlies, which are stronger and steadier during the colder/drier season. The separate WORKING statement that westerlies weaken during summer is retained without assuming that summer and the moist season are identical. Their relationship remains OPEN.
+
+The southern basin retains its WORKING opposing seasonal wind directions and humid-season southerlies. This proposal describes that pattern as a seasonal reversal, without assigning exact compass directions to the opposing season or introducing a monsoon classification. The central basin is proposed as a transition region where northern and southern wind systems may influence conditions independently; it is not established as a separate fixed wind belt.
+
+Local relief, headlands, mountain gaps, and land–sea temperature differences may modify regional winds. These are proposed influences, not a claim that specific local wind corridors have already been mapped. Exact southern seasonal directions, season lengths, and the relationship between summer and the moist season remain unresolved.
+
+**Provenance:** Assistant-derived proposal in the current session; builds on existing WORKING entries; unapproved.
+
+### Seasonal surface-current and tidal framework
+
+**Status:** PROPOSAL
+
+**Depends on:** Seasonal wind model, approved basin dimensions, coastline geometry, Gate cross-section, tidal forcing, and eventual Narrows bathymetry.
+
+**Reasoning:** Surface currents are provisionally treated as the combined result of seasonal wind forcing, basin geometry, coastal deflection, and tidal exchange. Local currents may accelerate around headlands, islands, and constrained passages. Tidal currents and local eddies may be important to navigation through the Gate, but their locations and strengths have not been established.
+
+The existing WORKING two-layer Gate exchange remains unchanged: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. This proposal does not establish the wider basin circulation direction, a permanent current loop, numerical current speeds, tidal range, or the Gate's precise receiving-water geography. Narrows tidal range, mean net surface-flow direction, and exchange strength remain OPEN.
+
+**Provenance:** Assistant-derived proposal in the current session; unapproved.
+
 ### Westbound shipping wind advantage
 
 **Status:** HYPOTHESIS
@@ -511,6 +537,38 @@ The physical relationship between the Gate and Narrows, the exact route through 
 **Reasoning:** Reassess Island Port, Peninsula Port, and Gate Fortress-City against the established westerlies before assigning final shelter ratings.
 
 **Provenance:** Legacy entry; origin not recorded.
+
+### Gate peninsula, coastline, and harbor restoration
+
+**Status:** PROPOSAL
+
+**Depends on:** Full Gate map, island placement, channel bathymetry, seasonal winds, wave exposure, harbor approach geometry, and recovered source material.
+
+**Reasoning:** This proposal distinguishes the existing accepted Gate framework from new restoration suggestions.
+
+The existing WORKING framework remains unchanged: the Gate contains two large islands, Island A and Island B. Island B commands the middle channel and hosts Island Port. The northern channel is deep and particularly valuable to large vessels, but it has not been established as the deepest channel. These existing decisions are recorded in the separate WORKING entries for Gate islands and channel roles and Gate navigation and dues.
+
+The following physical and harbor details are new design proposals, not recovered accepted geography:
+
+- A substantial Western Coast peninsula forming the western flank of the Gate.
+- An exposed, rocky outer-facing coast with headlands and deep bays, contrasted with a more sheltered Inner Sea-facing coast.
+- Peninsula Port occupying a headland-protected inlet with a wide entrance and a deeper sheltered basin.
+- Gate Fortress-City occupying a northern-flank position, with its precise harbor and headland relationship unresolved.
+- A possible functional distinction between Gate Fortress-City as a military, customs, and patrol center; Island Port as a navigation, pilotage, and transfer center; and Peninsula Port as an independent overseas-commerce center.
+
+These proposed port functions are not established political or administrative decisions. Their authorities, relationships, and exact locations remain unresolved. No additional major island or channel-depth ranking is introduced.
+
+The three anchorage categories below are also a new operational proposal, not an existing master decision:
+
+- **Reliable:** suitable across most ordinary seasonal conditions.
+- **Seasonal:** dependable during identified seasons or wind conditions.
+- **Emergency:** useful as a refuge, but not a normal planned anchorage.
+
+No Gate harbor is assigned one of these categories by this entry. Actual shelter ratings remain OPEN pending assessment of seasonal winds, waves, harbor entrances, and island lee effects.
+
+This proposal does not establish the Gate's precise alignment, the route connecting it geographically to the Narrows, the identity of the Outer Ocean, or comparative channel depths.
+
+**Provenance:** Assistant-derived proposal; some elements may match earlier discussions, source not recovered. New coastline, harbor, port-role, and anchorage-classification suggestions are unapproved.
 
 ### Narrows ports
 
@@ -1027,6 +1085,9 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 48. Planetary shift and delegated authority: Added the two-map before-and-after planetary-shift project goal and associated in-world government and town documents as OPEN. The shift remains undefined; the current map is not labelled before or after, and the second map and shift-dependent documents are deferred. No shift mechanism, timing, scale, or effects were inferred. The user delegated routine decisions to the AI collaborators, subject to the user's final veto; the standing rule reserving major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character for the user's decision remains in force.
 
+49. Lead worldbuilder designation: recorded the user's designation of both AI collaborators as the project's lead worldbuilders. Both may make routine worldbuilding, continuity, and wording decisions between them and record delegated design decisions with appropriate provenance. The user's final veto remains in force. Major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision. Item 48 was not rewritten.
+50. Winds, currents, and Gate restoration proposals: added three PROPOSAL entries covering the regional wind-system framework, seasonal surface-current and tidal framework, and Gate peninsula, coastline, and harbor restoration. The wind proposal retains the existing northern westerlies and southern seasonal opposition without introducing a monsoon classification or resolving the summer/moist-season relationship. The current proposal leaves basin-wide circulation, current speeds, tidal range, and Narrows exchange unresolved and preserves the existing WORKING Gate two-layer exchange. The Gate proposal separates the existing WORKING two-island, Island B, Island Port, and channel decisions from new, unapproved coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are explicitly identified as a new proposal; no Gate harbor receives a shelter rating. No illustrative images were added. No existing WORKING, HYPOTHESIS, or OPEN decision was changed.
+
 
 # F. Draft 2.4 completeness and verification note
 
@@ -1364,7 +1425,7 @@ Finalization addendum — 28 November 2026: the Gulf Margin names were split int
 
 Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
 
-PASS — Current status-bearing entry count: 96.
-PASS — Current status counts: 47 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
+PASS — Current status-bearing entry count: 99.
+PASS — Current status counts: 47 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
 PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
 PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
