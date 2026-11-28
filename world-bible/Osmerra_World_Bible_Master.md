@@ -25,7 +25,7 @@ Allowed statuses are exactly: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, REJECT
 
 Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance. Provenance is separate from approval status.
 
-Provenance labels: Legacy entry; origin not recorded; Restored from earlier notes — source not checked; Confirmed in current session; Confirmed in an earlier session (per summary), source not checked; New proposal; Assistant-derived in current session; Reviewer observation; and Inferred from port labels and entrance wording.
+Provenance labels: Legacy entry; origin not recorded; Restored from earlier notes — source not checked; Confirmed in current session; Confirmed in an earlier session (per summary), source not checked; New proposal; Assistant-derived in current session; Reviewer observation; and Inferred from port labels and entrance wording; and delegated design decision, reviewer, 28 Nov 2026 12:02 EST.
 
 Material marked 'source not checked' may be used provisionally in calculations only when the dependency and uncertainty are explicitly named. It must not be represented as independently verified.
 
@@ -35,7 +35,7 @@ Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit app
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current Draft 2.4 record, all 94 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current Draft 2.4 record, all 96 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -89,19 +89,38 @@ Known from earlier notes: one continuous world with several landmasses and cultu
 
 **Provenance:** Legacy entry; origin not recorded.
 
+### Narrows global ocean-system connection
+
+**Status:** WORKING
+
+**Depends on:** Final Narrows route, ocean identity, and the physical relationship between the Narrows, Inner Sea, and Gate.
+
+**Reasoning:** The Narrows connects to the same global ocean system as the Inner Sea. This is a broad system-level relationship only. It does not establish a direct connection to the open Eastern Ocean, equate the Outer Ocean with the Eastern Ocean, specify the precise route, or resolve the physical relationship between the Gate and Narrows. The Eastern Gulf's existing no-direct-outlet-to-the-open-Eastern-Ocean constraint remains unchanged.
+
+**Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST.
+
 ### Earlier Southern Ocean and Eastern Ocean connection conflict
 
 **Status:** OPEN
 
 **Depends on:** Earlier Narrows descriptions; the recovered report of an approximately 06:54 UTC Eastern Ocean connection approval; the Eastern Gulf no-direct-outlet decision recovered at approximately 08:02 UTC on 28 November 2026; and the unresolved physical relationship between the Gate, Narrows, and Inner Sea.
 
-**Reasoning:** Earlier conversation records describe the Narrows as a natural maritime connection between the Inner Sea and southern waters, with its southern entrance opening to the southern ocean. A later recovered conversation summary reports user approval of the description that the Narrows connects the Inner Sea to the Eastern Ocean. The original message for that approximately 06:54 UTC approval has not been independently retrieved, so its exact wording and source chronology remain unverified.
+**Reasoning:** Earlier conversation records describe the Narrows as a natural maritime connection between the Inner Sea and southern waters, with its southern entrance opening to the southern ocean. A later recovered conversation summary reports the statement that the Narrows connects the Inner Sea to the Eastern Ocean. The original message for that approximately 06:54 UTC statement has not been independently retrieved.
 
-The current WORKING geography establishes that the Narrows opens into the Eastern Gulf, which connects to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean. The Eastern Gulf decision has a recovered approval timestamp of approximately 08:02 UTC, later than the reported 06:54 UTC approval. This suggests the later Gulf definition may supersede the earlier southern-ocean and Eastern Ocean descriptions, but the conflict is not resolved by this entry.
+Two distinct Narrows statements are recorded separately:
 
-The Gate's two-layer exchange and the Inner Sea's evaporation-dominated water balance were reported in recovered conversation context as earlier user-approved decisions. That approval is unverified because the original user messages have not been independently retrieved. Both descriptions have since been restored as separate OPEN entries, without treating the reported approval as established. They do not establish the Gate's geographical connection or prove that it provides an ocean route. The exact Gate–Narrows relationship and any route from the Inner Sea to the open Eastern Ocean remain unresolved. No geographical resolution is made here.
+- 5a: “Narrows connects the Inner Sea to the Eastern Ocean.” This direct-connection claim is not adopted.
+- 5b: “The Narrows connects to the same global ocean system as the Inner Sea.” This broad system-level relationship is adopted as WORKING in the separate Narrows global ocean-system connection entry.
 
-**Provenance:** Recovered from earlier conversation summaries dated 28 November 2026. The Eastern Gulf decision has a recovered timestamp and quoted wording in the available summary. The earlier southern-ocean description and the approximately 06:54 UTC Eastern Ocean approval are available through recovered conversation context, but their complete original messages and draft numbers have not been independently restored. The Gate exchange and evaporation-dominated Inner Sea balance were separately reported in recovered context as user-approved decisions. This is an unverified report of approval, not independently established evidence of the original user's approval; the original source messages have not been restored.
+These statements are not interchangeable. Adopting 5b does not establish a direct route to the open Eastern Ocean or identify the Outer Ocean with the Eastern Ocean.
+
+The current WORKING geography establishes that the Narrows opens into the Eastern Gulf, which connects to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean. The Eastern Gulf constraint remains unchanged.
+
+The Gate's two-layer exchange and the Inner Sea's evaporation-dominated water balance are now WORKING by delegated design decision. Their recovered approximately 06:30 UTC wording remains historical background; it is not treated as independently verified evidence of earlier approval. Neither decision establishes the Gate's geographical connection or proves that it provides an ocean route.
+
+The physical relationship between the Gate and Narrows, the exact route through the wider ocean system, and the identity of the Outer Ocean remain unresolved. This conflict entry therefore remains OPEN.
+
+**Provenance:** Recovered conversation summaries dated 28 November 2026, combined with delegated design decisions dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current adoption of 5b and the rejection of 5a are design decisions, not claims of historical transcript verification.
 
 ### Inner Sea dimensions
 
@@ -889,6 +908,19 @@ The following register gathers major unresolved items and unapproved proposals. 
 • Detailed headland, valley, and river-mouth positions along all three Gulf Margins.
 • Final placement of the Southern Coast eastern extension and Fringe land connection within the relief map.
 • Full regional restoration: cosmology, Gate, Frostlands, Southern Delta, politics, cultures, history, magic, creatures, and evolution-system rules.
+• Planetary shift and paired-map project goal; the shift definition and before/after map assignment remain unresolved.
+
+
+### Planetary shift and paired-map project goal
+
+**Status:** OPEN
+
+**Depends on:** Definition of the planetary shift and later approval of the before-and-after map states.
+
+**Reasoning:** The project goal is to maintain two maps representing Osmerra before and after a planetary shift, alongside in-world government and town documents. The shift itself remains undefined. No cause, timing, scale, mechanism, or effects are assigned. The current map is not labelled as either the before or after state. The second map and shift-dependent documents are deferred until the shift is defined. Government and town documents may be developed beforehand only when they are independent of the shift and grounded in established worldbuilding.
+
+**Provenance:** User-stated project goal, 28 Nov 2026, approximately 12:00 EST; paraphrased from the user's instruction, not a direct quotation.
+
 
 ## PROPOSAL
 
@@ -990,6 +1022,11 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 45. Restored the recovered Inner Sea evaporation-dominated water-balance description and Gate two-layer exchange description as separate OPEN entries because the original approval source could not be independently verified. Removed the unsupported “saltier” inference; retained the river-source details and the Gate/Narrows geographical arrangement, Outer Ocean identity, and island wording as unverified source notes only. No new WORKING decision was made, the existing two-island WORKING entry was left unchanged, and the Southern Ocean/Eastern Ocean conflict remains OPEN.
 46. Corrected the wording of the earlier Southern Ocean and Eastern Ocean connection conflict entry to clarify that the Gate two-layer exchange and Inner Sea evaporation-dominated balance were reported in recovered conversation context as user-approved decisions, but that their approval remains unverified because the original user messages have not been independently retrieved. This clarification also applies to the phrase “recovered user-approved decisions” in item 44: it means “reported as user-approved, unverified,” not confirmed user approval. The two hydrology entries remain OPEN. No geographical or hydrological decision was changed or promoted.
+
+47. Gate and Narrows delegated design decisions: Converted the existing Inner Sea water-balance and Gate two-layer exchange entries from OPEN to WORKING without creating duplicates. Retained their recovered approximately 06:30 UTC wording as historical background, not verified proof of earlier approval. Recorded both current statuses as delegated design decisions with provenance “delegated design decision, reviewer, 28 Nov 2026 12:02 EST.” Added the Narrows global-ocean-system connection as WORKING. Dropped 5a, the direct Inner Sea–Eastern Ocean connection claim, and adopted 5b, the broad same-global-ocean-system relationship. The Eastern Ocean conflict remains OPEN because the exact route, ocean identity, and Gate–Narrows geography remain unresolved. No bathymetric ranking or other geographical change was made. The existing Island B/middle-channel/Island Port WORKING entry and its legacy provenance are unchanged.
+
+48. Planetary shift and delegated authority: Added the two-map before-and-after planetary-shift project goal and associated in-world government and town documents as OPEN. The shift remains undefined; the current map is not labelled before or after, and the second map and shift-dependent documents are deferred. No shift mechanism, timing, scale, or effects were inferred. The user delegated routine decisions to the AI collaborators, subject to the user's final veto; the standing rule reserving major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character for the user's decision remains in force.
+
 
 # F. Draft 2.4 completeness and verification note
 
@@ -1193,25 +1230,25 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 
 
-## Inner Sea water balance — recovered, approval unverified
+## Inner Sea water balance
 
-**Status:** OPEN
+**Status:** WORKING
 
 **Depends on:** Freshwater inputs, precipitation, evaporation, basin geography, and final river catchments.
 
-**Reasoning:** Recovered earlier conversation material describes the Inner Sea as evaporation-dominated, with evaporation generally exceeding freshwater replacement. The recovered material suggests this may have been approved as a working decision, but the original user approval has not been independently retrieved in full. The entry therefore records the recovered model without treating its approval as verified. No numerical annual deficit, salinity value, evaporation rate, or detailed circulation pattern is established by the recovered wording.
+**Reasoning:** The Inner Sea is evaporation-dominated: evaporation generally exceeds freshwater replacement. This is a qualitative water-balance decision. No numerical annual deficit, salinity value, evaporation rate, or detailed circulation pattern is established. This decision does not independently establish the Gate's receiving water or its geographical relationship with the Narrows.
 
-**Provenance:** Recovered from earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The available context does not establish whether the source was an explicit user approval following an assistant proposal or a user-authored continuity summary. The original message and draft number have not been independently restored. Awaiting user confirmation.
+**Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
 
-## Gate two-layer exchange — recovered, approval unverified
+## Gate two-layer exchange
 
-**Status:** OPEN
+**Status:** WORKING
 
 **Depends on:** Gate channel geometry, bathymetry, Inner Sea water balance, and the physical relationship between the Gate and surrounding waters.
 
-**Reasoning:** Recovered earlier conversation material describes a two-layer water exchange at the Gate: surface inflow and deeper return flow. The recovered material suggests this may have been approved as a working decision, but the original user approval has not been independently retrieved in full. The entry therefore records the recovered model without treating its approval as verified. This description does not establish current speeds, numerical exchange rates, channel-by-channel flow distribution, tidal range, or a detailed basin-wide circulation pattern.
+**Reasoning:** The Gate supports a two-layer water exchange: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. This establishes the broad direction of the two layers, not current speeds, numerical exchange rates, channel-by-channel flow distribution, tidal range, or a detailed basin-wide circulation pattern. The Gate's physical relationship with the Narrows and its precise receiving-water geography remain unresolved.
 
-**Provenance:** Recovered from earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The available context does not establish whether the source was an explicit user approval following an assistant proposal or a user-authored continuity summary. The original message and draft number have not been independently restored. Awaiting user confirmation.
+**Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
 
 ## Recovered Gate, Narrows, and river details — unverified source notes
 
@@ -1327,7 +1364,7 @@ Finalization addendum — 28 November 2026: the Gulf Margin names were split int
 
 Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
 
-PASS — Current status-bearing entry count: 94.
-PASS — Current status counts: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+PASS — Current status-bearing entry count: 96.
+PASS — Current status counts: 47 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
 PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
 PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
