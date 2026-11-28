@@ -4,75 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101713">
-<meta name="description" content="Osmerra worldbuilding project progress dashboard.">
-<title>Osmerra — Project Dashboard</title>
+<meta name="description" content="Explore Osmerra's worldbuilding progress, current priorities, maps, and project records.">
+<title>Osmerra — Worldbuilding Atlas</title>
 <style>
-:root{color-scheme:dark;--bg:#101713;--panel:#18231d;--panel2:#1d2a22;--line:#304237;--text:#edf1e9;--muted:#a9b6a9;--gold:#d8b879;--green:#8eb49a;--track:#34443a}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#2b3b2d 0,transparent 48%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{width:min(1040px,calc(100% - 36px));margin:0 auto;padding:48px 0 64px}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:34px}
-.brand{font-family:Georgia,serif;letter-spacing:.22em;font-size:15px;color:var(--gold)}
-.updated{font-size:12px;color:var(--muted)}
-h1{font:clamp(34px,6vw,54px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:0 0 10px}
-.intro{color:var(--muted);margin:0;max-width:620px}
-.hero{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(216,184,121,.09),transparent 58%),var(--panel);margin-bottom:22px}
-.overall{display:flex;align-items:center;gap:20px}
-.ring{--p:30;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) calc(var(--p)*1%),var(--track) 0);position:relative;flex:none}
-.ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--panel)}
-.ring strong{position:relative;font:30px Georgia,serif;color:var(--gold)}
-.hero h2{font:22px Georgia,serif;margin:0 0 5px}.hero p{margin:0;color:var(--muted);font-size:14px;max-width:510px}
-.section{margin-top:34px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:14px}
-h2{font:24px Georgia,serif;margin:0}.hint{font-size:12px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px 18px}
-.item-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:10px}
-.item h3{font-size:15px;font-weight:600;margin:0}.pct{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:650}
-.track{height:7px;border-radius:99px;background:var(--track);overflow:hidden}.fill{height:100%;width:var(--value);border-radius:99px;background:linear-gradient(90deg,#789b7e,var(--gold))}
-.note{font-size:12px;color:var(--muted);margin:9px 0 0}
-.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 12px;text-align:center}
-.stat strong{display:block;font:25px Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}.stat span{font-size:11px;color:var(--muted)}
-.footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
-@media(max-width:700px){main{padding-top:28px}.hero{grid-template-columns:1fr;padding:22px}.overall{gap:15px}.ring{width:94px;height:94px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}header{align-items:flex-start;flex-direction:column;gap:4px}.section-head{align-items:flex-start;flex-direction:column;gap:3px}}
-@media(prefers-reduced-motion:no-preference){.fill{animation:grow .8s ease-out both}@keyframes grow{from{width:0}to{width:var(--value)}}}
+:root{
+  color-scheme:dark;
+  --bg:#101713;--surface:#17221b;--surface-raised:#1c2a21;--surface-soft:#202f25;
+  --line:#394a3d;--line-soft:#2b3a30;--text:#f0eee5;--body:#d0d5ca;--muted:#b5c0b4;
+  --gold:#d4b477;--gold-light:#e5cc98;--track:#35463a;--green:#8fa88e;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:radial-gradient(ellipse at 50% -18%,#29392c 0,transparent 48%),var(--bg);color:var(--text);font:16px/1.6 var(--sans)}
+a{color:var(--gold-light);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold-light);outline-offset:4px;border-radius:4px}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 14px;background:var(--gold);color:#111b14;border-radius:8px}
+.skip-link:focus{top:12px}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.site-header{position:sticky;top:0;z-index:5;background:rgba(16,23,19,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+.header-inner{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold-light);font:600 15px var(--serif);letter-spacing:.2em;white-space:nowrap}
+.brand-mark{width:30px;height:30px;color:var(--gold)}
+nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:7px;color:var(--body);font-size:13px}
+nav a:hover{background:var(--surface-raised);color:var(--gold-light);text-decoration:none}
+main{padding:38px 0 64px}
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;padding:clamp(24px,4vw,42px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(115deg,rgba(212,180,119,.10),transparent 58%),var(--surface)}
+.hero:after{content:"";position:absolute;right:120px;top:-100px;width:340px;height:340px;border:1px solid rgba(212,180,119,.12);border-radius:50%;box-shadow:0 0 0 24px rgba(212,180,119,.025),0 0 0 52px rgba(212,180,119,.025),0 0 0 84px rgba(212,180,119,.02);pointer-events:none}
+.eyebrow{margin:0 0 10px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
+h1,h2,h3,p{margin-top:0}
+h1{position:relative;z-index:1;margin-bottom:12px;font:clamp(36px,5.8vw,58px)/1.06 var(--serif);letter-spacing:-.035em}
+.hero-copy{position:relative;z-index:1;max-width:650px;color:var(--body);font-size:16px;margin:0}
+.hero-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:22px;color:var(--muted);font-size:12px}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:rgba(10,17,12,.25);color:var(--body);font-size:11px;letter-spacing:.04em}
+.pill:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.overall{position:relative;z-index:1;display:flex;align-items:center;gap:16px;min-width:280px}
+.ring{--progress:30;width:112px;height:112px;flex:none;display:grid;place-items:center;position:relative;border-radius:50%;background:conic-gradient(var(--gold) calc(var(--progress)*1%),var(--track) 0)}
+.ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--surface)}
+.ring span{position:relative;color:var(--gold-light);font:32px var(--serif);font-variant-numeric:tabular-nums}
+.overall-copy h2{font:20px var(--serif);margin:0 0 5px}
+.overall-copy p{max-width:190px;margin:0;color:var(--body);font-size:13px;line-height:1.5}
+section{scroll-margin-top:88px}
+.section{margin-top:42px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:17px}
+.section-head h2{margin:0;font:27px var(--serif);letter-spacing:-.015em}
+.section-sub{margin:4px 0 0;color:var(--muted);font-size:13px}
+.group{margin-top:25px}
+.group-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.group-head h3{margin:0;font:18px var(--serif);color:var(--gold-light)}
+.group-head:after{content:"";height:1px;flex:1;background:var(--line-soft)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{min-height:142px;padding:18px 19px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.018),transparent 65%),var(--surface);transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:#687553;transform:translateY(-2px)}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:11px}
+.card h4{margin:0;font:600 16px/1.35 var(--sans);color:var(--text)}
+.percent{color:var(--gold-light);font:600 18px var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.track{height:9px;border-radius:99px;background:var(--track);overflow:hidden}
+.fill{height:100%;width:var(--value);border-radius:99px;background:linear-gradient(90deg,#9b9b69,var(--gold))}
+.card p{margin:10px 0 0;color:var(--body);font-size:13px;line-height:1.5}
+.method{margin-top:16px;padding:15px 17px;border:1px solid var(--line-soft);border-radius:10px;background:rgba(28,42,33,.62);color:var(--body);font-size:13px}
+.method strong{color:var(--gold-light)}
+.focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.focus-card{padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.focus-card .step{display:inline-block;margin-bottom:10px;color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.focus-card h3{font:20px var(--serif);margin:0 0 7px}
+.focus-card p{margin:0;color:var(--body);font-size:14px}
+.focus-card.primary{background:linear-gradient(135deg,rgba(212,180,119,.10),transparent 70%),var(--surface);border-color:#655b40}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.map-card{position:relative;overflow:hidden;min-height:190px;padding:20px;border:1px solid var(--line);border-radius:12px;background:radial-gradient(ellipse at 50% 50%,rgba(212,180,119,.10),transparent 65%),var(--surface)}
+.map-card:before,.map-card:after{content:"";position:absolute;inset:20px;border:1px solid rgba(212,180,119,.15);border-radius:46% 54% 57% 43% / 51% 40% 60% 49%;transform:rotate(-17deg);pointer-events:none}
+.map-card:after{inset:36px 45px;border-radius:54% 46% 40% 60% / 44% 57% 43% 56%;transform:rotate(21deg)}
+.map-card>*{position:relative;z-index:1}
+.map-card h3{font:21px var(--serif);margin:0 0 8px}
+.map-card p{max-width:310px;color:var(--body);font-size:13px;margin:12px 0 0}
+.state{display:inline-flex;padding:4px 9px;border:1px solid var(--line);border-radius:99px;background:rgba(10,17,12,.5);color:var(--gold-light);font-size:11px}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.stat{padding:16px 10px;text-align:center;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.stat strong{display:block;color:var(--gold-light);font:28px var(--serif);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:3px;color:var(--body);font-size:11px;letter-spacing:.045em}
+.doc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.doc{display:flex;min-height:112px;align-items:flex-start;gap:13px;padding:17px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--text)}
+.doc:hover{border-color:#85734d;text-decoration:none;background:var(--surface-raised)}
+.doc-icon{width:30px;height:30px;flex:none;color:var(--gold)}
+.doc strong{display:block;font:17px var(--serif);margin-bottom:4px}
+.doc small{display:block;color:var(--body);font-size:12px;line-height:1.45}
+footer{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.footer-links{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.header-inner{align-items:flex-start;flex-direction:column;padding:12px 0;gap:7px}nav{width:100%;gap:2px}nav a{padding:6px 10px}.hero{grid-template-columns:1fr}.overall{min-width:0}.overall-copy p{max-width:300px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.doc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}main{padding-top:22px}.hero{padding:22px 18px;gap:24px}h1{font-size:39px}.grid,.focus-grid,.map-grid,.doc-grid{grid-template-columns:1fr}.card{min-height:0}.section{margin-top:34px}.section-head{align-items:flex-start;flex-direction:column;gap:3px}.group-head{margin-top:22px}.stats{gap:7px}.stat{padding:12px 5px}.stat strong{font-size:25px}.stat span{font-size:10px}.map-card{min-height:165px}}
+@media(prefers-reduced-motion:no-preference){.fill{animation:grow .7s ease-out both}@keyframes grow{from{width:0}to{width:var(--value)}}html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<main>
-<header><div class="brand">OSMERRA</div><div class="updated">PROJECT DASHBOARD · 28 NOV 2026</div></header>
-<section class="hero" aria-labelledby="page-title">
-<div><h1 id="page-title">Worldbuilding progress</h1><p class="intro">A clear snapshot of what has been developed, what remains in progress, and where the next work is focused.</p></div>
-<div class="overall"><div class="ring" role="img" aria-label="30 percent complete"><strong>30%</strong></div><div><h2>Overall completion</h2><p>Approximate planning estimate across the full project. Not a measured completion score.</p></div></div>
-</section>
-<section class="section" aria-labelledby="areas-title">
-<div class="section-head"><h2 id="areas-title">Project areas</h2><span class="hint">Estimated completion by area</span></div>
-<div class="grid">
-<article class="item"><div class="item-top"><h3>Geography</h3><span class="pct">50%</span></div><div class="track"><div class="fill" style="--value:50%"></div></div><p class="note">Major land and sea arrangements exist; detailed coastlines and the Gate–Narrows route remain open.</p></article>
-<article class="item"><div class="item-top"><h3>Climate, winds & currents</h3><span class="pct">25%</span></div><div class="track"><div class="fill" style="--value:25%"></div></div><p class="note">Basic seasonal wind patterns are recorded; circulation and harbor exposure need further work.</p></article>
-<article class="item"><div class="item-top"><h3>Hydrology & drainage</h3><span class="pct">45%</span></div><div class="track"><div class="fill" style="--value:45%"></div></div><p class="note">Several drainage arrangements are established; watershed divides and river details remain unresolved.</p></article>
-<article class="item"><div class="item-top"><h3>Settlements, ports & trade</h3><span class="pct">40%</span></div><div class="track"><div class="fill" style="--value:40%"></div></div><p class="note">Some ports and coastal order are established; Gate harbor restoration and routes remain proposals or open work.</p></article>
-<article class="item"><div class="item-top"><h3>Cosmology & ancient history</h3><span class="pct">15%</span></div><div class="track"><div class="fill" style="--value:15%"></div></div><p class="note">A few foundational facts survive; the larger account still needs restoration and development.</p></article>
-<article class="item"><div class="item-top"><h3>Politics & government</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">Major political structures and relationships remain to be developed.</p></article>
-<article class="item"><div class="item-top"><h3>Cultures & societies</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">Regional cultures, customs, and social structures need substantial development.</p></article>
-<article class="item"><div class="item-top"><h3>Magic</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">The existence of magic is established in the record; its systems and rules need restoration.</p></article>
-<article class="item"><div class="item-top"><h3>Creatures & evolution</h3><span class="pct">10%</span></div><div class="track"><div class="fill" style="--value:10%"></div></div><p class="note">The broad system is known to exist; its mechanics and creature records remain largely undeveloped.</p></article>
-<article class="item"><div class="item-top"><h3>Maps & atlas</h3><span class="pct">15%</span></div><div class="track"><div class="fill" style="--value:15%"></div></div><p class="note">The map project is planned; detailed geography and the before/after planetary-shift maps remain unfinished.</p></article>
-<article class="item"><div class="item-top"><h3>Continuity & records</h3><span class="pct">85%</span></div><div class="track"><div class="fill" style="--value:85%"></div></div><p class="note">The master record, status system, provenance, and change history are well established.</p></article>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Osmerra home">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="12.5" stroke="currentColor"/><path d="M16 3v26M3 16h26M7 7l18 18M25 7 7 25" stroke="currentColor" stroke-width=".7" opacity=".7"/><path d="m16 5 3 11-3 11-3-11 3-11Z" fill="currentColor" opacity=".8"/></svg>
+      OSMERRA
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#overview">Overview</a><a href="#progress">Progress</a><a href="#focus">Current focus</a><a href="#maps">Maps</a><a href="#records">Records</a>
+    </nav>
+  </div>
 </div>
-</section>
-<section class="section" aria-labelledby="record-title">
-<div class="section-head"><h2 id="record-title">World bible status</h2><span class="hint">99 recorded entries</span></div>
-<div class="stats">
-<div class="stat"><strong>47</strong><span>WORKING</span></div>
-<div class="stat"><strong>27</strong><span>PROPOSAL</span></div>
-<div class="stat"><strong>6</strong><span>HYPOTHESIS</span></div>
-<div class="stat"><strong>19</strong><span>OPEN</span></div>
-<div class="stat"><strong>0</strong><span>CANON</span></div>
-<div class="stat"><strong>0</strong><span>REJECTED</span></div>
-</div>
-</section>
-<footer class="footer"><span>Progress figures are planning estimates and will change as sections are reviewed.</span><span><a href="world-bible/Osmerra_World_Bible_Master.md">Master world bible</a> · <a href="continuity/PROJECT_STATE.md">Project state</a> · <a href="change-log/REPOSITORY_CHANGE_LOG.md">Change log</a></span></footer>
+<main class="wrap" id="main">
+  <section class="hero" id="top" aria-labelledby="page-title">
+    <div>
+      <p class="eyebrow">A living worldbuilding archive</p>
+      <h1 id="page-title">A World in the Making</h1>
+      <p class="hero-copy">Geography, histories, kingdoms, cultures, and natural systems — developed piece by piece into a coherent world.</p>
+      <div class="hero-meta"><span class="pill">Project overview</span><span>Updated 28 November 2026</span></div>
+    </div>
+    <div class="overall" id="overview">
+      <div class="ring" role="img" aria-label="Overall completion: approximately 30 percent"><span aria-hidden="true">30%</span></div>
+      <div class="overall-copy"><h2>Overall progress</h2><p>Approximate planning estimate across the full project. Not a measured completion score.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="progress" aria-labelledby="progress-title">
+    <div class="section-head"><div><h2 id="progress-title">Project progress</h2><p class="section-sub">An overview of the major areas of worldbuilding.</p></div></div>
+
+    <div class="group">
+      <div class="group-head"><h3>Physical World</h3></div>
+      <div class="grid">
+        <article class="card"><div class="card-top"><h4>Geography</h4><span class="percent">50%</span></div><div class="track" role="progressbar" aria-label="Geography completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><div class="fill" style="--value:50%"></div></div><p>Major land and sea arrangements exist; detailed coastlines and the Gate–Narrows route remain open.</p></article>
+        <article class="card"><div class="card-top"><h4>Hydrology &amp; drainage</h4><span class="percent">45%</span></div><div class="track" role="progressbar" aria-label="Hydrology and drainage completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><div class="fill" style="--value:45%"></div></div><p>Several drainage arrangements are established; watershed divides and river details remain unresolved.</p></article>
+        <article class="card"><div class="card-top"><h4>Climate, winds &amp; currents</h4><span class="percent">25%</span></div><div class="track" role="progressbar" aria-label="Climate, winds and currents completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25"><div class="fill" style="--value:25%"></div></div><p>Basic seasonal wind patterns are recorded; circulation and harbor exposure need further work.</p></article>
+        <article class="card"><div class="card-top"><h4>Settlements, ports &amp; trade</h4><span class="percent">40%</span></div><div class="track" role="progressbar" aria-label="Settlements, ports and trade completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><div class="fill" style="--value:40%"></div></div><p>Some ports and coastal order are established; Gate harbor restoration and routes remain proposals or open work.</p></article>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head"><h3>Civilization &amp; Lore</h3></div>
+      <div class="grid">
+        <article class="card"><div class="card-top"><h4>Cosmology &amp; ancient history</h4><span class="percent">15%</span></div><div class="track" role="progressbar" aria-label="Cosmology and ancient history completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15"><div class="fill" style="--value:15%"></div></div><p>A few foundational facts survive; the larger account still needs restoration and development.</p></article>
+        <article class="card"><div class="card-top"><h4>Politics &amp; government</h4><span class="percent">10%</span></div><div class="track" role="progressbar" aria-label="Politics and government completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10"><div class="fill" style="--value:10%"></div></div><p>Major political structures and relationships remain to be developed.</p></article>
+        <article class="card"><div class="card-top"><h4>Cultures &amp; societies</h4><span class="percent">10%</span></div><div class="track" role="progressbar" aria-label="Cultures and societies completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10"><div class="fill" style="--value:10%"></div></div><p>Regional cultures, customs, and social structures need substantial development.</p></article>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head"><h3>World Systems</h3></div>
+      <div class="grid">
+        <article class="card"><div class="card-top"><h4>Magic</h4><span class="percent">10%</span></div><div class="track" role="progressbar" aria-label="Magic completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10"><div class="fill" style="--value:10%"></div></div><p>The existence of magic is established in the record; its systems and rules need restoration.</p></article>
+        <article class="card"><div class="card-top"><h4>Creatures &amp; evolution</h4><span class="percent">10%</span></div><div class="track" role="progressbar" aria-label="Creatures and evolution completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10"><div class="fill" style="--value:10%"></div></div><p>The broad system is known to exist; its mechanics and creature records remain largely undeveloped.</p></article>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head"><h3>Documentation</h3></div>
+      <div class="grid">
+        <article class="card"><div class="card-top"><h4>Maps &amp; atlas</h4><span class="percent">15%</span></div><div class="track" role="progressbar" aria-label="Maps and atlas completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15"><div class="fill" style="--value:15%"></div></div><p>The map project is planned; detailed geography and the before/after planetary-shift maps remain unfinished.</p></article>
+        <article class="card"><div class="card-top"><h4>Continuity &amp; records</h4><span class="percent">85%</span></div><div class="track" role="progressbar" aria-label="Continuity and records completion estimate" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><div class="fill" style="--value:85%"></div></div><p>The master record, status system, provenance, and change history are well established.</p></article>
+      </div>
+    </div>
+    <div class="method"><strong>How to read these figures:</strong> Percentages are approximate planning estimates of development within each area, not a count of documents. A recorded proposal is not an approved decision, and unresolved questions or missing source material still count as unfinished work. Estimates will be revised as the project develops.</div>
+  </section>
+
+  <section class="section" id="focus" aria-labelledby="focus-title">
+    <div class="section-head"><div><h2 id="focus-title">Current development focus</h2><p class="section-sub">The next priorities from the current Project State.</p></div></div>
+    <div class="focus-grid">
+      <article class="focus-card primary"><span class="step">Current priority</span><h3>Seasonal winds &amp; currents</h3><p>Review regional wind behavior, seasonal patterns, surface currents, and tidal influences. New conclusions remain proposals until reviewed.</p></article>
+      <article class="focus-card"><span class="step">Following priority</span><h3>Gate harbor exposure</h3><p>Assess harbor entrances, seasonal exposure, island shelter, and coastline geometry without assigning unsupported shelter ratings.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="maps" aria-labelledby="maps-title">
+    <div class="section-head"><div><h2 id="maps-title">The paired-map project</h2><p class="section-sub">A future record of Osmerra before and after the planetary shift.</p></div></div>
+    <div class="map-grid">
+      <article class="map-card"><h3>Before the shift</h3><span class="state">Map state not assigned</span><p>The current map has not been designated as the pre-shift version. Its status remains unresolved.</p></article>
+      <article class="map-card"><h3>After the shift</h3><span class="state">Shift undefined</span><p>The planetary shift and its consequences must be defined before the second map can be produced.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="records" aria-labelledby="records-title">
+    <div class="section-head"><div><h2 id="records-title">World bible status</h2><p class="section-sub">99 status-bearing entries in the current master record.</p></div></div>
+    <div class="stats" aria-label="World bible status counts">
+      <div class="stat"><strong>47</strong><span>WORKING</span></div><div class="stat"><strong>27</strong><span>PROPOSAL</span></div><div class="stat"><strong>6</strong><span>HYPOTHESIS</span></div><div class="stat"><strong>19</strong><span>OPEN</span></div><div class="stat"><strong>0</strong><span>CANON</span></div><div class="stat"><strong>0</strong><span>REJECTED</span></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="documents-title">
+    <div class="section-head"><div><h2 id="documents-title">Project documents</h2><p class="section-sub">The working records behind the dashboard.</p></div></div>
+    <div class="doc-grid">
+      <a class="doc" href="world-bible/Osmerra_World_Bible_Master.md"><svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3.75h9l5 5v11.5H5z"/><path d="M14 3.75v5h5M8 13h8M8 16.5h8"/></svg><span><strong>Master World Bible</strong><small>The consolidated worldbuilding record and detailed decisions.</small></span></a>
+      <a class="doc" href="continuity/PROJECT_STATE.md"><svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3.75h12v16.5H6zM9 8h6M9 12h6M9 16h4"/></svg><span><strong>Project State</strong><small>Current decisions, priorities, dependencies, and open questions.</small></span></a>
+      <a class="doc" href="change-log/REPOSITORY_CHANGE_LOG.md"><svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.35-5.65L4 8.5"/><path d="M4 4.5v4h4M12 7v5l3 2"/></svg><span><strong>Repository Change Log</strong><small>A record of repository updates and maintenance.</small></span></a>
+    </div>
+  </section>
+
+  <footer><span>Osmerra · Worldbuilding project</span><span class="footer-links"><a href="#top">Back to top</a><a href="https://github.com/jasoncoker010101-cmd/Osmerra">GitHub repository</a></span><span>Progress figures are approximate and subject to review.</span></footer>
 </main>
 </body>
 </html>
