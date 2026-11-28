@@ -57,7 +57,25 @@ Exact geometry may remain OPEN even when the broader arrangement is WORKING.
 
 Known from earlier notes: one continuous world with several landmasses and cultures; an ancient civilization shattered long ago for unknown reasons; Earth and Osmerra are linked by portals of unknown origin. Different regions preserved different knowledge that developed into magic, martial arts, cultivation, and monster-evolution systems. Do not invent the missing explanations.
 
-The World Owner separately confirmed that an ancient civilization existed before kingdoms emerged and that the civilization disappeared. The legacy term "shattered" has not been defined and must not be treated as proof of a particular cause, event, or degree of destruction. The relationship between the civilization's disappearance and geographical transformation is unknown. The origins of portals and the chronology of the development of knowledge traditions remain unresolved.
+The recovered Owner decision record includes the shorthand "Before kingdoms: ancient." This supports an ancient pre-kingdom period, but the surviving exact wording does not independently establish the claim that a civilization disappeared.
+
+An earlier assistant expanded the Owner's decisions into the phrases "A great ancient civilization existed before the later kingdoms emerged" and "Ancient civilization disappears." These are assistant-authored paraphrases, not recovered Owner quotations. The word "great" has no support in the recovered Owner wording. "Disappeared" must not be attributed to the Owner as a verified term unless its original wording is recovered or the Owner reconfirms it.
+
+The legacy term "shattered" remains a separate source claim. Its meaning has not been established and must not be treated as proof of a particular cause, event, or degree of destruction. Its relationship to any possible disappearance remains unresolved.
+
+The relationship between the legacy civilization account and geographical transformation is unknown. Portal origins and the chronology and original sources of knowledge traditions remain unresolved.
+
+**Evidence and recovery classification:**
+
+The entry's Reasoning states that the full cosmological account, collapse cause, portal origins, and detailed historical sequence must be restored before the section is complete. These are recovery targets, not automatically deliberate in-world mysteries.
+
+A recoverable documentation gap means earlier records may contain information that has not yet been restored. It does not guarantee that the information has already been found.
+
+An undecided subject is one explicitly left undefined by the project or its Owner. The geographical transformation currently belongs in this category.
+
+Where neither recoverability nor an Owner decision has been established, record the subject as unestablished and leave its recoverability unresolved.
+
+The terms "unknown" and "UNKNOWN" describe the state of the current evidence unless an explicit in-world knowledge condition has also been established. They do not establish what people in Osmerra know or believe.
 
 The ancient civilization's location, extent, political organization, population, surviving settlements, and relationship to later societies have not been established. No geographical constraints for the earlier map may be inferred from civilization proposals or unconnected ruins.
 
@@ -81,7 +99,13 @@ The earlier map's snapshot moment within the ancient period is unspecified. The 
 
 No earlier coastline, specific land connection, island attachment, transformation mechanism, or geographical cause is established by this model.
 
-**Provenance:** World Owner confirmations recovered from the 28 Nov 2026 discussion. The statement "I imagine like before kingdoms appears like it still being a pangea" is retained as a verbatim quotation as recovered by the Lead; the surrounding clarifications are paraphrases, not direct quotations. The Second Worldbuilder has not independently verified the original discussion. The Lead's interpretation of "still" is explicitly provisional.
+**Provenance:** Recovered Owner decision record, 28 Nov 2026, approximately 19:25 UTC:
+
+"My Osmerra decisions: 1. Two-map relationship: same 2. Ancient land arrangement: mostly 3. Before kingdoms: ancient"
+
+The separate verbatim Owner statement recovered from approximately 19:22 UTC is: "I imagine like before kingdoms appears like it still being a pangea"
+
+The surrounding explanations in this entry are paraphrases. The earlier assistant's use of "great" in describing the civilization was assistant-authored and is not an Owner-confirmed attribute. The Second Worldbuilder has not independently verified the original conversation.
 
 ### Magic, creatures, and evolution system
 
@@ -1049,7 +1073,7 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 **Reasoning:** The project uses two maps of the same world at different historical points. The existing map represents present-day Osmerra. The earlier map represents an ancient period before kingdoms emerged, when the earlier land arrangement was mostly connected, with islands or smaller separate lands possible. The Pangaea comparison describes the broad visual concept of a mostly connected world; it does not establish an exact arrangement, coastline, landmass count, or geological mechanism.
 
-The earlier period contained an ancient civilization that disappeared before kingdoms emerged. The precise meaning and circumstances of its disappearance remain unresolved. The timing and relationship of geographical transformation to the civilization's disappearance and kingdom emergence are also unresolved. No cause, date, scale, physical mechanism, or specific geographical effects are assigned.
+The earlier map represents an ancient period before kingdoms emerged. The recovered Owner wording supports "Before kingdoms: ancient," but does not independently establish that the civilization described in the legacy notes disappeared during or before this period. The relationship between that legacy civilization account and the earlier-map period remains to be documented. The timing of geographical transformation relative to the ancient period and kingdom emergence remains unresolved. No cause, date, scale, physical mechanism, or specific geographical effects are assigned.
 
 The earlier map's exact snapshot moment within the ancient period remains unspecified. The present-day map is the geographical reference for the current period, but its inventory of major landmasses beyond the Great Continent remains undocumented. Earlier-to-present geographical correspondences must not be assumed.
 
