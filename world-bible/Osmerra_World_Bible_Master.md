@@ -970,6 +970,8 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 42. Westward–southward watershed divide and River Mouth Port river: added an unapproved PROPOSAL for the divide from the proposed three-system junction to the Narrows' eastern shore near its northern entrance, separating westward Inner Sea drainage from southward Eastern Gulf drainage. The route, terminus, gaps between separated southern ranges, and junction remain OPEN. Added the conditional, unapproved southward-system classification sentence to the OPEN River Mouth Port river entry; no classification was adopted.
 
+43. Watershed wording cleanup: clarified the River Mouth Port river's conditional reference to identify the Westward–southward watershed divide proposal (item 42); added the Shore Rivers A/B/C placeholders to the Westward–southward divide dependencies; recorded the assistant-derived, unapproved provenance of the conditional southward-system sentence; and consolidated duplicate wording about the absence of a fourth independent drainage system. Wording-only changes; no geography, statuses, or status-bearing entries changed.
+
 # F. Draft 2.4 completeness and verification note
 
 Draft 2.4 is a consolidated working record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Absence from this document is not evidence that a subject has no established canon.
@@ -1073,7 +1075,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Status:** PROPOSAL
 
-**Depends on:** The Gulf East watershed divide, High Country geometry, Eastern Shore end position, the Narrows throat and sill, and the southern mountain alignment.
+**Depends on:** The Gulf East watershed divide, Shore Rivers A/B/C placeholders, High Country geometry, Eastern Shore end position, the Narrows throat and sill, and the southern mountain alignment.
 
 **Reasoning:** The divide between westward (Inner Sea) and southward (Eastern Gulf) drainage runs from the proposed three-system junction to the Narrows' eastern shore near its northern entrance. Shore Rivers lie north of it. West-facing slopes of the Gulf East uplands lie south of it. The route, the terminus position, any gaps between the separated southern ranges, and the junction itself remain OPEN.
 
@@ -1136,9 +1138,9 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Narrows relief, local catchment and watershed divide.
 
-**Reasoning:** River Mouth Port is served by its own unnamed river. It is distinct from Shore Rivers A/B/C, the Eastern River, and the principal river proposed for the Eastern Gulf head. Its source, course, catchment and exact mouth position remain OPEN. Do not merge it into the Eastern River basin. Its classification among the three established drainage systems remains OPEN: it is not currently assigned to the westward Inner Sea system, the eastward Eastern River system, or the southward Eastern Gulf system. This unresolved classification does not establish a fourth independent drainage system; it must be reconsidered after the watershed divides are mapped. The user has accepted leaving this classification OPEN and unassigned; this does not establish a fourth independent drainage system. A PROPOSAL, depending on the Step 2 divide, would place it in the southward system as a local Narrows-side river; unapproved.
+**Reasoning:** River Mouth Port is served by its own unnamed river. It is distinct from Shore Rivers A/B/C, the Eastern River, and the principal river proposed for the Eastern Gulf head. Its source, course, catchment and exact mouth position remain OPEN. Do not merge it into the Eastern River basin. Its classification among the three established drainage systems remains OPEN: it is not currently assigned to the westward Inner Sea system, the eastward Eastern River system, or the southward Eastern Gulf system. This unresolved classification does not establish a fourth independent drainage system; it must be reconsidered after the watershed divides are mapped. The user has accepted leaving this classification OPEN and unassigned. A PROPOSAL, depending on the Westward–southward watershed divide proposal (item 42), would place it in the southward system as a local Narrows-side river; unapproved.
 
-**Provenance:** Confirmed in an earlier session (per summary), source not checked. The OPEN, unassigned classification was accepted by the user in the current session.
+**Provenance:** Confirmed in an earlier session (per summary), source not checked. The OPEN, unassigned classification was accepted by the user in the current session. The conditional southward-system sentence is assistant-derived in current session; unapproved.
 
 ## Northern-basin westerlies — year-round and colder-season strength
 
