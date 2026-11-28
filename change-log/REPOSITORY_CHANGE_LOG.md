@@ -1,6 +1,6 @@
 # Repository Change Log
 
-This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 44.
+This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 48.
 
 ## 2026-11-28 — Initial GitHub setup
 
@@ -43,3 +43,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added worldbuilding change-log item 46 to explain the wording in item 44. Item 44 itself was left unchanged.
 - This commit clarifies wording only; it changes no worldbuilding decision, status, geography, or hydrology.
 - Master correction commit: 366960428c155918178fe53d0bbaa5e857c0ee22.
+
+## 2026-11-28 — Lead worldbuilder designation and project-state update
+
+- Updated `continuity/PROJECT_STATE.md` to reflect the current master baseline and the latest Gate, Narrows, hydrology, and planetary-shift decisions.
+- Recorded the user's designation of both AI collaborators as the project's lead worldbuilders.
+- Both collaborators may make routine worldbuilding, continuity, and wording decisions and record delegated design decisions with provenance. The user's final veto remains in force. Major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision.
+- The designation will be recorded as worldbuilding change-log item 49 in the next master update. Item 48 is unchanged.
+- The Project State references master commit `33efc5588bcda715e30aa8e8ed672952ce6997db`. No master content was changed in these companion-file updates.
