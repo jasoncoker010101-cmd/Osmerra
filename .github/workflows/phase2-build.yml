@@ -1,9 +1,10 @@
-name: Osmerra Phase 2 Build Review
+name: Osmerra Site Build and Verify
 
 on:
   push:
     branches:
-      - osmerra/phase2-build-review
+      - main
+      - osmerra/visual-refresh
   workflow_dispatch:
 
 permissions:
@@ -11,13 +12,12 @@ permissions:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/osmerra/phase2-build-review'
-    name: Build and verify Phase 2
+    name: Build, search-index, and verify site
     runs-on: ubuntu-latest
     permissions:
       contents: read
     steps:
-      - name: Check out review branch
+      - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -31,25 +31,23 @@ jobs:
           node --version
           npm --version
           test "$(node --version)" = "v24.22.3"
-      - name: Create a temporary lockfile if the lockfile workflow is still running
-        run: |
-          if [ ! -f package-lock.json ]; then
-            npm install --package-lock-only --ignore-scripts --no-audit --no-fund
-          fi
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Validate master data and temporary Home counts
+      - name: Validate master data
         run: npm run validate
-      - name: Build static site
+      - name: Build static site and Pagefind index
         run: npm run build
-      - name: Verify generated links and assets
-        run: npm run check:links
-      - name: Verify generated Home and base-path destinations
+      - name: Verify generated links, assets, search, and base path
         run: |
-          test -f _site/index.html
+          npm run check:links
+          test -f _site/.nojekyll
+          test -f _site/pagefind/pagefind.js
+          test -f _site/pagefind/pagefind-ui.js
+          test -f _site/pagefind/pagefind-ui.css
           grep -q 'href="/Osmerra/assets/css/site.css"' _site/index.html
           grep -q 'href="/Osmerra/lore/"' _site/index.html
           grep -q 'A World in the Making' _site/index.html
+          test -f _site/search/index.html
           test -f _site/lore/index.html
           test -f _site/lore/atlas/index.html
           test -f _site/lore/climate-waters/index.html
@@ -57,12 +55,10 @@ jobs:
           test -f _site/lore/history/index.html
           test -f _site/lore/peoples/index.html
           test -f _site/records/index.html
-      - name: Upload generated site and lockfile for review
+      - name: Upload phone-preview site
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: osmerra-phase2-site-and-lockfile
-          path: |
-            _site/
-            package-lock.json
+          name: osmerra-visual-refresh-preview
+          path: _site/
           if-no-files-found: error
           retention-days: 7

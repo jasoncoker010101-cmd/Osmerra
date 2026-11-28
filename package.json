@@ -6,7 +6,7 @@
   "engines": { "node": "24.22.3" },
   "scripts": {
     "validate": "node scripts/verify.js master",
-    "build": "eleventy",
+    "build": "eleventy && pagefind --site _site --glob \"**/*.html\" --exclude-selectors \"header,nav,footer,.mobile-dock\"",
     "check:links": "node scripts/verify.js links",
     "clean": "node -e \"require('node:fs').rmSync('_site', { recursive: true, force: true })\""
   },

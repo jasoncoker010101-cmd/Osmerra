@@ -4,16 +4,16 @@ title: Lore Library
 description: Subject index for the Osmerra worldbuilding archive.
 permalink: /lore/index.html
 ---
-<section class="page-intro">
-  <p class="eyebrow">World reference</p>
-  <h1>Lore Library</h1>
-  <p class="hero-intro">Choose a subject area to browse. Sections not yet restored are clearly marked rather than filled with invented lore.</p>
-</section>
-<section class="section" aria-labelledby="subjects-title">
-  <h2 id="subjects-title">Subject areas</h2>
-  <div class="lore-grid">
-    {% for item in site.loreSections %}
-      <a class="lore-card" href="{{ item.url | url }}"><span class="lore-card-mark" aria-hidden="true">✧</span><h3>{{ item.title }}</h3><span class="card-arrow" aria-hidden="true">→</span></a>
-    {% endfor %}
+<div class="lore-layout">
+  <div class="lore-content">
+    <section class="page-intro" id="library-overview"><p class="eyebrow">World reference</p><h1>Lore Library</h1><p class="hero-intro">Choose a subject area to browse. Sections not yet restored are clearly marked rather than filled with invented lore.</p></section>
+    <section class="section" aria-labelledby="subjects-title"><div class="section-heading"><div><p class="eyebrow">Browse by subject</p><h2 id="subjects-title">The five archives</h2><p class="section-intro">Each subject will be populated directly from the approved working record.</p></div></div>
+      <div class="lore-grid">
+      {% for item in site.loreSections %}
+        <a id="{{ item.key }}-card" class="lore-card lore-card-{{ item.key }}" href="{{ item.url | url }}"><span class="lore-icon" aria-hidden="true">{% if item.key == 'atlas' %}✧{% elif item.key == 'climate-waters' %}≋{% elif item.key == 'settlements' %}⚓{% elif item.key == 'history' %}▤{% else %}♧{% endif %}</span><span class="card-index">0{{ loop.index }}</span><h3>{{ item.title }}</h3><p>{{ item.description }}</p><span class="card-arrow" aria-hidden="true">↗</span></a>
+      {% endfor %}
+      </div>
+    </section>
   </div>
-</section>
+  <aside class="contents-panel"><details class="contents-details" open><summary>On this page</summary><nav aria-label="Page contents"><a href="#library-overview">Introduction</a><a href="#subjects-title">The five archives</a>{% for item in site.loreSections %}<a href="#{{ item.key }}-card">{{ item.title }}</a>{% endfor %}</nav></details></aside>
+</div>

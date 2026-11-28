@@ -7,31 +7,50 @@
   <meta name="description" content="{{ description or site.description }}">
   <title>{% if title %}{{ title }} — {% endif %}{{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}">
+  {% if page.url == '/search/index.html' %}
+  <link rel="stylesheet" href="{{ '/pagefind/pagefind-ui.css' | url }}">
+  {% endif %}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | url }}" aria-label="Osmerra home">
-        <span class="brand-mark" aria-hidden="true">✧</span>
-        <span>OSMERRA</span>
+  <div class="site-frame">
+    <aside class="site-sidebar" aria-label="Site navigation">
+      <a class="sidebar-brand" href="{{ '/' | url }}">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" /><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32M20 8l4 12-4 12-4-12 4-12Z" /></svg>
+        <span><strong>OSMERRA</strong><small>A WORLD ATLAS</small></span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        {% for item in site.navigation %}
-          <a href="{{ item.url | url }}"
-             {% if page.url == item.url or (item.url == '/' and page.url == '/index.html') %}aria-current="page"{% endif %}>
-            {{ item.title }}
-          </a>
+      <div class="sidebar-label">Explore</div>
+      <nav class="sidebar-nav" aria-label="Explore Osmerra">
+        <a href="{{ '/' | url }}" {% if page.url == '/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">⌂</span>Home</a>
+        <a href="{{ '/lore/' | url }}" {% if page.url == '/lore/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">✧</span>Lore Library</a>
+        {% for item in site.loreSections %}
+        <a class="subnav-link" href="{{ item.url | url }}" {% if page.url == item.url + 'index.html' %}aria-current="page"{% endif %}><span class="nav-dot"></span>{{ item.title }}</a>
         {% endfor %}
+        <a href="{{ '/search/' | url }}" {% if page.url == '/search/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">⌕</span>Search</a>
+        <a href="{{ '/records/' | url }}" {% if page.url == '/records/index.html' %}aria-current="page"{% endif %}><span class="nav-symbol">▤</span>Records</a>
       </nav>
+      <div class="sidebar-note"><span class="note-rule"></span><p>A world still being mapped, understood, and recorded.</p></div>
+      <div class="sidebar-foot">WORLD BUILDING · IN PROGRESS</div>
+    </aside>
+    <div class="site-main">
+      <header class="site-header">
+        <div class="header-inner">
+          <div class="header-kicker">{{ site.subtitle }}</div>
+          <a class="header-search" href="{{ '/search/' | url }}"><span aria-hidden="true">⌕</span> Search the archive</a>
+        </div>
+      </header>
+      <main id="main" class="wrap">{{ content | safe }}</main>
+      <footer class="site-footer">
+        <div class="footer-inner"><span>{{ site.footerText }}</span><span>Working archive · Not all recorded material is approved lore</span></div>
+      </footer>
     </div>
-  </header>
-  <main id="main" class="wrap">{{ content | safe }}</main>
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>{{ site.footerText }}</span>
-      <a href="{{ '/' | url }}">Back to home</a>
-    </div>
-  </footer>
+  </div>
+  <nav class="mobile-dock" aria-label="Quick navigation">
+    <a href="{{ '/' | url }}" {% if page.url == '/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">⌂</span><small>Home</small></a>
+    <a href="{{ '/lore/atlas/' | url }}" {% if page.url == '/lore/atlas/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">✧</span><small>Atlas</small></a>
+    <a href="{{ '/lore/' | url }}" {% if page.url == '/lore/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">▦</span><small>Lore</small></a>
+    <a href="{{ '/records/' | url }}" {% if page.url == '/records/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">▤</span><small>Records</small></a>
+    <a href="{{ '/search/' | url }}" {% if page.url == '/search/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">⌕</span><small>Search</small></a>
+  </nav>
 </body>
 </html>
