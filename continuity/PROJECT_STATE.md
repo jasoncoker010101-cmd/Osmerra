@@ -13,7 +13,8 @@
 - River Mouth Port river classification remains **OPEN**. A possible southward-system placement is explicitly conditional and unapproved; it does not establish a fourth drainage system.
 - The Inner Sea dimensions remain **PROPOSAL**, not approved measurements.
 - One new **OPEN** entry records the unresolved conflict between earlier Narrows-to-southern-ocean/Eastern-Ocean descriptions and the later Eastern Gulf no-direct-outlet constraint. No geography was changed to resolve it.
-- Recovered earlier decisions for Gate two-layer exchange and an evaporation-dominated Inner Sea balance are not yet restored as dedicated entries in the master; they do not establish the Gate’s physical connection.
+- The recovered Inner Sea evaporation-dominated water-balance description and Gate two-layer exchange description are restored as separate **OPEN** entries because the original approval source is unverified; neither establishes the Gate’s physical connection.
+- Gate/Narrows relative geography, Outer Ocean identity, island wording, and river-source details are recorded separately as unverified source notes, not decisions. The existing two-island WORKING entry and the OPEN Southern Ocean/Eastern Ocean conflict remain unchanged.
 - The Great Continent remains one connected landmass (**WORKING**).
 
 ## Immediate priority
