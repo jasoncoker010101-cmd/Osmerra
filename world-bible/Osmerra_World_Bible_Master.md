@@ -35,7 +35,7 @@ Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit app
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current Draft 2.4 record, all 101 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current reconciled Draft 2.4 record, all 102 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -53,9 +53,11 @@ Exact geometry may remain OPEN even when the broader arrangement is WORKING.
 
 **Reasoning:** The available continuity notes establish that Osmerra has a shattered ancient civilization, but the full cosmological account, cause of the collapse, portal origins, and detailed historical sequence must be restored before this section can be considered complete.
 
-**Provenance:** Legacy entry; origin not recorded.
+**Provenance:** Legacy entry; origin not recorded; Confirmed in an earlier session (per summary), source not checked.
 
 Known from earlier notes: one continuous world with several landmasses and cultures; an ancient civilization shattered long ago for unknown reasons; Earth and Osmerra are linked by portals of unknown origin. Different regions preserved different knowledge that developed into magic, martial arts, cultivation, and monster-evolution systems. Do not invent the missing explanations.
+
+The Owner shorthand concerning the pre-kingdom period was recovered verbatim from an earlier conversation record by the Lead. The original conversation has not been independently checked by the Second Worldbuilder. This shorthand supports an ancient period before kingdoms; it does not independently establish the fate, disappearance, or destruction of the legacy civilization.
 
 The recovered Owner decision record includes the shorthand "Before kingdoms: ancient." This supports an ancient pre-kingdom period, but the surviving exact wording does not independently establish the claim that a civilization disappeared.
 
@@ -63,7 +65,7 @@ An earlier assistant expanded the Owner's decisions into the phrases "A great an
 
 The legacy term "shattered" remains a separate source claim. Its meaning has not been established and must not be treated as proof of a particular cause, event, or degree of destruction. Its relationship to any possible disappearance remains unresolved.
 
-The relationship between the legacy civilization account and geographical transformation is unknown. Portal origins and the chronology and original sources of knowledge traditions remain unresolved.
+The relationship between the legacy civilization account and any geographical transformation remains OPEN. The evidence does not establish whether geographical change and the civilization's shattering were the same event, causally connected events, separate events, or unrelated. Neither a geographical transformation nor its relationship to the shattering is established as a settled historical fact. Portal origins and the chronology and original sources of knowledge traditions remain unresolved.
 
 **Evidence and recovery classification:**
 
@@ -95,17 +97,19 @@ The present-day Great Continent is one connected landmass under its existing WOR
 
 The earlier world's mostly connected arrangement does not establish whether geographical separation began before, during, or after kingdom emergence. The meaning of the Owner's wording concerning the world "still" being Pangaea-like remains subject to interpretation. The Lead's interpretation that the connected arrangement persisted into the ancient period is a HYPOTHESIS, not an established decision.
 
-The earlier map's snapshot moment within the ancient period is unspecified. The timing of geographical transformation relative to civilization disappearance and kingdom emergence remains unresolved. Portal origins and the development of knowledge traditions are also unplaced in the historical sequence.
+The earlier map's snapshot moment within the ancient period is unspecified. The timing of any geographical change relative to the ancient period and kingdom emergence remains unresolved. The relationship between any geographical change and the legacy civilization's shattering is OPEN; neither a shared event nor a causal relationship is established. Portal origins and the development of knowledge traditions are also unplaced in the historical sequence.
 
 No earlier coastline, specific land connection, island attachment, transformation mechanism, or geographical cause is established by this model.
 
-**Provenance:** Recovered Owner decision record, 28 Nov 2026, approximately 19:25 UTC:
+**Provenance:** Confirmed in an earlier session (per summary), source not checked; Confirmed in current session.
 
-"My Osmerra decisions: 1. Two-map relationship: same 2. Ancient land arrangement: mostly 3. Before kingdoms: ancient"
+The recovered Owner shorthand is: "My Osmerra decisions: 1. Two-map relationship: same 2. Ancient land arrangement: mostly 3. Before kingdoms: ancient"
 
-The separate verbatim Owner statement recovered from approximately 19:22 UTC is: "I imagine like before kingdoms appears like it still being a pangea"
+The separate verbatim Owner statement is: "I imagine like before kingdoms appears like it still being a pangea"
 
-The surrounding explanations in this entry are paraphrases. The earlier assistant's use of "great" in describing the civilization was assistant-authored and is not an Owner-confirmed attribute. The Second Worldbuilder has not independently verified the original conversation.
+These statements were recovered verbatim from an earlier conversation record by the Lead; the original conversation has not been independently checked by the Second Worldbuilder. The Owner directly confirmed in the current session that the existing map is present-day Osmerra. The confirmation timestamp is omitted because the previously reported timestamp conflicts with the visible conversation sequence.
+
+The surrounding explanations in this entry are paraphrases. The earlier assistant's use of "great" in describing the civilization was assistant-authored and is not an Owner-confirmed attribute.
 
 ### Magic, creatures, and evolution system
 
@@ -1071,15 +1075,17 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 **Depends on:** Further historical and geographical reconstruction; definition of the geographical transformation remains unresolved.
 
-**Reasoning:** The project uses two maps of the same world at different historical points. The existing map represents present-day Osmerra. The earlier map represents an ancient period before kingdoms emerged, when the earlier land arrangement was mostly connected, with islands or smaller separate lands possible. The Pangaea comparison describes the broad visual concept of a mostly connected world; it does not establish an exact arrangement, coastline, landmass count, or geological mechanism.
+**Reasoning:** The project uses two maps of the same world at different historical points. The earlier map represents an ancient period before kingdoms emerged. The existing map represents present-day Osmerra and is therefore the later of the two map references. This establishes their chronological relationship only. It does not establish what, if anything, differs between the maps, when any geographical change occurred, or whether a geographical transformation occurred at all or corresponds to the original planetary-shift concept.
 
-The earlier map represents an ancient period before kingdoms emerged. The recovered Owner wording supports "Before kingdoms: ancient," but does not independently establish that the civilization described in the legacy notes disappeared during or before this period. The relationship between that legacy civilization account and the earlier-map period remains to be documented. The timing of geographical transformation relative to the ancient period and kingdom emergence remains unresolved. No cause, date, scale, physical mechanism, or specific geographical effects are assigned.
+The earlier land arrangement is described as mostly connected, with islands or smaller separate lands possible. The Pangaea comparison describes the broad visual concept only; it does not establish an exact arrangement, coastline, landmass count, geological process, or mechanism. The temporal scope of "mostly connected" remains unresolved. If it describes the entire ancient period, a change ending that arrangement cannot begin before that period ends. If it describes only the earlier map's snapshot, change could begin before or after that snapshot. Neither interpretation is established.
+
+The recovered Owner wording supports an ancient period before kingdoms but does not independently establish that the legacy civilization disappeared during or before this period. The relationship between any geographical change and the legacy civilization's shattering remains OPEN. No shared event, causal relationship, date, scale, physical mechanism, or specific geographical effects are established.
 
 The earlier map's exact snapshot moment within the ancient period remains unspecified. The present-day map is the geographical reference for the current period, but its inventory of major landmasses beyond the Great Continent remains undocumented. Earlier-to-present geographical correspondences must not be assumed.
 
-The second map and shift-dependent documents remain deferred until sufficient evidence and design decisions are available. Government and town documents may be developed beforehand only when independent of the transformation and grounded in established worldbuilding.
+The second map and documents that depend on a defined geographical change remain deferred until sufficient evidence and design decisions are available. Government and town documents may be developed beforehand only when independent of any such change and grounded in established worldbuilding.
 
-**Provenance:** User-stated project goal, 28 Nov 2026, approximately 12:00 EST; paraphrased from the user's instruction, not a direct quotation.
+**Provenance:** User-stated project goal, paraphrased from the user's instruction in the current project discussion; Confirmed in current session that the existing map represents present-day Osmerra. The recovered shorthand "Before kingdoms: ancient" and "Ancient land arrangement: mostly" is Confirmed in an earlier session (per summary), source not checked. The shorthand was recovered verbatim from an earlier conversation record by the Lead; the original conversation has not been independently checked by the Second Worldbuilder.
 
 
 ## PROPOSAL
@@ -1190,6 +1196,12 @@ The second map and shift-dependent documents remain deferred until sufficient ev
 49. Lead worldbuilder designation: recorded the user's designation of both AI collaborators as the project's lead worldbuilders. Both may make routine worldbuilding, continuity, and wording decisions between them and record delegated design decisions with appropriate provenance. The user's final veto remains in force. Major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision. Item 48 was not rewritten.
 50. Winds, currents, and Gate restoration proposals: added three PROPOSAL entries covering the regional wind-system framework, seasonal surface-current and tidal framework, and Gate peninsula, coastline, and harbor restoration. The wind proposal retains the existing northern westerlies and southern seasonal opposition without introducing a monsoon classification or resolving the summer/moist-season relationship. The current proposal leaves basin-wide circulation, current speeds, tidal range, and Narrows exchange unresolved and preserves the existing WORKING Gate two-layer exchange. The Gate proposal separates the existing WORKING two-island, Island B, Island Port, and channel decisions from new, unapproved coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are explicitly identified as a new proposal; no Gate harbor receives a shelter rating. No illustrative images were added. No existing WORKING, HYPOTHESIS, or OPEN decision was changed.
 51. Seasonal wind behavior and Gate harbor exposure proposals: added two PROPOSAL entries. Seasonal wind behavior organizes the existing four-stage annual cycle without assigning unsupported compass directions or season lengths. The snowmelt reference is tied explicitly to the existing WORKING Annual seasonal cycle entry. Cooling-transition wind variability is identified as a proposed treatment, not an established condition. Gate harbor seasonal exposure establishes an assessment method without assigning shelter ratings or inventing harbor geometry. Island Port's entrance and shelter remain unresolved. Northern Shore shelter ratings are not transferred to Gate harbors. No existing WORKING, HYPOTHESIS, or OPEN decision was changed.
+
+52. Retrospective repository record — commit `9270af6d1e274039dab1a4370dc628ebbdfbb878`: this earlier master update added the Earlier-world connectivity model and revised the Cosmology and planetary-shift entries. The approval was reported by the Lead in a prior conversation, but the original approval message has not been independently recovered. An approval quotation was previously offered in conversation but could not be re-retrieved and is not relied upon here. This record documents the commit's contents without asserting independently verified approval evidence.
+
+53. Retrospective repository record — commit `e942c02100cfdbbf2067db8b84e3adca8f74e0cc`: applied Owner-approved corrections A, B, and C. The Owner's direct approval is available in the current conversation: "I approve corrections A, B and C. Apply them to the master Bible and commit after verification." The original message timestamp is not repeated here; the quotation itself is retrievable from the conversation. The update did not change status-bearing entry counts.
+
+54. Partial repository and continuity reconciliation: corrected the chronology of the paired-map references; clarified provenance for recovered Owner wording and the present-day map confirmation; kept the relationship between geographical change and the legacy civilization's shattering OPEN; clarified the snapshot-versus-whole-period dependency; and corrected the current entry and provenance counts. This item records the reconciliation itself and intentionally does not include its own commit hash. The original Second Worldbuilder five-point entry-by-entry correction list has not been recovered, so no reconstructed list is attributed to that reviewer and the corresponding audit remains outstanding.
 
 
 # F. Draft 2.4 completeness and verification note
@@ -1528,7 +1540,11 @@ Finalization addendum — 28 November 2026: the Gulf Margin names were split int
 
 Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
 
-PASS — Current status-bearing entry count: 101.
-PASS — Current status counts: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
-PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
-PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
+Historical verification above records earlier Draft 2.4 checks and counts; those figures are retained as historical audit results, not current totals.
+
+Current reconciliation record — 28 November 2026:
+- Current status-bearing entry count: 102.
+- Current status counts: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- Every status-bearing entry has a Provenance field.
+- No status was promoted or demoted by this reconciliation.
+- The revised master has not yet been run through the repository's automated validator modes; the historical PASS lines above do not validate this revision.
