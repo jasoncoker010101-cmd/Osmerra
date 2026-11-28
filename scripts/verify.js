@@ -3,6 +3,7 @@ const path = require("node:path");
 
 function validateMaster() {
   const home = require("../src/_data/home.js");
+  const records = require("../src/_data/records.js");
   const masterPath = path.join(__dirname, "..", "world-bible", "Osmerra_World_Bible_Master.md");
   const markdown = fs.readFileSync(masterPath, "utf8");
 
@@ -111,14 +112,22 @@ function validateMaster() {
   for (const status of allowed) {
     if (actual[status] !== expected[status]) throw new Error(status + " count mismatch: expected " + expected[status] + ", found " + actual[status]);
     const homeCount = home.statusCounts.find((item) => item.title === status);
-    if (!homeCount || homeCount.value !== actual[status]) throw new Error("Temporary Home count mismatch for " + status);
+    if (!homeCount || homeCount.value !== actual[status]) throw new Error("Home count mismatch for " + status);
   }
 
+  if (records.entries.length !== entries.length) throw new Error("Parsed archive count mismatch: expected " + entries.length + ", found " + records.entries.length);
+  for (const status of allowed) {
+    const parsedCount = records.statusCounts.find((item) => item.title === status);
+    if (!parsedCount || parsedCount.value !== actual[status]) throw new Error("Parsed archive " + status + " count does not match the master.");
+  }
+  if (records.openQuestions.length !== actual.OPEN) throw new Error("Open Questions must contain every OPEN entry.");
+  const assignedCount = records.primaryCategoryKeys.reduce((sum, key) => sum + records.categories[key].length, 0);
+  if (assignedCount !== entries.length) throw new Error("One or more master entries have not been assigned to a subject archive or Other records.");
   const areas = home.progressGroups.flatMap((group) => group.areas);
   if (areas.length !== 11) throw new Error("Expected 11 progress areas, found " + areas.length);
   if (home.recentAdditions.some((item) => item.status !== "PROPOSAL")) throw new Error("A recent addition is not marked PROPOSAL.");
 
-  console.log("PASS — " + entries.length + " status-bearing entries; six status counts match master and temporary Home data.");
+  console.log("PASS — " + entries.length + " status-bearing entries; six status counts match master and the derived Home data.");
   console.log("PASS — each status-bearing entry has Status, Depends on, Reasoning, and Provenance.");
   console.log("PASS — " + slugs.size + " generated entry anchors are unique.");
   console.log("PASS — all 11 progress areas retained; recent additions remain PROPOSAL.");
@@ -186,6 +195,86 @@ function checkGeneratedLinks() {
   console.log("PASS — checked " + checked + " internal href/src references across " + htmlFiles.length + " generated HTML files; no missing targets.");
 }
 
+function checkGeneratedEntries() {
+  const records = require("../src/_data/records.js");
+  const siteDir = path.resolve(__dirname, "..", "_site");
+  if (!fs.existsSync(siteDir)) throw new Error("_site/ does not exist. Run the build first.");
+  const archiveKeys = ["atlas", "climate-waters", "settlements", "history", "peoples", "open-questions", "other-records"];
+  for (const key of archiveKeys) {
+    const page = path.join(siteDir, "lore", key, "index.html");
+    if (!fs.existsSync(page)) throw new Error("Missing generated archive page: " + page);
+  }
+  function collectHtml(directory) {
+    const found = [];
+    for (const item of fs.readdirSync(directory, { withFileTypes: true })) {
+      const full = path.join(directory, item.name);
+      if (item.isDirectory()) found.push(...collectHtml(full));
+      else if (item.isFile() && item.name.endsWith(".html")) found.push(full);
+    }
+    return found;
+  }
+  const htmlFiles = collectHtml(siteDir);
+  const primaryRendered = new Map();
+  const openRendered = new Map();
+  const renderedStatuses = Object.fromEntries(["WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "CANON", "REJECTED"].map((status) => [status, 0]));
+  for (const file of htmlFiles) {
+    const html = fs.readFileSync(file, "utf8");
+    const isOpenRegister = file.endsWith(path.join("lore", "open-questions", "index.html"));
+    const destination = isOpenRegister ? openRendered : primaryRendered;
+    const cards = html.matchAll(/<article\b(?=[^>]*\bdata-entry-card\b)([^>]*)>/g);
+    for (const match of cards) {
+      const attributes = match[1];
+      const id = (attributes.match(/\bid="([^"]+)"/) || [])[1];
+      const status = (attributes.match(/\bdata-status="([^"]+)"/) || [])[1];
+      if (!id || !status) throw new Error("Generated entry card is missing its id or status in " + file);
+      if (destination.has(id)) throw new Error("Duplicate generated entry card in its archive: " + id);
+      destination.set(id, status);
+      if (!isOpenRegister) {
+        if (Object.prototype.hasOwnProperty.call(renderedStatuses, status)) renderedStatuses[status] += 1;
+        else throw new Error("Unknown generated entry status: " + status);
+      }
+    }
+  }
+  if (primaryRendered.size !== records.entries.length) throw new Error("Primary archive count mismatch: expected " + records.entries.length + ", found " + primaryRendered.size);
+  for (const entry of records.entries) {
+    if (primaryRendered.get(entry.slug) !== entry.status) throw new Error("Missing or status-mismatched subject entry: " + entry.title);
+  }
+  if (openRendered.size !== records.openQuestions.length) throw new Error("Open Questions count mismatch: expected " + records.openQuestions.length + ", found " + openRendered.size);
+  for (const entry of records.openQuestions) {
+    if (openRendered.get(entry.slug) !== "OPEN") throw new Error("Missing OPEN entry from the Open Questions register: " + entry.title);
+  }
+  for (const item of records.statusCounts) {
+    if (renderedStatuses[item.title] !== item.value) throw new Error("Subject archive " + item.title + " count mismatch: expected " + item.value + ", found " + renderedStatuses[item.title]);
+  }
+  let crosslinkCount = 0;
+  for (const file of htmlFiles) {
+    const html = fs.readFileSync(file, "utf8");
+    for (const match of html.matchAll(/<a\b([^>]*)>/g)) {
+      const attributes = match[1];
+      if (!/\bclass="[^"]*\bentry-crosslink\b[^"]*"/.test(attributes)) continue;
+      const href = (attributes.match(/\bhref="([^"]+)"/) || [])[1];
+      if (!href) throw new Error("Generated title cross-link is missing href in " + file);
+      const parts = href.split("#");
+      const fragment = parts[1] || "";
+      const targetPath = parts[0];
+      if (!fragment || !targetPath.startsWith("/Osmerra/")) throw new Error("Invalid generated title cross-link: " + href);
+      const relative = targetPath.slice("/Osmerra/".length);
+      let targetFile = path.join(siteDir, relative);
+      if (targetPath.endsWith("/")) targetFile = path.join(targetFile, "index.html");
+      if (!path.extname(targetFile)) targetFile = path.join(targetFile, "index.html");
+      if (!fs.existsSync(targetFile)) throw new Error("Title cross-link target page is missing: " + href);
+      const targetHtml = fs.readFileSync(targetFile, "utf8");
+      if (!targetHtml.includes('id="' + fragment + '"') && !targetHtml.includes("id='" + fragment + "'")) {
+        throw new Error("Title cross-link target anchor is missing: " + href);
+      }
+      crosslinkCount += 1;
+    }
+  }
+  console.log("PASS — all " + primaryRendered.size + " entries appear once in their subject archive or Other records.");
+  console.log("PASS — all " + openRendered.size + " OPEN entries also appear in the separate Open Questions register.");
+  console.log("PASS — all seven archive pages generated; status totals and exact-title cross-links match.");
+}
 if (process.argv[2] === "master") validateMaster();
 else if (process.argv[2] === "links") checkGeneratedLinks();
-else throw new Error("Usage: node scripts/verify.js master|links");
+else if (process.argv[2] === "generated") checkGeneratedEntries();
+else throw new Error("Usage: node scripts/verify.js master|links|generated");

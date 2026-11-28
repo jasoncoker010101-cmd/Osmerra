@@ -182,3 +182,33 @@ h1 em{color:var(--gold-light);font-weight:400}
 @media(max-width:560px){.site-frame{padding:0 14px}.header-search{min-height:38px;padding:5px 9px;font-size:12px}.hero{min-height:0;padding:25px 19px 58px}.hero:after{right:-4%;top:12%;width:55%;height:68%}.hero-map-art{right:0;width:52%;opacity:.6}.hero-coordinate{font-size:12px}h1{font-size:42px}.hero-intro{font-size:16px}.hero-actions{gap:15px}.overview-strip{gap:11px;padding:11px 12px}.overview-ring{width:43px;height:43px}.overview-copy strong{font-size:16px}.overview-copy p{font-size:12px}.overview-side-label{display:none}.section{margin-top:38px}.section-heading{align-items:flex-start;flex-direction:column;gap:7px}.lore-grid,.progress-grid,.priority-grid,.map-grid{grid-template-columns:1fr}.lore-card,.lore-card-atlas{grid-column:auto;min-height:165px;padding:19px}.lore-card-atlas{min-height:185px}.lore-card h3{font-size:22px}.progress-card{min-height:0}.status-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.status-card{padding:12px 5px}.status-card strong{font-size:25px}.recent-item{align-items:flex-start;padding:13px 8px}.recent-item h3{font-size:15px}.recent-item .status{flex:none}.search-panel{padding:12px}.contents-panel{padding:13px}}
 @media(prefers-reduced-motion:no-preference){.site-main{animation:page-enter .18s ease both}@keyframes page-enter{from{opacity:.72;transform:translateY(4px)}to{opacity:1;transform:none}}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Restored master-entry archive */
+.entry-browser{margin-top:28px}
+.entry-filters{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:13px;margin:18px 0 10px;padding:15px;border:1px solid var(--line-soft);border-radius:11px;background:var(--surface)}
+.entry-filter-field{display:grid;gap:6px;color:var(--body);font-size:13px;font-weight:600}
+.entry-filter-field input,.entry-filter-field select{width:100%;min-height:44px;padding:9px 11px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--text);font:14px/1.4 var(--sans)}
+.entry-filter-field input:focus-visible,.entry-filter-field select:focus-visible{outline:3px solid var(--gold-light);outline-offset:2px}
+.entry-count{margin:10px 2px 13px;color:var(--muted);font-size:13px}
+.entry-list{display:grid;gap:12px}
+.entry-card{padding:17px 19px;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+.entry-card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.entry-card-heading h3{margin:0;color:var(--text);font:22px/1.25 var(--serif)}
+.entry-card-heading .status{flex:none}
+.entry-details{margin-top:13px;border-top:1px solid var(--line-soft);padding-top:9px}
+.entry-details summary{display:flex;align-items:center;min-height:38px;cursor:pointer;color:var(--gold-light);font-size:14px;font-weight:650}
+.entry-details summary:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px;border-radius:4px}
+.entry-body{padding:12px 2px 2px;color:var(--body);font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+.entry-body p{margin:0 0 12px}
+.entry-body strong{color:var(--text)}
+.entry-body ul,.entry-body ol{padding-left:23px}
+.entry-body li{margin:5px 0}
+.entry-body a{color:var(--gold-light);text-decoration:underline;text-underline-offset:3px}
+.entry-body a:hover{color:var(--text)}
+.entry-empty{margin-top:12px;padding:16px;border:1px dashed var(--line);border-radius:9px;color:var(--muted);font-size:14px}
+.archive-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.archive-link-card{position:relative;display:block;min-height:150px;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--body)}
+.archive-link-card:hover{border-color:#85734d;background:var(--surface-raised);text-decoration:none}
+.archive-link-card h3{margin:8px 0;color:var(--text);font:23px var(--serif)}
+.archive-link-card p{max-width:34rem;margin:0;color:var(--body);font-size:14px}
+@media(max-width:560px){.entry-filters,.archive-link-grid{grid-template-columns:1fr}.entry-card{padding:15px}.entry-card-heading{gap:8px}.entry-card-heading h3{font-size:20px}.entry-card-heading .status{font-size:11px}}

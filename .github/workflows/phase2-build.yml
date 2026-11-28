@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - osmerra/visual-refresh
+      - osmerra/lore-restoration
   workflow_dispatch:
 
 permissions:
@@ -40,6 +41,7 @@ jobs:
       - name: Verify generated links, assets, search, and base path
         run: |
           npm run check:links
+          npm run check:entries
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js
           test -f _site/pagefind/pagefind-ui.js
@@ -55,11 +57,13 @@ jobs:
           test -f _site/lore/settlements/index.html
           test -f _site/lore/history/index.html
           test -f _site/lore/peoples/index.html
+          test -f _site/lore/open-questions/index.html
+          test -f _site/lore/other-records/index.html
           test -f _site/records/index.html
       - name: Upload phone-preview site
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: osmerra-visual-refresh-preview
+          name: osmerra-lore-restoration-preview
           path: _site/
           if-no-files-found: error
           retention-days: 7
