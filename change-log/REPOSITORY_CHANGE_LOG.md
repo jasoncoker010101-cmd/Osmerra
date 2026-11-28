@@ -1,6 +1,6 @@
 # Repository Change Log
 
-This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 50.
+This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 51.
 
 ## 2026-11-28 — Initial GitHub setup
 
@@ -52,7 +52,6 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The designation will be recorded as worldbuilding change-log item 49 in the next master update. Item 48 is unchanged.
 - The Project State references master commit `33efc5588bcda715e30aa8e8ed672952ce6997db`. No master content was changed in these companion-file updates.
 
-
 ## 2026-11-28 — Winds, currents, and Gate restoration proposals
 
 - Updated `world-bible/Osmerra_World_Bible_Master.md` with three PROPOSAL entries: Regional wind-system framework; Seasonal surface-current and tidal framework; and Gate peninsula, coastline, and harbor restoration.
@@ -65,3 +64,21 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master blob SHA: `d99306814f30689ec0cd4a936e3d6b76b31ae52d`.
 - Updated `continuity/PROJECT_STATE.md` to reflect the 99-entry master, the three new proposals, and the current winds-and-currents and Gate harbor exposure priorities.
 - Added `index.html`, a concise responsive project dashboard with the overall planning estimate, per-area progress estimates, and world-bible status counts.
+
+## 2026-11-28 — Approved seasonal wind and Gate harbor proposals
+
+- Updated `world-bible/Osmerra_World_Bible_Master.md` with two reviewer-approved PROPOSAL entries: Seasonal wind behavior by annual stage and Gate harbor seasonal exposure assessment.
+- Recorded worldbuilding change-log item 51. The seasonal wind entry ties its snowmelt reference to the existing WORKING Annual seasonal cycle entry and explicitly labels cooling-transition wind variability as a proposed treatment. The Gate harbor entry defines an assessment method only; it assigns no harbor shelter ratings and introduces no harbor geometry.
+- Preserved the existing WORKING, HYPOTHESIS, and OPEN decisions. No compass directions, season lengths, channel rankings, or new geography were added.
+- Verified the master contains 101 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
+- Verified both new entries contain Status, Depends on, Reasoning, and Provenance.
+- Master commit: `0d687675d114277a5588ab5abe646f99ebdba191`.
+- Master blob SHA: `f305487821e3da23d17a89a5a1c31dc1087fb86c`.
+- Updated `continuity/PROJECT_STATE.md` to the approved 101-entry master baseline in commit `0a50cf97f69fe06472305e54c58b9ff4debd835e`.
+- Companion files updated in the following commits.
+
+### Dashboard history and labeling
+
+- Dashboard redesign commit `190797692b439b36f51434a267820951ac2fa201` changed only `index.html`; its area figures are rough planning estimates.
+- The subsequent dashboard labeling update adds a clear planning-estimate disclaimer, labels each of the 11 area percentages “Rough estimate,” and updates the progress-bar accessible labels. It preserves the existing area values and bars, the overall 30% figure, and its disclaimer.
+- The dashboard labeling change is isolated to `index.html`; no other project content is changed in that update.
