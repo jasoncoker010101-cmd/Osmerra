@@ -1,0 +1,20 @@
+# OSMERRA
+
+**Public working repository for the Osmerra worldbuilding project.**
+
+This repository is the shared, directly editable home for the project's world bible, continuity records, and change history. It is intended to be readable by the user, ChatGPT, and other collaborators or AI tools that can access public GitHub repositories.
+
+## Start here
+
+- [Master World Bible](world-bible/Osmerra_World_Bible_Master.md) — Draft 2.4 consolidated working record. This is the primary reference for established decisions, working arrangements, proposals, hypotheses, open questions, and rejected ideas.
+- [Project rules and decision protocol](PROJECT_RULES.md) — how the record is maintained and how decisions are handled.
+- [Current project state](continuity/PROJECT_STATE.md) — active priorities, dependencies, and unresolved work.
+- [Repository change log](change-log/REPOSITORY_CHANGE_LOG.md) — changes made to this GitHub repository after its creation.
+
+## Important status rule
+
+A status describes the level of approval, not how certain or polished an idea sounds. **CANON**, **WORKING**, **PROPOSAL**, **HYPOTHESIS**, **OPEN**, and **REJECTED** must remain distinct. Do not silently promote an idea or reverse an accepted decision.
+
+## Public visibility
+
+This repository is public. Do not put private information, credentials, personal data, or material that the user has not approved for public release here.
