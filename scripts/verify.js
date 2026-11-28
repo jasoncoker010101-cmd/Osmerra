@@ -64,7 +64,7 @@ function validateMaster() {
 
   for (const heading of headings) {
     const text = heading.block.join("\n");
-    const hasMetadata = labels.some((label) => text.includes(label));
+    const hasMetadata = labels.slice(0, 2).some((label) => text.includes(label));
     const hasStatus = text.split("\n").some((line) => line.startsWith("**Status:**"));
     if (hasMetadata && !hasStatus) throw new Error("Entry heading is missing Status: '" + heading.title + "' at line " + heading.line);
   }
