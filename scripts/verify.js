@@ -112,7 +112,7 @@ function validateMaster() {
   for (const status of allowed) {
     if (actual[status] !== expected[status]) throw new Error(status + " count mismatch: expected " + expected[status] + ", found " + actual[status]);
     const homeCount = home.statusCounts.find((item) => item.title === status);
-    if (!homeCount || homeCount.value !== actual[status]) throw new Error("Temporary Home count mismatch for " + status);
+    if (!homeCount || homeCount.value !== actual[status]) throw new Error("Home count mismatch for " + status);
   }
 
   if (records.entries.length !== entries.length) throw new Error("Parsed archive count mismatch: expected " + entries.length + ", found " + records.entries.length);
@@ -127,7 +127,7 @@ function validateMaster() {
   if (areas.length !== 11) throw new Error("Expected 11 progress areas, found " + areas.length);
   if (home.recentAdditions.some((item) => item.status !== "PROPOSAL")) throw new Error("A recent addition is not marked PROPOSAL.");
 
-  console.log("PASS — " + entries.length + " status-bearing entries; six status counts match master and temporary Home data.");
+  console.log("PASS — " + entries.length + " status-bearing entries; six status counts match master and the derived Home data.");
   console.log("PASS — each status-bearing entry has Status, Depends on, Reasoning, and Provenance.");
   console.log("PASS — " + slugs.size + " generated entry anchors are unique.");
   console.log("PASS — all 11 progress areas retained; recent additions remain PROPOSAL.");
