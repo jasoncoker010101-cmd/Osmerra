@@ -35,7 +35,7 @@ Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit app
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current Draft 2.4 record, all 89 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current Draft 2.4 record, all 92 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -88,6 +88,20 @@ Known from earlier notes: one continuous world with several landmasses and cultu
 **Reasoning:** The Eastern Gulf is a large semi-enclosed gulf connected to the Inner Sea only through the Narrows. The Fringe has a difficult southern land connection approaching the gulf’s southern sector; the Southern Coast’s eastern extension separately meets the Gulf West Margin. The gulf is not an outlet to the open Eastern Ocean.
 
 **Provenance:** Legacy entry; origin not recorded.
+
+### Earlier Southern Ocean and Eastern Ocean connection conflict
+
+**Status:** OPEN
+
+**Depends on:** Earlier Narrows descriptions; the recovered report of an approximately 06:54 UTC Eastern Ocean connection approval; the Eastern Gulf no-direct-outlet decision recovered at approximately 08:02 UTC on 28 November 2026; and the unresolved physical relationship between the Gate, Narrows, and Inner Sea.
+
+**Reasoning:** Earlier conversation records describe the Narrows as a natural maritime connection between the Inner Sea and southern waters, with its southern entrance opening to the southern ocean. A later recovered conversation summary reports user approval of the description that the Narrows connects the Inner Sea to the Eastern Ocean. The original message for that approximately 06:54 UTC approval has not been independently retrieved, so its exact wording and source chronology remain unverified.
+
+The current WORKING geography establishes that the Narrows opens into the Eastern Gulf, which connects to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean. The Eastern Gulf decision has a recovered approval timestamp of approximately 08:02 UTC, later than the reported 06:54 UTC approval. This suggests the later Gulf definition may supersede the earlier southern-ocean and Eastern Ocean descriptions, but the conflict is not resolved by this entry.
+
+The Gate's two-layer exchange and the Inner Sea's evaporation-dominated water balance are recovered earlier user-approved decisions, but they have not yet been restored as dedicated entries in the current master. They do not establish the Gate's geographical connection or prove that it provides an ocean route. The exact Gate–Narrows relationship and any route from the Inner Sea to the open Eastern Ocean remain unresolved. No geographical resolution is made here.
+
+**Provenance:** Recovered from earlier conversation summaries dated 28 November 2026. The Eastern Gulf decision has a recovered timestamp and quoted wording in the available summary. The earlier southern-ocean description and the approximately 06:54 UTC Eastern Ocean approval are available through recovered conversation context, but their complete original messages and draft numbers have not been independently restored. The Gate exchange and evaporation-dominated Inner Sea balance were separately recovered as user-approved decisions; their original source messages have not been independently restored in this review.
 
 ### Inner Sea dimensions
 
@@ -972,6 +986,8 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 43. Watershed wording cleanup: clarified the River Mouth Port river's conditional reference to identify the Westward–southward watershed divide proposal (item 42); added the Shore Rivers A/B/C placeholders to the Westward–southward divide dependencies; recorded the assistant-derived, unapproved provenance of the conditional southward-system sentence; and consolidated duplicate wording about the absence of a fourth independent drainage system. Wording-only changes; no geography, statuses, or status-bearing entries changed.
 
+44. Earlier Southern Ocean and Eastern Ocean connection conflict: added one OPEN entry recording the earlier Narrows descriptions, the recovered but independently unverified report of an approximately 06:54 UTC Eastern Ocean connection approval, and the later-recovered Eastern Gulf no-direct-outlet decision at approximately 08:02 UTC. Recorded that the Gate two-layer exchange and Inner Sea evaporation-dominated balance are recovered user-approved decisions not yet restored as dedicated master entries, and that neither establishes the Gate's geographical connection. The entry preserves the conflict without resolving geography, changing any existing status, or promoting any proposal.
+
 # F. Draft 2.4 completeness and verification note
 
 Draft 2.4 is a consolidated working record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Absence from this document is not evidence that a subject has no established canon.
@@ -1177,9 +1193,9 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 The Draft 2.4 package was checked after the in-place corrections, the addition of the three Gulf Margin proposals, and the approved legacy Provenance batch fill. The audit separately tested status validity, required-field completeness in the revised consolidated sections A–C and G, paragraph separation, missing-field placeholders, current-version labels, and image/package references. Across the full document, all 89 status-bearing entries have a Provenance field. The legacy body contains 50 entries labelled “Legacy entry; origin not recorded”: the previously updated Fringe subregions entry plus the 49 entries covered by the approved batch fill. No legacy status-bearing entry remains without Provenance. Legacy material outside the revised sections has not been certified as substantively complete.
 
-PASS — 89 Status fields checked; all use one of the six permitted labels: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, or REJECTED.
+PASS — 92 Status fields checked; all use one of the six permitted labels: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, or REJECTED.
 PASS — Required-field completeness: all 38 entries in revised consolidated sections A–C and G contain Status, Depends on, Reasoning, and Provenance.
-PASS — Full-document Provenance presence: all 89 status-bearing entries have a Provenance field.
+PASS — Full-document Provenance presence: all 92 status-bearing entries have a Provenance field.
 PASS — Legacy Provenance batch fill: 49 entries updated; 0 legacy status-bearing entries remain without Provenance. The earlier Fringe subregions entry accounts for the 50th legacy label.
 PASS — Combined field paragraphs: none remain in the audited sections.
 PASS — Missing-field placeholder search: no missing-field placeholders found in the audited revised sections.
@@ -1270,13 +1286,13 @@ PASS — Gulf East Margin — relative feature sequence: Status, Depends on, Rea
 
 PASS — Gulf South Margin — relative feature sequence: Status, Depends on, Reasoning, and Provenance.
 
-Field-completeness exceptions in audited revised sections: none. Invalid status labels among 87 checked: none.
+Field-completeness exceptions in audited revised sections: none. Invalid status labels among 92 checked: none.
 
 Finalization addendum — 28 November 2026: the Gulf Margin names were split into a separate WORKING terminology entry; the three length ranges and combined range remain PROPOSAL. The existing gulf-head river entry remains OPEN and now explicitly leaves its feeding regime undecided. The full status-bearing entry count is 89.
 
 Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
 
-PASS — Current status-bearing entry count: 91.
-PASS — Current status counts: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 17 OPEN, 0 CANON, and 0 REJECTED.
+PASS — Current status-bearing entry count: 92.
+PASS — Current status counts: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 18 OPEN, 0 CANON, and 0 REJECTED.
 PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
 PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
