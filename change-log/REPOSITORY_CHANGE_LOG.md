@@ -1,6 +1,6 @@
 # Repository Change Log
 
-This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 48.
+This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 50.
 
 ## 2026-11-28 — Initial GitHub setup
 
@@ -51,3 +51,17 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Both collaborators may make routine worldbuilding, continuity, and wording decisions and record delegated design decisions with provenance. The user's final veto remains in force. Major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision.
 - The designation will be recorded as worldbuilding change-log item 49 in the next master update. Item 48 is unchanged.
 - The Project State references master commit `33efc5588bcda715e30aa8e8ed672952ce6997db`. No master content was changed in these companion-file updates.
+
+
+## 2026-11-28 — Winds, currents, and Gate restoration proposals
+
+- Updated `world-bible/Osmerra_World_Bible_Master.md` with three PROPOSAL entries: Regional wind-system framework; Seasonal surface-current and tidal framework; and Gate peninsula, coastline, and harbor restoration.
+- Recorded master change-log items 49 and 50. Item 49 records the lead-worldbuilder designation and preserves the user's final veto. Item 50 records the three new proposals.
+- Updated the master Provenance-presence statement and current verification lines to reflect 99 status-bearing entries.
+- Verified counts: 47 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
+- Confirmed all three new proposals contain Status, Depends on, Reasoning, and Provenance.
+- No existing WORKING, HYPOTHESIS, or OPEN decision was changed. No illustrative images were added.
+- Master commit: `cd019d0ea50dca4d6de20eed12af16eb40224eef`.
+- Master blob SHA: `d99306814f30689ec0cd4a936e3d6b76b31ae52d`.
+- Updated `continuity/PROJECT_STATE.md` to reflect the 99-entry master, the three new proposals, and the current winds-and-currents and Gate harbor exposure priorities.
+- Added `index.html`, a concise responsive project dashboard with the overall planning estimate, per-area progress estimates, and world-bible status counts.
