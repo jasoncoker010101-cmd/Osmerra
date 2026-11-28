@@ -26,3 +26,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - No existing status was changed, no proposal was promoted, and no geography was resolved.
 - Master entry count is now 92: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 18 OPEN, 0 CANON, and 0 REJECTED.
 - Master update commit: fe13db9ba01e27ff77bf800d478b0becacb9148d.
+
+## 2026-11-28 — Gate and Inner Sea hydrology source restoration
+
+- Added separate OPEN entries for the recovered Inner Sea evaporation-dominated water-balance description and Gate two-layer exchange description.
+- Kept both entries OPEN because the original approval source could not be independently verified; no WORKING status was assigned.
+- Used “surface inflow and deeper return flow”; did not add the unsupported “saltier” inference.
+- Recorded the Gate/Narrows relative arrangement, Outer Ocean wording, island wording, and river-source details as unverified source notes only.
+- Left the existing two-island WORKING entry unchanged and left the Southern Ocean/Eastern Ocean connection conflict OPEN.
+- Master now contains 94 status-bearing entries: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- Master update commit: 46448e9a3d1a8c2021edb0ce346b5e936e64587d.
+
