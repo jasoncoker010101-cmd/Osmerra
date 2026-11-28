@@ -52,5 +52,15 @@
     <a href="{{ '/records/' | url }}" {% if page.url == '/records/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">▤</span><small>Records</small></a>
     <a href="{{ '/search/' | url }}" {% if page.url == '/search/index.html' %}aria-current="page"{% endif %}><span aria-hidden="true">⌕</span><small>Search</small></a>
   </nav>
+  <script>
+    (() => {
+      const panels = document.querySelectorAll(".contents-details");
+      if (!panels.length || !window.matchMedia) return;
+      const mobile = window.matchMedia("(max-width: 820px)");
+      const syncPanels = () => panels.forEach((panel) => { panel.open = !mobile.matches; });
+      syncPanels();
+      mobile.addEventListener("change", syncPanels);
+    })();
+  </script>
 </body>
 </html>
