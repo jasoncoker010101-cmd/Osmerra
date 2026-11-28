@@ -1,0 +1,1280 @@
+OSMERRA WORLD BIBLE
+MASTER CONTINUITY RECORD
+
+Draft 2.4 — Consolidated working record
+
+Purpose: Preserve established worldbuilding decisions, accepted working arrangements, unapproved proposals, hypotheses, unresolved questions, and rejected ideas without silently changing their status.
+
+# Status key
+
+CANON — Established canon.
+
+WORKING — Accepted working arrangement; usable for continuity, but details may remain open.
+
+PROPOSAL — Awaiting the user's explicit approval.
+
+HYPOTHESIS — Plausible explanation or model, not confirmed.
+
+OPEN — Unresolved question or detail.
+
+REJECTED — Explicitly rejected; do not reintroduce without a reason to revisit.
+
+# Record-keeping rules
+
+Allowed statuses are exactly: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, REJECTED. Qualifiers such as provisional, conditional, derived, or deferred belong in Reasoning, not in the Status field.
+
+Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance. Provenance is separate from approval status.
+
+Provenance labels: Legacy entry; origin not recorded; Restored from earlier notes — source not checked; Confirmed in current session; Confirmed in an earlier session (per summary), source not checked; New proposal; Assistant-derived in current session; Reviewer observation; and Inferred from port labels and entrance wording.
+
+Material marked 'source not checked' may be used provisionally in calculations only when the dependency and uncertainty are explicitly named. It must not be represented as independently verified.
+
+Missing from the current record does not mean never established. Do not invent missing facts or silently promote proposals/hypotheses.
+
+Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit approval.
+
+Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
+
+As of the current Draft 2.4 record, all 89 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+
+Distinguish physical possibility from practical, commercial, or political importance.
+
+When a reviewer proposes a change, record the suggestion separately until the user accepts it.
+
+Exact geometry may remain OPEN even when the broader arrangement is WORKING.
+
+# 1. World foundations and cosmology
+
+### Cosmology and ancient history
+
+**Status:** OPEN
+
+**Depends on:** Earlier worldbuilding records.
+
+**Reasoning:** The available continuity notes establish that Osmerra has a shattered ancient civilization, but the full cosmological account, cause of the collapse, portal origins, and detailed historical sequence must be restored before this section can be considered complete.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+Known from earlier notes: one continuous world with several landmasses and cultures; an ancient civilization shattered long ago for unknown reasons; Earth and Osmerra are linked by portals of unknown origin. Different regions preserved different knowledge that developed into magic, martial arts, cultivation, and monster-evolution systems. Do not invent the missing explanations.
+
+### Magic, creatures, and evolution system
+
+**Status:** OPEN
+
+**Depends on:** Earlier magic, creature, and evolution-system notes.
+
+**Reasoning:** The broad existence of these systems is established in prior continuity, but their mechanics and boundaries are not sufficiently reproduced here.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+# 2. Continents, regions, and seas
+
+### Great Continent and Eastern Ocean
+
+**Status:** WORKING
+
+**Depends on:** Final coastline and watershed mapping.
+
+**Reasoning:** The Great Continent remains one connected landmass. The Eastern Ocean lies beyond its eastern coastline.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Eastern Gulf arrangement
+
+**Status:** WORKING
+
+**Depends on:** Gulf dimensions, Narrows geometry, eastern land belt, and final coastline.
+
+**Reasoning:** The Eastern Gulf is a large semi-enclosed gulf connected to the Inner Sea only through the Narrows. The Fringe has a difficult southern land connection approaching the gulf’s southern sector; the Southern Coast’s eastern extension separately meets the Gulf West Margin. The gulf is not an outlet to the open Eastern Ocean.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Inner Sea dimensions
+
+**Status:** PROPOSAL
+
+**Depends on:** Section G — Inner Sea east–west dimensions (canonical dimensional record).
+
+**Reasoning:** See Section G — Inner Sea east–west dimensions, the canonical dimensional record. This entry is a pointer only and contains no dimensional values.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+### Old Lands and the Gate division
+
+**Status:** WORKING
+
+**Depends on:** Final Gate map and continental route network.
+
+**Reasoning:** Old Lands is a broad historical/geographical designation spanning both sides of the Gate. Its northern and western subregions form one land-connected sector; the Inner Sea-facing southern sector, including Steppe Edge and Gate Peninsula, is separated by the Gate. Maritime travel is the practical connection. An overland journey is physically possible but exceptionally long and difficult.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Fringe approaches and southern connection
+
+**Status:** WORKING
+
+**Depends on:** Final topography and route mapping.
+
+**Reasoning:** The Fringe has two established principal approaches—the mountain neck and the Narrows maritime approach—plus a difficult, sparsely used southern land connection. The southern connection is geographically broad but physically difficult; it is not a routine easy trade corridor.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Fringe subregions
+
+**Status:** PROPOSAL
+
+**Depends on:** Final relief, drainage, and corridor mapping.
+
+**Reasoning:** Proposed subregions: Neck Highlands; River Valley; Narrows Coast; Eastern Forests; Interior Uplands; Lowland Marsh; Deep Interior. Shoma's ruin remains in the Interior Uplands. The Lowland Marsh is an obstacle within the southern connection, not one continuous marsh covering the whole route.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Eastern land belt and Eastern River
+
+**Status:** WORKING
+
+**Depends on:** Eastern coastline, watershed divide, and river-mouth location.
+
+**Reasoning:** The land belt east of the Eastern Gulf is substantial and contains varied terrain and multiple watersheds. The Eastern River drains independently of the gulf to the open eastern coast. Its exact estuary location is OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern Ridges
+
+**Status:** OPEN
+
+**Depends on:** Final northern relief and river headwater mapping.
+
+**Reasoning:** The range's exact position, extent, and elevation have not yet been defined.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+# 3. Geography, rivers, and coastlines
+
+## Eastern Gulf
+
+### Gulf head terrain
+
+**Status:** WORKING
+
+**Depends on:** Final gulf-head coastline and relief.
+
+**Reasoning:** The gulf head has mixed terrain, including a lowland section and more rugged stretches. A wetland occupying some or all of the lowland remains a PROPOSAL, not an established feature.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Gulf salinity pattern
+
+**Status:** PROPOSAL
+
+**Depends on:** Gulf dimensions, river inflow, evaporation, Narrows exchange, and seasonal circulation.
+
+**Reasoning:** A possible pattern is a marine northern entrance, predominantly marine central basin, and fresher, river-fed, sediment-rich eastern/southeastern head. This is not confirmed.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Gulf dimensions and water balance
+
+**Status:** WORKING
+
+**Depends on:** Coastline, watersheds, Narrows sill and throat, winds, and currents.
+
+**Reasoning:** Eastern Gulf maximum basin dimensions are WORKING at 450–600 km east–west and 350–500 km north–south, with approximately 525 × 400 km as the planning maximum. The water-balance framework is WORKING, but the annual net sign, numerical flow, and mean Narrows exchange direction remain OPEN. Exact coastline and relief remain under development; see the consolidated Eastern Gulf entries.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+## Northern Shore — west to east
+
+### Coastal order
+
+**Status:** WORKING
+
+**Depends on:** Final shoreline geometry.
+
+**Reasoning:** The working order is Gate Fortress-City, Deepwater Harbor, intermediate coast and four geographic bays, Northern River estuary/port, then Eastern Anchorage. Eastern Anchorage remains a small named landing settlement, not a major port. No additional major ports are established along the intermediate coast.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Provisional coastal distances
+
+**Status:** WORKING
+
+**Depends on:** Final coastline curvature and bay placement.
+
+**Reasoning:** Gate Fortress-City to Deepwater Harbor: 120–150 km along the coast. Deepwater Harbor to Northern River estuary: 130–170 km. Estuary to Eastern Anchorage: 70–90 km. These are not finalized measurements.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Deepwater Harbor geometry
+
+**Status:** WORKING
+
+**Depends on:** Final headlands, shoreline, swell exposure, and bathymetry.
+
+**Reasoning:** The working direction is a deep, curved inlet with an east-to-southeast-facing mouth. A substantial western headland screens the harbor from westerly exposure; inlet curvature and surrounding headlands shelter the inner basin. The outer approach may remain rough. Exact headland and shoreline geometry remains OPEN. Deepwater Harbor's local authority handles harbor dues, basin/quay/slip maintenance, and local sediment clearing within the harbor.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Deepwater Harbor stream
+
+**Status:** WORKING
+
+**Depends on:** Final southeastern Great Forest uplands, valley route, and harbor-head layout.
+
+**Reasoning:** A small stream runs from the southeastern Great Forest uplands down a wooded valley into the inner harbor head. It supplies freshwater and may carry limited timber by rafts or shallow craft, but it is not a major navigable river. Deepwater Harbor's local authority is responsible for local sediment clearing near slips and working waterfront areas.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Deepwater Harbor internal layout
+
+**Status:** WORKING
+
+**Depends on:** Final basin shape, stream mouth, usable flat ground, and quay placement.
+
+**Reasoning:** The inner stream mouth serves timber landing, storage, and small workshops. The central sheltered shore supports shipbuilding, repair, and fitting. Outer inner-basin shore supports merchant quays and warehouses. Housing occupies flatter ground behind the central/outer quays and expands along the valley, above ordinary flood levels where possible. Seasonal flood risk is recognized.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Great Forest road to Deepwater Harbor
+
+**Status:** WORKING
+
+**Depends on:** Final valley alignment, harbor shoreline, and internal road geometry.
+
+**Reasoning:** The road follows the valley along the harbor's northern edge, reaches the timber area at the inner stream mouth first, then uses higher ground to reach shipyards and outer quays. A separate western-edge approach remains possible. Toll authority is OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Four intermediate bays
+
+**Status:** WORKING
+
+**Depends on:** Final coastline and exposure model; exact shoreline geometry remains OPEN.
+
+**Reasoning:** The four bays are geographic features, not four settlements or major ports: Western Bay (east-northeast-facing, locally sheltered only); First Timber Bay (east-facing, strongest seasonal shelter and principal timber landing); Second Timber Bay (south-southeast-facing, lesser and less dependable seasonal shelter); Eastern Bay (broad, shallow, mixed orientation, local fishing; shelter rating OPEN). No bay is reliably sheltered in every season.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Bay pairings and spacing
+
+**Status:** WORKING
+
+**Depends on:** Final coastline assembly and exact positions.
+
+**Reasoning:** Western Bay and First Timber Bay form the western pair; Second Timber Bay and Eastern Bay form the eastern pair. This entry records only the geographic pairing. Do not infer exact spacing or distances from the pairings; those remain governed by the separate coastal-distance entries.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Alternative bay-spacing reconciliation
+
+**Status:** PROPOSAL
+
+**Depends on:** Final coastline and exact bay positions.
+
+**Reasoning:** The alternative segment ranges are Deepwater Harbor to Western Bay 15–25 km; Western Bay to First Timber Bay 15–25 km; rocky stretch between pairs 50–80 km; Second Timber Bay to Eastern Bay 15–25 km; Eastern Bay to estuary 10–20 km. Their straight sum is 105–175 km. This is a PROPOSAL only and does not replace the WORKING 130–170 km overall range or the approximately 140 km planning distance.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern Shore wind exposure
+
+**Status:** WORKING
+
+**Depends on:** Seasonal wind model and final bay orientations.
+
+**Reasoning:** Colder-season westerlies are steady and stronger; east-facing inlets can be sheltered behind western headlands while west-facing inlets are exposed. Moist-season southerly/southeasterly storms create onshore swell on the south-facing Northern Shore and can expose east-facing bays. Transition seasons bring shifting winds and squalls. No bay is reliably sheltered in every season.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern River estuary character
+
+**Status:** WORKING
+
+**Depends on:** River discharge, mouth geometry, tidal range, and sediment regime.
+
+**Reasoning:** The estuary is river-dominated, with one principal maintained navigable channel and roughly 2–4 smaller secondary channels/distributaries. The mouth has a shifting shallow bar; pilots know the maintained deep-water route. The lower estuary includes marshes and shallow wetlands, but is not a vast branching delta.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern River Port and side basin
+
+**Status:** WORKING
+
+**Depends on:** Final river bend, shoreline, basin entrance, flood current, and protective works.
+
+**Reasoning:** The main commercial harbor occupies a natural side basin connected to the principal channel and improved with stone quays, landing stages, a protected entrance, local dredging, timber/cargo storage, and bank repairs. The main channel retains the pilot station, navigation anchorage, and riverboat traffic. Basin entrance orientation and protective works remain OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern River estuary dimensions and port position
+
+**Status:** PROPOSAL
+
+**Depends on:** Final mouth, bank profile, estuary channel, and basin location.
+
+**Reasoning:** Proposed mouth width: 3–5 km, narrowing to 1–2 km in the lower estuary. Proposed port position: 12–16 km upstream on the west bank. These dimensions and the exact port position still await explicit confirmation.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Estuary tides
+
+**Status:** OPEN
+
+**Depends on:** Inner Sea tide, entrance geometry, local bathymetry, and river discharge.
+
+**Reasoning:** Keep 'river-dominated' as a working description, but do not infer a small tidal range from it. A river-dominated estuary can still have substantial tidal influence. Revisit the river-dominated label if local tidal behavior contradicts it.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern River seasonal floods
+
+**Status:** WORKING
+
+**Depends on:** Headwater placement, Northern Ridges elevation, snow-bearing tributaries, and seasonal rainfall.
+
+**Reasoning:** The four-stage river cycle is distinct: colder/drier season low flow; warming-transition snowmelt rise; larger moist-season rainfall-driven peak; cooling-transition recession. The snowmelt contribution depends on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Snowmelt dependency
+
+**Status:** HYPOTHESIS
+
+**Depends on:** Final map must place relevant tributaries on snow-bearing Northern Ridge slopes.
+
+**Reasoning:** The snowmelt contribution depends on the final topography placing tributaries on sufficiently elevated, snow-bearing slopes. Do not treat this dependency as resolved until the range is mapped.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Estuary coastal flood hazard
+
+**Status:** WORKING
+
+**Depends on:** Storm direction, coastal water setup, river discharge, and estuary geometry.
+
+**Reasoning:** Southerly/southeasterly storms can push water toward the Northern Shore and impede river outflow. When this coincides with high river discharge, storm setup plus river flooding is the principal coastal flood hazard. Warnings should prioritize storm forecasts, upstream rainfall, snowmelt, river levels, and flood thresholds. Tidal tables still matter for navigation.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Estuary dredging and authority
+
+**Status:** WORKING
+
+**Depends on:** Port governance, navigation requirements, and funding arrangements.
+
+**Reasoning:** The Northern River navigation office surveys the principal channel, issues navigation notices, and arranges dredging of the maintained channel. Pilots manage the shifting mouth bar and guide vessels through the maintained route. The Northern River Port authority maintains its natural side basin, quays, landing stages, and local harbor works. Navigation dues fund principal-channel maintenance. Secondary channels are maintained only where justified by navigation needs.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+# 4. Climate, winds, and currents
+
+### Northern basin prevailing winds
+
+**Status:** WORKING
+
+**Depends on:** Local topography and seasonal storm tracks.
+
+**Reasoning:** This legacy paragraph is superseded by two separate WORKING entries in Section F: (1) predominantly westerly winds occur throughout the year and are stronger and steadier during the colder/drier season; and (2) a separate retained statement says westerlies are weaker during summer. Their relationship remains OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Annual seasonal cycle
+
+**Status:** WORKING
+
+**Depends on:** Regional climate and final coastline/relief.
+
+**Reasoning:** One annual cycle has four stages: colder/drier season; warming transition; moist season; cooling transition. Snowmelt contributes to river rise late in the colder/drier season and into the warming transition; rainfall produces the larger flood peak during the moist season; rivers recede during the cooling transition. Saltwater intrusion during the cooling transition remains a HYPOTHESIS. Exact season lengths and the relationship between summer and the moist season remain OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Southern humid-season moisture source
+
+**Status:** WORKING
+
+**Depends on:** Eastern Gulf dimensions, warmth, circulation, and Southern Coast geography.
+
+**Reasoning:** Humid-season southerlies draw moisture across the Eastern Gulf and Southern Coast. Do not assume an open ocean immediately south of the Narrows. Reassess rainfall once gulf dimensions and winds are settled. The entire Northern Shore does not share the Southern Coast's monsoon climate.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Southern basin seasonal winds
+
+**Status:** WORKING
+
+**Depends on:** Seasonal pressure pattern, basin orientation, and surrounding relief.
+
+**Reasoning:** The earlier record establishes opposing seasonal wind directions and humid-season southerlies. Exact compass directions for both seasons remain OPEN. Do not describe the southern basin as having mainly north–south winds.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Westbound shipping wind advantage
+
+**Status:** HYPOTHESIS
+
+**Depends on:** Exact compass direction of the opposing southern-season wind.
+
+**Reasoning:** Westbound traffic may have a favorable season if the opposing seasonal wind has an easterly component. Until compass directions are resolved, any claim about a seasonal westbound advantage remains conditional.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Northern Shore coastal sediment drift
+
+**Status:** HYPOTHESIS
+
+**Depends on:** Final coastal-current and wave model.
+
+**Reasoning:** An eastward sediment drift is possible but unconfirmed. Any claim that a headland traps sediment on one side or that a bay silts less must remain conditional.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Inner Sea tidal range
+
+**Status:** HYPOTHESIS
+
+**Depends on:** Proposed basin dimensions, basin area, Gate cross-section, and tidal exchange.
+
+**Reasoning:** A preliminary internal tidal-range estimate of about 0.2–0.4 m was explored. It is unconfirmed and depends on basin area, Gate cross-section, and tidal exchange. The rough calculation used the superseded 1,100–1,300 km east–west Inner Sea dimensions; it must be recalculated against any future approved basin dimensions and must not be treated as a settled result.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Narrows and Eastern Gulf circulation
+
+**Status:** OPEN
+
+**Depends on:** Narrows throat and sill, gulf geometry, wind forcing, and basin water balance.
+
+**Reasoning:** Narrows tidal range, mean net surface-flow direction, and gulf water balance remain unresolved. Strong tidal currents through the constrained Narrows are plausible, but do not assume a particular gulf tidal range or resonance without evidence.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+# 5. Settlements, ports, and trade routes
+
+### Gate islands and channel roles
+
+**Status:** WORKING
+
+**Depends on:** Full Gate map and channel bathymetry.
+
+**Reasoning:** The Gate contains two large islands, Island A and Island B, of broadly similar scale but geographically distinct. Island B commands the middle channel and hosts Island Port. The full channel, island, and harbor record must be restored before this section is complete.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Gate navigation and dues
+
+**Status:** WORKING
+
+**Depends on:** Final designated difficult passages and governance arrangements.
+
+**Reasoning:** Unfamiliar vessels require compulsory pilotage in designated difficult passages. Harbor dues remain distinct from shared transit duties. For the Gate, the northern channel is deep and particularly valuable to large vessels; do not describe it as the deepest channel without a complete comparative bathymetric record.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Gate harbor shelter ratings
+
+**Status:** OPEN
+
+**Depends on:** Westerlies, exact harbor entrances, island lee effects, and approach directions.
+
+**Reasoning:** Reassess Island Port, Peninsula Port, and Gate Fortress-City against the established westerlies before assigning final shelter ratings.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Narrows ports
+
+**Status:** WORKING
+
+**Depends on:** Full Narrows shoreline, reef passage, and harbor geometry.
+
+**Reasoning:** The four named ports are Narrows North (West-North), River Mouth Port (East-River), Western Anchorage (West-South), and Southern Haven (East-South; serves the southern gulf entrance and reef passage). Their detailed roles and geometry should be restored from the fuller Narrows record.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Eastern Anchorage
+
+**Status:** WORKING
+
+**Depends on:** Final Eastern Shore coastline.
+
+**Reasoning:** Eastern Anchorage remains a small fishing/landing settlement on the gentler, shoal-prone coast, not a major port.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Shipping lanes
+
+**Status:** OPEN
+
+**Depends on:** Final winds, currents, port locations, channel geometry, and seasonal sailing conditions.
+
+**Reasoning:** A complete shipping-lane assessment has not yet been completed.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+# 6. Outstanding regional records
+
+### Eastern Shore
+
+**Status:** WORKING
+
+**Depends on:** Coastline direction, High Country relief, watersheds, and port sites.
+
+**Reasoning:** Option 2 is WORKING: the Eastern Shore turns southeast relatively soon after Eastern Anchorage. The Eastern Shore is the Inner Sea coast and terminates at the northern entrance of the Narrows; it is distinct from the open Eastern Ocean coast. Its 700–900 km allocation and detailed five-section breakdown remain PROPOSAL. Cape Harbor and Spine Road Port remain PROPOSAL. Mountain alignment, river catchments, watershed divide, routes, and exact port sites remain partly OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Southern Shore and Southern basin
+
+**Status:** OPEN
+
+**Depends on:** Southern Rampart, Narrows, Southern Coast, Dry Reach, and seasonal winds.
+
+**Reasoning:** Earlier notes include the southern Inner Sea shore, peninsulas, proposed ports, Southern River drainage, and seasonal wind model; restore the detailed record.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Inner Sea Isles
+
+**Status:** OPEN
+
+**Depends on:** Basin dimensions and island placement.
+
+**Reasoning:** A proposal for one principal inhabited island, a smaller secondary island, and minor islets exists, but location and status are unresolved.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Frostlands
+
+**Status:** OPEN
+
+**Depends on:** Northern landmass relief, lakes, rivers, bays, and settlements.
+
+**Reasoning:** Earlier notes include subregions, lake and river systems, Bay City/Lake City concepts, fjord ports, crossings, mining districts, and routes.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Southern Delta
+
+**Status:** OPEN
+
+**Depends on:** Southern Coast river system, delta geometry, and regional politics.
+
+**Reasoning:** Earlier notes include Upper/Central/Outer delta divisions, Apex City, Western Bay Port, Eastern Bay Ports, and Gapwatch.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Politics, cultures, history, and regional societies
+
+**Status:** OPEN
+
+**Depends on:** Earlier worldbuilding notes.
+
+**Reasoning:** These records are not fully reproduced in this draft. Do not invent governments, cultural practices, historical events, or political relationships to fill gaps.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+# 7. Draft 2.4 change log — current working record
+
+Upgraded to WORKING: Deepwater Harbor stream; Deepwater Harbor internal layout; four intermediate Northern Shore bays; bay orientations and pairings; Northern River Port's natural side-basin harbor. Exact geometry remains OPEN.
+
+Updated in the prior consolidation: Eastern Gulf arrangement remains WORKING; basin dimensions and the water-balance framework are recorded in the consolidated entries. Inner Sea dimensions remain PROPOSAL, with the former 1,100–1,300 km east–west range superseded.
+
+Estuary tides: removed the inference that river-dominated means small tides. Local estuary tidal range is OPEN.
+
+Southern winds: removed the overconfident 'mainly north-south' description. Seasonal opposition is retained; exact compass directions remain OPEN.
+
+Shipping: westbound seasonal wind advantage is conditional on the unresolved opposing-season direction.
+
+Bay spacing: the reconciled overall 130–170 km distance and approximately 140 km planning distance remain WORKING. The alternative segment reconciliation totals 105–175 km and remains PROPOSAL, not adopted.
+
+Tidal calculation: explicitly conditional on proposed Inner Sea dimensions and Gate cross-section.
+
+Latest delegated decisions and watershed proposals are recorded as items 38–42 in Section E: Draft 2.4 promotion ratified after the backup check; Gulf Margin names WORKING (terminology only); gulf-head river feeding regime OPEN.
+
+# 8. Current decisions, proposals, and unresolved items
+
+Inner Sea (summary derived from Section G — canonical dimensional record): east–west 850–1,000 km (preferred planning range 925–950 km) PROPOSAL; north–south 650–800 km PROPOSAL. The earlier 1,100–1,300 km east–west range is superseded.
+
+Northern Shore: Deepwater Harbor–Northern River estuary distance 130–170 km WORKING, with approximately 140 km as the planning distance. The alternative 105–175 km segment reconciliation remains PROPOSAL.
+
+Eastern Shore: Option 2 southeast turn after Eastern Anchorage WORKING. The 700–900 km allocation, 100–150 km lead-in (125 km planning value), five-section allocation, and northern Narrows terminus remain PROPOSAL.
+
+Eastern Gulf: basin dimensions 450–600 km east–west and 350–500 km north–south WORKING; water-balance framework WORKING. Annual net sign OPEN. Seasonal balance sign HYPOTHESIS, with neither season assigned a positive or negative sign. Gulf-head wetland remains PROPOSAL.
+
+Gulf Margin names: Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING terminology only; this does not approve coastline geometry, endpoints, positions, lengths, relative order, or basin shape. Gulf Margin planning lengths remain PROPOSAL: West 400–600 km, East 450–650 km, and South 500–700 km. The preferred combined planning range is approximately 1,500–1,950 km PROPOSAL; the straight sum is not an independent perimeter measurement.
+
+Gulf Margin relative-order sequences: West Margin north-to-south, East Margin north-to-south, and South Margin east-to-west remain PROPOSALS. They do not establish exact coordinates, fixed feature counts, or final coastline geometry.
+
+Southern mountain ranges: the broad separated arrangement is WORKING; precise alignment, spacing, and individual positions remain PROPOSAL.
+
+Watersheds: three independent drainage systems remain WORKING—westward to the Inner Sea, eastward through the Eastern River basin to the open Eastern Ocean, and southward into the Eastern Gulf. Their catchments must remain separate.
+
+OPEN: exact watershed-divide positions; gulf-head river source, course, catchment, discharge, and exact mouth position; River Mouth Port river classification among the three systems (unassigned, not a fourth system); Eastern River estuary; Narrows exchange strength/direction and sill/throat bathymetry; exact Eastern Gulf coastline; Great Continent total dimensions; and the conditional eastern-sector envelope of approximately 1,145–2,025 km (not total continental width).
+
+OPEN: annual Eastern Gulf water-balance sign and numerical balance. The local framework remains direct precipitation over the gulf surface + river inflow − evaporation; Narrows exchange is a separate circulation factor.
+
+HYPOTHESIS: Eastern Gulf seasonal balance sign. Precipitation and evaporation both vary seasonally; catchment regime and relative rates remain unknown. Do not assign the humid season a positive balance or the colder/drier season a negative balance.
+
+OPEN / deferred: monsoon reassessment remains dependent on the gulf water-balance assessment, seasonal wind model, gulf-head catchment/discharge, and Southern Coast rainfall model.
+
+Narrows axis WORKING; Southern Coast eastern extension meeting the Gulf West Margin and the Fringe's difficult southern land connection WORKING; Fringe subregions PROPOSAL.
+
+# 9. Rejected decisions
+
+No rejected decisions are recorded in this draft. This does not mean no ideas have ever been rejected; restore any missing rejected items from earlier continuity records.
+
+# 10. Completeness warning
+
+This is a consolidated Draft 2.4 working record, not the complete Osmerra World Bible. It retains and corrects the available Draft 1.1 material and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Do not treat absence from this document as evidence that a subject has no established canon.
+
+
+
+# OSMERRA WORLD BIBLE — DRAFT 2.4 CONSOLIDATION
+
+## Consolidated update to prior working record | Draft 2.4 | 28 November 2026
+
+# Purpose and handling
+
+This document preserves the available Draft 1.1 body, with explicitly superseded statements corrected in place. The sections below consolidate accepted decisions and later working updates established after Draft 1.1. They do not silently promote proposals or hypotheses. The user retains final veto over overall Great Continent geography, reversals of accepted WORKING decisions, and major changes to regional character.
+
+# Status and provenance standard
+
+Every new or materially revised entry below carries Status, Depends on, Reasoning, and Provenance. Legacy Draft 1.1 entries are retained unless specifically updated or superseded in the consolidated entries. Their original source trail is incomplete; where no traceable origin is recorded, the Provenance field reads “Legacy entry; origin not recorded.” This label does not claim the entry was invented or independently confirmed.
+
+Provenance labels used here: “Legacy entry; origin not recorded”; “Restored from earlier notes — source not checked”; “Confirmed in current session”; “Confirmed in an earlier session (per summary), source not checked”; “Inferred from port labels and entrance wording”; “New proposal”; “Assistant-derived in current session”; and “Reviewer observation.” Provenance describes where information came from, not its approval status.
+
+# A. Inner Sea and Eastern Shore geometry
+
+## Inner Sea east–west maximum span
+
+**Status:** PROPOSAL
+
+**Depends on:** Section G — Inner Sea east–west dimensions (canonical dimensional record).
+
+**Reasoning:** See Section G — Inner Sea east–west dimensions, the canonical dimensional record. This entry is a pointer only and contains no dimensional values.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Eastern Shore allocation and orientation
+
+**Status:** PROPOSAL
+
+**Depends on:** Eastern Anchorage position, High Country relief, watersheds, and Narrows northern entrance.
+
+**Reasoning:** The Eastern Shore follows the WORKING Option 2 arrangement, turning southeast relatively soon after Eastern Anchorage. A 700–900 km coast-development allocation, with 800 km as planning target, is retained as a derived proposal. A 100–150 km eastward lead-in (125 km planning value) precedes the southeastward section. The allocation terminates at the northern entrance of the Narrows, before the Narrows port system. At a 125 km lead-in, the remaining 575–775 km projects approximately 407–548 km southward at a 45-degree southeast heading; the 800 km planning case gives 477 km. These are illustrative projections, not measured geography.
+
+**Provenance:** Confirmed in an earlier session (per summary), source not checked; projection arithmetic confirmed in current session.
+
+## Eastern Shore five-section planning allocation
+
+**Status:** PROPOSAL
+
+**Depends on:** Final coastline and relief.
+
+**Reasoning:** The 800 km planning allocation is provisionally divided into Northern Transition 140 km; Upper Eastern Shore 140 km; Central Eastern Shore 180 km; High Country headwaters/watershed-divide region 120 km; and Southern Eastern Shore 220 km. These are planning allocations, not finalized measurements.
+
+**Provenance:** Assistant-derived in current session; remains an unapproved proposal.
+
+# B. Narrows and Eastern Gulf geometry
+
+## Narrows axis and gulf position
+
+**Status:** WORKING
+
+**Depends on:** Port placement and the established northern-entrance wording.
+
+**Reasoning:** The Narrows runs broadly north–south. Its northern entrance connects to the southeastern Inner Sea, and it opens southward into the Eastern Gulf. The gulf lies predominantly south and southeast of the Narrows’ northern entrance. The four established Narrows ports remain fixed: Narrows North (West-North), River Mouth Port (East-River), Western Anchorage (West-South), and Southern Haven (East-South). The Narrows length of approximately 200–250 km north–south and throat/sill details remain earlier-session measurements whose original source has not yet been checked.
+
+**Provenance:** Inferred from port labels and entrance wording; confirmed in current session.
+
+## Eastern Gulf arrangement and dimensions
+
+**Status:** WORKING
+
+**Depends on:** Narrows geometry, final basin outline, eastern land belt, and watersheds.
+
+**Reasoning:** The Eastern Gulf is a large semi-enclosed gulf connected to the Inner Sea only through the Narrows. It has no direct outlet to the open Eastern Ocean. Maximum basin dimensions are 450–600 km east–west and 350–500 km north–south; planning maximum is approximately 525 × 400 km. These are basin dimensions, not coastline lengths.
+
+**Provenance:** Confirmed in current session; numerical source trail not independently checked.
+
+## Gulf-head terrain and wetland distinction
+
+**Status:** WORKING
+
+**Depends on:** Eastern Gulf head coastline, relief mapping, river catchments, and final basin outline.
+
+**Reasoning:** The gulf head has mixed terrain: one section is lowland, while other stretches are more rugged. The lowland and rugged stretches are distinct terrain zones, not a claim that the entire head is flat or marshy. A wetland occupying some or all of the lowland remains a separate PROPOSAL; it is not established by the WORKING terrain description.
+
+**Provenance:** Confirmed in current session.
+
+## Eastern Gulf margin names
+
+**Status:** WORKING
+
+**Depends on:** Eastern Gulf naming convention and distinction from the Inner Sea’s Northern Shore and Eastern Shore.
+
+**Reasoning:** The three Gulf Margin labels are Gulf West Margin, Gulf East Margin, and Gulf South Margin. Their terminology is WORKING so the coast can be discussed consistently and distinguished from the Inner Sea’s Northern Shore and Eastern Shore. This approval is limited to the names. It does not approve coastline geometry, endpoints, positions, lengths, relative order, or basin shape.
+
+**Provenance:** Lead-worldbuilder decision under delegated authority; accepted by the user in the current session. Terminology only.
+
+## Eastern Gulf margin planning lengths
+
+**Status:** PROPOSAL
+
+**Depends on:** Basin outline, headland placement, valleys, river mouths, catchments, and watershed divide.
+
+**Reasoning:** The coast-following planning lengths remain unapproved: Gulf West Margin 400–600 km, Gulf East Margin 450–650 km, and Gulf South Margin 500–700 km. Their straight sum is 1,350–1,950 km, not an independent perimeter estimate. A preferred combined planning range is approximately 1,500–1,950 km. The earlier 1,350 km lower total is retained only as a possibility for a smaller basin outline and less irregular coastline. A smooth ellipse of approximately 525 × 400 km has an approximate perimeter of 1,460 km; this is only a rough shape check, not a measurement of the final irregular coast. The names attached to these planning lengths are WORKING terminology only; none of these lengths or coastline implications is thereby approved.
+
+**Provenance:** New proposal based on reviewer perimeter check.
+
+## Gulf shoreline zones
+
+**Status:** PROPOSAL
+
+**Depends on:** Final basin outline and coastal relief.
+
+**Reasoning:** Describe the gulf using geographical zones rather than percentage shares: (1) Northern entrance zone, where the Narrows opens and the basin widens; (2) Central basin zone, the broadest open-water area; (3) Eastern and southeastern head zone, with varied uplands, valleys, and a lowland section; and (4) Southern connecting zone, where the coast curves between the western and eastern sides. These zones overlap geographically and are not partitions of basin depth. The outline should remain irregular, not a rectangle, oval, or simple bowl.
+
+**Provenance:** Confirmed in current session.
+
+## Gulf West Margin — coastal character and approximate placement
+
+**Status:** PROPOSAL
+
+**Depends on:** Final Eastern Gulf outline, Narrows port geometry, Southern Coast eastern extension, local relief, and detailed catchment mapping.
+
+**Reasoning:** The Gulf West Margin is provisionally allocated 400–600 km of coast-following length. Its northern end begins around the western side of the Narrows. The existing Narrows record identifies two western-side ports—Narrows North (West-North) and Western Anchorage (West-South); this entry does not relocate either. From there, the margin trends generally southward before curving into the southern connecting zone. Its character is rugged and irregular, with a sequence of headlands and coves and occasional valleys opening toward the gulf. These are broad positional tendencies, not a fixed count or mapped sequence of features. The Southern Coast’s eastern extension continues around the western side of the Narrows and meets this margin; it is a geographic connection, not a claim of an easy or heavily used route. The River Mouth Port river is separate from the Eastern River and the gulf-head river and is not placed here. Drainage context: the westward drainage system from the eastern slopes runs away from the gulf toward the Inner Sea and is not to be redirected across this margin. The southward gulf-draining system belongs to the separate gulf catchment; minor local coastal runoff may exist, but no additional major river or catchment is established here. The eastward Eastern River system remains separate and drains to the open Eastern Ocean.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Gulf East Margin — uplands, valleys, and watershed placement
+
+**Status:** PROPOSAL
+
+**Depends on:** Eastern Gulf outline, Eastern Shore and eastern land-belt relief, exact watershed divide, principal gulf-head river catchment, and Eastern River basin mapping.
+
+**Reasoning:** The Gulf East Margin is provisionally allocated 450–650 km of coast-following length. From its northern end near the eastern side of the Narrows, it follows a generally southward to southeastern course along uplands broken by separated valleys. As a PROPOSAL, these uplands lie between the southward gulf-head catchment and the eastward Eastern River basin; the exact watershed-divide position remains OPEN. Relief becomes lower toward the southeastern gulf head, where the coast transitions into the lowland section already recorded as part of the gulf-head terrain. Place the principal gulf-head river mouth approximately on this eastern-to-southeastern head sector, near the transition from the separated upland valleys to lower ground; its exact position, course, and source remain OPEN, and no river name is assigned. Its catchment is the southward drainage system into the Eastern Gulf. The three drainage systems occupy separate sides of the proposed relief: the westward system uses the Inner-Sea-facing slopes of the eastern highlands and drains into the Inner Sea; the eastward Eastern River basin lies beyond its own divide on the ocean-facing side and drains to the open Eastern Ocean; and the southward gulf-head catchment occupies the southern-facing slopes and drains into the Eastern Gulf. The gulf-head catchment must remain independent of the Eastern River basin, with no crossing or shared drainage. The exact positions of both divides remain OPEN. These three drainage directions are not interchangeable, and the proposed relief must preserve their separation. The River Mouth Port river is separate from the Eastern River and the gulf-head river and is not placed here. The lower southeastern terrain does not establish a wetland; any gulf-head wetland and any salinity pattern remain separate PROPOSALS.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Gulf South Margin — southern curve and lowland approach
+
+**Status:** PROPOSAL
+
+**Depends on:** Final southern gulf outline, gulf-head lowland extent, Fringe boundary and relief, Southern Coast eastern extension, and route mapping.
+
+**Reasoning:** The Gulf South Margin is provisionally allocated 500–700 km of coast-following length. Its traversal begins at the southeastern gulf head and proceeds westward along an irregular southern arc to meet the southern end of the Gulf West Margin; it does not follow a straight east–west line. A lowland section is provisionally placed near the eastern/southeastern head, adjoining the lower terrain at the end of the Gulf East Margin; the remainder of the southern arc may vary between lowland and more broken terrain, with its exact relief left unresolved. The margin approaches the Fringe’s difficult southern land connection, but that overland connection remains distinct from the Southern Coast eastern extension around the western side of the Narrows. The Lowland Marsh remains a separate geographic feature and must not be merged with or used as proof of a wetland on the gulf shore. The River Mouth Port river is separate from the Eastern River and the gulf-head river and is not placed here. Drainage context: the southward gulf-draining system enters the gulf through its eastern/southeastern head catchment; its principal river mouth is provisionally assigned to the Gulf East Margin/head transition, not to an invented named outlet on this southern arc. The eastward Eastern River system continues to the open Eastern Ocean beyond its separate divide, while the westward system drains to the Inner Sea. No gulf outlet to the Eastern Ocean is created by this southern curve.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Gulf West Margin — relative feature sequence
+
+**Status:** PROPOSAL
+
+**Depends on:** Gulf West Margin coastal-character proposal, Narrows shoreline and port positions, Southern Coast eastern extension, local relief, and the final southern connecting-zone outline.
+
+**Reasoning:** Read from north to south, the margin begins at the western side of the Narrows where the gulf opens beyond the Narrows shoreline. The Narrows-side western ports remain associated with the Narrows and are not shifted onto the Gulf West Margin by this sequence. South of the opening, the coast passes a succession of rugged headlands and coves, with occasional valley openings between the higher coastal sections. The valleys are local features; this sequence does not assign them new rivers or connect them to the Inner Sea drainage system. Farther south, the coast bends into the southern connecting arc and meets the western end of the Gulf South Margin. The southward gulf-head catchment and its principal river mouth belong to the eastern/southeastern head, not this margin. The River Mouth Port river mouth remains at River Mouth Port on the eastern side of the Narrows, north of the Gulf East Margin’s northern end; it is not on this margin. The three drainage systems remain separate: westward drainage to the Inner Sea, eastward drainage through the Eastern River basin to the open Eastern Ocean, and southward drainage into the Eastern Gulf. Southern Haven's position relative to the Gulf East Margin's northern end remains OPEN.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Gulf East Margin — relative feature sequence
+
+**Status:** PROPOSAL
+
+**Depends on:** Gulf East Margin upland and watershed proposal, Narrows port shoreline, eastern land-belt relief, gulf-head catchment, and final watershed mapping.
+
+**Reasoning:** Read from north to south, the margin begins south of the eastern Narrows shoreline. River Mouth Port and the mouth of its separate unnamed river remain within the Narrows port system on the east side of the Narrows, north of the Gulf East Margin’s northern end; that mouth is not placed on the Gulf East Margin. Along the margin, uplands form the broad divide-bearing terrain between the southward gulf-head catchment and the eastward Eastern River basin, while the exact divide position remains OPEN. Separated valleys interrupt the uplands and open toward the gulf, but no fixed number, named valley, or additional river is established. Farther south, the relief lowers toward the southeastern gulf head. The principal gulf-head river mouth lies near this transition from separated upland valleys to lower ground and drains the independent southward catchment into the gulf. The westward drainage system remains on the Inner-Sea-facing side of the eastern slopes; the eastward Eastern River basin remains separate and drains to the open Eastern Ocean. The gulf-head river must not cross into or share the Eastern River basin. Southern Haven's position relative to the Gulf East Margin's northern end remains OPEN.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Gulf South Margin — relative feature sequence
+
+**Status:** PROPOSAL
+
+**Depends on:** Gulf South Margin traversal proposal, southeastern gulf-head lowland, Fringe boundary and relief, Lowland Marsh placement, and the final western connecting-zone outline.
+
+**Reasoning:** Read from east to west, the margin begins at the southeastern gulf head, where the lower coastal terrain continues from the end of the Gulf East Margin. The principal gulf-head river mouth remains on the Gulf East Margin/head transition rather than being repeated on the South Margin. Moving westward, the coast follows an irregular southern arc, with the lowland section giving way to more broken coastal terrain and occasional headlands and coves. The Lowland Marsh remains a separate proposed Fringe subregion and is not automatically part of the gulf shoreline. Farther west, the coast approaches the difficult southern land connection to the Fringe, then continues to meet the southern end of the Gulf West Margin. The River Mouth Port river mouth remains at the eastern Narrows side, north of the Gulf East Margin, and is not placed on this margin. No outlet to the Eastern Ocean is formed. The southward gulf-draining catchment remains independent of the eastward Eastern River basin and the westward Inner Sea drainage system.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Southern Coast and Fringe connections
+
+**Status:** WORKING
+
+**Depends on:** Final relief map, Narrows placement, Gulf West and South Margin geometry, and route mapping.
+
+**Reasoning:** The eastern extension of the Southern Coast wraps along the western side of the Narrows and meets the Gulf West Margin. This is a geographic continuity constraint, not a claim that the route is easy or densely settled. The Southern Coast–Fringe connection is a separate difficult, sparsely used southern land connection: it approaches the gulf's southern sector and remains physically possible but inconvenient. Do not collapse these two relationships into one shared connection.
+
+**Provenance:** Confirmed in current session.
+
+## Conditional eastern-sector envelope
+
+**Status:** OPEN
+
+**Depends on:** Approved Inner Sea east–west span, Eastern Shore allocation and southeastward projection, Narrows alignment, Eastern Gulf position and dimensions, and the proposed eastern land belt width (250–450 km; 300 km planning value, PROPOSAL input).
+
+**Reasoning:** A conditional eastern-sector east–west envelope is approximately 1,145–2,025 km, not a measured continental width. The lower case combines an Inner Sea eastern reach of about 895–975 km with a 250–450 km eastern land belt, assuming the gulf lies almost entirely beneath the Narrows longitude (about 1,145–1,425 km). The upper case adds the gulf's full 450–600 km east–west span if the full gulf width extends east beyond the Inner Sea reach (about 1,595–2,025 km). The envelope depends on the relative longitudes of the Inner Sea, Narrows, Eastern Gulf, and land belt; it must not be presented as the Great Continent's total width.
+
+**Provenance:** Assistant-derived in current session from the stated planning ranges; conditional assumptions remain explicit.
+
+## Gulf-head river and watershed constraint
+
+**Status:** OPEN
+
+**Depends on:** Relief map, watershed divide, and catchment mapping.
+
+**Reasoning:** The principal river entering the eastern/southeastern gulf head must have an independent catchment. It must not rise in, cross into, or drain through the Eastern River basin. It is also distinct from the unnamed river serving River Mouth Port. Its source, course, mouth position, and name remain unresolved. Its feeding regime also remains OPEN: do not classify it as snowmelt-fed or rain-fed until the watershed divide, catchment, elevation profile, and regional precipitation/snow conditions have been assessed.
+
+**Provenance:** Confirmed in current session.
+
+# C. Water balance and climate dependencies
+
+## Eastern Gulf water balance
+
+**Status:** WORKING
+
+**Depends on:** Final gulf surface area, precipitation, catchment area and discharge, evaporation, Narrows sill/throat geometry, exchange, winds, and seasonal circulation.
+
+**Reasoning:** The water-balance framework is: net balance = direct precipitation over the gulf surface + river inflow − evaporation. River inflow represents runoff from the river catchment; do not count catchment rainfall a second time as direct gulf precipitation. The framework is WORKING, but the annual net sign, numerical flow rate, and strength/direction of mean Narrows exchange remain OPEN. Seasonal positive or negative balances are possibilities only and must be tied to named seasons once the climate model is settled. Salinity gradients and a deep return flow remain PROPOSALS, not established circulation.
+
+**Provenance:** Confirmed in current session; no numerical annual balance has been established.
+
+### Eastern Gulf seasonal balance sign
+
+**Status:** HYPOTHESIS
+
+**Depends on:** The gulf-head catchment regime, relative seasonal precipitation and evaporation rates, river inflow, and the settled climate model.
+
+**Reasoning:** The seasonal sign of the gulf’s water balance cannot yet be assigned. Both precipitation and evaporation are likely higher in the warmer, moist season. The result depends on the gulf-head catchment regime and on rates that are not yet recorded. The annual sign remains OPEN, and the monsoon reassessment remains deferred. Do not assume that the humid season has a positive balance or that the colder/drier season has a negative balance.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+## Monsoon reassessment dependency
+
+**Status:** OPEN
+
+**Depends on:** Eastern Gulf water-balance assessment, seasonal wind model, gulf-head river catchment and discharge, and Southern Coast rainfall model.
+
+**Reasoning:** The retained Southern Coast climate statement is that humid-season southerlies draw moisture across the Eastern Gulf and Southern Coast. Reassess the rainfall implications only after the gulf's water-balance framework has been tested against precipitation, river inflow, evaporation, and Narrows exchange. This is a dependency, not a claim that the gulf's annual net balance or seasonal moisture contribution is already known. Do not extend the Southern Coast's monsoon climate to the entire Northern Shore.
+
+**Provenance:** Confirmed in current session; reassessment deliberately deferred.
+
+# D. Consolidated open and proposal register
+
+The following register gathers major unresolved items and unapproved proposals. It is not exhaustive of every detailed regional question retained in Draft 1.1.
+
+## OPEN
+
+• Great Continent total east–west and north–south dimensions.
+• Exact Eastern River estuary position.
+• Eastern Gulf annual net water-balance sign and any numerical flow estimate.
+• Narrows exchange strength and mean direction; detailed sill and throat bathymetry.
+• Principal Eastern Gulf head river source, course, mouth, and catchment.
+• Exact watershed divide between the gulf-head catchment and Eastern River basin.
+• Relationship between the two Northern-basin westerlies statements (“weaker in summer” versus “weaker in the warmer/moist season”).
+• Exact relationship between summer and the four-stage seasonal cycle.
+• Inner Sea north–south span remains PROPOSAL at 650–800 km.
+• Detailed headland, valley, and river-mouth positions along all three Gulf Margins.
+• Final placement of the Southern Coast eastern extension and Fringe land connection within the relief map.
+• Full regional restoration: cosmology, Gate, Frostlands, Southern Delta, politics, cultures, history, magic, creatures, and evolution-system rules.
+
+## PROPOSAL
+
+• Eastern Shore 700–900 km allocation (800 km planning target), 100–150 km eastward lead-in, and five-section distribution.
+• Eastern Shore terminus at the northern entrance of the Narrows.
+• Inner Sea north–south maximum span of 650–800 km.
+• Wetland occupying some or all of the Eastern Gulf head lowland.
+• Gulf West Margin, Gulf East Margin, and Gulf South Margin individual coast-following lengths and 1,500–1,950 km preferred combined planning range.
+• Eastern Gulf shoreline zones and detailed irregular coastline arrangement.
+• Gulf salinity pattern and possible deep return flow.
+• Exact headlands, valleys, and river-mouth locations.
+
+# E. Consolidated Draft 2 change log
+
+1. Seasonal cycle: replaced the compressed three-part wording with four explicit stages—colder/drier season, warming transition, moist season, cooling transition. Added the distinct snowmelt and rainfall flood timing; retained cooling-transition saltwater intrusion as HYPOTHESIS.
+
+2. Inner Sea: replaced the obsolete 1,100–1,300 km east–west proposal with the revised 850–1,000 km PROPOSAL and 925–950 km preferred planning range. It was not approved as WORKING. Retained 650–800 km north–south as PROPOSAL.
+
+3. Eastern Shore: restored Option 2 as WORKING (the coast turns southeast relatively soon after Eastern Anchorage); the 700–900 km allocation, 125 km planning lead-in, corrected projections, five-section allocation and proposed northern Narrows terminus remain PROPOSAL.
+
+4. Narrows: recorded the broad north–south axis as WORKING, with provenance inferred from port labels and the northern-entrance wording. Recorded the gulf as south/southeast of the Narrows and retained all four port positions.
+
+5. Eastern Gulf: retained 450–600 km east–west and 350–500 km north–south basin dimensions; clarified the no-open-ocean-outlet rule; corrected gulf-head terrain to mixed terrain with a lowland section WORKING and wetland PROPOSAL.
+
+6. Eastern-sector envelope: corrected the conditional envelope to 1,145–2,025 km, distinguishing the lower case (gulf largely beneath Narrows longitude) from the upper case (full gulf span extending east). It is not total continental width.
+
+7. Gulf coasts: renamed the three margins to avoid collision with Inner Sea shore names; recorded individual coast-length proposals, clarified the straight-sum arithmetic, and set 1,500–1,950 km as the preferred combined planning range with the 1,350 km possibility conditional on a smaller basin and less irregular outline.
+
+8. Southern connection: recorded separately that the Southern Coast’s eastern extension meets the Gulf West Margin around the western side of the Narrows, while the Gulf South Margin approaches the Fringe’s difficult southern land connection.
+
+9. Wetlands and catchments: kept the Eastern Gulf head lowland separate from the Lowland Marsh; left gulf-head wetland as PROPOSAL and the principal gulf river catchment OPEN and independent of the Eastern River basin.
+
+10. Image cleanup: removed no source images because Draft 1.1 contained no embedded images. Draft 2 was scanned after generation for embedded images and external image hyperlinks; scan results are recorded below. No illustrative/reference images are permitted in the world bible.
+
+11. Inner Sea status correction: changed every 850–1,000 km east–west entry to PROPOSAL, retaining 925–950 km as preferred planning range. Removed 'accepted' and corrected the legacy entry, Section 8 and previous change-log wording.
+
+12. Stale gulf text: replaced the legacy OPEN/unresolved size-and-shape statement with WORKING basin dimensions (450–600 km E–W; 350–500 km N–S; planning maximum about 525 × 400 km). Kept exact coastline, annual net water-balance sign and mean Narrows exchange OPEN; water-balance framework WORKING.
+
+13. Eastern Shore: Option 2 southeast-turn arrangement after Eastern Anchorage is WORKING. The 700–900 km allocation, 125 km lead-in, five-section allocation and northern Narrows terminus remain PROPOSAL.
+
+14. Tidal estimate: retained 0.2–0.4 m as HYPOTHESIS and explicitly stated that its original calculation depends on superseded 1,100–1,300 km Inner Sea dimensions.
+
+15. Northern Shore: restored the 130–170 km WORKING overall distance and approximately 140 km planning distance (20 + 20 + 65 + 20 + 15 km). Corrected the alternative segment arithmetic to 105–175 km and kept it PROPOSAL, not adopted.
+
+16. Harbor responsibilities: assigned local harbor/basin/quay/slip and sediment-clearing responsibilities to the relevant harbor authorities; assigned principal-channel survey, notices and dredging to the river-navigation office; pilots manage the mouth bar; navigation dues fund principal-channel maintenance.
+
+17. Northern Shore climate and shelter: restored the four-stage flood cycle and the distinct snowmelt and rainfall peaks; restored bay-specific seasonal shelter descriptions and retained Eastern Bay shelter rating as OPEN.
+
+18. Eastern Shore development: added placeholder westward Shore Rivers A/B/C; three-system watershed divide; WORKING separated southern mountain ranges with precise alignment PROPOSAL; Cape Harbor and Spine Road Port as distinct PROPOSAL entries; and a separate OPEN Eastern Ocean coast entry.
+
+19. Eastern land belt: added 250–450 km width PROPOSAL with 300 km planning value, distinct from the WORKING decision that the land belt is substantial.
+
+20. Narrows river: added River Mouth Port's unnamed, independent river as its own OPEN entry, separate from the Eastern River, Shore Rivers and Eastern Gulf head river.
+
+21. Westerlies: split the two retained WORKING statements into separate entries: year-round westerlies stronger/steadier in the colder/drier season; and a separate summer-weakening statement. Their seasonal relationship remains OPEN.
+
+22. Record rules and provenance: added the full six-label status system and provenance distinctions, including 'Restored from earlier notes — source not checked,' 'Confirmed in current session,' 'Confirmed in an earlier session (per summary), source not checked,' 'New proposal,' and 'Reviewer observation.' Added the rule that source-not-checked material may be used provisionally in calculations only when its dependency and uncertainty are named.
+
+23. Status cleanup: replaced nonstandard status labels such as PROVISIONAL and CONDITIONAL with the six permitted labels; qualifiers now appear in Reasoning.
+
+24. Provenance clarification: marked the Eastern Gulf dimensions as confirmed in the current session while retaining the note that their numerical source trail is not independently checked; identified the five-section Eastern Shore allocation as an assistant-derived, unapproved proposal.
+
+25. Earlier completeness correction: restored full Depends on, Reasoning, and Provenance fields for five previously empty entries; added an explicit entry-completeness check.
+
+26. Draft 2.4 in-place corrections: added the absent provenance field to the Inner Sea summary and watershed entry; changed both detailed and consolidated Inner Sea east–west provenance to assistant-derived and unapproved; added the requested watershed provenance; separated combined fields into individual paragraphs; corrected current-version title and section labels; searched for field placeholders; and reran the status and field-completeness checks.
+
+27. Eastern Gulf margins: added three unapproved PROPOSAL entries for the Gulf West, East, and South Margins, with four required fields each; recorded approximate headlands, coves, valleys, the principal gulf-head river-mouth zone, the three independent drainage systems, and the unchanged no-open-ocean-outlet constraint. Exact feature positions remain OPEN; no Great Continent outline change was made.
+
+28. Gulf Margin corrections: clarified the two western-side Narrows port references using the existing port record; standardized the marsh name as “Lowland Marsh” in the Gulf South Margin entry and related change-log note; specified the Gulf South Margin traversal from the southeastern head westward to the southern end of the Gulf West Margin; distinguished the River Mouth Port river from both the Eastern River and gulf-head river in all three margin entries; and added the proposed Gulf East upland position between the gulf-head catchment and Eastern River basin while leaving the divide location OPEN.
+
+29. Gulf Margin relative sequences: added unapproved north-to-south feature-order proposals for the West and East Margins and an east-to-west sequence for the South Margin. Located the River Mouth Port river mouth within the eastern Narrows port system, north of and separate from the Gulf East Margin; kept the gulf-head river mouth at the eastern/southeastern head transition; preserved the three independent drainage systems; added no distances, coordinates, fixed counts, new names, or new rivers.
+
+30. River Mouth Port river classification: explicitly left its assignment among the three established drainage systems OPEN pending watershed-divide mapping; clarified that this does not establish a fourth independent drainage system. Confirmed that the Lowland Marsh is recorded as a proposed Fringe subregion and retained the Gulf South Margin wording.
+
+31. Fringe and drainage review: changed the Gulf South relative-sequence wording to “separate proposed Fringe subregion”; added the legacy Fringe subregions Provenance field (“Legacy entry; origin not recorded”); and recorded the user’s acceptance of leaving the River Mouth Port river classification OPEN and unassigned, without establishing a fourth drainage system.
+
+32. Legacy provenance inventory: scanned the 50 status-bearing entries in the legacy body; 49 still lack Provenance after adding “Legacy entry; origin not recorded” to Fringe subregions. These are legacy omissions, not failures in the audited revised sections.
+
+33. Eastern Gulf continuity and seasonal balance: corrected the legacy Section 2 sentence to distinguish the Fringe southern land connection from the Southern Coast eastern extension meeting the Gulf West Margin; added the Eastern Gulf seasonal balance sign as HYPOTHESIS, leaving seasonal signs unassigned and annual sign OPEN.
+
+34. Legacy Provenance batch fill: added “Legacy entry; origin not recorded” to each of the 49 legacy entries that lacked a Provenance field; existing Provenance fields and all Status, Depends on, and Reasoning text were left unchanged.
+35. Current continuity review corrections: removed “immediately” from the Gulf West and Gulf East relative-sequence wording; recorded Southern Haven’s position relative to the Gulf East Margin’s northern end as OPEN; retained Gulf Margin names as PROPOSAL; and clarified that the WORKING Southern Coast eastern extension meeting the Gulf West Margin is distinct from the Fringe’s difficult southern land connection. The Narrows axis remains WORKING.
+36. Draft 2.4 version and provenance corrections: relabelled the document title from Draft 2.3 to Draft 2.4 and corrected the stale Draft 2.3 footer text repeated across 19 rendered pages; normalized the two earlier-session provenance entries—Eastern Shore allocation and River Mouth Port river—to “Confirmed in an earlier session (per summary), source not checked”; updated the provenance-label inventory to include “Legacy entry; origin not recorded” and the qualified earlier-session label; and time-qualified the inventory rule as “As of Draft 2.4, all 88 status-bearing entries have a Provenance field.”
+37. Section 8, Inner Sea consolidation, and cross-format corrections: rewrote Section 8 as the consolidated current-decision summary, including the WORKING Narrows axis, the distinct WORKING Southern Coast eastern extension and Fringe southern land connection, and PROPOSAL Fringe subregions. Made Section G the single canonical Inner Sea dimensional record; converted the legacy and Section A entries to four-field pointers with no dimensional values; labelled Section 8 measurements as a summary derived from Section G; and added the 250–450 km eastern land-belt width (300 km planning value) as an explicit PROPOSAL input in the conditional eastern-sector envelope’s Depends on field. Corrected Markdown heading/field formatting for the Inner Sea dimensions, Inner Sea east–west dimensions, and Three-system watershed separation entries.
+
+38. Draft 2.4 promotion ratification: the lead worldbuilder ratified the corrected Draft 2.4 after checking the named pre-promotion backup. The backup contains 87 status-bearing entries and retains a Draft 2.3 footer, matching the pre-promotion signature recorded for the older unsuffixed Word baseline. The old source file is no longer separately available, so byte-for-byte identity with that overwritten source is not claimed. The user accepted the ratification.
+
+39. Gulf Margin terminology decision: under delegated lead-worldbuilder authority, Gulf West Margin, Gulf East Margin, and Gulf South Margin were separated into a new WORKING names-only entry. The user accepted this decision. Approval covers terminology only; coastline geometry, endpoints, positions, relative order, and all lengths remain unapproved. The existing planning-length entry remains PROPOSAL.
+
+40. Gulf-head river regime: the existing OPEN gulf-head river and watershed entry was clarified to leave the feeding regime OPEN. No snowmelt-fed or rain-fed classification is assigned before watershed-divide, catchment, elevation, and regional climate work. No additional status-bearing entry was created.
+
+41. Gulf East watershed divide: added an unapproved PROPOSAL for the divide between the gulf-head catchment and Eastern River basin, following the Gulf East upland crest and meeting the westward Inner Sea divide at a proposed three-system junction near the southern end of the High Country. Exact junction position, crest route, and southern end remain OPEN.
+
+42. Westward–southward watershed divide and River Mouth Port river: added an unapproved PROPOSAL for the divide from the proposed three-system junction to the Narrows' eastern shore near its northern entrance, separating westward Inner Sea drainage from southward Eastern Gulf drainage. The route, terminus, gaps between separated southern ranges, and junction remain OPEN. Added the conditional, unapproved southward-system classification sentence to the OPEN River Mouth Port river entry; no classification was adopted.
+
+# F. Draft 2.4 completeness and verification note
+
+Draft 2.4 is a consolidated working record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Absence from this document is not evidence that a subject has no established canon.
+
+Image verification: the completed DOCX package was scanned after all edits. Results are recorded in Section H.
+
+# G. Draft 2.4 corrections and restored decisions
+
+## Inner Sea east–west dimensions
+
+**Status:** PROPOSAL
+
+**Depends on:** Eastern Shore allocation, basin geometry, Gate geometry, and final coastline.
+
+**Reasoning:** The east–west maximum span is a PROPOSAL of 850–1,000 km, with 925–950 km as the preferred planning range. The north–south maximum span is a PROPOSAL of 650–800 km. These are maximum spans of the main basin, not coastline-following distances; the Eastern Gulf is measured separately. The earlier 1,100–1,300 km east–west range is superseded. Do not use the superseded range in calculations. This Section G entry is the single canonical dimensional record; the legacy and Section A entries are pointers, and Section 8 is a derived summary.
+
+**Provenance:** Assistant-derived in current session; unapproved
+
+## Eastern Shore Option 2 orientation
+
+**Status:** WORKING
+
+**Depends on:** Eastern Anchorage position and final eastern coastline.
+
+**Reasoning:** The Eastern Shore turns southeast relatively soon after Eastern Anchorage. This is the accepted Option 2 arrangement. The Eastern Shore is the Inner Sea coast and is not the open Eastern Ocean coast. Its allocation, exact coastline and terminus mapping remain separate proposals/details.
+
+**Provenance:** Confirmed in current session.
+
+## Northern Shore coast-distance reconciliation
+
+**Status:** WORKING
+
+**Depends on:** Final coastline curvature and exact bay positions.
+
+**Reasoning:** The overall Deepwater Harbor-to-Northern River estuary distance remains 130–170 km, with approximately 140 km as the planning distance. The planning breakdown is 20 + 20 + 65 + 20 + 15 km. A separate derived alternative totals 105–175 km from segment ranges 15–25 + 15–25 + 50–80 + 15–25 + 10–20 km; this alternative is PROPOSAL, not adopted. The derived end segments are new estimates, not restored Draft 1.1 facts.
+
+**Provenance:** Overall distance confirmed in current session; segment breakdown derived in current session.
+
+## Northern Shore harbor and dredging responsibilities
+
+**Status:** WORKING
+
+**Depends on:** Port governance and navigation requirements.
+
+**Reasoning:** Deepwater Harbor's local authority handles harbor dues, its basin, quays, slips, local harbor works and local sediment clearing. The Northern River Port authority maintains its natural side basin, quays, landing stages and local harbor works. A river-navigation office surveys the principal channel, issues navigation notices and arranges principal-channel dredging. Pilots manage the shifting mouth bar and guide vessels through the maintained route. Navigation dues fund principal-channel maintenance; secondary channels are maintained only where justified by navigation needs.
+
+**Provenance:** Confirmed in current session.
+
+## Northern River four-stage flood cycle
+
+**Status:** WORKING
+
+**Depends on:** Headwater placement, Northern Ridges elevation, snow-bearing tributaries and seasonal rainfall.
+
+**Reasoning:** Colder/drier season: low flow. Warming transition: snowmelt-driven rise. Moist season: larger rainfall-driven flood peak. Cooling transition: recession. The snowmelt contribution depends on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes. Do not compress the snowmelt rise into a generic 'early transition' or confuse it with the larger moist-season peak.
+
+**Provenance:** Confirmed in current session.
+
+## Northern Shore bay shelter by season
+
+**Status:** WORKING
+
+**Depends on:** Seasonal wind model, bay orientations and final headland geometry.
+
+**Reasoning:** Western Bay offers local shelter only and is not dependable in all seasons. First Timber Bay has the strongest seasonal shelter. Second Timber Bay offers lesser and less dependable seasonal shelter. Eastern Bay is broad and shallow with mixed orientation; its shelter rating remains OPEN. No bay is reliably sheltered in every season. Colder-season westerlies, moist-season southerly/southeasterly storms, and shifting transition-season winds affect exposure differently.
+
+**Provenance:** Confirmed in current session.
+
+## Eastern Shore rivers A, B and C
+
+**Status:** PROPOSAL
+
+**Depends on:** Eastern Shore relief, catchments and final watershed divide.
+
+**Reasoning:** Shore Rivers A, B and C are neutral placeholders for rivers flowing westward from the eastern slopes into the Inner Sea. Their exact number, names, lengths and catchments are not assigned. Do not confuse them with the Eastern River or with rivers draining south into the Eastern Gulf.
+
+**Provenance:** Confirmed in current session as placeholders; detailed catchments remain OPEN.
+
+## Three-system watershed separation
+
+**Status:** WORKING
+
+**Depends on:** Regional drainage directions and final catchment mapping.
+
+**Reasoning:** Three independent drainage systems must be preserved: westward drainage from the eastern slopes into the Inner Sea; eastward drainage through the Eastern River basin to the open Eastern Ocean; and southward drainage into the Eastern Gulf. The catchments must remain separate; the gulf-head river must not rise in, cross into, or drain through the Eastern River basin. This accepted drainage constraint does not determine the exact location of the divide or the alignment of the mountains.
+
+**Provenance:** Confirmed in current session; follows from the WORKING independent Eastern River drainage.
+
+## Gulf East watershed divide
+
+**Status:** PROPOSAL
+
+**Depends on:** Relief map, High Country geometry, Gulf East Margin, Eastern River basin, and southern mountain ranges.
+
+**Reasoning:** The divide between the gulf-head catchment and the Eastern River basin follows the crest of the Gulf East uplands. West- and southwest-facing slopes drain to the Eastern Gulf, while east- and northeast-facing slopes drain to the Eastern River. At its northern end, it meets the divide of the westward Inner Sea drainage at a proposed three-system junction near the southern end of the High Country, close to the Narrows' eastern side. The exact junction position, the crest's route, and the southern end of the divide remain OPEN.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+
+## Westward–southward watershed divide
+
+**Status:** PROPOSAL
+
+**Depends on:** The Gulf East watershed divide, High Country geometry, Eastern Shore end position, the Narrows throat and sill, and the southern mountain alignment.
+
+**Reasoning:** The divide between westward (Inner Sea) and southward (Eastern Gulf) drainage runs from the proposed three-system junction to the Narrows' eastern shore near its northern entrance. Shore Rivers lie north of it. West-facing slopes of the Gulf East uplands lie south of it. The route, the terminus position, any gaps between the separated southern ranges, and the junction itself remain OPEN.
+
+**Provenance:** Assistant-derived in current session; unapproved.
+
+
+## Separated southern mountain ranges — alignment
+
+**Status:** PROPOSAL
+
+**Depends on:** Final relief map, three-system watershed mapping, and Eastern Shore/Narrows geometry.
+
+**Reasoning:** The southern mountain ranges remain separated rather than forming one continuous range. Their broad separated arrangement is WORKING, but their precise alignment, spacing, and individual positions remain PROPOSAL. Any proposed placement must preserve the three independent drainage systems recorded in the preceding WORKING entry.
+
+**Provenance:** Confirmed in current session for the broad separated arrangement; exact alignment remains an unapproved proposal.
+
+## Cape Harbor
+
+**Status:** PROPOSAL
+
+**Depends on:** Eastern Shore coastline, sheltered inlet, hinterland valleys and governance.
+
+**Reasoning:** A proposed principal maritime port on the Eastern Shore, with a sheltered indentation/headlands and inland valley/road access. Its exact inlet, hinterland, government and position remain unresolved. It is a distinct proposal, not an established port.
+
+**Provenance:** Restored from earlier notes; source not checked.
+
+## Spine Road Port
+
+**Status:** PROPOSAL
+
+**Depends on:** High Country pass, mountain road network and caravan routes.
+
+**Reasoning:** A proposed port associated with a High Country pass and road-junction transfer trade. Its role is mountain-road/caravan commerce, distinct from Cape Harbor's maritime role. Exact position, road network and seasonal reliability remain unresolved.
+
+**Provenance:** Restored from earlier notes; source not checked.
+
+## Eastern Ocean coast
+
+**Status:** OPEN
+
+**Depends on:** Eastern land belt coastline and Eastern River estuary.
+
+**Reasoning:** The open Eastern Ocean coast is a separate coastline east of the substantial eastern land belt. It is not the Eastern Shore, which borders the Inner Sea. The Eastern River drains eastward across the land belt to this open coast; its estuary is reserved and undetermined.
+
+**Provenance:** Confirmed in current session.
+
+## Eastern land belt width
+
+**Status:** PROPOSAL
+
+**Depends on:** Eastern Gulf eastern shoreline, open Eastern Ocean coast and watershed relief.
+
+**Reasoning:** Proposed width is approximately 250–450 km, with 300 km as the planning value, measured from the Eastern Gulf's eastern shoreline to the open Eastern Ocean coast. The belt itself remains WORKING as a substantial land region with varied terrain and multiple watersheds; the numerical width is not approved.
+
+**Provenance:** New proposal; source provenance for the numerical range not independently checked.
+
+## River Mouth Port river
+
+**Status:** OPEN
+
+**Depends on:** Narrows relief, local catchment and watershed divide.
+
+**Reasoning:** River Mouth Port is served by its own unnamed river. It is distinct from Shore Rivers A/B/C, the Eastern River, and the principal river proposed for the Eastern Gulf head. Its source, course, catchment and exact mouth position remain OPEN. Do not merge it into the Eastern River basin. Its classification among the three established drainage systems remains OPEN: it is not currently assigned to the westward Inner Sea system, the eastward Eastern River system, or the southward Eastern Gulf system. This unresolved classification does not establish a fourth independent drainage system; it must be reconsidered after the watershed divides are mapped. The user has accepted leaving this classification OPEN and unassigned; this does not establish a fourth independent drainage system. A PROPOSAL, depending on the Step 2 divide, would place it in the southward system as a local Narrows-side river; unapproved.
+
+**Provenance:** Confirmed in an earlier session (per summary), source not checked. The OPEN, unassigned classification was accepted by the user in the current session.
+
+## Northern-basin westerlies — year-round and colder-season strength
+
+**Status:** WORKING
+
+**Depends on:** Regional pressure pattern and local topography.
+
+**Reasoning:** Predominantly westerly winds occur throughout the year and are stronger and steadier during the colder/drier season. This is a retained working assumption.
+
+**Provenance:** Restored from broader working notes; source not checked.
+
+## Northern-basin westerlies — summer weakening
+
+**Status:** WORKING
+
+**Depends on:** Definition of summer relative to the four-stage seasonal cycle.
+
+**Reasoning:** A separate retained statement says the westerlies are weaker during summer. Keep this separate from the colder/drier-season statement. The relationship between summer and the warmer/moist season remains OPEN; do not merge them or assume they refer to the same interval.
+
+**Provenance:** Restored from broader working notes; source not checked.
+
+## Inner Sea tidal-range hypothesis — dependency correction
+
+**Status:** HYPOTHESIS
+
+**Depends on:** Approved Inner Sea dimensions, basin area, Gate cross-section and tidal exchange.
+
+**Reasoning:** The 0.2–0.4 m estimate is an unconfirmed hypothesis. Its rough calculation used the superseded 1,100–1,300 km east–west dimensions, so it depends on superseded dimensions and must be recalculated if the Inner Sea dimensions are later approved. Do not treat the estimate as a settled result.
+
+**Provenance:** Restored from earlier notes; source not checked.
+
+
+# H. Draft 2.4 package verification
+
+The Draft 2.4 package was checked after the in-place corrections, the addition of the three Gulf Margin proposals, and the approved legacy Provenance batch fill. The audit separately tested status validity, required-field completeness in the revised consolidated sections A–C and G, paragraph separation, missing-field placeholders, current-version labels, and image/package references. Across the full document, all 89 status-bearing entries have a Provenance field. The legacy body contains 50 entries labelled “Legacy entry; origin not recorded”: the previously updated Fringe subregions entry plus the 49 entries covered by the approved batch fill. No legacy status-bearing entry remains without Provenance. Legacy material outside the revised sections has not been certified as substantively complete.
+
+PASS — 89 Status fields checked; all use one of the six permitted labels: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, or REJECTED.
+PASS — Required-field completeness: all 38 entries in revised consolidated sections A–C and G contain Status, Depends on, Reasoning, and Provenance.
+PASS — Full-document Provenance presence: all 89 status-bearing entries have a Provenance field.
+PASS — Legacy Provenance batch fill: 49 entries updated; 0 legacy status-bearing entries remain without Provenance. The earlier Fringe subregions entry accounts for the 50th legacy label.
+PASS — Combined field paragraphs: none remain in the audited sections.
+PASS — Missing-field placeholder search: no missing-field placeholders found in the audited revised sections.
+PASS — Current-version title and section headings: no stale Draft 2.2 or Draft 2.3 labels remain in current headings.
+PASS — Package image scan: zero embedded image files, zero image relationships, and zero external image hyperlinks.
+PASS — Missing-field/status exception list: none found in the audited revised sections; no invalid status labels found among the 89 checked.
+
+PASS — Section 2 Inner Sea dimensions summary: Status, Depends on, Reasoning, and Provenance are present in separate paragraphs.
+
+PASS — Inner Sea east–west maximum span: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Shore allocation and orientation: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Shore five-section planning allocation: Status, Depends on, Reasoning, Provenance.
+
+PASS — Narrows axis and gulf position: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Gulf arrangement and dimensions: Status, Depends on, Reasoning, Provenance.
+
+PASS — Gulf-head terrain and wetland distinction: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Gulf margin names: WORKING terminology-only entry with Status, Depends on, Reasoning, and Provenance.
+
+PASS — Eastern Gulf margin planning lengths: separate PROPOSAL entry; all three coast-following ranges and the combined planning range remain unapproved.
+
+PASS — Gulf-head river feeding regime remains OPEN; no snowmelt-fed or rain-fed classification has been assigned.
+
+PASS — Gulf shoreline zones: Status, Depends on, Reasoning, Provenance.
+
+PASS — Southern Coast and Fringe connections: Status, Depends on, Reasoning, Provenance.
+
+PASS — Conditional eastern-sector envelope: Status, Depends on, Reasoning, Provenance.
+
+PASS — Gulf-head river and watershed constraint: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Gulf water balance: Status, Depends on, Reasoning, Provenance.
+
+PASS — Monsoon reassessment dependency: Status, Depends on, Reasoning, Provenance.
+
+PASS — Inner Sea east–west dimensions: Status, Depends on, Reasoning, Provenance.
+PASS — Legacy Inner Sea dimensions entry is a four-field pointer to Section G and contains no dimensional values.
+PASS — Section A Inner Sea east–west maximum span is a four-field pointer to Section G and contains no dimensional values.
+PASS — Section G is the single canonical Inner Sea dimensional entry; Status remains PROPOSAL and Provenance remains “Assistant-derived in current session; unapproved”.
+PASS — Section 8 Inner Sea measurements are explicitly labelled as a summary derived from Section G.
+PASS — Conditional eastern-sector envelope Depends on field explicitly identifies the 250–450 km eastern land-belt width as a PROPOSAL input.
+
+PASS — Eastern Shore Option 2 orientation: Status, Depends on, Reasoning, Provenance.
+
+PASS — Northern Shore coast-distance reconciliation: Status, Depends on, Reasoning, Provenance.
+
+PASS — Northern Shore harbor and dredging responsibilities: Status, Depends on, Reasoning, Provenance.
+
+PASS — Northern River four-stage flood cycle: Status, Depends on, Reasoning, Provenance.
+
+PASS — Northern Shore bay shelter by season: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Shore rivers A, B and C: Status, Depends on, Reasoning, Provenance.
+
+PASS — Three-system watershed separation: Status, Depends on, Reasoning, Provenance.
+
+PASS — Separated southern mountain ranges — alignment: Status, Depends on, Reasoning, Provenance.
+
+PASS — Cape Harbor: Status, Depends on, Reasoning, Provenance.
+
+PASS — Spine Road Port: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern Ocean coast: Status, Depends on, Reasoning, Provenance.
+
+PASS — Eastern land belt width: Status, Depends on, Reasoning, Provenance.
+
+PASS — River Mouth Port river: Status, Depends on, Reasoning, Provenance.
+
+PASS — Northern-basin westerlies — year-round and colder-season strength: Status, Depends on, Reasoning, Provenance.
+
+PASS — Northern-basin westerlies — summer weakening: Status, Depends on, Reasoning, Provenance.
+
+PASS — Inner Sea tidal-range hypothesis — dependency correction: Status, Depends on, Reasoning, Provenance.
+
+PASS — Gulf West Margin — coastal character and approximate placement: Status, Depends on, Reasoning, and Provenance.
+
+PASS — Gulf East Margin — uplands, valleys, and watershed placement: Status, Depends on, Reasoning, and Provenance.
+
+PASS — Gulf South Margin — southern curve and lowland approach: Status, Depends on, Reasoning, and Provenance.
+
+PASS — Gulf West Margin — relative feature sequence: Status, Depends on, Reasoning, and Provenance.
+
+PASS — Gulf East Margin — relative feature sequence: Status, Depends on, Reasoning, and Provenance.
+
+PASS — Gulf South Margin — relative feature sequence: Status, Depends on, Reasoning, and Provenance.
+
+Field-completeness exceptions in audited revised sections: none. Invalid status labels among 87 checked: none.
+
+Finalization addendum — 28 November 2026: the Gulf Margin names were split into a separate WORKING terminology entry; the three length ranges and combined range remain PROPOSAL. The existing gulf-head river entry remains OPEN and now explicitly leaves its feeding regime undecided. The full status-bearing entry count is 89.
+
+Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf East watershed divide” and “Westward–southward watershed divide” as change-log items 41 and 42. Added the unapproved conditional southward-system classification sentence to the OPEN River Mouth Port river entry. These proposals do not change the WORKING three-system drainage constraint or assign the River Mouth Port river.
+
+PASS — Current status-bearing entry count: 91.
+PASS — Current status counts: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 17 OPEN, 0 CANON, and 0 REJECTED.
+PASS — New watershed entries each contain Status, Depends on, Reasoning, and Provenance.
+PASS — River Mouth Port river remains OPEN; its added southward-system statement is explicitly conditional and unapproved.
