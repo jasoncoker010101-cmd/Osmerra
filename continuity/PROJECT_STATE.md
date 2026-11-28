@@ -12,6 +12,8 @@
 - The Gulf East watershed divide and the westward–southward watershed divide are recorded as unapproved **PROPOSAL** entries.
 - River Mouth Port river classification remains **OPEN**. A possible southward-system placement is explicitly conditional and unapproved; it does not establish a fourth drainage system.
 - The Inner Sea dimensions remain **PROPOSAL**, not approved measurements.
+- One new **OPEN** entry records the unresolved conflict between earlier Narrows-to-southern-ocean/Eastern-Ocean descriptions and the later Eastern Gulf no-direct-outlet constraint. No geography was changed to resolve it.
+- Recovered earlier decisions for Gate two-layer exchange and an evaporation-dominated Inner Sea balance are not yet restored as dedicated entries in the master; they do not establish the Gate’s physical connection.
 - The Great Continent remains one connected landmass (**WORKING**).
 
 ## Immediate priority
@@ -20,7 +22,7 @@ Continue the winds-and-currents work before designing shipping routes. Shipping-
 
 ## Other outstanding work
 
-- Continue restoring missing world material: cosmology, the Gate and Narrows, full Southern and Eastern basin records, politics, cultures, history, magic, creatures, and the evolution system.
+- Continue restoring missing world material: cosmology, the fuller Gate and Narrows geography and hydrology records, full Southern and Eastern basin records, politics, cultures, history, magic, creatures, and the evolution system.
 - Continue detailed geography and watershed mapping without changing the Great Continent's overall outline or reversing accepted **WORKING** decisions.
 - Keep unresolved river divides, catchments, and exact coastline geometry explicitly open until their dependencies are mapped.
 - Review regional coastal and relief details as the relevant dependency work becomes available.
