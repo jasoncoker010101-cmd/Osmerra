@@ -57,6 +57,32 @@ Exact geometry may remain OPEN even when the broader arrangement is WORKING.
 
 Known from earlier notes: one continuous world with several landmasses and cultures; an ancient civilization shattered long ago for unknown reasons; Earth and Osmerra are linked by portals of unknown origin. Different regions preserved different knowledge that developed into magic, martial arts, cultivation, and monster-evolution systems. Do not invent the missing explanations.
 
+The World Owner separately confirmed that an ancient civilization existed before kingdoms emerged and that the civilization disappeared. The legacy term "shattered" has not been defined and must not be treated as proof of a particular cause, event, or degree of destruction. The relationship between the civilization's disappearance and geographical transformation is unknown. The origins of portals and the chronology of the development of knowledge traditions remain unresolved.
+
+The ancient civilization's location, extent, political organization, population, surviving settlements, and relationship to later societies have not been established. No geographical constraints for the earlier map may be inferred from civilization proposals or unconnected ruins.
+
+### Earlier-world connectivity model
+
+**Status:** OPEN
+
+**Depends on:** Present-day geographical evidence; ancient history; paired-map reconstruction.
+
+**Reasoning:** The earlier and present maps represent the same world at different historical points. The earlier land arrangement is described by the World Owner as mostly connected, with islands or smaller separate lands possible. This is a world-level constraint only; it does not establish individual earlier landmasses, coastlines, or connections.
+
+The present-day map provides reference areas for investigation, not proof that the same geographical features existed there in the earlier period. Reference areas, historical features, and geographical connections must be recorded separately.
+
+Earlier-to-present correspondences remain UNKNOWN. Each reference area's earlier state may have been land, water, or another geographical condition; no individual state is established. Reference areas may overlap or be contained within one another; their relationships must not be inferred from a flat inventory.
+
+The present-day Great Continent is one connected landmass under its existing WORKING entry. It is the only major landmass established in the current documented inventory. The existence or absence of other present-day major landmasses is UNDOCUMENTED and undecided; this is not evidence that none exist.
+
+The earlier world's mostly connected arrangement does not establish whether geographical separation began before, during, or after kingdom emergence. The meaning of the Owner's wording concerning the world "still" being Pangaea-like remains subject to interpretation. The Lead's interpretation that the connected arrangement persisted into the ancient period is a HYPOTHESIS, not an established decision.
+
+The earlier map's snapshot moment within the ancient period is unspecified. The timing of geographical transformation relative to civilization disappearance and kingdom emergence remains unresolved. Portal origins and the development of knowledge traditions are also unplaced in the historical sequence.
+
+No earlier coastline, specific land connection, island attachment, transformation mechanism, or geographical cause is established by this model.
+
+**Provenance:** World Owner confirmations recovered from the 28 Nov 2026 discussion. The statement "I imagine like before kingdoms appears like it still being a pangea" is retained as a verbatim quotation as recovered by the Lead; the surrounding clarifications are paraphrases, not direct quotations. The Second Worldbuilder has not independently verified the original discussion. The Lead's interpretation of "still" is explicitly provisional.
+
 ### Magic, creatures, and evolution system
 
 **Status:** OPEN
@@ -1019,9 +1045,15 @@ The following register gathers major unresolved items and unapproved proposals. 
 
 **Status:** OPEN
 
-**Depends on:** Definition of the planetary shift and later approval of the before-and-after map states.
+**Depends on:** Further historical and geographical reconstruction; definition of the geographical transformation remains unresolved.
 
-**Reasoning:** The project goal is to maintain two maps representing Osmerra before and after a planetary shift, alongside in-world government and town documents. The shift itself remains undefined. No cause, timing, scale, mechanism, or effects are assigned. The current map is not labelled as either the before or after state. The second map and shift-dependent documents are deferred until the shift is defined. Government and town documents may be developed beforehand only when they are independent of the shift and grounded in established worldbuilding.
+**Reasoning:** The project uses two maps of the same world at different historical points. The existing map represents present-day Osmerra. The earlier map represents an ancient period before kingdoms emerged, when the earlier land arrangement was mostly connected, with islands or smaller separate lands possible. The Pangaea comparison describes the broad visual concept of a mostly connected world; it does not establish an exact arrangement, coastline, landmass count, or geological mechanism.
+
+The earlier period contained an ancient civilization that disappeared before kingdoms emerged. The precise meaning and circumstances of its disappearance remain unresolved. The timing and relationship of geographical transformation to the civilization's disappearance and kingdom emergence are also unresolved. No cause, date, scale, physical mechanism, or specific geographical effects are assigned.
+
+The earlier map's exact snapshot moment within the ancient period remains unspecified. The present-day map is the geographical reference for the current period, but its inventory of major landmasses beyond the Great Continent remains undocumented. Earlier-to-present geographical correspondences must not be assumed.
+
+The second map and shift-dependent documents remain deferred until sufficient evidence and design decisions are available. Government and town documents may be developed beforehand only when independent of the transformation and grounded in established worldbuilding.
 
 **Provenance:** User-stated project goal, 28 Nov 2026, approximately 12:00 EST; paraphrased from the user's instruction, not a direct quotation.
 
