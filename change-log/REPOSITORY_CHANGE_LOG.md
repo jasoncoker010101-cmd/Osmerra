@@ -37,3 +37,9 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master now contains 94 status-bearing entries: 44 WORKING, 24 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 - Master update commit: 46448e9a3d1a8c2021edb0ce346b5e936e64587d.
 
+## 2026-11-28 — Approval-provenance wording clarification
+
+- Updated the OPEN Southern Ocean/Eastern Ocean conflict entry to clarify that the Gate two-layer exchange and Inner Sea evaporation-dominated balance were reported in recovered context as user-approved, but that the original approval remains unverified.
+- Added worldbuilding change-log item 46 to explain the wording in item 44. Item 44 itself was left unchanged.
+- This commit clarifies wording only; it changes no worldbuilding decision, status, geography, or hydrology.
+- Master correction commit: 366960428c155918178fe53d0bbaa5e857c0ee22.
