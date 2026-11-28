@@ -1,9 +1,6 @@
-// TEMPORARY PHASE 2 REVIEW DATA.
-// Phase 3 replaces status counts, recent additions, and the update date with
-// data parsed directly from the master world bible. scripts/verify.js checks
-// these temporary counts against the master on every build.
-// Area descriptions below are copied from the existing public dashboard;
-// they are not newly generated lore summaries.
+// The 11 progress areas and estimates are retained from the existing public dashboard.
+// Entry totals and status counts are derived from the master world bible by records.js.
+const records = require("./records.js");
 module.exports = {
   updated: "28 November 2026",
   overallProgress: 30,
@@ -42,15 +39,8 @@ module.exports = {
       ]
     }
   ],
-  statusCounts: [
-    { title: "WORKING", value: 47 },
-    { title: "PROPOSAL", value: 29 },
-    { title: "HYPOTHESIS", value: 6 },
-    { title: "OPEN", value: 19 },
-    { title: "CANON", value: 0 },
-    { title: "REJECTED", value: 0 }
-  ],
-  entryCount: 101,
+  statusCounts: records.statusCounts,
+  entryCount: records.entryCount,
   currentPriorities: [
     {
       title: "Seasonal winds & currents",
