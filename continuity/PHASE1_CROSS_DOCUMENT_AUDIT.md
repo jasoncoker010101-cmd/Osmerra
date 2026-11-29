@@ -156,3 +156,8 @@ The detailed candidate arrangement is now recorded in [DRAINAGE_TOPOLOGY_ASSESSM
 
 
 The candidate topology's first-pass compatibility matrix is in Section 10 of [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md). It passes only at the abstract drainage-destination level; it is not ready for adoption or map production.
+
+
+## 2026-11-29 — Eastern and Gulf drainage corridor follow-up
+
+Added [EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md](EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md) as a focused follow-up to the watershed topology and candidate relief assessments. The review distinguishes the Inner Sea westward corridor, the Eastern River's independent eastward corridor across the eastern land belt, and the gulf-head river's independent southward corridor. It confirms that the three destinations can coexist conceptually without a direct Eastern Gulf outlet to the Eastern Ocean. It does **not** prove the exact relief geometry: the southern ranges' broad separation is WORKING, but their exact positions remain PROPOSAL, so the divide-corridor fit is undetermined. River Mouth Port's classification remains OPEN and unassigned; Northern River snowmelt remains conditional on unresolved Northern Ridge terrain. No Master Bible status changed.
