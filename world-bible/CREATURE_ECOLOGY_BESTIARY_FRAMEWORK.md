@@ -5,7 +5,7 @@
 
 ## 1. Existing setting constraints
 
-- Creature and monster evolution is documented separately from the three learned traditions of magic, martial arts/murim, and cultivation.
+- Creature and monster evolution is documented separately from the three named traditions of magic, martial arts/murim, and cultivation.
 - Dungeon/hunter practices and RPG-like structures are related but distinct setting categories.
 - Shoma's skeleton evolution is specific to Shoma: his command is “EVOLVE”; at level 10 his skeleton form reaches a branching choice; later choices and a hidden Demon King path are described. Do not generalize this into a universal biological or supernatural rule.
 - Whether all creatures, some creatures, humans, or only specific individuals receive commands or perceive interfaces remains unresolved.
@@ -111,6 +111,12 @@ Artwork is a visual aid, not evidence that a disputed trait or sighting is true.
 - Social structure and learning
 - Ecological role and relationships
 - Known variation between populations
+
+### Evolutionary history and individual transformation
+- **Biological phylogeny:** proposed ancestry and divergence among populations or species across generations, with supporting evidence, alternatives, and confidence.
+- **Individual development or transformation:** changes within one organism during its life, including ordinary life stages and any independently established supernatural or system-driven transformation.
+- Never present an individual's transformation chain as a biological family tree, or infer that two species are ancestor and descendant because one can transform into the other.
+- If a Pokédex-style transformation chain is used in the interface, label it separately from biological relatedness and include it only when the setting evidence supports that individual process.
 
 ### Special properties
 - Magical or supernatural traits, if independently established
