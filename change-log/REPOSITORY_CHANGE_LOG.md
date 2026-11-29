@@ -294,3 +294,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master Bible commit: `54ebd09ca0e589eda7e33f01a171e2dd6b328b9d` (blob `f50677f8130fab2f926b52d4da86749edc54132d`).
 - Project State commit: `2463110f9c3e66cc4c881221d9376ddf0346a66c` (blob `7e474df6b0482198b2c2a8e6f7988b2a50bcd672`).
 - No site publication or deployment success is claimed.
+
+
+## 2026-11-28 — Prevailing-wind and storm-exposure distinction
+
+- Added a final scope clarification to the regional wind-system PROPOSAL: the northern basin's WORKING year-round westerlies describe predominant background winds and do not exclude individual storm conditions from other directions.
+- Explicitly reconciled this with the separate WORKING Northern Shore entry describing moist-season southerly/southeasterly storm exposure. That coastal exposure does not overturn the prevailing-westerly arrangement, establish a basin-wide wind reversal, or make the Northern Shore share the Southern Coast's broader humid-season climate.
+- No wind direction, storm frequency, season mapping, wind speed, or status was changed. The clarification distinguishes two existing kinds of statement rather than adding a new climate condition.
+- Master Bible commit: `4877deaad0288b15a9effc0e58209caafe8805fe` (blob `e7ee8a6a53929b532f01343664e3cfc1ebff75a3`).
+- Project State commit: `3e4d64ca3271da75573261dc88ce967008028143` (blob `cbe0740479e76579ab5a0d0abe89c15bcb4878ed`).
