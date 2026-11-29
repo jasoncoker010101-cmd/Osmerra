@@ -359,3 +359,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Follow-up continuity clarification: the recovered “multiple landmasses” world premise describes Osmerra broadly and does not settle the present-day major-landmass inventory. The Great Continent remains the only present-day major landmass established in the documented map record; additional present-day major landmasses remain undocumented. Master Bible commit: `e7c2f546ea529ae5d3d5626d288d6685a688efbe` (blob `8814aba88aee4423112ec56ef5edd8fec6590cb5`). Project State sync commit: `0ae79facc1c6ba623631925a8579fb7ce048f472` (blob `34d4f2ecf67d98f789a302737b2214fe05daaecb`).
 
 - Power-system ancestry clarification: the traditions share historical descent from one older system, but this does not prove that their present-day mechanisms, resources, or active power sources remain unified. Their current relationship remains OPEN. Master Bible commit: `ad58de52f9eb8729e2668ef14c48b6bf2f5f384c` (blob `9df783cf5dc4d8a9ecbbd5a553a89e197d6eae6d`). Project State sync commit: `b3a99f26e4dd8f916109a9f401934ec442521cb4` (blob `db2bbe0a2f5da7d5ab014506548e299fb8fce888`).
+
+
+## 2026-11-29 — Independent review of restored world foundations
+
+- Reviewed Perplexity's Second Worldbuilder critique. Accepted the distinction between shared historical ancestry and any present-day shared active power source; ancestry does not establish compatibility or a common current mechanism.
+- Clarified that Osmerra is one world and Earth is a separate world connected through portals; “one world” does not mean all land is physically joined or that Earth is part of Osmerra.
+- Kept the ancient civilization and the older system separate. No relationship between them, or causal relationship between the shattering and tradition divergence, is established.
+- Separated learned tradition categories (magic, martial arts/murim, cultivation) from dungeon/hunter practices, RPG-like structures, and creature evolution. Descriptive labels are not assumed to be in-world names.
+- Scoped the level-10 branching evolution to Shoma's skeleton form. The command/interface scope beyond Shoma remains unresolved; the copy's nature, sentience, creator, and purpose remain unknown. Neither the copy nor hidden path implies Shoma's destiny.
+- Added a documentation rule distinguishing objective in-world rules, in-world beliefs, game depictions, and Lead inference/proposals; also record discipline/phenomenon/practice/interface type and leave unsupported source, cost, limits, compatibility, and regional distribution unresolved.
+- No status changes; no Owner decision requested because existing records support these clarifications. Provenance remains identified as recovered from prior-session summaries, with original source not independently checked.
+- Master Bible commit: `20bd4c05e99b0f1f3adaf5b776a785e2b1d3b226` (blob `b6c494e85bd15121cff95eba5cf3d686823af3c1`). Project State sync: pending.
