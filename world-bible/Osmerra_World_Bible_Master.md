@@ -145,7 +145,7 @@ See Section B — Eastern Gulf arrangement and dimensions for the authoritative 
 
 **Reasoning:** The Narrows opens from the Eastern Gulf into the Inner Sea, so the Gulf and Inner Sea are part of one connected water system through the Narrows. This is a restatement of the existing connection, not an independent resolution of the wider ocean route. It does not establish a direct connection to the open Eastern Ocean, equate the Outer Ocean with the Eastern Ocean, specify the Gate's receiving water, or resolve the physical relationship between the Gate and Narrows. The Eastern Gulf's existing no-direct-outlet-to-the-open-Eastern-Ocean constraint remains unchanged.
 
-**Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST.
+**Provenance:** Lead decision under delegated authority; 28 Nov 2026.
 
 ### Earlier Southern Ocean and Eastern Ocean connection conflict
 
@@ -168,7 +168,7 @@ The Gate's two-layer exchange and the Inner Sea's evaporation-dominated water ba
 
 The physical relationship between the Gate and Narrows, the exact route through the wider ocean system, and the identity of the Outer Ocean remain unresolved. This conflict entry therefore remains OPEN.
 
-**Provenance:** Recovered conversation summaries dated 28 November 2026, combined with delegated design decisions dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current adoption of 5b and the rejection of 5a are design decisions, not claims of historical transcript verification.
+**Provenance:** Restored from earlier notes — source not checked; recovered conversation summaries dated 28 November 2026; current delegated design decision dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current adoption of 5b and the rejection of 5a are design decisions, not claims of historical transcript verification.
 
 ### Inner Sea dimensions
 
@@ -480,7 +480,7 @@ The southern basin retains its WORKING opposing seasonal wind directions and hum
 
 Local relief, headlands, mountain gaps, and land–sea temperature differences may modify regional winds. These are proposed influences, not a claim that specific local wind corridors have already been mapped. Exact southern seasonal directions, season lengths, and the relationship between summer and the moist season remain unresolved.
 
-**Provenance:** Assistant-derived proposal in the current session; builds on existing WORKING entries; unapproved.
+**Provenance:** Assistant-derived in current session; builds on existing WORKING entries; unapproved.
 
 ### Seasonal wind behavior by annual stage
 
@@ -499,7 +499,7 @@ The separate WORKING statement that northern westerlies weaken during summer rem
 
 Seasonal rainfall, prevailing wind direction, and local coastal exposure must be assessed separately. Local terrain and coastline geometry may alter conditions, but specific wind corridors have not been established.
 
-**Provenance:** Assistant-derived proposal based on the master entries Northern-basin westerlies — year-round and colder-season strength, Northern-basin westerlies — summer weakening, Annual seasonal cycle, Southern humid-season moisture source, Southern basin seasonal winds, and Regional wind-system framework. The snowmelt reference remains conditional on unresolved Northern Ridge topography. Cooling-transition variability is a proposed treatment only. Original provenance of the legacy entries remains as recorded. Reviewed by the Second Worldbuilder for inclusion; remains PROPOSAL.
+**Provenance:** Assistant-derived in current session; based on the master entries Northern-basin westerlies — year-round and colder-season strength, Northern-basin westerlies — summer weakening, Annual seasonal cycle, Southern humid-season moisture source, Southern basin seasonal winds, and Regional wind-system framework. The snowmelt reference remains conditional on unresolved Northern Ridge topography. Cooling-transition variability is a proposed treatment only. Original provenance of the legacy entries remains as recorded. Reviewed by the Second Worldbuilder for inclusion; remains PROPOSAL.
 
 ### Seasonal surface-current and tidal framework
 
@@ -511,7 +511,7 @@ Seasonal rainfall, prevailing wind direction, and local coastal exposure must be
 
 The existing WORKING two-layer Gate exchange remains unchanged: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. This proposal does not establish the wider basin circulation direction, a permanent current loop, numerical current speeds, tidal range, or the Gate's precise receiving-water geography. Narrows tidal range, mean net surface-flow direction, and exchange strength remain OPEN.
 
-**Provenance:** Assistant-derived proposal in the current session; unapproved.
+**Provenance:** Assistant-derived in current session; unapproved.
 
 ### Westbound shipping wind advantage
 
@@ -609,7 +609,7 @@ No Gate harbor is assigned one of these categories by this entry. Actual shelter
 
 This proposal does not establish the Gate's precise alignment, the route connecting it geographically to the Narrows, the identity of the Outer Ocean, or comparative channel depths.
 
-**Provenance:** Assistant-derived proposal; some elements may match earlier discussions, source not recovered. New coastline, harbor, port-role, and anchorage-classification suggestions are unapproved.
+**Provenance:** Assistant-derived in current session; some elements may match earlier discussions, source not recovered. New coastline, harbor, port-role, and anchorage-classification suggestions are unapproved.
 
 ### Gate harbor seasonal exposure assessment
 
@@ -636,7 +636,7 @@ The Northern Shore bay shelter record demonstrates that exposure can vary consid
 
 No harbor receives a Reliable, Seasonal, or Emergency classification through this entry. Those categories remain a proposed assessment system, not established ratings.
 
-**Provenance:** Assistant-derived proposal based on Gate harbor shelter ratings (OPEN), Gate islands and channel roles (WORKING), Gate peninsula, coastline, and harbor restoration (PROPOSAL), and the established seasonal wind and Northern Shore shelter entries. Exact Gate harbor geometry and original source material for some legacy descriptions remain unavailable or unverified. Reviewed by the Second Worldbuilder; remains a PROPOSAL.
+**Provenance:** Assistant-derived in current session; based on Gate harbor shelter ratings (OPEN), Gate islands and channel roles (WORKING), Gate peninsula, coastline, and harbor restoration (PROPOSAL), and the established seasonal wind and Northern Shore shelter entries. Exact Gate harbor geometry and original source material for some legacy descriptions remain unavailable or unverified. Reviewed by the Second Worldbuilder; remains a PROPOSAL.
 
 ### Narrows ports
 
@@ -862,7 +862,7 @@ See Section G — Inner Sea east–west dimensions for the authoritative dimensi
 
 **Reasoning:** The three Gulf Margin labels are Gulf West Margin, Gulf East Margin, and Gulf South Margin. Their terminology is WORKING so the coast can be discussed consistently and distinguished from the Inner Sea’s Northern Shore and Eastern Shore. This approval is limited to the names. It does not approve coastline geometry, endpoints, positions, lengths, relative order, or basin shape.
 
-**Provenance:** Lead-worldbuilder decision under delegated authority; accepted by the user in the current session. Terminology only.
+**Provenance:** Lead decision under delegated authority; accepted by the user in the current session. Terminology only.
 
 ## Eastern Gulf margin planning lengths
 
@@ -962,7 +962,7 @@ See Section G — Inner Sea east–west dimensions for the authoritative dimensi
 
 **Reasoning:** A conditional eastern-sector east–west envelope is approximately 1,145–2,025 km, not a measured continental width. The lower case combines an Inner Sea eastern reach of about 895–975 km with a 250–450 km eastern land belt, assuming the gulf lies almost entirely beneath the Narrows longitude (about 1,145–1,425 km). The upper case adds the gulf's full 450–600 km east–west span if the full gulf width extends east beyond the Inner Sea reach (about 1,595–2,025 km). The envelope depends on the relative longitudes of the Inner Sea, Narrows, Eastern Gulf, and land belt; it must not be presented as the Great Continent's total width.
 
-**Provenance:** Assistant-derived in current session from the stated planning ranges; conditional assumptions remain explicit.
+**Provenance:** Assistant-derived in current session; based on the stated planning ranges; conditional assumptions remain explicit.
 
 ## Gulf-head river and watershed constraint
 
@@ -1043,7 +1043,7 @@ The earlier map's exact snapshot moment within the ancient period remains unspec
 
 The second map and documents that depend on a defined geographical change remain deferred until sufficient evidence and design decisions are available. Government and town documents may be developed beforehand only when independent of any such change and grounded in established worldbuilding.
 
-**Provenance:** User-stated project goal, paraphrased from the user's instruction in the current project discussion; Confirmed in current session that the existing map represents present-day Osmerra. The shorthand "Before kingdoms: ancient" and "Ancient land arrangement: mostly" is Confirmed in an earlier session (per summary), source not checked. The Lead additionally recovered the relevant multiple-choice contrasts and selected-option context; option wording was Lead-authored, and the Second Worldbuilder has not independently checked the original conversation. Full option lists and exact timestamps remain unrecovered. The Pangaea sentence is a verbatim Owner statement as recovered by the Lead; the exact prompt that elicited it has not been restored.
+**Provenance:** Confirmed in current session; project goal paraphrased from the Owner's instruction; Confirmed in current session that the existing map represents present-day Osmerra. The shorthand "Before kingdoms: ancient" and "Ancient land arrangement: mostly" is Confirmed in an earlier session (per summary), source not checked. The Lead additionally recovered the relevant multiple-choice contrasts and selected-option context; option wording was Lead-authored, and the Second Worldbuilder has not independently checked the original conversation. Full option lists and exact timestamps remain unrecovered. The Pangaea sentence is a verbatim Owner statement as recovered by the Lead; the exact prompt that elicited it has not been restored.
 
 
 ## PROPOSAL
@@ -1206,7 +1206,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** The overall Deepwater Harbor-to-Northern River estuary distance remains 130–170 km, with approximately 140 km as the planning distance. The planning breakdown is 20 + 20 + 65 + 20 + 15 km. The separate alternative segment reconciliation is recorded as its own PROPOSAL entry in the legacy Northern Shore section; it does not replace this WORKING overall distance.
 
-**Provenance:** Overall distance confirmed in current session; segment breakdown derived in current session.
+**Provenance:** Confirmed in current session; overall distance; segment breakdown derived in current session.
 
 ## Northern Shore harbor and dredging responsibilities
 
@@ -1246,7 +1246,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** Shore Rivers A, B and C are neutral placeholders for rivers flowing westward from the eastern slopes into the Inner Sea. Their exact number, names, lengths and catchments are not assigned. Do not confuse them with the Eastern River or with rivers draining south into the Eastern Gulf.
 
-**Provenance:** Confirmed in current session as placeholders; detailed catchments remain OPEN.
+**Provenance:** Confirmed in current session; placeholders; detailed catchments remain OPEN.
 
 ## Three-system watershed separation
 
@@ -1288,7 +1288,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** The southern mountain ranges remain separated rather than forming one continuous range. Their broad separated arrangement is WORKING, but their precise alignment, spacing, and individual positions remain PROPOSAL. Any proposed placement must preserve the three independent drainage systems recorded in the preceding WORKING entry.
 
-**Provenance:** Confirmed in current session for the broad separated arrangement; exact alignment remains an unapproved proposal.
+**Provenance:** Confirmed in current session; broad separated arrangement; exact alignment remains an unapproved proposal.
 
 ## Cape Harbor
 
@@ -1298,7 +1298,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** A proposed principal maritime port on the Eastern Shore, with a sheltered indentation/headlands and inland valley/road access. Its exact inlet, hinterland, government and position remain unresolved. It is a distinct proposal, not an established port.
 
-**Provenance:** Restored from earlier notes; source not checked.
+**Provenance:** Restored from earlier notes — source not checked.
 
 ## Spine Road Port
 
@@ -1308,7 +1308,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** A proposed port associated with a High Country pass and road-junction transfer trade. Its role is mountain-road/caravan commerce, distinct from Cape Harbor's maritime role. Exact position, road network and seasonal reliability remain unresolved.
 
-**Provenance:** Restored from earlier notes; source not checked.
+**Provenance:** Restored from earlier notes — source not checked.
 
 ## Eastern Ocean coast
 
@@ -1368,7 +1368,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** The 0.2–0.4 m estimate is an unconfirmed hypothesis. Its rough calculation used the superseded 1,100–1,300 km east–west dimensions, so it depends on superseded dimensions and must be recalculated if the Inner Sea dimensions are later approved. Do not treat the estimate as a settled result.
 
-**Provenance:** Restored from earlier notes; source not checked.
+**Provenance:** Restored from earlier notes — source not checked.
 
 
 
@@ -1390,7 +1390,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** The Gate supports a two-layer water exchange: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. This establishes the broad direction of the two layers, not current speeds, numerical exchange rates, channel-by-channel flow distribution, tidal range, or a detailed basin-wide circulation pattern. The Gate's physical relationship with the Narrows and its precise receiving-water geography remain unresolved.
 
-**Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
+**Provenance:** Lead decision under delegated authority; 28 Nov 2026. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
 
 ## Recovered Gate, Narrows, and river details — unverified source notes
 
@@ -1401,7 +1401,7 @@ The following material is retained as a research lead only. It is not a geograph
 - The summary places an “Outer Ocean” outside the Gate and the Inner Sea inside. Whether “Outer Ocean” is identical to the Eastern Ocean is unknown. This note does not resolve or modify the OPEN Southern Ocean/Eastern Ocean connection conflict.
 - Other recovered material mentions the Northern River, short Eastern Shore rivers, exclusion of the Southern River from Inner Sea freshwater supply, and an undecided Fringe River mouth/drainage assignment. These river details have not been tied to a verified master entry or independently retrieved user approval and remain unverified source notes.
 
-**Provenance:** Recovered from earlier conversation context dated 28 November 2026. The Gate/Narrows arrangement and Outer Ocean wording survive in a continuity summary whose authorship and approval status have not been established. The island and river details are retained as unverified recovered material. Original source messages and source documents have not been independently restored.
+**Provenance:** Restored from earlier notes — source not checked; recovered from conversation context dated 28 November 2026. The Gate/Narrows arrangement and Outer Ocean wording survive in a continuity summary whose authorship and approval status have not been established. The island and river details are retained as unverified recovered material. Original source messages and source documents have not been independently restored.
 
 # H. Draft 2.4 package verification
 
