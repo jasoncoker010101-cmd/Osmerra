@@ -698,3 +698,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Renumbered the Northern River seasonal timing clarification as item 61 to preserve the existing historical change-log sequence.
 - Added the current validator-authorized status counts to that record: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED (93 total). Earlier figures in item 60 are retained as a historical snapshot, not the current totals.
 - Updated the Project State reference baseline to the current Master Bible commit and blob.
+
+
+## 2026-11-28 — First candidate watershed relief test model
+
+- Added a non-canon test model to `continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md`: one connected eastern highland watershed complex with three distinct drainage faces.
+- The model is a preferred first topology to test because it can potentially satisfy the three recorded drainage destinations while using existing broad references to eastern slopes, High Country, and Gulf East uplands. It does not adopt a mountain range, ridge alignment, divide line, elevation, river course, or watershed-junction position.
+- Listed validation tests and explicit non-decisions. If the model fails an accepted constraint, discard or revise the model rather than changing the constraint to preserve it.
+- Updated Project State and the master coverage roadmap. No Master Bible status or accepted geography changed.
