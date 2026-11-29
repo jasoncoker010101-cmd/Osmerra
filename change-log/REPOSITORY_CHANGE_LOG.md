@@ -178,3 +178,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - CI/build/Pages deployment for the current branch head is pending.
 
 - Follow-up: carried the functional-office clarification into the authoritative Section G harbor-responsibility entry itself, so it does not depend on readers visiting the legacy pointer. Master commit d5516f214c058577a888ebfd0a5e85b9176ad890 (blob 68e5a84022c9510ca7e9db1edcb67c986a0b20c7); Project State baseline update 4d80cd9e7590e90f68a2252634ec54b676ad01f7 (blob e423f87350711365e2a91ee40219f14b569412c0).
+
+## 2026-11-28 — Final audit validation and publication
+
+- The 92-entry Master Bible and supporting repository content passed the Osmerra Site Build and Verify workflow on commit cfd6505efb86c27fd54b5bedb1f42b2f5cd6a7b5. Run 46211804643 concluded SUCCESS; master-data validation, static-site build, search index, generated-link/asset/base-path checks, and phone-preview artifact upload all passed.
+- The Deploy Osmerra to GitHub Pages workflow for the same commit concluded SUCCESS. Run 46211804690 completed both “Build and verify the public site” and “Publish public website” successfully.
+- The published commit includes the Master Bible continuity fixes, 92-entry status consolidation, updated decision protocol, Project State, validator, README links, World Overview, and Map Register.
+- Final status counts: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- The map source itself remains unavailable in the tracked repository; the Map Register records this accurately. The site deployment does not claim map-based coastline verification.
