@@ -35,7 +35,7 @@ The Owner has delegated broad decision authority to the Lead Worldbuilder. The L
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current reconciled Draft 2.4 record, all 102 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current reconciled Draft 2.4 record, all 94 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -135,13 +135,7 @@ The surrounding explanations in this entry are paraphrases. The earlier assistan
 
 ### Eastern Gulf arrangement
 
-**Status:** WORKING
-
-**Depends on:** Gulf dimensions, Narrows geometry, eastern land belt, and final coastline.
-
-**Reasoning:** The Eastern Gulf is a large semi-enclosed gulf connected to the Inner Sea only through the Narrows. The Fringe has a difficult southern land connection approaching the gulf’s southern sector; the Southern Coast’s eastern extension separately meets the Gulf West Margin. The gulf is not an outlet to the open Eastern Ocean.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section B — Eastern Gulf arrangement and dimensions for the authoritative working connection and basin-dimension entry. The Fringe southern land connection and Southern Coast eastern extension are distinct relationships; see the separate Fringe and Gulf-margin records.
 
 ### Narrows global ocean-system connection
 
@@ -178,13 +172,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 ### Inner Sea dimensions
 
-**Status:** PROPOSAL
-
-**Depends on:** Section G — Inner Sea east–west dimensions (canonical dimensional record).
-
-**Reasoning:** See Section G — Inner Sea east–west dimensions, the canonical dimensional record. This entry is a pointer only and contains no dimensional values.
-
-**Provenance:** Assistant-derived in current session; unapproved.
+See Section G — Inner Sea east–west dimensions for the current dimensional proposal. This is a navigation pointer only and carries no separate status or dimensional values.
 
 ### Old Lands and the Gate division
 
@@ -242,13 +230,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 ### Gulf head terrain
 
-**Status:** WORKING
-
-**Depends on:** Final gulf-head coastline and relief.
-
-**Reasoning:** The gulf head has mixed terrain, including a lowland section and more rugged stretches. A wetland occupying some or all of the lowland remains a PROPOSAL, not an established feature.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section B — Gulf-head terrain and wetland distinction for the authoritative working terrain description and separate wetland proposal.
 
 ### Gulf salinity pattern
 
@@ -262,13 +244,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 ### Gulf dimensions and water balance
 
-**Status:** WORKING
-
-**Depends on:** Coastline, watersheds, Narrows sill and throat, winds, and currents.
-
-**Reasoning:** Eastern Gulf maximum basin dimensions are WORKING at 450–600 km east–west and 350–500 km north–south, with approximately 525 × 400 km as the planning maximum. The water-balance framework is WORKING, but the annual net sign, numerical flow, and mean Narrows exchange direction remain OPEN. Exact coastline and relief remain under development; see the consolidated Eastern Gulf entries.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section B — Eastern Gulf arrangement and dimensions for the authoritative basin dimensions and Section C — Eastern Gulf water balance for the water-balance framework and unresolved numerical terms. This is a navigation pointer only.
 
 ## Northern Shore — west to east
 
@@ -414,13 +390,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 ### Northern River seasonal floods
 
-**Status:** WORKING
-
-**Depends on:** Headwater placement, Northern Ridges elevation, snow-bearing tributaries, and seasonal rainfall.
-
-**Reasoning:** The four-stage river cycle is distinct: colder/drier season low flow; a possible warming-transition rise if tributaries occupy sufficiently elevated, snow-bearing Northern Ridge slopes; larger moist-season rainfall-driven peak; cooling-transition recession. The snowmelt contribution remains conditional on final topography and is not established until suitable snow-bearing headwaters are mapped.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section G — Northern River four-stage flood cycle for the authoritative working sequence and the conditional snowmelt dependency.
 
 ### Snowmelt dependency
 
@@ -456,13 +426,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 ### Northern basin prevailing winds
 
-**Status:** WORKING
-
-**Depends on:** Local topography and seasonal storm tracks.
-
-**Reasoning:** This legacy paragraph is superseded by two separate WORKING entries in Section F: (1) predominantly westerly winds occur throughout the year and are stronger and steadier during the colder/drier season; and (2) a separate retained statement says westerlies are weaker during summer. Their relationship remains OPEN.
-
-**Provenance:** Legacy entry; origin not recorded.
+This legacy paragraph is superseded. See Section G — Northern-basin westerlies — year-round and colder-season strength, and Northern-basin westerlies — summer weakening. Their relationship remains OPEN.
 
 ### Annual seasonal cycle
 
@@ -470,7 +434,17 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Regional climate and final coastline/relief.
 
-**Reasoning:** One annual cycle has four stages: colder/drier season; warming transition; moist season; cooling transition. A snowmelt contribution to river rise late in the colder/drier season and into the warming transition is conditional on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes; this topographic dependency remains unresolved. Rainfall produces the larger flood peak during the moist season; rivers recede during the cooling transition. Saltwater intrusion during the cooling transition remains a HYPOTHESIS. Exact season lengths and the relationship between summer and the moist season remain OPEN.
+**Reasoning:** One annual cycle has four stages: colder/drier season; warming transition; moist season; cooling transition. A snowmelt contribution to river rise late in the colder/drier season and into the warming transition is conditional on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes; this topographic dependency remains unresolved. Rainfall produces the larger flood peak during the moist season; rivers recede during the cooling transition. Exact season lengths and the relationship between summer and the moist season remain OPEN.
+
+**Provenance:** Legacy entry; origin not recorded.
+
+### Cooling-transition saltwater intrusion
+
+**Status:** HYPOTHESIS
+
+**Depends on:** Seasonal water balance, river discharge, estuary geometry, and cooling-transition conditions.
+
+**Reasoning:** Saltwater intrusion during the cooling transition is a plausible but unconfirmed possibility. Its occurrence, extent, timing, and relationship to river recession have not been established.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -561,13 +535,7 @@ The existing WORKING two-layer Gate exchange remains unchanged: surface water fl
 
 ### Inner Sea tidal range
 
-**Status:** HYPOTHESIS
-
-**Depends on:** Proposed basin dimensions, basin area, Gate cross-section, and tidal exchange.
-
-**Reasoning:** A preliminary internal tidal-range estimate of about 0.2–0.4 m was explored. It is unconfirmed and depends on basin area, Gate cross-section, and tidal exchange. The rough calculation used the superseded 1,100–1,300 km east–west Inner Sea dimensions; it must be recalculated against any future approved basin dimensions and must not be treated as a settled result.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section G — Inner Sea tidal-range hypothesis — dependency correction for the current hypothesis and its superseded-dimensional dependency.
 
 ### Narrows and Eastern Gulf circulation
 
@@ -704,13 +672,7 @@ No harbor receives a Reliable, Seasonal, or Emergency classification through thi
 
 ### Eastern Shore
 
-**Status:** WORKING
-
-**Depends on:** Coastline direction, High Country relief, watersheds, and port sites.
-
-**Reasoning:** Option 2 is WORKING: the Eastern Shore turns southeast relatively soon after Eastern Anchorage. The Eastern Shore is the Inner Sea coast and terminates at the northern entrance of the Narrows; it is distinct from the open Eastern Ocean coast. Its 700–900 km allocation and detailed five-section breakdown remain PROPOSAL. Cape Harbor and Spine Road Port remain PROPOSAL. Mountain alignment, river catchments, watershed divide, routes, and exact port sites remain partly OPEN.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section G — Eastern Shore Option 2 orientation for the authoritative WORKING coastline-orientation decision. The 700–900 km allocation and five-section breakdown remain separate PROPOSALS; Cape Harbor and Spine Road Port remain separate PROPOSALS. This is a navigation pointer only.
 
 ### Southern Shore and Southern basin
 
@@ -838,13 +800,7 @@ Provenance labels used here: “Legacy entry; origin not recorded”; “Restore
 
 ## Inner Sea east–west maximum span
 
-**Status:** PROPOSAL
-
-**Depends on:** Section G — Inner Sea east–west dimensions (canonical dimensional record).
-
-**Reasoning:** See Section G — Inner Sea east–west dimensions, the canonical dimensional record. This entry is a pointer only and contains no dimensional values.
-
-**Provenance:** Assistant-derived in current session; unapproved.
+See Section G — Inner Sea east–west dimensions for the authoritative dimensional proposal. This is a navigation pointer only and carries no separate status or dimensional values..
 
 ## Eastern Shore allocation and orientation
 
@@ -1246,7 +1202,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Final coastline curvature and exact bay positions.
 
-**Reasoning:** The overall Deepwater Harbor-to-Northern River estuary distance remains 130–170 km, with approximately 140 km as the planning distance. The planning breakdown is 20 + 20 + 65 + 20 + 15 km. A separate derived alternative totals 105–175 km from segment ranges 15–25 + 15–25 + 50–80 + 15–25 + 10–20 km; this alternative is PROPOSAL, not adopted. The derived end segments are new estimates, not restored Draft 1.1 facts.
+**Reasoning:** The overall Deepwater Harbor-to-Northern River estuary distance remains 130–170 km, with approximately 140 km as the planning distance. The planning breakdown is 20 + 20 + 65 + 20 + 15 km. The separate alternative segment reconciliation is recorded as its own PROPOSAL entry in the legacy Northern Shore section; it does not replace this WORKING overall distance.
 
 **Provenance:** Overall distance confirmed in current session; segment breakdown derived in current session.
 
