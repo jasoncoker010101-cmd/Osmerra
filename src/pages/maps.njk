@@ -2,30 +2,74 @@
 layout: layouts/base.njk
 title: Map Room
 kicker: Cartography
-intro: A home for verified maps and their source notes as they become available.
+intro: Explore the developing geography of Osmerra in two dimensions and in interactive 3D.
 permalink: /maps/index.html
 ---
 {% from "components/icons.njk" import icon %}
+<link rel="stylesheet" href="{{ '/assets/css/atlas.css' | url }}">
 {% include "components/page-intro.njk" %}
-<div class="shell body-shell">
-  <section class="page-block map-room" aria-labelledby="map-status-heading">
-    {% include "components/atlas-plate.njk" %}
-    <div>
-      <p class="eyebrow">Map register</p>
-      <h2 id="map-status-heading">Awaiting a verified map</h2>
-      <p>No map image or source file is currently tracked in the repository. The relief study is decorative and does not represent Osmerra’s geography.</p>
-      <a class="text-link" href="{{ site.sourceBase }}world-bible/MAP_REGISTER.md">Read the Map Register {{ icon("arrow", 19) }}</a>
-      <a class="text-link" href="{{ '/lore/atlas/' | url }}">Explore the geography in writing {{ icon("arrow", 19) }}</a>
-    </div>
+<div class="shell body-shell atlas-workbench">
+  <section class="atlas-notice" aria-label="Map accuracy notice">
+    <span class="atlas-notice-mark">!</span>
+    <div><strong>Exploratory cartography · not yet a verified geographic map</strong><p>The Master Bible establishes relationships and constraints, but many coastlines, positions, elevations and river courses remain unresolved. This first terrain model is a visual development surface, not new canon.</p></div>
   </section>
-  <section class="page-block readable" aria-labelledby="paired-heading">
-    <p class="eyebrow">Research record</p>
-    <h2 id="paired-heading">The paired map project</h2>
-    <p>The project aims to document Osmerra at two points in its history. The earlier map’s exact period and whether a geographical transformation occurred remain unresolved.</p>
-    <div class="map-periods">
-      <div><p class="eyebrow">Earlier reference</p><h3>Earlier Osmerra</h3><p>The exact snapshot remains open.</p></div>
-      <div><p class="eyebrow">Later reference</p><h3>Present-day Osmerra</h3><p>The present-day geography is the later point of comparison.</p></div>
+  <section class="atlas-panel" aria-labelledby="two-d-heading">
+    <div class="atlas-panel-heading"><div><p class="eyebrow">Plate I · Plan view</p><h2 id="two-d-heading">The Great Continent</h2><p class="atlas-panel-intro">A fantasy-atlas schematic showing the major named waters and regions. Relative placement is illustrative.</p></div><span class="atlas-plate-number">01 / 02</span></div>
+    <div class="terrain-toolbar map-layer-toolbar" role="group" aria-label="2D map layers"><button type="button" class="terrain-control is-active" data-map-layer="relief" aria-pressed="true">Relief</button><button type="button" class="terrain-control is-active" data-map-layer="rivers" aria-pressed="true">Placeholder rivers</button><button type="button" class="terrain-control is-active" data-map-layer="labels" aria-pressed="true">Labels</button></div>
+    <div class="atlas-map-frame">
+      <svg class="osmerra-map" viewBox="0 0 1200 760" role="img" aria-labelledby="map-title map-desc">
+        <title id="map-title">Exploratory schematic of Osmerra</title><desc id="map-desc">A fantasy cartographic illustration of a large continent, inner sea, eastern gulf, narrows and eastern ocean. Exact geography is not established.</desc>
+        <defs>
+          <pattern id="map-grain" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="4" cy="7" r="1" fill="#b9a77c" opacity=".22"/><circle cx="23" cy="26" r=".8" fill="#b9a77c" opacity=".18"/></pattern>
+          <pattern id="sea-lines" width="58" height="30" patternUnits="userSpaceOnUse"><path d="M0 14 Q14 5 29 14 T58 14" fill="none" stroke="#7595a0" stroke-width="1" opacity=".23"/></pattern>
+          <linearGradient id="land-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5b78e"/><stop offset=".55" stop-color="#a99d76"/><stop offset="1" stop-color="#857c60"/></linearGradient>
+          <linearGradient id="sea-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17384b"/><stop offset="1" stop-color="#0c2435"/></linearGradient>
+          <filter id="map-shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+        </defs>
+        <rect width="1200" height="760" fill="url(#sea-fill)"/><rect width="1200" height="760" fill="url(#sea-lines)"/>
+        <path class="map-land-shadow" d="M130 145 L250 90 405 104 520 75 660 115 780 86 930 150 1020 255 980 360 1035 450 940 555 810 620 670 650 520 620 390 665 250 600 170 500 105 390Z" filter="url(#map-shadow)"/>
+        <path class="map-land" d="M130 135 L250 92 405 112 515 78 650 116 785 91 925 150 1018 252 982 345 1032 438 953 535 822 610 685 646 540 615 400 661 266 605 176 503 110 390 88 267Z" fill="url(#land-fill)" stroke="#e2d3a9" stroke-width="7"/>
+        <path d="M130 135 L250 92 405 112 515 78 650 116 785 91 925 150 1018 252 982 345 1032 438 953 535 822 610 685 646 540 615 400 661 266 605 176 503 110 390 88 267Z" fill="url(#map-grain)"/>
+        <path class="map-contour" d="M175 230 Q320 150 430 190 T690 190 T930 235 M150 300 Q290 225 430 260 T700 255 T950 300 M160 390 Q300 320 440 350 T710 340 T970 385 M210 480 Q350 410 480 440 T740 425 T940 475 M290 555 Q410 500 540 520 T770 510 T875 540"/>
+        <path class="map-range" d="M310 215 Q365 190 410 226 Q445 258 485 223 Q520 192 555 230 M580 165 Q625 135 660 170 Q690 195 725 162 M350 440 Q390 408 425 438 M465 470 Q510 430 548 465 M625 495 Q670 450 705 484 M770 300 Q812 260 850 292"/>
+        <path class="map-water" d="M475 280 Q520 230 595 246 Q676 258 704 318 Q730 380 675 422 Q620 460 552 420 Q490 388 475 330Z"/>
+        <path class="map-water-inner" d="M475 280 Q520 230 595 246 Q676 258 704 318 Q730 380 675 422 Q620 460 552 420 Q490 388 475 330Z"/>
+        <path class="map-water" d="M800 438 Q850 400 915 420 Q965 438 957 490 Q940 548 870 555 Q810 552 780 505Z"/>
+        <path class="map-water-inner" d="M800 438 Q850 400 915 420 Q965 438 957 490 Q940 548 870 555 Q810 552 780 505Z"/>
+        <path d="M720 390 Q760 405 795 438" class="map-passage"/>
+        <path class="map-river" d="M825 235 Q840 280 820 325 T850 420 M375 240 Q350 290 385 340 T440 405 M250 300 Q290 335 315 390"/>
+        <g class="map-label"><text x="575" y="338">INNER SEA</text><text x="870" y="486">EASTERN GULF</text><text x="1090" y="360" transform="rotate(90 1090 360)">EASTERN OCEAN</text><text x="750" y="420" class="small">NARROWS</text><text x="605" y="570" class="region">SOUTHERN COAST</text><text x="275" y="320" class="region">HIGH COUNTRY</text><text x="830" y="195" class="region">EASTERN LAND BELT</text><text x="300" y="535" class="region">FRINGE · POSITION OPEN</text></g>
+        <g class="map-compass"><path d="M1090 92 L1105 135 1090 125 1075 135Z"/><text x="1090" y="78" text-anchor="middle">N</text></g>
+        <text x="52" y="710" class="map-footnote">OSMERRA · DEVELOPMENT PLATE · NOT TO SCALE</text>
+      </svg>
     </div>
-    {% if atlas.pairedMap %}<a class="text-link" href="{{ atlas.pairedMap.url | url }}">Read the paired map record {{ icon("arrow", 19) }}</a>{% endif %}
+    <div class="atlas-map-legend"><span><i class="legend-land"></i>Land (schematic)</span><span><i class="legend-water"></i>Named water body</span><span><i class="legend-range"></i>Illustrative relief</span><span><i class="legend-river"></i>Placeholder river path</span></div>
   </section>
+  <section class="atlas-panel" aria-labelledby="three-d-heading">
+    <div class="atlas-panel-heading"><div><p class="eyebrow">Plate II · Terrain model</p><h2 id="three-d-heading">Osmerra in relief</h2><p class="atlas-panel-intro">An interactive procedural 3D terrain study. Drag to orbit, pinch or scroll to zoom.</p></div><span class="atlas-plate-number">02 / 02</span></div>
+    <div class="terrain-toolbar" role="group" aria-label="Terrain controls"><button type="button" class="terrain-control is-active" data-terrain-view="relief" aria-pressed="true">Relief</button><button type="button" class="terrain-control" data-terrain-view="height" aria-pressed="false">Elevation</button><button type="button" class="terrain-control" data-terrain-view="wire" aria-pressed="false">Wireframe</button><button type="button" class="terrain-control" id="terrain-reset">Reset view</button></div>
+    <div class="terrain-stage" id="terrain-stage"><div class="terrain-loading" id="terrain-loading">Preparing terrain model…</div><div class="terrain-error" id="terrain-error" hidden>3D terrain could not load. Check your connection and reload this page.</div><canvas id="osmerra-terrain" aria-label="Interactive three-dimensional exploratory terrain model of Osmerra"></canvas><div class="terrain-compass">N <span>↑</span></div><div class="terrain-scale">PROCEDURAL TERRAIN STUDY · NO APPROVED ELEVATION DATA</div></div>
+    <p class="terrain-caption">The relief is procedurally generated for visual exploration. It does not establish mountain heights, exact coastlines, drainage routes, or the location of any unresolved feature.</p>
+  </section>
+  <section class="atlas-panel atlas-status-panel" aria-labelledby="status-heading">
+    <div><p class="eyebrow">Geographic integrity</p><h2 id="status-heading">What the model knows</h2><p class="atlas-panel-intro">The visual model is subordinate to the Master Bible. These are the constraints the map must preserve as it develops.</p></div>
+    <div class="atlas-constraint-grid">
+      <article><span class="constraint-number">01</span><h3>Independent drainage</h3><p>The Eastern River reaches the open Eastern Ocean independently. The gulf-head river drains into the Eastern Gulf and must remain in a separate catchment.</p></article>
+      <article><span class="constraint-number">02</span><h3>Separate passages</h3><p>The Gate and Narrows are distinct features. Their exact physical relationship is still unresolved.</p></article>
+      <article><span class="constraint-number">03</span><h3>Separated ranges</h3><p>The broad arrangement of southern mountain ranges remains separated. A continuous watershed does not require a continuous mountain chain.</p></article>
+      <article><span class="constraint-number">04</span><h3>Unresolved terrain</h3><p>Northern Ridges, river sources, detailed coastlines, elevations and many watershed routes remain open or proposed.</p></article>
+    </div>
+    <a class="text-link" href="{{ site.sourceBase }}world-bible/Osmerra_World_Bible_Master.md">Read the authoritative Master Bible {{ icon("arrow", 19) }}</a>
+  </section>
+  <p class="atlas-source-note">Map development registry: <a href="{{ site.repository }}/blob/main/geography/feature_registry.json">geography/feature_registry.json</a> · Map status: exploratory prototype.</p>
 </div>
+<script>
+  document.querySelectorAll("[data-map-layer]").forEach(button => button.addEventListener("click", () => {
+    const layer = button.dataset.mapLayer;
+    const active = button.getAttribute("aria-pressed") !== "true";
+    button.setAttribute("aria-pressed", String(active)); button.classList.toggle("is-active", active);
+    document.querySelectorAll(".osmerra-map ." + (layer === "relief" ? "map-contour,.map-range" : layer === "rivers" ? "map-river" : "map-label")).forEach(item => item.style.display = active ? "" : "none");
+  }));
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module" src="{{ '/assets/js/osmerra-terrain.js' | url }}"></script>
