@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** current Master World Bible on GitHub `main`, commit `db6f25f7076d866c9564bb4fedde7ff9751e2fa5`, blob SHA `eeae0cf3d11bb8d2ba5a1947d24eb23962756517`.
+**Reference baseline:** current Master World Bible on GitHub `main`, commit `6d700d440b50f9b3e876b342fb4b7ce8ba7931b3`, blob SHA `a0ea9aed514cd29bc8ef3cb6e5eecea0b51d9725`.
 
 ## Current working position
 
@@ -353,3 +353,5 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 
 - Follow-up metadata correction: the coverage audit found that the OPEN `Magic, creatures, and evolution system` entry lacked a required Provenance field. Added a bounded provenance note identifying the recovered story brief and prior-session continuity summaries, while explicitly stating that original source wording has not been independently checked. Status remains OPEN. The final metadata audit confirmed that all 93 status-bearing entries contain Status, Depends on, Reasoning, and Provenance; generated anchors are unique, and the permitted statusless source note is present.
+
+- Website verification found two broken relative links to the magic and creature research dossiers in the rendered lore archive. Replaced them with explicit GitHub source links so they work from both the Master Bible and the published archive; a fresh site build/deployment check is required.
