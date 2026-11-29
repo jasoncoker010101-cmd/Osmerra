@@ -39,7 +39,7 @@
 
 The independent Perplexity technical review of the sign-neutral Inner Sea–Eastern Gulf water budget is complete and its justified corrections are incorporated. Preserve the general combined-storage equation and the conditional steady-state special case. Keep the Eastern Gulf's annual balance sign, numerical hydrology, and external-connection topology unresolved; do not infer restricted exchange from Narrows length alone or assign unsupported width, depth, discharge, or climate values.
 
-The next active dependency is the Inner Sea tidal hypothesis: reassess it only when the dimensional and Gate-cross-section dependencies are sufficiently defined. Continue the seasonal wind assessment without forcing a summer/moist-season mapping. Keep Gate harbor exposure as a method assessment; do not assign final shelter ratings or invent harbor geometry.
+The Inner Sea tidal dependency audit is complete. The old 0.2–0.4 m value remains an unvalidated HYPOTHESIS based on superseded basin dimensions; its method and whether it denotes range or amplitude are not sufficiently documented. A new numerical range cannot be assessed until the Inner Sea dimensions and bathymetry, external tidal forcing, Gate/other-passage cross-sections, and relevant friction/topography are defined. Tidal range and phase may vary across the basin; do not assume a uniform value. Keep the HYPOTHESIS status and do not invent replacement numbers. Continue the seasonal wind assessment without forcing a summer/moist-season mapping. Keep Gate harbor exposure as a method assessment; do not assign final shelter ratings or invent harbor geometry.
 
 ## Other outstanding work
 
@@ -60,7 +60,7 @@ The overall project has previously been estimated at roughly 30% complete. This 
 ## Next-step order
 
 1. The sign-neutral water-budget consistency audit is complete; preserve its general combined-storage equation and conditional steady-state special case. Keep numerical hydrology and unresolved circulation questions OPEN.
-2. Reassess the Inner Sea tidal hypothesis only when its dimensional and Gate-cross-section dependencies are sufficiently defined.
+2. The tidal dependency audit is complete; retain the 0.2–0.4 m estimate only as an unvalidated HYPOTHESIS. Reassess quantitatively when basin dimensions/bathymetry, external tidal forcing, and Gate/other-passage geometry are defined.
 3. Continue the seasonal wind assessment while preserving the unresolved summer/moist-season relationship.
 4. Assess Gate harbor exposure without inventing harbor geometry or assigning shelter ratings.
 5. Continue watershed, Fringe position, and regional geography work; preserve unresolved geometry where no map evidence exists.
