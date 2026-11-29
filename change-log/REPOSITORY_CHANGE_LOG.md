@@ -456,4 +456,10 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added locus/bearer, agent, medium, target, context, plurality/classification, regulation, and legitimacy as open research dimensions.
 - Added qualified comparative references to Mameli & Bateson, Griffiths et al., Lave & Wenger, Evans-Pritchard, and Novellino. Recorded limitations to prevent direct transplantation into Osmerra.
 - No mechanics or new canon facts were added. The Owner's broad decision that magic can be both innate and learned remains unchanged; its precise meaning and non-person bearers remain OPEN.
-undefined
+
+2026-11-28 — Owner decision: potential non-person magic bearers
+
+- Recorded the Owner-established possibility that magic may be borne by persons, creatures, objects, places, or other kinds of entities; magic is not restricted to persons.
+- Clarified that this is a scope possibility, not a claim that every category or any specific example is an actual bearer.
+- Kept bearer, agent/operator, instrument/medium, target/recipient, and context distinct; their relationships are not universally established.
+- Specific bearers, prevalence, identification, capabilities, mechanisms, sources, costs, and limits remain OPEN. No mechanism or relationship to the unknowable older system was added.
