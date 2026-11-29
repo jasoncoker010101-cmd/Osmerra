@@ -1546,3 +1546,8 @@ Current reconciliation record — 28 November 2026:
 - Every status-bearing entry has a Provenance field.
 - No status was promoted or demoted by this reconciliation.
 - The revised master has not yet been run through the repository's automated validator modes; the historical PASS lines above do not validate this revision.
+
+## Owner-established decisions — 2026-11-28
+
+- **CANON:** Magic can be both learned and innate. The relative prevalence, overlap, manifestations, mechanisms, access conditions, costs, limits, and institutions remain OPEN.
+- **CANON:** Individual transformation chains are optional bestiary content, included only where a creature genuinely undergoes such a transformation. They remain categorically separate from biological phylogeny across generations.
