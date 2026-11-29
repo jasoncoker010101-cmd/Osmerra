@@ -5,8 +5,8 @@
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The current Master Bible reconciliation records 93 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED. Historical counts elsewhere in the document are retained as dated audit records, not current totals.
-- All 92 current status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- The Master Bible's latest reconciliation section reports 102 status-bearing entries (47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED), but later Owner-established CANON addenda are not reflected in that tally. Treat the exact current totals as requiring a fresh full audit; do not repeat the stale 93-entry Project State count as current.
+- The Master Bible states that all 102 entries in its reconciliation have Provenance. Every new substantive entry must include Status, Depends on, Reasoning, and Provenance. A fresh validator/audit is still needed before publishing a reconciled count that includes the later CANON addenda.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
@@ -210,3 +210,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Explicitly aligned worldbuilding with its narrative purpose: build enough social, ecological, historical, and causal context to support consistent future storytelling, including ordinary-life scenes rather than only spectacular magic.
 - No new Owner decision is required. No magic mechanic, actual bearer, institution, effect, cost, or limitation is established. Older system remains deliberately unknowable.
 - Overall project completion remains approximately 30%; these proposals require independent review and development before counting as completed world content.
+
+
+## 2026-11-28 — Magic framework expanded into ordinary-life prototypes
+
+- Reconciled the Second Worldbuilder's critique: the original four proposals were not parallel categories. Custodial, addressing, and cooperative describe possible relationships; craft/preparation describes activity and can overlap with the others.
+- Added a three-dimensional research structure to the Magic Foundations Research Dossier: locus/bearer question; relational configuration; and activity/operation. Added setting, labour, access, social, ecological, and evidence fields as cross-cutting context.
+- Added household/lay practice, diagnosis and identification, social position/reputation, place-centred practice, and communal/seasonal/avoidance/taboo practices as research directions, not established traditions.
+- Added four ordinary-life design prototypes, all explicitly PROPOSALS: household upkeep/shared responsibility; craft/preparation/repair; diagnosis/identification/response; and place/route/community practice.
+- Added research references and limitations from De Lucia on domestic ritual at Xaltocan; Sofroniew on Roman domestic religion; Hendon on household labour; Waugh-Quasebarth on apprenticeship; Gregson et al. and the *Journal of Consumer Research* study on repair; Heeßel on Babylonian diagnosis and divination; and Van Dyke on archaeology and social memory.
+- No new magical effect, bearer, agent, object, place, creature, institution, mechanism, cost, limit, or regional practice was established. No status-bearing entry was promoted or demoted. The Owner's three magic-related CANON decisions remain unchanged, and the older system remains deliberately unknowable.
+- Overall project completion remains approximately 30%; the research framework and prototypes are not yet a completed magic tradition.
+- Count integrity note: the Project State's former 93-entry figure was stale. The Master Bible's latest reconciliation says 102 status-bearing entries, but its later CANON addenda are not included in that tally. Exact current totals are left pending a fresh full audit rather than guessed.
