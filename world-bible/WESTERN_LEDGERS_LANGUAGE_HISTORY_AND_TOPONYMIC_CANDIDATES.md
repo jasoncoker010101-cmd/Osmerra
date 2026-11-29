@@ -101,6 +101,7 @@ The roots below are invented for this proposal. Their meanings are intentionally
 | **eth** | work-place; established site | A place associated with a recurring activity. |
 | **an** | open/common holding | A shared or locally used area; legal ownership remains separate. |
 | **dor** | timber work; woodcraft | Craft/livelihood element; does not establish a forest species or resource volume. |
+| **vek** | extraction work; worked resource site | General work-site term; does not identify a mineral, deposit, or geological formation. |
 | **is** | marker; sign | A route or boundary marker, not necessarily a stone post. |
 
 The inventory is intentionally small. Do not add roots merely to make every English label translate word-for-word. Some current labels may be exonyms, later translations, administrative names, or simply temporary editor labels.
@@ -163,7 +164,7 @@ The stable IDs below must remain unchanged. Candidate names are proposals only. 
 | `red-loom` — Red Loom | **Lineth** | lih-NETH | `lin` cloth-work + `eth` work-site | Household flax processing and a weekly cloth market are already in the scenario. Does not encode the color red. |
 | `blackbriar` — Blackbriar | **Vesren** | VES-ren | `ves` maintained way + `ren` settlement | An upland market collecting pass dues and seasonal road stores. The name reflects its route role, not an assumed plant or color. |
 | `high-cairn` — High Cairn | **Kareth** | KAH-reth | `kar` raised ground + `eth` established site | A frontier route stop with competing charter and village claims. It does not require a cairn or specify elevation. |
-| `tinwake` — Tinwake | **Doreth** | DOH-reth | `dor` timber/woodcraft + `eth` work-site | The current mining/tin proposal is explicitly unverified. This deliberately neutral candidate avoids asserting tin; it should be reconsidered if the site’s livelihood changes. |
+| `tinwake` — Tinwake | **Veketh** | VEH-keth | `vek` extraction work + `eth` work-site | Preserves the candidate settlement's mining function without asserting tin, a specific ore body, or a geological result. |
 | `rime-fold` — Rime Fold | **Deneth** | DEH-neth | `den` enclosed holding + `eth` site | A seasonal upland shelter and exchange site. Does not imply frost, snow, or permanent occupation. |
 | `sedge-watch` — Sedge Watch | **Veseth** | VEH-seth | `ves` maintained way + `eth` service site | An outpost storing provisions and passing messages between roads. Does not assume sedges or a watchtower. |
 | `bent-quay` — Bent Quay | **Selmer** | sel-MEHR | `sel` shore-edge + `mer` exchange | A coastal market and port capital. Does not encode a particular harbor geometry or a bent quay. |
