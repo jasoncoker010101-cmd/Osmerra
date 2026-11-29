@@ -269,3 +269,16 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 
 - Project State synchronized to the expanded current proposal and latest Master Bible baseline. Project State commit: 21131abf7509bba7d4f66719db4da5685199678c (blob 4e975cdf534648e16dc3dadce72bcddba89058fc).
 - No status-bearing entry count changed.
+
+
+## 2026-11-28 — Second Worldbuilder seasonal wind/current review
+
+- Reviewed the Second Worldbuilder's independent scientific assessment. Accepted the core findings that northern and southern atmospheric regimes can coexist, a central transition area must remain mobile/unmapped, seasonal wind changes do not determine current directions by themselves, and different coasts/sub-basins may respond differently.
+- Corrected an implicit scope ambiguity in the Gate's WORKING two-layer exchange entry: it records gross surface-inward and deeper-outward directions but does not establish that the same two-layer structure persists unchanged throughout the year. Seasonal persistence, possible changes in layer structure, and seasonal reversals remain unresolved. The WORKING status and gross directional description were retained; no seasonal reversal was adopted from the Red Sea analogy.
+- Added the same qualification to the seasonal surface-current PROPOSAL so the Gate exchange is not treated as an established year-round circulation pattern.
+- Preserved the distinction between “humid-season” southerlies and the annual cycle's “moist season”; their mapping remains unresolved. Kept summer separate from the four-stage cycle pending clarification.
+- No current direction, speed, gyre, season length, compass direction for the opposing southern winds, or status transition was introduced.
+- Scientific analogues checked against primary/research sources: Yao et al. (2014), Red Sea seasonal overturning and changing strait exchange structure, https://doi.org/10.1002/2013JC009004; Salim et al. (2024), tidal mixing effects on Strait of Hormuz exchange, https://doi.org/10.1088/2515-7620/ad578c; Hosseini et al. (2026), wind effects on Persian Gulf salinity, stratification, and exchange, https://doi.org/10.1007/s10236-026-01867-8. These remain process analogues, not direct models for Osmerra.
+- Master Bible commit: d56c46716729a6025a89f92d2a5d2d455e8fe411 (blob 0bc3accee3d597a39dff62fe98d6ab086b48699f).
+- Project State commit: eb01e271e38f4cd8ae9ed776d9726e6f451a126f (blob 2b59d7bf674004cd6f0f2eae6d4af92fe3942225).
+- No status-bearing entry count changed.
