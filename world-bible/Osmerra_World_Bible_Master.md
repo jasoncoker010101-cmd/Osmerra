@@ -125,7 +125,7 @@ The recovered Shoma story brief establishes a specific creature-evolution manife
 
 Before finalizing geography, climate, ecology, settlement routes, or trade assumptions that could depend on these systems, establish the minimum rules that determine whether portals, dungeons, creatures, or spiritual energy affect physical geography, climate, travel, resource distribution, or regional hazards. Do not assume that any such effect exists, and do not assume that none exists, until the relevant rules are recovered or deliberately established. The cause of the ancient civilization's shattering, the origins of the older system, the origins and rules of portals, the relationship between Earth's game and Osmerra, the creator of the evolution system, and the creator/purpose of the Demon King copy remain unresolved.
 
-**Provenance:** Legacy entry; origin not recorded.
+**Provenance:** Legacy entry; origin not recorded; Confirmed in an earlier session (per summary), source not checked.
 
 # 2. Continents, regions, and seas
 
