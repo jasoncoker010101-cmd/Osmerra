@@ -15,6 +15,7 @@ module.exports = {
   navigation: [
     { title: "The World", url: "/overview/" },
     { title: "Map Room", url: "/maps/" },
+    { title: "Living Atlas", url: "/living/" },
     { title: "Lore Library", url: "/lore/" },
     { title: "Source Records", url: "/records/" }
   ],

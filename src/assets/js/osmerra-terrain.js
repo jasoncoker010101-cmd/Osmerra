@@ -40,7 +40,7 @@ try {
   controls=new OrbitControls(camera,canvas);
   controls.minDistance=4.6;
   controls.maxDistance=120;
-  controls.maxPolarAngle=Math.PI*.47;
+  controls.maxPolarAngle=Math.PI*.499;
   const sun=new THREE.DirectionalLight("#ffe0b6",2.8);
   sun.position.set(-13,17,-11);
   sun.castShadow=true;
@@ -48,7 +48,7 @@ try {
   Object.assign(sun.shadow.camera,{left:-21,right:21,top:19,bottom:-19,far:65});
   sun.shadow.normalBias=.027;
   scene.add(sun,new THREE.HemisphereLight("#cfeaff","#514c3f",1.62));
-  let model,land,water,fine,frame,loadFine,mode="relief",measuring=false,pointerStart;
+  let model,land,water,fine,frame,loadFine,mode="relief",measuring=false,pointerStart,living,local=false;
   let coordinates;
   const variants=new Map();
   function colors(mesh){
@@ -66,7 +66,7 @@ try {
   }
   function display(){
     if(!land)return;
-    water.visible=mode!=="bath"&&mode!=="wire";
+    water.visible=!local&&mode!=="bath"&&mode!=="wire";
     for(const mesh of [land,fine].filter(Boolean)){
       mesh.material.wireframe=mode==="wire";
       mesh.geometry.setAttribute("color",variants.get(mesh)[mode==="relief"||mode==="wire"?"relief":"elevation"]);
@@ -97,6 +97,7 @@ try {
   }
   function updateLOD(){
     if(!land)return;
+    if(local){land.visible=false;if(fine)fine.visible=false;lodLabel.textContent="PROPOSAL · ALDER CROSSING · 30 M TERRAIN";return;}
     const distance=camera.position.distanceTo(controls.target);
     const near=distance<(fine?.visible?29:24);
     if(near&&!loadFine){
@@ -106,13 +107,28 @@ try {
     if(fine){
       fine.visible=near;land.visible=!near;
       lodLabel.textContent=`CANDIDATE · ${near?"5 KM DETAIL":"10 KM OVERVIEW"}`;
-    }
+    }else{land.visible=true;if(!near)lodLabel.textContent="CANDIDATE · 10 KM OVERVIEW";}
   }
   function render(){
     if(!model || frame)return;
-    frame=requestAnimationFrame(()=>{frame=0;renderer.render(scene,camera);});
+    frame=requestAnimationFrame(()=>{
+      frame=0;
+      stage.dataset.azimuth=String((controls.getAzimuthalAngle()*180/Math.PI+360)%360);
+      stage.dataset.polar=String(controls.getPolarAngle()*180/Math.PI);
+      renderer.render(scene,camera);
+    });
   }
-  function reset(){preset(camera.aspect);controls.target.set(-2.5,0,-1.5);controls.update();render();}
+  function sceneScale(next){
+    local=next;controls.minDistance=next?.00014:4.6;controls.maxDistance=next?.040:120;
+    camera.near=next?.000018:.1;camera.far=next?.18:180;camera.updateProjectionMatrix();
+    scene.fog.density=next?12:.009;
+    sun.position.set(-13,17,-11);
+    sun.castShadow=!next;
+    living?.setLocal(next);
+    if(land){display();updateLOD();}
+    for(const b of modes)b.disabled=next;
+  }
+  function reset(){sceneScale(false);preset(camera.aspect);controls.target.set(-2.5,0,-1.5);controls.update();render();}
   function fit(){
     if(!stage.clientWidth||!stage.clientHeight)return;
     camera.aspect=stage.clientWidth/stage.clientHeight;
@@ -153,26 +169,51 @@ try {
   });
   function pointAt(x,y){
     const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2(x,y),camera);
-    const hit=ray.intersectObject(fine?.visible?fine:land,false)[0];
+    const hit=ray.intersectObject(local&&living?.ground?living.ground():fine?.visible?fine:land,false)[0];
     if(hit){
       const p=hit.point,hm=coordinates?.horizontal??land.userData.horizontal_m_per_unit;
-      if(hm)document.dispatchEvent(new CustomEvent("foundation-point",{detail:[p.x*hm,-p.z*hm]}));
+      if(hm){
+        if(local)living?.sample(p.x*hm,-p.z*hm);
+        document.dispatchEvent(new CustomEvent("foundation-point",{detail:[p.x*hm,-p.z*hm]}));
+      }
     }
   }
   canvas.addEventListener("pointerdown",e=>{pointerStart=e.isPrimary?[e.clientX,e.clientY]:null;});
   canvas.addEventListener("pointerup",e=>{
-    if(!measuring||!pointerStart||Math.hypot(e.clientX-pointerStart[0],e.clientY-pointerStart[1])>5)return;
+    if(!pointerStart||Math.hypot(e.clientX-pointerStart[0],e.clientY-pointerStart[1])>5)return;
     const r=canvas.getBoundingClientRect();
-    pointAt((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2);
+    const x=(e.clientX-r.left)/r.width*2-1,y=1-(e.clientY-r.top)/r.height*2;
+    if(measuring)pointAt(x,y);else living?.pick(x,y);
   });
   function move(action){
     if(action==="reset"){reset();return;}
     const offset=camera.position.clone().sub(controls.target);
     if(action==="left"||action==="right")offset.applyAxisAngle(new THREE.Vector3(0,1,0),action==="left"?-.24:.24);
+    else if(action==="top"||action==="horizon"){const distance=offset.length(),theta=Math.atan2(offset.x,offset.z),polar=action==="top"?.002:Math.PI*.474;offset.setFromSphericalCoords(distance,polar,theta);}
     else offset.setLength(THREE.MathUtils.clamp(offset.length()*(action==="in"?.8:1.25),controls.minDistance,controls.maxDistance));
     camera.position.copy(controls.target).add(offset);controls.update();render();
   }
   buttons.forEach(b=>b.addEventListener("click",()=>move(b.dataset.camera||"reset")));
+  const launch=document.querySelector("[data-load-world]"), args=new URLSearchParams(location.search);
+  const worldStatus=document.querySelector("[data-world-status]");
+  async function loadWorld(){
+    if(living||launch.disabled)return;
+    launch.disabled=true;worldStatus.textContent="Loading the shared location registry…";
+    try{
+      const {loadLiving3D}=await import("./living-3d.mjs");
+      const arrive=(target,distance,detail)=>{
+        sceneScale(detail);
+        controls.target.copy(target);
+        camera.position.copy(target).add(new THREE.Vector3(distance*.66,distance*.56,distance*.65));
+        controls.update();render();
+      };
+      living=await loadLiving3D({scene,camera,controls,args,arrive,render});
+      if(living.initial)await living.go(living.initial);
+      render();launch.hidden=true;
+    }catch(e){console.warn(e);worldStatus.textContent="The proposed world layers could not load. Survey terrain is still available.";launch.disabled=false;}
+  }
+  launch.addEventListener("click",loadWorld);
+  if(args.has("living")||args.has("place"))loadWorld();
   canvas.addEventListener("keydown",e=>{
     if(e.key==="Enter"&&measuring){e.preventDefault();pointAt(0,0);}
     if(!["+","=","-"].includes(e.key))return;e.preventDefault();move(e.key==="-"?"out":"in");
