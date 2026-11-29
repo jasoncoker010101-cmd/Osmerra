@@ -1,12 +1,12 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `ec4622d2a6d89bb2759febe5e48d079a01220792`, blob SHA `016f41167c696ae20f305dbb7416360c0269034c`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `cc7aa02101196fe15c4eb9032e287624edb70d62`, blob SHA `fea5a3639a3f204dc1c5f92d0876ca73ca088e3a`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The master contains 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
-- All 102 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- The master contains 94 status-bearing entries: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- All 94 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
@@ -77,3 +77,12 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Clarified that 5b restates the existing Narrows–Gulf–Inner Sea connectivity and does not resolve the open-ocean route. Clarified Fringe approach wording, Old Lands as a label, and functional port authorities versus political institutions.
 - Updated authority and status-transition rules to reflect the Owner's broad delegation to ChatGPT as Lead. Perplexity and Claude are independent reviewers, not decision-makers or editors.
 - Current counts remain 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED. No status-bearing entry changed status in this audit.
+
+
+## Master structure and status separation — 28 November 2026
+
+- Consolidated repeated legacy entries into statusless navigation pointers where a later authoritative entry already contains the full decision. Pointers now direct readers to the authoritative Section B, C, or G entry instead of duplicating status-bearing claims.
+- Split cooling-transition saltwater intrusion into its own HYPOTHESIS entry rather than embedding a weaker-status claim inside the WORKING annual seasonal cycle.
+- Removed the mixed-status Eastern Shore legacy summary and pointed it to the authoritative WORKING orientation entry and separate PROPOSAL entries. The same treatment was applied to superseded northern-wind text, repeated Gulf descriptions, repeated Northern River flood-cycle text, and obsolete dimensional/tidal pointers.
+- The resulting master contains 94 status-bearing entries: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. The content and status distinctions were retained; no accepted decision was reversed.
+- The validator expected counts were updated to match. The records and dashboard derive their counts from the Master Bible and required no hard-coded count edits.
