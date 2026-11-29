@@ -999,3 +999,140 @@ Development order:
 5. Return to nonhuman co-practice only when creature behaviour and ecology provide a sound basis.
 
 No status-bearing Master Bible entry is changed by this review. The existing magic CANON decisions, separate bestiary decision on optional individual transformation chains, and unknowability of the older system remain unchanged. All prototypes remain PROPOSALS or research scaffolds.
+
+
+## Prototype A1 — The household door and the evening check
+
+**Status:** PROPOSAL — non-canon design study  
+**Depends on:** Owner-established broad scope of magic (it may be innate and learned; it may potentially be borne by persons, creatures, objects, places, or other entities); Prototype A's focus on recurring household responsibility; the analytical and epistemic safeguards above.  
+**Reasoning:** A small, ordinary maintenance task can expose care labour, role distribution, learning, resource pressure, disagreement, and the difference between an observed event and an explanation without requiring a defined magical mechanism.  
+**Provenance:** Lead decision under delegated authority; Assistant-derived in current session. This is a constructed test case, not restored lore or an attested Osmerran custom.
+
+### A1.1 The household as a temporary case
+
+For this exercise only, consider a household of four:
+
+- **Rena**, one adult, whose work takes her away from home for irregular stretches.
+- **Olan**, the other adult, who is more often present during the morning and early evening.
+- **Lio**, an older child who is trusted with a few practical tasks but is not automatically treated as an adult.
+- **Neri**, a younger child who notices details and wants to help, but whose help still needs supervision.
+
+These names, relationships, ages, work patterns, and household composition are temporary design choices. They do not establish naming conventions, family structure, gender roles, childhood expectations, or a typical Osmerran household. The case is not assigned to a region, settlement type, class, or culture.
+
+The household shares a frequently used entrance. Its door has a simple latch that has begun to catch unless the door is pulled into alignment. The problem is mundane and visible: sometimes the latch engages; sometimes it does not. No supernatural effect is established.
+
+### A1.2 The recurring task
+
+The household has developed an informal evening check. Whoever is last to settle the common room tests whether the door closes and the latch catches. If it does not, that person tries the ordinary, low-risk adjustments they know: checking the alignment, clearing visible dirt, and telling the others if the problem persists. A more substantial repair may require a tool, spare material, time, or help from someone with the relevant practical skill.
+
+This routine is not a sacred rite, formal office, inherited duty, or universal household custom. It exists in this one design case because the unreliable door has made checking useful. It can change, lapse, be shared, or be abandoned if the circumstances change.
+
+The task has several distinct parts:
+
+1. **Notice:** someone discovers that the latch has caught poorly or that the door needs extra handling.
+2. **Check:** someone tests it again rather than relying on assumption.
+3. **Ordinary care:** someone clears, adjusts, or reports the practical problem within their competence.
+4. **Handover:** if the problem remains, the next person knows what was tried and what still needs attention.
+5. **Review:** the household decides whether to continue with temporary care, seek assistance, or spend resources on a repair.
+
+The sequence is a design scaffold, not a fixed ritual order. It can be interrupted, combined, forgotten, or performed by different people.
+
+### A1.3 Who does what — and why it changes
+
+Olan often performs the check because he is home at that time, not because the case assumes that this task belongs to a particular gender or household rank. When Rena is home, she may notice a problem first because she uses the entrance at a different time. Lio can report a fault and perform a simple check after being shown what to look for. Neri may notice that the sound or movement has changed but is not yet trusted to decide whether the latch is secure.
+
+The division of work is therefore shaped by presence, knowledge, confidence, time, and responsibility—not a single permanent assignment. A person can be responsible for noticing without being competent to repair. Someone else can have repair skill without being the person who uses the door most often. A person may be capable of a task but lack the time or permission to do it.
+
+The case should test these questions rather than answer them universally:
+- Who remembers the check when the household is busy?
+- Who is expected to notice a problem, and who gets blamed if it is missed?
+- Does the person who performs the work also control the household's decision to pay for a repair?
+- Can a child refuse a task, ask for help, or say they do not understand it?
+- Does practical skill bring respect, extra unpaid work, bargaining power, or some combination?
+- When someone is absent, is the task transferred, delayed, or left undone?
+
+A recurring responsibility can create trust and cooperation, but it can also become invisible labour. The case must not romanticise unequal work or assume that affection makes the distribution fair.
+
+### A1.4 Learning without presuming magical training
+
+Lio learns the check by watching Olan, trying it with supervision, and being corrected about what counts as a reliable test. Neri learns first to report what was noticed rather than to claim that the latch is secure. Neither child is thereby shown to possess magical capacity.
+
+If a later version of the case includes a magical practice, the record must separately ask:
+- Is any participant's relevant capacity innate, learned, mixed, or unknown?
+- Is the person learning a practical maintenance skill, a magical operation, an interpretation, or several distinct things?
+- Who teaches or recognises the skill?
+- Can someone competently maintain the latch without performing magic?
+- Can someone be involved in a claimed magical practice as an assistant, observer, or recipient without being its operator?
+- Does the household disagree about whether the learner has demonstrated anything beyond ordinary competence?
+
+The broad canon that magic can be innate and learned does not answer any of these case-specific questions. The design must not turn every practical lesson into a magic lesson.
+
+### A1.5 The uncertain candidate focus
+
+The latch is the initial **candidate focus** because it is the repeated point of attention. That label does not mean the latch is a bearer of magic. Other possible focuses for later testing include the repeated act of checking, the entrance as a place, a person involved in the routine, or no magical focus at all.
+
+At this stage:
+- no magic has been observed;
+- no participant has claimed to use magic;
+- no one has identified the latch, door, entrance, or household as magical;
+- no supernatural cause is assigned to the latch's behaviour;
+- no special words, gestures, materials, offerings, marks, or timing are added.
+
+The case deliberately permits the final answer to be that this is ordinary maintenance and nothing more. If a later scene introduces a magical claim, it must be recorded as a new proposal and assessed separately from the existing case.
+
+### A1.6 A disagreement that can carry a scene
+
+One evening, the latch catches on the first attempt after Lio has checked it. Rena returns later and finds it loose again. Lio insists that the check was done correctly. Olan thinks the door has shifted and that the earlier success was temporary. Rena wonders whether the household's repeated attention to the entrance matters in some way, but she does not claim to know why.
+
+These are different statements, not competing facts of equal evidentiary type:
+
+- **Observation:** the latch caught earlier and did not catch later.
+- **Ordinary explanation:** the alignment may be inconsistent; the door or latch may need repair.
+- **Personal interpretation:** Rena wonders whether the repeated attention has significance.
+- **Actual cause:** unknown in this case.
+
+No character needs to be foolish or deceptive. Lio may have performed the check properly; the mechanism may still be unreliable. Rena's interpretation may be meaningful to her without being confirmed. Olan's practical explanation may be plausible without yet being demonstrated. The narrator must not quietly decide that magic is involved.
+
+### A1.7 Material limits and household consequences
+
+The household cannot immediately replace the latch. They can keep checking it, but temporary attention takes time and does not guarantee reliability. A more durable repair competes with other uses of money, materials, and labour. If the household asks a neighbour for a tool or seeks a craft worker, that interaction is a possible event in this case—not evidence of an established mutual-aid custom, repair trade, or neighbourhood institution.
+
+The practical problem can create consequences without supernatural punishment:
+- the last person to leave may need to check twice;
+- someone may be delayed because the door does not close cleanly;
+- a household member may resent always being the one who remembers;
+- a child may feel proud of learning the check, then embarrassed when it fails;
+- the household may postpone another purchase to pay for a repair;
+- a temporary fix may work for a while and then stop working;
+- an argument may concern who was responsible, even though no one intended the failure.
+
+If the check is missed, the consequence is the ordinary consequence of an unreliable door and a missed task. There is no magical penalty for neglect, no curse, and no assumption that the household's attention sustains the object.
+
+### A1.8 What this case teaches the worldbuilder
+
+The case is useful if it produces believable scenes in which:
+- ordinary care is visible as labour rather than background decoration;
+- responsibility can be shared, negotiated, resented, learned, or refused;
+- a person's practical competence is not confused with magical capacity;
+- an object can be a candidate focus without being established as a magical bearer;
+- people can disagree about meaning while agreeing on what they observed;
+- material scarcity changes what a household can do;
+- an unresolved cause remains unresolved without making the scene feel incomplete.
+
+It is not useful if it forces a magical event into every routine, treats household members as fixed role archetypes, or turns a mundane task into a universal ritual.
+
+### A1.9 Open questions for a later, evidence-led pass
+
+Do not answer these by default:
+- Is the door's unreliability merely mechanical, or will a later version introduce an independently evidenced unusual event?
+- Does any person in this household have a relevant innate capacity, learned practice, both, or neither?
+- Would any participant describe the check as magical, customary, practical, religious, or something else?
+- Would an outside observer classify it differently?
+- Does the household's location, construction material, climate, or local economy change the maintenance problem?
+- Is the latch repaired by a household member, a neighbour, a paid craft worker, or someone else?
+
+These questions are intentionally left open. They are not Owner decisions required to use the prototype.
+
+### A1.10 Disposition
+
+Keep A1 as a non-canon test case. It establishes no actual Osmerran household, family arrangement, entrance design, maintenance custom, magical bearer, magical operation, effect, cost, or penalty. Its only purpose is to test whether the existing household-upkeep lens can support ordinary-life storytelling while preserving evidentiary discipline.
