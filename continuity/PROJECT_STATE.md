@@ -393,3 +393,6 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 
 - Reconciled a minor timing ambiguity between the annual seasonal-cycle entry and the detailed Northern River flood-cycle entry. Colder/drier season remains generally low-flow, with a possible late-stage snowmelt contribution and/or continuation into the warming transition if suitable snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven peak remains in the moist season. The snowmelt dependency remains HYPOTHESIS; no elevation or river course was added.
+
+
+- Added a first relief-design test model to `continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md`: one connected eastern highland watershed complex with three distinct drainage faces. This is explicitly a non-canon test model, not a Master Bible status or adopted mountain arrangement. It sets no coordinates, elevations, ridge lines, river courses, or map geometry. It is the first candidate to test against the three catchments and the separately recorded waterways.
