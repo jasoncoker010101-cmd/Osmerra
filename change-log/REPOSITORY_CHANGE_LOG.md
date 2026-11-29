@@ -432,3 +432,10 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added adaptationism safeguards and identified historical case studies for practical magic, curse tablets, and magical manuscripts as future comparative research. These do not establish Osmerra-specific rules.
 - Clarified that evidence of social learning, experimental imitation, and claims of culture require different evidentiary standards. No species, mechanics, or status-bearing worldbuilding facts were added.
 - No Owner-level decision was necessary; a transformation-chain display remains optional rather than assumed. Overall completion remains approximately 30%.
+
+
+2026-11-28 — Owner decisions
+
+- Recorded Owner decision: magic can be both learned and innate. Detailed access rules and mechanics remain open.
+- Recorded Owner decision: individual transformation chains are optional bestiary content, included only where supported for a particular creature and kept separate from biological phylogeny.
+- No species, transformation mechanism, or magic mechanics were inferred from these decisions.
