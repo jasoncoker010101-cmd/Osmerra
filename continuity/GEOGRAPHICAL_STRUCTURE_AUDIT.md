@@ -51,7 +51,7 @@ Do not infer distances, bearings, elevations, coastline curvature, land widths, 
 
 ### 2.3 Drainage topology
 
-Three independent drainage systems are WORKING and must remain distinct:
+Three independent drainage systems are WORKING and must remain distinct. These are the three specifically recorded systems in the eastern-slope / Eastern Gulf framework, not proof that the whole Great Continent has only three drainage basins:
 
 1. **Westward system:** eastern slopes drain westward into the Inner Sea.
 2. **Eastward system:** the Eastern River basin drains independently across the eastern land belt to the open Eastern Ocean.
@@ -66,7 +66,7 @@ Other recorded river constraints:
 - The Northern River estuary is described as river-dominated, with a principal maintained channel, smaller secondary channels, a shifting shallow bar, and lower-estuary wetlands. Local tidal range remains open.
 - The small Deepwater Harbor stream is not a major navigable river.
 - The Eastern River's exact estuary position remains open.
-- The gulf-head river's source, route, mouth, and catchment remain open.
+- The gulf-head river's source, route, mouth, and catchment remain open. The River Mouth Port river is explicitly distinct from the Eastern River and gulf-head river; its classification among the three systems is unassigned, not a fourth system. The Northern River and Deepwater Harbor stream are separately recorded waterways whose relationship to the three-system framework must not be assumed.
 
 ## 3. Relief structure: what the drainage requires, and what it does not prove
 
@@ -152,6 +152,8 @@ The outline is deliberately schematic. Its hierarchy is an index of topics, not 
 | GS-10 | Earlier-to-present geographical correspondences and any transformation | Historical map evidence and explicit chronology | Yes |
 | GS-11 | Exact Fringe approach continuity | Regional geography development | Potentially |
 | GS-12 | Exact coast and margin geometry | Approved regional map developed from text constraints | Potentially |
+
+See [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md) for the detailed three-catchment topology tests and the unresolved status of the Northern River, River Mouth Port river, and Deepwater Harbor stream.
 
 ## 8. Work sequence — maps are a later output
 
