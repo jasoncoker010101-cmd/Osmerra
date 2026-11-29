@@ -1,12 +1,12 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `b1ce6a255a7dde4ae54413f91c0777d1599e4d20`, blob SHA `567f195633a7fb7ecd108e206a4116feb42fa93a`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `fc0b22dcf303ef3cc56e151caae4861c471b9c5c`, blob SHA `5723e0a064147e1192473343d8c58b0037a4725b`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The master contains 93 status-bearing entries: 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
-- All 93 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- The master contains 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- All 92 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
@@ -90,3 +90,5 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - The validator expected counts were updated to match. The records and dashboard derive their counts from the Master Bible and required no hard-coded count edits.
 
 - Removed the redundant 5b WORKING entry because it merely restated the already established Narrows–Gulf–Inner Sea connection. The current ocean-route conflict remains OPEN. The Master Bible now has 93 status-bearing entries: 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED.
+
+- Consolidated the duplicate legacy Estuary dredging and authority entry into a statusless pointer to the fuller Section G responsibility record. The current Master Bible now contains 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
