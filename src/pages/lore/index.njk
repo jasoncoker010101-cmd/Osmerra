@@ -7,6 +7,10 @@ permalink: /lore/index.html
 ---
 {% include "components/page-intro.njk" %}
 <div class="shell body-shell">
+  <section class="page-block split-section" aria-labelledby="grand-library-title">
+    <div><p class="eyebrow">Explore in first person</p><h2 id="grand-library-title">The Grand Library of Osmerra</h2><p class="section-intro">Walk the galleries and open volumes drawn from the same Master World Bible used in this index.</p></div>
+    <a class="text-link" href="{{ '/grand-library/' | url }}">Visit the Grand Library in 3D →</a>
+  </section>
   <section class="page-block" aria-labelledby="subjects-title">
     <div class="section-heading"><div><p class="eyebrow">01 / Browse</p><h2 id="subjects-title">Subject archives</h2><p class="section-intro">Explore one subject at a time, or <a href="{{ '/search/' | url }}">search across the whole archive</a>.</p></div></div>
     {% set archives = site.loreSections %}

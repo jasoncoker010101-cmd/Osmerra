@@ -1,0 +1,83 @@
+---
+permalink: /grand-library/index.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191410">
+<title>The Grand Library of Osmerra</title>
+<meta name="description" content="Explore the Grand Library in first person and read records drawn from the Master World Bible.">
+<link rel="icon" href="../assets/images/compass.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/grand-library.css">
+</head>
+<body>
+<main class="library" data-pagefind-ignore="all">
+  <div id="viewport" aria-hidden="true"></div>
+  <section id="entrance" aria-labelledby="library-title">
+    <div class="entry-brand"><img src="../assets/images/compass.svg" alt=""> OSMERRA <span> / </span> THE WORLD ARCHIVE</div>
+    <div class="entry-copy">
+      <p class="eyebrow"><span>✦</span> &nbsp; THE ARCHIVE IN THREE DIMENSIONS</p>
+      <h1 id="library-title">The Grand Library<br><span>of Osmerra</span></h1>
+      <p class="subtitle">An archive of the world, its history, peoples, creatures, and mysteries.</p>
+      <div class="entry-actions"><button id="enter" class="primary" type="button" disabled>Enter the Library <span aria-hidden="true">↗</span></button><a href="../index.html">Back to website</a></div>
+      <p id="load-status" role="status">Preparing the hall…</p>
+      <button id="browse" class="quiet" type="button" hidden>Browse the catalogue</button>
+    </div>
+    <div class="entry-footer"><span>THE GRAND HALL</span><span>01 / THRESHOLD</span></div>
+    <noscript>
+      <p>JavaScript is required for 3D exploration. You can still browse the <a href="../lore/index.html">Lore Library</a> or the <a href="../records/index.html">Source Records</a>.</p>
+      <ul>{% for book in grandLibrary.books %}<li>{{ book.title }}: {% for entry in book.entries %}<a href="../lore/{{ entry.category }}/index.html#{{ entry.slug }}">{{ entry.title }} ({{ entry.status }})</a>{% if not loop.last %}; {% endif %}{% endfor %}</li>{% endfor %}</ul>
+    </noscript>
+  </section>
+  <div id="hud" hidden inert>
+    <header class="hall-bar">
+      <div class="hall-location"><img src="../assets/images/compass.svg" alt=""><div><small>THE GRAND LIBRARY</small><span id="location">South entrance</span></div></div>
+      <nav aria-label="Library controls"><button id="catalogue-button" type="button">Catalogue</button><button id="settings-button" type="button">Settings</button><a href="../index.html">Exit <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <div id="crosshair" aria-hidden="true"></div>
+    <div id="look-area" aria-hidden="true"></div>
+    <div id="joystick" aria-hidden="true"><div></div></div>
+    <div class="context" id="context" hidden><span id="target-label"></span><button id="interact" type="button"></button></div>
+    <div class="foot-hud"><span id="controls-hint"></span><span id="guidance" role="status" hidden></span></div>
+  </div>
+  <dialog id="catalogue" aria-labelledby="catalogue-title">
+    <div class="drawer-head"><div><p class="eyebrow">THE SHELF INDEX</p><h2 id="catalogue-title">Catalogue</h2></div><button data-dismiss type="button" aria-label="Close catalogue">Close ×</button></div>
+    <p>Browse featured volumes by title, record text or status. Each chapter retains its original Bible status.</p>
+    <div class="catalogue-controls"><label>Search volumes<input id="query" type="search" placeholder="Try rivers, Shoma or OPEN"></label><label>Section<select id="category"><option value="">All sections</option>{% for section in grandLibrary.sections %}<option value="{{ section.id }}">{{ section.title }}</option>{% endfor %}</select></label></div>
+    <p id="result-count" role="status"></p><div id="results">
+      {% for book in grandLibrary.books %}
+      <article class="catalogue-row" data-section="{{ book.section }}"><p>{{ book.location }}</p><h3>{{ book.title }}</h3><p>{{ book.description }}</p>
+      {% for entry in book.entries %}<a href="../lore/{{ entry.category }}/index.html#{{ entry.slug }}">{{ entry.title }} ({{ entry.status }})</a>{% endfor %}</article>
+      {% endfor %}
+    </div>
+    <a href="../search/index.html">Search the full Osmerra archive ↗</a>
+  </dialog>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <div class="drawer-head"><div><p class="eyebrow">EXPLORATION</p><h2 id="settings-title">Settings</h2></div><button data-dismiss type="button">Close ×</button></div>
+    <div class="setting-list">
+      <label>Sound effects <input id="sound" type="checkbox"></label>
+      <label>Look sensitivity <input id="look" type="range" min=".45" max="2" step=".05"></label>
+      <label>Movement speed <input id="speed" type="range" min=".6" max="1.4" step=".05"></label>
+      <label>Graphics quality <select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+      <label>Reduce motion <input id="reduce" type="checkbox"></label>
+    </div>
+    <p>Desktop: WASD to walk, mouse or drag to look, E to interact. On touchscreens, use the left stick to walk and drag on the right to look. Aim at a gilt volume to pick it up.</p>
+    <button id="reset-position" type="button">Return to the entrance</button>
+  </dialog>
+  <dialog id="tutorial" aria-labelledby="tutorial-title">
+    <p class="eyebrow">VISITOR ORIENTATION</p><h2 id="tutorial-title">Welcome to the Grand Library</h2>
+    <p>Open the doors, then explore the hall. Aim at gilt books to read real Osmerra records, or use the catalogue to find a shelf or read immediately.</p>
+    <p id="tutorial-controls"></p><button class="primary" data-dismiss type="button">Got it</button>
+  </dialog>
+  <dialog id="reader" aria-labelledby="book-title">
+    <div class="drawer-head"><div><p id="book-section" class="eyebrow"></p><h2 id="book-title"></h2></div><button id="close-book" type="button">Close book ×</button></div>
+    <div class="book-spread" id="spread"><section id="left-page" tabindex="0" aria-label="Left page"></section><section id="right-page" tabindex="0" aria-label="Right page"></section></div>
+    <footer class="book-controls"><button id="prev" type="button" aria-label="Previous page">← <span>Previous</span></button><button id="contents" type="button">Contents</button><span id="pagination" aria-live="polite"></span><button id="next" type="button" aria-label="Next page"><span>Next</span> →</button></footer>
+  </dialog>
+</main>
+<script type="importmap">{"imports":{"three":"../assets/three/three.module.js"}}</script>
+<script type="module" src="../assets/js/grand-library/app.mjs"></script>
+</body>
+</html>
