@@ -442,3 +442,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Important limitation: exact river routes and divide geometry remain OPEN. The broad separated arrangement of southern ranges is WORKING, but their precise positions remain PROPOSAL; their ability to carry lower divide corridors is undetermined, not proven or disproven.
 - River Mouth Port river remains OPEN/unassigned; Northern River snowmelt remains conditional on unresolved Northern Ridge placement/elevation; Deepwater Harbor stream remains local.
 - No Master Bible status, accepted geography, coastline, elevation, river course, or map geometry changed. Next: reconcile remaining written range/High Country descriptions, then proceed to climate compatibility only after the terrain constraints are sufficiently bounded.
+
+
+## 2026-11-29 — Blender terrain pipeline and geographic verification register
+
+- Added `scripts/blender/build_osmerra_scene.py`, a Blender source generator that creates a dense candidate terrain mesh, elevation-tinted materials, separated candidate mountain masses, ocean/water surfaces, and coastline edge treatment. The public build exports a GLB for the interactive tablet-friendly Three.js viewer.
+- The generated scene is explicitly a visual candidate. Its local-space outline and ridge positions are illustrative and are not verified or approved geography. It does not assign canonical elevations, rivers, watershed lines, scale, or coordinates.
+- Added `geography/GEOGRAPHIC_VERIFICATION_REGISTER.md` to distinguish text-supported relationships, spatial representation, physical validation, and Owner review. It records the missing authoritative source-map asset and the sequence required for a verified atlas.
+- Added `scripts/verify-geography.js` and `npm run check:geography` to automatically protect Master Bible statuses, drainage destinations, catchment separation, and explicit map uncertainty during site builds. These are continuity checks, not spatial verification.
+- Updated the public Map Room to load the Blender-generated GLB, offer terrain/elevation/wireframe views, improve the model stage for tablet/desktop, link the verification register and Blender source, and hide placeholder river paths by default.
+- Updated the Map Register and feature registry to document the generated candidate and the source/verification gap.
+- No Master Bible status or accepted geography changed. The current public model remains a detailed candidate, not a geographically verified map.
+- Next: complete the written relief/range reconciliation, then develop candidate spatial geometry with explicit proposal provenance and run drainage/climate compatibility tests. Recover and register the Owner's source map if available; compare it before claiming spatial verification.
