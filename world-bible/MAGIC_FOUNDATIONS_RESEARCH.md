@@ -6,11 +6,11 @@
 ## 1. Existing setting constraints
 
 The Master Bible currently establishes only that:
-- Magic is one of three descendant-tradition categories, alongside martial arts/murim and cultivation. The Bible does not establish whether these traditions are learned disciplines, innate capabilities, or mixed forms; learning, access, and transmission remain questions for research.
+- Magic is one of three descendant-tradition categories, alongside martial arts/murim and cultivation. Owner-established CANON: magic can be both innate and learned. The relative prevalence, overlap, manifestations, mechanisms, access conditions, and transmission patterns remain open.
 - These traditions share historical descent from one older system.
 - The older system's exact original nature is deliberately unknowable. Do not attempt to reconstruct its ontology, function, mechanism, users, access conditions, or limits.
 - Shared ancestry does not establish a shared present-day source, mechanism, compatibility, or equal historical proximity.
-- Magic's present-day effects, practitioners, access, methods, teaching, institutions, regional variation, costs, limitations, and detailed history remain OPEN.
+- Owner-established CANON: magic may potentially be borne by persons, creatures, objects, places, or other entities; this does not establish any actual example. Present-day effects, practitioners, specific bearers, methods, teaching, institutions, regional variation, costs, limitations, and detailed history remain OPEN.
 - Dungeon/hunter practices, RPG-like structures, and creature evolution are related setting elements but are not to be collapsed into the magic tradition. Shoma's EVOLVE command and level-10 branching are Shoma-specific and must not be generalized.
 
 No magic mechanics are added or promoted by this dossier.
@@ -630,3 +630,138 @@ The four directions are sufficiently distinct to investigate, but they are not y
 6. whether the four directions are actually distinct in Osmerra or merely different ways of describing one practice.
 
 No Owner decision is requested in this stage.
+
+
+## Second Worldbuilder review — structural reconciliation (2026-11-28)
+
+### Review disposition
+
+The Second Worldbuilder correctly identified that the original four proposals were not parallel categories. Custodial, addressing, and cooperative proposals describe possible relationship structures; craft/preparation describes an activity mode that can occur within any of those relationships. The first three also tend to presume a separate counterpart, leaving open the possibility of direct practice involving materials or a person without an assumed other agent.
+
+Retain the useful ideas, but do not preserve the original four as four equivalent branches, schools, or subdivisions. Treat them as research dimensions that may intersect. A single practice may occupy several dimensions, and a practice may not fit any current category.
+
+### Three analytical dimensions
+
+1. **Locus / bearer question:** Where, if anywhere, does the relevant capacity reside? Candidate categories follow the Owner-established scope: person, creature, object, place, other entity, or unknown/not applicable. A location may instead be a setting, route, target, medium, referent, or socially significant place; it is not a bearer merely because practice occurs there.
+2. **Relational configuration:** What relationship, if any, structures the practice? Candidate analytical descriptions include custodial (care or maintenance), addressive (appeal or communication), cooperative (participation with another entity), direct (no separate agent or counterpart assumed), and collective (multiple participants). These are not mutually exclusive, and no one configuration is established as an Osmerran rule.
+3. **Activity / operation:** What are participants doing? Research categories include making, selecting, preparing, arranging, diagnosing, identifying, protecting, avoiding, maintaining, repairing, teaching, observing, or other actions found in evidence. These describe activity, not supernatural mechanism.
+
+**Cross-cutting context fields:** household/workplace/community/travel or other setting; scale and frequency; life-course stage; labour and material inputs; knowledge and access; authority and legitimacy; economic exchange; ecological and seasonal constraints; event/effect/attribution/actual-cause status; evidence and uncertainty.
+
+### Additional research directions identified by the review
+
+- Household and lay practice: ordinary routines, household members, neighbours, workplaces, and the relation between domestic and public practice.
+- Diagnosis, identification, and protection: how people notice a problem, distinguish ordinary from suspected magical causes, assess evidence, choose a response, and decide when to stop or seek other help.
+- Social position and reputation: trust, suspicion, accusation, recognition, dependence, status, and unequal exposure to social consequences.
+- Place-centred practice: distinguish a place as context, route, boundary, target, medium, remembered location, alleged agent's location, or possible bearer.
+- Communal, seasonal, avoidance, and taboo practices: keep these available as research questions without assuming that any exist.
+
+These additions are not new traditions or canon facts. They widen the questions the research can ask.
+
+### Important distinction: diagnosis is not automatically divination
+
+N. P. Heeßel's study of the Babylonian Diagnostic Handbook compares medical diagnosis and divinatory interpretation and argues that their logic differs substantially in that particular corpus. This is a useful warning against treating every method of finding hidden causes as one activity. In Osmerra, record separately: observation, ordinary diagnosis, interpretation of signs, divinatory claims (if any), magical detection (if independently established), and actual causal assessment. The source does not establish that Babylonian diagnosis was modern science, nor does it establish any Osmerran diagnostic method.
+
+### Everyday-life research test
+
+Every developed practice should be tested against:
+- recurring ordinary needs and the alternatives people use when the practice is unavailable;
+- who performs the work, who benefits, who maintains materials or relationships, and who bears the burden;
+- time, skill, training, access, permission, recognition, and reliability;
+- household roles, age, disability, care responsibilities, travel, work schedules, and community obligations where relevant;
+- procurement, repair, quality, compensation, ownership, liability, and trade where relevant;
+- legal treatment, authority, reputation, trust, suspicion, and conflict where relevant;
+- seasonal availability, habitat, geography, distance, and ecological effects where relevant;
+- what happens when a practice fails, is disputed, misunderstood, interrupted, or cannot be performed.
+
+Do not assume all these issues arise in every practice. They are prompts for evidence-led development.
+
+### Nonhuman participation safeguards
+
+Cooperation, agency, intelligence, communication, social learning, culture, and institution-building are distinct claims. A creature's participation must be grounded in its established anatomy, physiology, life history, sensory abilities, behaviour, ecology, and observed interaction. Do not infer human-style language, loyalty, morality, ownership relations, social institutions, or shared intentions from mere proximity or apparent cooperation. In-world human accounts may be mistaken or incomplete. Record observable behaviour separately from human interpretation and from any authorially established magical cause.
+
+### Innate and learned access
+
+The three dimensions do not prescribe one access route. For each practice, investigate separately whether capacity is innate, learned, mixed, acquired, socially recognized, permitted, or unknown. An innate capacity need not imply hereditary bloodline, and a learned activity need not require formal instruction. A practice may require knowledge without requiring innate capacity, or involve innate capacity without a learned procedure; neither pattern is universal. The Owner's broad CANON that magic can be both innate and learned remains unchanged.
+
+### Continuity safeguards
+
+- All framework changes concern magic only. They do not extend the Owner's non-person-bearer decision to murim or cultivation.
+- The older system remains deliberately unknowable. No new practice is linked to its original mechanism, users, ontology, or function.
+- No actual magical bearer, agent, object, place, creature, effect, cost, limit, institution, or regional distribution is established by this review.
+- Historical examples document human practices, beliefs, material culture, and social relations. They do not prove real-world supernatural efficacy and are not templates to copy.
+
+### Research sources added or clarified
+
+- Kristin De Lucia. 2014. “Everyday Practice and Ritual Space: The Organization of Domestic Ritual in Pre-Aztec Xaltocan, Mexico.” *Cambridge Archaeological Journal* 24(3): 379–403. DOI: https://doi.org/10.1017/S0959774314000511. Combines household archaeology, burials, and ethnohistory to study commoner domestic practice and its political relationship with later state ritual. It supports questions about household practice, collective memory, and political appropriation; it does not establish magical efficacy or an Osmerran household form.
+- Alexandra Sofroniew. 2026. “Roman Domestic Religion: Questions of Transformation and Continuity.” *Material Religion* 22(2): 205–224. DOI: https://doi.org/10.1080/17432200.2026.2660581. Uses archaeological, epigraphic, and literary evidence to examine household objects, participants, and the overlap between domestic, workplace, neighbourhood, and civic practice. Roman evidence is historically specific and interpretively contested; it is not a model to transplant.
+- Julia A. Hendon. 1996. “Archaeological Approaches to the Organization of Domestic Labor: Household Practice and Domestic Relations.” *Annual Review of Anthropology* 25: 45–61. DOI: https://doi.org/10.1146/annurev.anthro.25.1.45. Reviews household archaeology, craft specialization, gender, and domestic labour. It supports examining how household work is valued and connected to wider society; it does not prescribe Osmerran household roles.
+- Jasper Waugh-Quasebarth. 2021. “Learning and Labor in Ethnographic Apprenticeship.” *Anthropology of Work Review* 42(2): 108–119. DOI: https://doi.org/10.1111/awr.12223. A situated study of luthier apprenticeship and embodied craft knowledge. It supports examining learning through participation and labour; it does not imply every craft or magical practice uses apprenticeship.
+- Nicky Gregson, Alan Metcalfe, and Louise Crewe. 2009. “Practices of Object Maintenance and Repair: How Consumers Attend to Consumer Objects within the Home.” *Journal of Consumer Culture* 9(2). DOI: https://doi.org/10.1177/1469540509104376. Ethnographic research on cleaning, quick repair, and restoration in households. It supports treating maintenance as recurring labour with social consequences; it concerns contemporary household objects, not magic.
+- “Repair, Consumption, and Sustainability: Fixing Fragile Objects and Maintaining Consumer Practices.” *Journal of Consumer Research* 49(2) (2022): 229–251. DOI: https://doi.org/10.1093/jcr/ucab067. Ethnographic research on repair and the continuation or disruption of everyday practices. It supports asking how repair affects routines, waste, and service relationships; it does not establish magical repair.
+- N. P. Heeßel. 2004. “Diagnosis, Divination and Disease: Towards an Understanding of the Rationale behind the Babylonian Diagnostic Handbook.” *Studies in Ancient Medicine* 27: 97–116. It distinguishes diagnostic and divinatory reasoning in a specific Babylonian corpus. It supports keeping these analytical categories separate; it does not prove ancient diagnosis was equivalent to modern science.
+- Ruth M. Van Dyke. 2019. “Archaeology and Social Memory.” *Annual Review of Anthropology* 48: 207–225. DOI: https://doi.org/10.1146/annurev-anthro-102218-011051. Reviews archaeological work on place, memory, habitual practice, monuments, and contested pasts. It supports asking how repeated practices and locations shape social memory; it does not establish that places possess supernatural power.
+- Edward Swenson. 2024. “Debating Archaeological Essentials: Rethinking Place, Time, Repetition, Difference, and Representation.” *World Archaeology* (published online 26 November 2024). DOI: https://doi.org/10.1080/00438243.2023.2426369. Reviews methodological and ethical issues in archaeological interpretations of place and repeated practice. It supports caution about typologies and representations; it does not provide a universal theory of place.
+
+---
+
+## Ordinary-life practice prototypes — research-led PROPOSALS ONLY (2026-11-28)
+
+**Purpose:** Move from abstract classification to concrete, contrasting story-use models. These are conditional design exercises. They do not claim that any such practice, effect, bearer, or institution currently exists in Osmerra. They are not CANON and do not introduce mechanics.
+
+### Prototype A — Household upkeep and shared responsibility
+
+**Situation for design testing:** A household has a recurring responsibility connected to a candidate object, location, or other possible bearer. The practice may be part of ordinary upkeep rather than a dramatic emergency.
+
+**Questions:** Who notices when attention is due? Who performs the work? Is the task shared, assigned, paid, taught, or simply expected? Do children learn by watching? Does travel or illness require another person to take over? Do household members agree about what the practice means? Is the candidate entity actually a bearer, or is the practice socially meaningful without that being true?
+
+**Story value:** responsibility, unequal labour, family expectations, intergenerational knowledge, absence, neglect, and disputes about who should care.
+
+**Guardrails:** Do not assume neglect causes a magical penalty; do not assume the household owns the candidate entity; do not assume a shrine, offering, deity, or universal household rite.
+
+### Prototype B — Craft, preparation, and repair
+
+**Situation for design testing:** A worker makes, selects, prepares, repairs, or evaluates a material used in a practice. The maker may be distinct from the operator, bearer, commissioner, or recipient.
+
+**Questions:** What is ordinary craft skill and what, if anything, is specifically magical knowledge? Is the process learned through observation, participation, instruction, or another route? Who supplies materials? How are workmanship and reliability judged? Who pays for time and repairs? Can a damaged item be repaired as an ordinary object even if its alleged magical role is disputed? Who is liable when a commissioned item fails?
+
+**Story value:** apprenticeship, skilled labour, undervalued work, material shortages, quality disputes, repair, trade, migration, and disagreements between maker and user.
+
+**Guardrails:** Do not turn every crafted object into an enchanted item; do not assume rare materials or secret recipes; do not infer that making an object creates a bearer or guarantees an effect.
+
+### Prototype C — Diagnosis, identification, and response
+
+**Situation for design testing:** A person or community encounters an unexplained problem and must decide whether it has an ordinary cause, a suspected magical cause, or an unknown cause.
+
+**Questions:** What was actually observed? Who interprets it? What evidence distinguishes a reliable finding from rumour or coincidence? Are ordinary explanations checked first, alongside or after attributed magical explanations? Can different specialists disagree? What happens if the cause remains unknown? What non-magical alternatives are available?
+
+**Story value:** uncertainty, competing expertise, false accusation, trust, urgent decisions, conflicting evidence, and the difference between a correct observation and an incorrect explanation.
+
+**Guardrails:** Do not assume a universal diagnostic power, divination, magical detection, or guaranteed answer. Keep observed event, interpretation, attribution, and actual cause separate.
+
+### Prototype D — Place, route, and community practice
+
+**Situation for design testing:** A repeated practice is associated with a location, route, boundary, or meeting place. The location may be important because of access, memory, geography, social history, or a claimed magical role.
+
+**Questions:** Is the place merely a setting, a target, a medium, a route, a remembered location, or an actual bearer? Who can access it? Does the practice depend on season, travel, weather, or local materials? Does it bring neighbours together or create disputes over access? How do roads, settlement changes, land use, or displacement affect continuity?
+
+**Story value:** belonging, contested access, local memory, community obligations, travel, land use, and the tension between inherited practice and changing geography.
+
+**Guardrails:** Repeated use does not prove magical power; a meaningful place is not automatically a bearer; do not assign sacred geography or fixed seasonal rites without evidence.
+
+### Prototype comparison
+
+| Prototype | Main focus | What makes it distinct |
+|---|---|---|
+| A. Household upkeep | Recurring care and shared responsibility | The unit of action is a household or close community |
+| B. Craft and repair | Skilled work and material processes | The unit of action is production, preparation, or maintenance |
+| C. Diagnosis and response | Knowledge under uncertainty | The unit of action is interpreting a problem and choosing a response |
+| D. Place and community | Location, access, and repeated practice | The unit of action is organised around a place or route |
+
+The prototypes can overlap. For example, a household may commission a craftsperson, ask someone to investigate a problem, or maintain a location. Such overlap is a feature of the framework, not a reason to force the practices into one branch.
+
+### Lead assessment and next development order
+
+Develop A and B first because they expose ordinary labour, care, learning, materials, and economic relationships without requiring an assumed supernatural agent. Develop C alongside them as an epistemic discipline: it prevents characters and the world bible from confusing observations with explanations. Develop D after checking Osmerra's geography and settlement records so place-based examples do not accidentally invent locations, routes, or regional customs. Defer detailed co-practice until relevant creature biology and behaviour have been developed.
+
+No Owner decision is required at this stage. All four prototypes remain proposals for research and comparison. The three Owner-established magic CANON decisions remain unchanged: magic can be innate and learned; individual bestiary transformation chains are optional and separate from biological phylogeny; and possible non-person bearers apply to magic alone, not murim or cultivation. The older system remains deliberately unknowable.
