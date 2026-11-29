@@ -211,10 +211,20 @@ function renderSpread(animate=true){
   leaf($("right-page"),step===2?all[index+1]:null,index+1);
   $("prev").disabled=index===0;$("next").disabled=index+step>=all.length;
   $("pagination").textContent=`${index+1}${step===2&&index+1<all.length?"–"+(index+2):""} / ${all.length}`;
+  requestAnimationFrame(checkPageOverflow);
   if(animate&&!prefs.reduce){
     $("spread").animate([{transform:"perspective(1200px) rotateY(-2.5deg)",opacity:.72},{transform:"none",opacity:1}],
       {duration:250,easing:"cubic-bezier(.2,.7,.2,1)"});
   }
+}
+function checkPageOverflow(){
+  if(!$("reader").open)return;
+  const note=$("scroll-note");
+  // Evaluate with the note hidden first so its own height cannot trigger it.
+  note.hidden=true;
+  note.hidden=!["left-page","right-page"].some(id=>{
+    const page=$(id);return !page.hidden&&page.scrollHeight>page.clientHeight+2;
+  });
 }
 function go(index){
   const active=document.activeElement;
@@ -239,7 +249,7 @@ $("close-book").addEventListener("click",finishReading);
 $("reader").addEventListener("cancel",e=>{e.preventDefault();finishReading();});
 document.addEventListener("keydown",e=>{
   if(!$("reader").open)return;
-  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||!window.getSelection()?.isCollapsed||/^(INPUT|SELECT|TEXTAREA|SUMMARY|A)$/.test(e.target.tagName))return;
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||window.getSelection()?.isCollapsed===false||e.target.isContentEditable||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
   if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();turn(e.key==="ArrowLeft"?-1:1);}
   if(e.key==="Home"){e.preventDefault();go(0);}
 });
@@ -247,6 +257,8 @@ $("prev").addEventListener("click",()=>turn(-1));
 $("next").addEventListener("click",()=>turn(1));
 $("contents").addEventListener("click",()=>go(0));
 wide.addEventListener("change",()=>renderSpread(false));
+window.addEventListener("resize",checkPageOverflow);
+document.fonts.ready.then(checkPageOverflow);
 
 function aimed(item){
   aim=item;$("context").hidden=!item;

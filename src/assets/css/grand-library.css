@@ -141,6 +141,7 @@ input[type=search],select{display:block;min-width:0;min-height:44px;padding:.36r
 .chapters button.chapter:hover{background:#dec19888}
 .book-controls{display:flex;justify-content:center;align-items:center;gap:7px;color:var(--ivory)}
 .book-controls button{font-size:var(--sm);min-height:44px}
+#scroll-note{margin:0 0 5px;text-align:center;color:var(--gold);font-size:var(--xs)}
 #pagination{font-size:var(--xs);white-space:nowrap;min-width:5ch;text-align:center;color:var(--gold)}
 @media(max-width:759px){
   #entrance{background:linear-gradient(90deg,#17100ff0,#2418108f 57%,#1a120c43),linear-gradient(0deg,#1a120ff2 1%,transparent 47%,#22160e8e)}

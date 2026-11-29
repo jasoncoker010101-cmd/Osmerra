@@ -11,6 +11,7 @@ permalink: /grand-library/index.html
 <meta name="description" content="Explore the Grand Library in first person and read records drawn from the Master World Bible.">
 <link rel="icon" href="../assets/images/compass.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/grand-library.css">
+<noscript><style>#enter,#load-status{display:none!important}</style></noscript>
 </head>
 <body>
 <main class="library" data-pagefind-ignore="all">
@@ -74,7 +75,10 @@ permalink: /grand-library/index.html
   <dialog id="reader" aria-labelledby="book-title">
     <div class="drawer-head"><div><p id="book-section" class="eyebrow"></p><h2 id="book-title"></h2></div><button id="close-book" type="button">Close book ×</button></div>
     <div class="book-spread" id="spread"><section id="left-page" tabindex="0" aria-label="Left page"></section><section id="right-page" tabindex="0" aria-label="Right page"></section></div>
-    <footer class="book-controls"><button id="prev" type="button" aria-label="Previous page">← <span>Previous</span></button><button id="contents" type="button">Contents</button><span id="pagination" aria-live="polite"></span><button id="next" type="button" aria-label="Next page"><span>Next</span> →</button></footer>
+    <div>
+      <p id="scroll-note" hidden>Scroll within the page to read more.</p>
+      <footer class="book-controls"><button id="prev" type="button" aria-label="Previous page">← <span>Previous</span></button><button id="contents" type="button">Contents</button><span id="pagination" aria-live="polite"></span><button id="next" type="button" aria-label="Next page"><span>Next</span> →</button></footer>
+    </div>
   </dialog>
 </main>
 <script type="importmap">{"imports":{"three":"../assets/three/three.module.js"}}</script>
