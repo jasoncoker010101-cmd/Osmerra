@@ -20,4 +20,16 @@ A status describes the maturity and adoption of a worldbuilding decision, not ho
 
 ## Public visibility
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:f3947359f1c13c10971f1eb1aba6d9d28a00470e9e0e97012586f97243b450d2 -->
+
 This repository is public. Do not put private information, credentials, personal data, or material that the user has not approved for public release here.
+
+## Website build and publishing
+
+The atlas is built from `src/` and the Master World Bible. With the Node version in `.nvmrc`, run `npm ci`, `npm run validate`, `npm run build`, `npm run check:links`, and `npm run check:entries`. Serve the generated `_site/` directory at the `/Osmerra/` path to preview its links and search.
+
+In GitHub Pages settings, select **GitHub Actions** as the source before publishing the atlas. The **Deploy Osmerra to GitHub Pages** workflow publishes the validated `_site/` artifact. Branch source `main:/` serves the older root dashboard instead. After publishing, check the public homepage, one lore entry, Open Questions, and search.
+
+<!-- /coderabbit-ai-generated:v1 -->

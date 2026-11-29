@@ -13,7 +13,7 @@ permalink: /maps/index.html
     <div>
       <p class="eyebrow">Map register</p>
       <h2 id="map-status-heading">Awaiting a verified map</h2>
-      <p>No map image or source file is currently tracked in the repository. The compass here is an illustration; it does not show terrain, distance, or the position of any place.</p>
+      <p>No map image or source file is currently tracked in the repository. The relief study is decorative and does not represent Osmerra’s geography.</p>
       <a class="text-link" href="{{ site.sourceBase }}world-bible/MAP_REGISTER.md">Read the Map Register {{ icon("arrow", 19) }}</a>
       <a class="text-link" href="{{ '/lore/atlas/' | url }}">Explore the geography in writing {{ icon("arrow", 19) }}</a>
     </div>
@@ -22,6 +22,10 @@ permalink: /maps/index.html
     <p class="eyebrow">Research record</p>
     <h2 id="paired-heading">The paired map project</h2>
     <p>The project aims to document Osmerra at two points in its history. The earlier map’s exact period and whether a geographical transformation occurred remain unresolved.</p>
+    <div class="map-periods">
+      <div><p class="eyebrow">Earlier reference</p><h3>Earlier Osmerra</h3><p>The exact snapshot remains open.</p></div>
+      <div><p class="eyebrow">Later reference</p><h3>Present-day Osmerra</h3><p>The present-day geography is the later point of comparison.</p></div>
+    </div>
     {% if atlas.pairedMap %}<a class="text-link" href="{{ atlas.pairedMap.url | url }}">Read the paired map record {{ icon("arrow", 19) }}</a>{% endif %}
   </section>
 </div>

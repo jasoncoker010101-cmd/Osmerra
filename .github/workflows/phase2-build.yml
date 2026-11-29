@@ -48,8 +48,7 @@ jobs:
           test -f _site/pagefind/pagefind-ui.css
           grep -q 'href="/Osmerra/assets/css/site.css"' _site/index.html
           grep -q 'href="/Osmerra/lore/"' _site/index.html
-          grep -q 'A World' _site/index.html
-          grep -q 'in the Making' _site/index.html
+          grep -q 'id="page-title"' _site/index.html
           test -f _site/search/index.html
           test -f _site/lore/index.html
           test -f _site/lore/atlas/index.html

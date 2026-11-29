@@ -15,6 +15,9 @@ eleventyComputed:
 {% set intro = section.description %}
 {% include "components/page-intro.njk" %}
 <div class="shell body-shell">
+  <nav class="page-block archive-nav" aria-label="Browse archives">
+    {% for item in site.archiveSections %}<a href="{{ item.url | url }}"{% if item.key == section.key %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+  </nav>
   {% if section.key == "atlas" %}
   <section class="page-block" aria-labelledby="atlas-start">
     <div class="section-heading"><div><p class="eyebrow">Start here</p><h2 id="atlas-start">Places in the atlas</h2></div>
@@ -44,6 +47,7 @@ eleventyComputed:
           <option value="">All statuses</option>
           {% for item in records.statusCounts %}<option value="{{ item.title }}">{{ item.title }}</option>{% endfor %}
         </select></div>
+        <button class="filter-clear" type="button" data-entry-clear>Clear</button>
       </div>
       <p class="entry-count" data-entry-count role="status">{{ sectionEntries | length }} {% if sectionEntries | length == 1 %}entry{% else %}entries{% endif %}</p>
       <div class="entry-list" {% if section.key != "open-questions" %}data-pagefind-body{% endif %}>
@@ -68,8 +72,5 @@ eleventyComputed:
       {% endif %}
     </section>
   </div>
-  <nav class="page-block archive-nav" aria-label="More archives">
-    {% for item in site.archiveSections %}{% if item.key != section.key %}<a href="{{ item.url | url }}">{{ item.title }} {{ icon("arrow", 17) }}</a>{% endif %}{% endfor %}
-  </nav>
 </div>
 <script src="{{ '/assets/js/entry-filters.js' | url }}" defer></script>

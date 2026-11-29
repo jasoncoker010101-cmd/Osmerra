@@ -1,11 +1,10 @@
 {% from "components/icons.njk" import icon %}
 <ul class="archive-list">
 {% for item in archives %}
+  {% set entryCount = records.categories[item.key] | length %}
   <li id="{{ item.key }}-card"><a href="{{ item.url | url }}">
-    <span class="archive-icon">{{ icon(item.icon, 27) }}</span>
-    <span><strong>{{ item.title }}</strong><span class="archive-description">{{ item.description }}</span></span>
-    {% set entryCount = records.categories[item.key] | length %}
-    <span class="archive-count">{{ entryCount }} {% if entryCount == 1 %}entry{% else %}entries{% endif %}</span>
+    <span class="archive-card-top"><span class="archive-icon">{{ icon(item.icon, 25) }}</span><span class="archive-count">{{ entryCount }} {% if entryCount == 1 %}entry{% else %}entries{% endif %}</span></span>
+    <strong>{{ item.title }}</strong><span class="archive-description">{{ item.description }}</span>
     <span class="archive-arrow">{{ icon("arrow", 19) }}</span>
   </a></li>
 {% endfor %}
