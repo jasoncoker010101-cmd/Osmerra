@@ -384,3 +384,9 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Reordered the Physical-World Constraint Register and Master Coverage Roadmap accordingly. Source-map recovery is now opportunistic evidence gathering, not a critical-path gate.
 - No Master World Bible status, accepted geographical decision, or Owner-level decision was changed. No map geometry, coordinate, elevation, or planetary parameter was invented.
 - Current next task: contradiction and dependency reconciliation across the Master Bible's geographical entries, followed by a text-first drainage-topology design exercise.
+
+
+- Added `continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md` after reviewing the full geography, rivers/coastlines, climate, and consolidated geometry sections of Draft 2.4. The assessment preserves the three specifically recorded eastern-slope / Eastern Gulf drainage systems without assuming they exhaust all continental drainage.
+- Explicitly retained the Northern River and Deepwater Harbor stream as separately recorded waterways. The River Mouth Port river remains distinct from the Eastern River and gulf-head river; its classification among the three systems is unassigned, not a fourth system.
+- Identified the three pairwise watershed separations required by the three-catchment topology (west/east, east/south, west/south), while leaving exact divides and junction geometry unresolved.
+- No Master Bible statuses or accepted geographical decisions changed. No new geography, river course, elevation, or map geometry was adopted.
