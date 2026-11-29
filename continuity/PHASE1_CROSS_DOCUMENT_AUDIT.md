@@ -113,15 +113,17 @@ No unsupported temperature, rainfall, wind-speed, discharge, evaporation, salini
 
 ## 5. Map-source and website verification
 
-The current repository tree contains 65 tracked paths. It contains no authoritative Osmerra map or map source file. The `contour-study.svg` used in the Map Room is explicitly labelled “Decorative illustration · No map data”; it is not a geographical source.
+The repository tree contained 65 tracked paths before this audit report was added; the current tree contains 66. It contains no authoritative Osmerra map or map source file. The `contour-study.svg` used in the Map Room is explicitly labelled “Decorative illustration · No map data”; it is not a geographical source.
 
 The map-first ordering in earlier Phase 1 text was inconsistent with the later text-first clarification. The current roadmap and Project State now make text-first geographical and watershed work the critical path. Source-map recovery is opportunistic and remains useful for later historical comparison and visual verification.
 
-The latest `main` commit checked was `da49b37bea6830a312a8955b52c44015751f0ed2`.
+The pre-audit `main` baseline checked was `da49b37bea6830a312a8955b52c44015751f0ed2`; both workflows passed on that baseline. The cross-document audit commit and the subsequent link-audit correction each triggered fresh workflow runs; the latest head's results are checked separately.
 
 - **Deploy Osmerra to GitHub Pages:** success. The build job passed runtime verification, dependency installation, Master Bible validation, static-site build, generated link/entry checks, and artifact upload. The publish job also succeeded.
 - **Osmerra Site Build and Verify:** success. Runtime verification, dependency installation, Master Bible validation, static-site/Pagefind build, generated link/asset/search/base-path checks, and preview artifact upload all succeeded.
 - Earlier rapid-push deployment runs were cancelled by the workflow concurrency setting; the latest `main` commit's deployment succeeded.
+
+All 14 tracked Markdown files were checked for relative links against the repository tree; no missing relative link targets were found.
 
 The repository has two workflows that both build on pushes to `main`. This creates a redundant build, but the second workflow also creates a separate preview artifact and supports two additional branches. No workflow change was made because its separate preview purpose may be intentional and both current-head runs succeeded.
 
