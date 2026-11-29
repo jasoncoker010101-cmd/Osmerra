@@ -150,3 +150,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Overview creation commit: b35b34f7931a7a018774bcf4b65e876b3bd74c54.
 - README overview-link commit: 51f1effb28690d3f23dffe191ce5aa27db40ed75 (blob e7eff00320f14e56347dedf314144e15f0107dc7).
 - Build and Pages deployment verification for the final branch head is pending.
+
+## 2026-11-28 — Map traceability register
+
+- Added world-bible/MAP_REGISTER.md to document the current absence of tracked map assets and establish the metadata required when maps are added. It does not infer map contents or add geographical decisions.
+- Added the Map Register link to README.md.
+- Map Register creation commit: 8bdacad08ac078d649f23b63ab6bf71e0f59c69e.
+- README link commit: 23d47fa61cb7bffcaa52e8e247566ed9c1403df6 (blob b68f59e638fc7d88de176862bcd2d394650cc53c).
+- Final validation and Pages deployment for the updated repository head are pending.
