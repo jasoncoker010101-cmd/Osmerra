@@ -456,3 +456,4 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added locus/bearer, agent, medium, target, context, plurality/classification, regulation, and legitimacy as open research dimensions.
 - Added qualified comparative references to Mameli & Bateson, Griffiths et al., Lave & Wenger, Evans-Pritchard, and Novellino. Recorded limitations to prevent direct transplantation into Osmerra.
 - No mechanics or new canon facts were added. The Owner's broad decision that magic can be both innate and learned remains unchanged; its precise meaning and non-person bearers remain OPEN.
+undefined
