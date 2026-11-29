@@ -6,7 +6,7 @@
 
 - Draft 2.4 is the active consolidated working record.
 - The current Master Bible reconciliation records 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. Historical counts elsewhere in the document are retained as dated audit records, not current totals.
-- All 102 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- All 92 current status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
