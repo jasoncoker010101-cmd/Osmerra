@@ -744,3 +744,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Recorded qualitative relative-relief requirements without assigning numerical elevations, slopes, or distances.
 - Verified commit `caac7661e579d34ba28a58dc1465257fb5d57af7`: GitHub Pages validation/build/deployment and the parallel build/Pagefind/preview workflow both completed successfully.
 - No Master Bible status or accepted geographical decision changed.
+
+
+## 2026-11-28 — Candidate relative relief profile
+
+- Added `continuity/CANDIDATE_RELATIVE_RELIEF_PROFILE.md`, a text-first candidate model for the eastern highland watershed complex.
+- The model uses a stepped, discontinuous divide complex rather than assuming a continuous mountain chain: eastern highland spine, High Country transition, Gulf East upland segments, and lower Narrows-side divide corridor.
+- Tested catchment directions, Gulf East valley placement, the independent Eastern River corridor, the gulf-head lowland transition, and compatibility with the WORKING separated southern mountain ranges.
+- Kept lower divide corridors/saddles explicitly hypothetical; no actual saddle, elevation, crest, river course, or coastline adjustment is asserted.
+- Preserved the unresolved Northern River and River Mouth Port river classifications and the local scale of the Deepwater Harbor stream.
+- Updated the drainage assessment and Project State. No Master Bible status or accepted geographical decision changed; no proposal was promoted to WORKING or CANON.
