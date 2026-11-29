@@ -1169,6 +1169,8 @@ The second map and documents that depend on a defined geographical change remain
 
 58. Master structure and status separation: converted nine duplicated or superseded status-bearing entries into statusless navigation pointers to their authoritative consolidated entries; separated cooling-transition saltwater intrusion into its own HYPOTHESIS entry instead of embedding it in the WORKING annual seasonal cycle; and removed mixed-status duplication from the legacy Eastern Shore summary. Updated the current entry total to 94: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. The underlying accepted decisions and their status distinctions were retained; no established decision was reversed.
 
+59. Provenance normalization: corrected the controlled provenance-label inventory, replaced ad hoc dated reviewer-decision labels with the canonical Lead-delegated-decision label, standardized assistant-derived and restored-source prefixes, and clarified that statement 5a was not adopted rather than recording an unverified Owner rejection. Provenance remains distinct from status and approval.
+
 
 # F. Draft 2.4 completeness and verification note
 
