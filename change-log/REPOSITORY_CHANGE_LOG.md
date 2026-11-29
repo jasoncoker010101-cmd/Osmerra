@@ -214,3 +214,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master Bible: commit 9035c1a09a023feee09f32a2c02e9cad40bf5c10; blob c082b0cf22827d2a47c667f7184733c6d93e2d10.
 - Project State: commit e880eda63ddcdb5aeec1b37587c92f61a55cee93; blob c7cddbd62181af1bb2e491bd54bb8afaa989ac91.
 - The previous technical-review section's phrase that a Gulf deficit transfer increases the combined replacement requirement is superseded by this clarification. Historical text is retained as a record of the earlier review, not as current guidance.
+
+
+## 2026-11-28 — Independent water-budget audit refinements
+
+- Applied the Second Worldbuilder's follow-up findings to the Master Bible. Added the general combined volume equation with storage change and made the steady-storage equation explicitly conditional.
+- Distinguished freshwater input (direct precipitation plus river inflow) from external net inflow. Defined local deficit terms D_i = E_i − P_i − R_i and external net inflow as positive inward.
+- Clarified that the Eastern Gulf's annual sign remains OPEN and that its surplus could reduce or outweigh the Inner Sea's local deficit. The combined system's annual sign remains OPEN.
+- Clarified that the WORKING Gate two-layer directions describe gross opposing transports, not net inward Gate exchange. The Inner Sea's qualitative evaporation-dominated balance alone does not establish net Gate inflow; Narrows transfer and other external exchanges also affect its local balance.
+- The special case with no Gulf external connection and both basins at steady state remains a conditional mathematical example only; it was not added as an Osmerra geographical fact. No hypothetical dimensions, flow rates, salinity values, or circulation patterns were added. No status was changed.
+- Master Bible commit: d51f06aae000dc59d6ebb462eaff0244d78143ac (blob 61863e931bf6c2a99ccad6977c936c56c2e204da).
+- Project State commit: 53e3651beac88a180745993e29471cb4a129e448 (blob 6a6d92b1817eac96dad45493f401803e7a4c41ff).
+- Site build and publication verification for this change are pending.
