@@ -54,7 +54,7 @@ The gulf-head river must not rise in, cross into, or drain through the Eastern R
 
 Other retained constraints:
 - The Eastern River drains independently of the Gulf; its exact estuary position is open.
-- The Northern River's flood cycle is WORKING: low flow in the colder/drier stage; a possible snowmelt rise in the warming transition if suitable snow-bearing high tributaries exist; a larger rainfall-driven peak in the moist stage; recession in the cooling transition.
+- The Northern River's flood cycle is WORKING: generally low flow in the colder/drier stage, with a possible late-stage snowmelt contribution if suitable snow-bearing high tributaries exist; a possible continuation or further rise in the warming transition; a larger rainfall-driven peak in the moist stage; recession in the cooling transition. The snowmelt condition remains HYPOTHESIS-dependent on final topography.
 - Snowmelt is conditional on final Northern Ridge elevation and headwater placement. It must not be treated as established before those conditions are demonstrated.
 - The Northern River estuary is described as river-dominated, with a principal maintained channel, smaller secondary channels, a shifting shallow bar, and lower-estuary wetlands; local tidal range remains open.
 - The small Deepwater Harbor stream is not a major navigable river.
