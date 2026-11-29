@@ -442,3 +442,18 @@ Minor details may remain OPEN. Deliberate mysteries are not failures of completi
 - The existing 30% overall progress estimate is retained as an approximate planning estimate; this audit does not itself justify a percentage increase.
 - The stale validator expectation has been corrected. A metadata audit found one missing Provenance field in `Magic, creatures, and evolution system`; that field was added without changing the entry's OPEN status. A follow-up audit confirmed all 93 status-bearing entries now contain Status, Depends on, Reasoning, and Provenance; generated anchors are unique, and the single permitted statusless source note remains correctly identified.
 - The next work should follow Phase 1 and the parallel strands described above, not invent kingdoms or cultures ahead of their geographic, ecological, demographic, and historical foundations.
+
+
+## Phase 1 sequencing clarification — 2026-11-28
+
+The absence of tracked map images is a source-traceability limitation, not a blocker to geographical development. Finished atlas maps are an output of the geographical work, not a prerequisite.
+
+The Phase 1 critical path is now:
+1. Text-first geographical structure audit.
+2. Reconcile region, coast, sea, passage, and river relationships.
+3. Build the three independent drainage catchments and relief topology together.
+4. Test regional climate and river behaviour against that model.
+5. Research compatible planetary parameter ranges without prematurely selecting values.
+6. Develop the physical model and only then draft, verify, and register provisional maps and polished atlas plates.
+
+Recovering older sketches remains useful opportunistic evidence, particularly for historical map comparison, but it must not hold up steps 1–5. The earlier and present-day map relationship remains unresolved; no transformation is inferred. See [GEOGRAPHICAL_STRUCTURE_AUDIT.md](GEOGRAPHICAL_STRUCTURE_AUDIT.md) for the current text-first relationship ledger.
