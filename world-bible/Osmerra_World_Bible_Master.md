@@ -57,9 +57,7 @@ Exact geometry may remain OPEN even when the broader arrangement is WORKING.
 
 Known from earlier notes: one continuous world with several landmasses and cultures; an ancient civilization shattered long ago for unknown reasons; Earth and Osmerra are linked by portals of unknown origin. Different regions preserved different knowledge that developed into magic, martial arts, cultivation, and monster-evolution systems. Do not invent the missing explanations.
 
-The Owner shorthand concerning the pre-kingdom period was recovered verbatim from an earlier conversation record by the Lead. The original conversation has not been independently checked by the Second Worldbuilder. This shorthand supports an ancient period before kingdoms; it does not independently establish the fate, disappearance, or destruction of the legacy civilization.
-
-The recovered Owner decision record includes the shorthand "Before kingdoms: ancient." This supports an ancient pre-kingdom period, but the surviving exact wording does not independently establish the claim that a civilization disappeared.
+The Owner's recovered decision record includes the shorthand "Before kingdoms: ancient." The Lead has additionally recovered the context of the original multiple-choice question: the options contrasted an ancient civilization before kingdoms with alternative historical arrangements, and the Owner selected "ancient." The option wording was Lead-authored; the selection is Owner-confirmed as reported by the Lead, while the original conversation has not been independently checked by the Second Worldbuilder. In that question's context, the selection supports an ancient civilization in the pre-kingdom period. It does not establish the civilization's fate, disappearance, destruction, or survival.
 
 An earlier assistant expanded the Owner's decisions into the phrases "A great ancient civilization existed before the later kingdoms emerged" and "Ancient civilization disappears." These are assistant-authored paraphrases, not recovered Owner quotations. The word "great" has no support in the recovered Owner wording. "Disappeared" must not be attributed to the Owner as a verified term unless its original wording is recovered or the Owner reconfirms it.
 
@@ -87,7 +85,7 @@ The ancient civilization's location, extent, political organization, population,
 
 **Depends on:** Present-day geographical evidence; ancient history; paired-map reconstruction.
 
-**Reasoning:** The earlier and present maps represent the same world at different historical points. The earlier land arrangement is described by the World Owner as mostly connected, with islands or smaller separate lands possible. This is a world-level constraint only; it does not establish individual earlier landmasses, coastlines, or connections.
+**Reasoning:** The earlier and present maps represent the same world at different historical points. The Lead-reported context of the Owner's multiple-choice selection establishes that "mostly" selected the Lead-authored option "Mostly joined, with some islands or smaller separate lands." The option wording was authored by the Lead; the Owner's selection confirms that arrangement as the chosen constraint, subject to the original conversation not yet being independently checked by the Second Worldbuilder. This is a world-level constraint only; it does not establish the number, size, placement, coastlines, or connections of those separate lands.
 
 The present-day map provides reference areas for investigation, not proof that the same geographical features existed there in the earlier period. Reference areas, historical features, and geographical connections must be recorded separately.
 
@@ -105,11 +103,13 @@ No earlier coastline, specific land connection, island attachment, transformatio
 
 The recovered Owner shorthand is: "My Osmerra decisions: 1. Two-map relationship: same 2. Ancient land arrangement: mostly 3. Before kingdoms: ancient"
 
+The Lead also recovered the multiple-choice context as follows: "same" answered a contrast between "same world" and "different realities"; "mostly" selected the option "Mostly joined, with some islands or smaller separate lands"; and "ancient" selected an option describing an ancient civilization before kingdoms. These option descriptions were authored by the Lead, not the Owner. The Owner's selections are reported as confirmed in the earlier conversation record, but the original conversation has not yet been independently checked by the Second Worldbuilder. The full option lists and exact timestamps have not been restored.
+
 The separate verbatim Owner statement is: "I imagine like before kingdoms appears like it still being a pangea"
 
-These statements were recovered verbatim from an earlier conversation record by the Lead; the original conversation has not been independently checked by the Second Worldbuilder. The Owner directly confirmed in the current session that the existing map is present-day Osmerra. The confirmation timestamp is omitted because the previously reported timestamp conflicts with the visible conversation sequence.
+These statements and option context were recovered by the Lead from earlier conversation records. The Owner directly confirmed in the current session that the existing map is present-day Osmerra. The confirmation timestamp is omitted because the previously reported timestamp conflicts with the visible conversation sequence.
 
-The surrounding explanations in this entry are paraphrases. The earlier assistant's use of "great" in describing the civilization was assistant-authored and is not an Owner-confirmed attribute.
+The surrounding explanations in this entry are paraphrases. The earlier assistant's use of "great" in describing the civilization was assistant-authored and is not an Owner-confirmed attribute. The phrase "before and after a planetary shift" is also an earlier assistant paraphrase, not recovered verbatim Owner wording or an independently verified Owner decision.
 
 ### Magic, creatures, and evolution system
 
