@@ -1,6 +1,17 @@
 # Osmerra geographic verification: Candidate 02
 
+**Historical snapshot, not the current candidate.** This report describes the Candidate 02 geometry and build as they existed at commit `b6c4be84b3a4239956355d95236b893bec2c6ad7`. The exact Candidate 02 source plate is preserved at [that immutable commit](https://github.com/jasoncoker010101-cmd/Osmerra/blob/b6c4be84b3a4239956355d95236b893bec2c6ad7/geography/candidate-plate.json). The current main branch later replaced that source with Candidate 03; this report must not be read as a description of the current public map.
+
+
 **Verdict:** The 2D and 3D views share a tested visual candidate. The candidate is not a verified, measured or Owner-adopted geographic map. The [pre-rebuild Map Register](https://github.com/jasoncoker010101-cmd/Osmerra/blob/f2f5fd28aeb86aec6e3b4c4e0fb94332d6deb32a/world-bible/MAP_REGISTER.md) records no authority for exact spatial placement; the [geographic verification register](GEOGRAPHIC_VERIFICATION_REGISTER.md) sets the evidence standard.
+
+## Independent review
+
+Candidate 02 passes a narrow set of implementation-level continuity checks: its sampled land mask is connected; the sampled Inner Sea, Narrows, and Eastern Gulf form one enclosed inland-water component; the modeled interior water does not open directly to the exterior; and the 2D and 3D views share the same sampled candidate field. Those are useful software/topology checks against the constraints represented in the candidate.
+
+They do **not** establish that Candidate 02 matches the Owner's map, that its outline or water footprint is geographically correct, or that its relief is physically plausible. The southern relief threshold is unitless and cannot establish elevations, watershed divides, mountain count, or saddle feasibility. No named river routes, headwaters, estuaries, named Northern Ridges, Gate position, Fringe boundary, forest extent, climate boundary, or verified islands are established by the candidate. The absence of those features from the drawing is not evidence of absence from the world.
+
+The correct disposition is to retain Candidate 02 as a historical visualization and topology test, not to promote it or use it as the current geography. Candidate 03 is a later engineering proposal with a metric development frame and synthetic relief; it also remains unapproved and does not replace the missing Owner source map.
 
 ## What the candidate tests
 
