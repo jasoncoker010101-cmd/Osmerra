@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `fdb40f65fb1e924e5c94ead753b4085d0e24a0d0`, blob SHA `ce3dcaa267079d70e1a2615830ab083d82440a97`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `dc1a5f2110a04dbe07f649c365b26f17ef3b69ce`, blob SHA `c35df10ad5e8f63dfc0cd318bb790489028489c5`.
 
 ## Current working position
 
@@ -99,7 +99,7 @@ The overall project has previously been estimated at roughly 30% complete. This 
 ## Water-budget audit follow-up — 28 November 2026
 
 - Completed the Second Worldbuilder's independent technical audit of the sign-neutral Inner Sea–Eastern Gulf water-budget correction.
-- Clarified the general combined volume equation, including storage change: X_I + X_G = D_I + D_G + d(V_I + V_G)/dt, where D_i = E_i − P_i − R_i and external net inflow is positive inward. The steady-storage equation is a conditional special case.
+- Clarified the general combined volume equation, including storage change: `X_I + X_G = D_I + D_G + d(V_I + V_G)/dt`, where D_i = E_i − P_i − R_i and external net inflow is positive inward. The steady-storage equation is a conditional special case.
 - Distinguished freshwater input (direct precipitation plus river inflow) from external net inflow. Clarified that the WORKING Gate two-layer directions describe gross opposing layer transports and do not establish net Gate inflow.
 - Clarified the Inner Sea local balance: its qualitative evaporation-dominated status does not alone determine net Gate exchange because Narrows transfer and any other external exchanges also affect its local budget.
 - The Eastern Gulf annual sign, combined-system annual sign, steady-storage condition, external connection graph, net Gate exchange, and detailed salinity/circulation remain unresolved as specified in the Master Bible. No status was promoted or demoted.
