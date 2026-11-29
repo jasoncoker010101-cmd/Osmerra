@@ -517,3 +517,116 @@ These are relationship structures to investigate, not labels to assign to magic,
 - No unified mechanism or universal category of magic is assumed.
 - No assumption is made that nonhuman intelligence entails human-like social organization.
 - No Owner decision is required by this review. These are research-method and scope clarifications; detailed design choices remain with the Lead unless they reach the Owner's established veto threshold.
+
+
+
+## Research-led proposal set — first contrasting approaches (PROPOSALS ONLY, 2026-11-28)
+
+### Purpose: build a world that can sustain stories
+
+The goal of this work is not to create a detached catalogue of magical concepts. The goal is to build enough causal, social, ecological, historical, and everyday context that future stories can use magic consistently and meaningfully. A magic proposal is therefore incomplete until we can ask how it affects ordinary routines, work, family responsibilities, trade, care, travel, authority, conflict, and the choices available to characters.
+
+### Historical foundation: magic as ordinary service and domestic practice
+
+Tabitha Stanmore's study of premodern English service magic uses a database of more than 550 cases from 1350–1650. It argues that magical services were used across social levels for matters such as medicine, lost property, relationships, and finances, while occupying an uneasy moral and legal position. This is a bounded historical case, not a universal pattern and not evidence of objectively effective supernatural practice. It is useful because it shows how magic can be socially useful, economically exchanged, legally contested, and simultaneously distrusted.
+
+Anna Stevens' study of domestic religious practices in ancient Egypt documents household healing and protection, offerings, protective imagery, ancestors, and relations between domestic and temple practice. The surviving evidence is fragmentary; the degree of overlap between household and formal cult cannot be established for every period. It is useful for asking how household practices fit into daily life without assuming a strict division between domestic and institutional religion.
+
+A Cambridge University Press chapter on the materiality of medieval magic discusses amulets, deposited objects, and objects placed with the dead in medieval Scotland. It describes how substances, tools, sounds, smells, words, and procedural knowledge could be combined in ritual performances. This does not prove supernatural efficacy, and its regional/period scope must be retained.
+
+Research on ritual craft specialists also cautions against assuming that all ritual objects are made by the ritual operator: production may involve distinct craft specialists, and the relationship between technical skill, ritual knowledge, and social status varies by context.
+
+Sources:
+- Tabitha Stanmore, “Magic as a Useful Category of Historical Analysis,” *History* 106(370) (2021): 200–220, https://doi.org/10.1111/1468-229X.13106
+- Anna Stevens, “Domestic Religious Practices” (2009), University of California eScholarship, https://escholarship.org/uc/item/7s07628w
+- “The Materiality of Magic: The Ritual Lives of People and Things,” in *Sacred Heritage: Monastic Archaeology, Identities, Beliefs* (Cambridge University Press), https://doi.org/10.1017/9781108678087.005
+- Katherine A. Spielmann, “Ritual Craft Specialists in Middle Range Societies,” *Archeological Papers of the American Anthropological Association* 8(1) (1998): 153–159, https://doi.org/10.1525/ap3a.1998.8.1.153
+- “An Experiment Pervyd for a Thynge Y Lost”: “‘Non-medical’ Charms and Experimenta in Medieval Medical Manuscripts,” *Social History of Medicine*, https://doi.org/10.1093/shm/hkae053
+
+### Cross-cutting story requirement: ordinary life
+
+The four proposals below must each be tested against ordinary-life questions, not just spectacular scenes:
+- What small recurring problems do people hope to solve?
+- What work, preparation, maintenance, or time does a practice demand?
+- Who provides help, and how are they compensated or supported?
+- What happens when the practice is unavailable, disputed, misunderstood, or unsuccessful?
+- How do children, elders, travellers, workers, households, and people with limited resources encounter it?
+- What rules, customs, prohibitions, expectations, or informal obligations arise?
+- Which parts of the practice are common knowledge, specialist knowledge, contested claims, or deliberate secrets?
+- How do geography, ecology, seasonality, and local materials shape availability?
+- What do people do instead when magic cannot help?
+- How do these practices affect relationships, status, trust, dependence, and conflict?
+
+These are questions for development. No answers or institutions are established here.
+
+### Proposal 1 — Custodial relationships (PROPOSAL)
+
+**Central question:** Could a practice involve maintaining, tending, protecting, housing, or caring for a candidate bearer, rather than simply activating or using it?
+
+**Research foundation:** Studies of domestic practice, material religion, and ritual deposits show that repeated care, placement, cleaning, offering, custody, and household use can structure relationships with objects and places. These historical practices document human action and attribution, not objective supernatural efficacy.
+
+**Distinctive design space:** continuity, obligation, stewardship, neglect, inheritance, communal responsibility, access to a cared-for entity, and disputes over who has the right or duty to maintain it.
+
+**Story-use potential:** family responsibilities; caretaking passed between generations; a community relying on a shared responsibility; conflict between private ownership and collective need; a character who inherits an obligation rather than a weapon or rank; the consequences of neglect or competing custodians.
+
+**Questions to investigate, not answers:** Is the candidate entity actually a bearer, or merely believed to be one? Does care affect the entity, the relationship, or only the community's interpretation? Can custody be transferred? Who decides what counts as proper care? Is maintenance practical, symbolic, magical, or some combination?
+
+**Risks to avoid:** assuming all bearers need care; making custodians automatically priests; equating neglect with a predictable magical penalty; treating the entity as property without examining competing social views.
+
+### Proposal 2 — Addressing and mediated relationships (PROPOSAL)
+
+**Central question:** Could some practices involve addressing, petitioning, negotiating with, invoking, or communicating through a medium in relation to an agent—without assuming that such an agent exists in every case?
+
+**Research foundation:** Ancient and medieval evidence includes written petitions, curse tablets, prayers, offerings, charms, and ritual speech. Such records reveal intended addressees and participants' explanations. They do not prove that the addressed being objectively acted.
+
+**Distinctive design space:** communication, trust, interpretation, ambiguity, reciprocity, obligation, reputation, translation, and disagreement over whether a response occurred.
+
+**Story-use potential:** a message interpreted differently by rival communities; an intermediary whose credibility matters; family or civic disputes over an alleged response; a character caught between an official explanation and personal experience; social consequences of promises, vows, or unanswered petitions.
+
+**Questions to investigate, not answers:** Is there an actual agent, or is the practice effective without one? Who or what is addressed? Does the medium carry the communication, represent the addressee, or merely accompany the act? How would an observer distinguish a genuine response from coincidence or expectation?
+
+**Risks to avoid:** assuming every address has a listening spirit; turning every practice into a bargain with a supernatural being; importing demonology, deity hierarchies, or familiar fantasy pantheons by default.
+
+### Proposal 3 — Co-practice and nonhuman participation (PROPOSAL)
+
+**Central question:** Could a person and a nonhuman entity participate together in a practice, where the nonhuman participant is not automatically a tool, pet, ingredient, or subordinate?
+
+**Research foundation:** Animal studies and social zooarchaeology show that human-animal relationships have included companionship, labour, exchange, ritual participation, sacrifice, taboo, and other forms. Scholarship warns that evidence is shaped by human records and archaeological preservation, and that human descriptions can project intention onto animals. These sources help generate questions, not establish Osmerran creature behaviour.
+
+**Distinctive design space:** cooperation, mutual dependence, incompatible needs, nonhuman initiative, communication limits, ecological relationships, trust, and the possibility that humans misunderstand what the other participant is doing.
+
+**Story-use potential:** a relationship that cannot be reduced to ownership; a practical partnership shaped by different needs; an unexpected nonhuman choice; a community divided over how to interpret a creature's actions; the ecological consequences of depending on a particular species or population.
+
+**Questions to investigate, not answers:** Is the creature a bearer, agent, partner, medium, or simply present? What observable behaviour supports claims of cooperation? What does the creature gain or lose? What are its ordinary biological needs and limitations? How can a story show its agency without giving it human institutions or human-style motives by default?
+
+**Risks to avoid:** assuming intelligence means language, culture, government, or human-like morality; treating every magical creature as a companion; reducing nonhuman life to a resource for human advancement.
+
+### Proposal 4 — Craft, preparation, and procedural knowledge (PROPOSAL)
+
+**Central question:** Could the making, selecting, preparing, repairing, arranging, or maintaining of materials be central to a practice, with the maker, operator, bearer, and instrument potentially being different roles?
+
+**Research foundation:** Medieval material-culture studies describe combinations of substances, tools, words, sounds, smells, and procedural knowledge. Studies of ritual craft specialists show that the person making an object may be socially distinct from the person conducting a rite or using it. This provides a useful way to investigate tacit knowledge, labour, specialization, and supply chains without assuming a universal recipe-based system.
+
+**Distinctive design space:** workmanship, apprenticeship, tacit skill, material sourcing, quality disputes, repair, counterfeit claims, trade, specialist reputation, and the difference between knowing a procedure and understanding why it works.
+
+**Story-use potential:** a craftsperson whose contribution is undervalued; a community dependent on a scarce material; a damaged item whose history matters; a failed commission; a disagreement between maker and operator; practical knowledge preserved through work rather than formal texts.
+
+**Questions to investigate, not answers:** Does making create a bearer, prepare an instrument, or simply produce an ordinary object later used in a practice? Can a procedure be learned by observation rather than formal instruction? What knowledge is tacit? Does material origin matter? Can repair preserve, alter, or destroy a role—or is that only an in-world belief?
+
+**Risks to avoid:** turning every craft into an enchanted-item factory; assuming rare materials are automatically powerful; treating a recipe as a universal spell; assuming the maker controls the later use or effect.
+
+### Comparative status
+
+These four are not four confirmed schools, branches, or universal mechanisms. They are contrasting research directions. They may overlap in one practice, occur independently, or prove unsuitable after further study. They are not assigned to magic, murim, or cultivation as internal subdivisions. They do not reconstruct or explain the older system.
+
+### Lead's preliminary assessment
+
+The four directions are sufficiently distinct to investigate, but they are not yet ready to become setting proposals. Before selection or development, test them against:
+1. whether they produce genuinely different social relationships;
+2. whether each can support ordinary, low-stakes scenes as well as major events;
+3. whether each leaves room for innate and learned capacities without forcing one access pattern;
+4. whether bearer, agent, maker, instrument, and target can remain separate;
+5. whether the idea can exist without importing familiar fantasy institutions or mechanics;
+6. whether the four directions are actually distinct in Osmerra or merely different ways of describing one practice.
+
+No Owner decision is requested in this stage.
