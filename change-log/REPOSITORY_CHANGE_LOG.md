@@ -551,3 +551,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Distinguished household report, worker observation, assessment, repair performance, and actual cause. Neither a successful repair nor a later failure establishes a magical explanation.
 - Added social and economic tensions around affordability, material substitution, trust, expectations, unequal bargaining power, payment, and responsibility for failure.
 - The worker, transaction, and all associated arrangements remain temporary design constructs, not canon or claims about Osmerran customs. No Master Bible status changed; no new canon. Project completion remains approximately 30%.
+
+
+2026-11-28 — Narrative stress test A1-B1-S1
+
+- Added a short non-canon scene, **The latch that caught twice**, to test the linked household and repair-worker case through action and dialogue.
+- Tested whether ordinary craft skill, household decision-making, affordability, learning, uncertainty, and after-service disagreement can carry narrative tension without requiring magic.
+- Lead assessment: preliminary pass. The scene produces a practical conflict while preserving ordinary explanations and avoiding invented institutions or supernatural mechanics.
+- Recorded refinements on estimates and scope, changing affordability, evidence-led disputes, situational learning, and agreement-dependent return visits/liability.
+- The scene establishes no custom, currency, building tradition, trade, warranty, legal remedy, magical effect, or regional fact. It remains PROPOSAL/non-canon; no Master Bible status changed.
+- Next comparison: a household unable to commission its preferred repair, with alternatives kept hypothetical until grounded in the setting's economy and social structures. Overall completion remains approximately 30%.
