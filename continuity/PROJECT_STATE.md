@@ -137,3 +137,11 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Owner confirmed magic can be both learned and innate. This resolves the broad access-category question only; prevalence, overlap, manifestations, mechanism, costs, limits, and institutions remain open.
 - Owner confirmed individual transformation chains are optional bestiary content, included only for creatures that genuinely undergo them. Biological phylogeny remains separate.
 - These are Owner-established decisions. No specific magic system or transforming species has been invented or established.
+
+
+## 2026-11-28 — Magic access research expansion
+
+- Expanded the Magic Foundations Research Dossier with a comparative framework for innate capacity, learned practice, development, transmission, recognition, authorization, competence, social distribution, and change/loss.
+- Added safeguards against conflating innate capacity with biological heredity, family inheritance of knowledge/status, social recognition, or demonstrated competence.
+- Added research on distributed and restricted expertise, apprenticeship, oral transmission, and specialist institutions, with explicit limitations. No new magic mechanism, cost, limit, school, practitioner class, or regional pattern was established.
+- Owner's broad decision remains CANON: magic can be both innate and learned. Detailed relationships remain open.
