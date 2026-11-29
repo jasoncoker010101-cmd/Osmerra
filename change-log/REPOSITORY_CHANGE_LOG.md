@@ -176,3 +176,5 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Validator commit: 50d4702a0165084c8c0e090b8b07ac0e7e185574 (blob c5240abc58f5aa641ae197926fb53c1ce7f01d8e).
 - Project State commit: a62d6937d5f52f3ade54e968077a4618dc77764e (blob 03b0f70565c786de3d4d5400e1058ffb76879dde).
 - CI/build/Pages deployment for the current branch head is pending.
+
+- Follow-up: carried the functional-office clarification into the authoritative Section G harbor-responsibility entry itself, so it does not depend on readers visiting the legacy pointer. Master commit d5516f214c058577a888ebfd0a5e85b9176ad890 (blob 68e5a84022c9510ca7e9db1edcb67c986a0b20c7); Project State baseline update 4d80cd9e7590e90f68a2252634ec54b676ad01f7 (blob e423f87350711365e2a91ee40219f14b569412c0).
