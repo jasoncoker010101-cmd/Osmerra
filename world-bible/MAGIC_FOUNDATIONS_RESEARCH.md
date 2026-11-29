@@ -1801,3 +1801,91 @@ The scene is intentionally modest. It does not resolve the latch fault, define t
 **No actual cause is established.** The observed latch behaviour remains intermittent; ordinary explanations remain available; no magical attribution, effect, or mechanism is introduced.
 
 **Disposition:** Retain A2 as a non-canon stress test. A1 is stronger after this addition, but the case remains conditional until the dwelling, household economy, maintenance responsibility, and surrounding social context are grounded. No Owner decision or Master Bible status change is required.
+
+
+---
+
+## 2026-11-28 — Everyday food-provisioning prototype F1 (PROPOSAL / non-canon)
+
+### F1.1 Purpose and boundaries
+
+This prototype moves beyond the household latch while carrying forward the lessons of A1 and A2: recurring work needs continuity; apparent sharing can conceal unequal labour; access to skill and resources is not guaranteed; and ordinary needs continue when a preferred solution is unavailable.
+
+F1 does not establish Osmerran crops, livestock, fishing, hunting, trade, cuisine, recipes, food preservation methods, meal schedules, utensils, fuel sources, markets, prices, food laws, religious food rules, or customary household roles. All foodstuffs, tools, places, and people remain unspecified. The case is about the decisions and work involved in making food available and preparing a meal, not about a presumed historical or cultural template.
+
+### F1.2 Temporary situation
+
+A temporary household has planned to prepare a shared meal. The person who expected to obtain or set aside the needed food is delayed. Other household members discover that the available supplies do not match the plan exactly.
+
+The case deliberately leaves the reason for the mismatch open: an item may not have been obtained, an amount may have been misjudged, something may have been used earlier, a delivery or exchange may not have happened, or the original plan may have changed. No one explanation is treated as typical.
+
+The household must decide what can be prepared with what is actually available, whether to alter the meal, delay it, seek additional supplies, or distribute the available food differently. The prototype does not assume that all members have equal authority, appetite, dietary needs, or ability to prepare food.
+
+### F1.3 Work sequence under test
+
+1. **Plan:** Someone forms an expectation about the meal and what will be needed.
+2. **Provision:** Someone obtains, grows, receives, exchanges, gathers, or otherwise makes food available. Which route applies is not specified.
+3. **Check:** A household member compares the plan with what is actually present and usable.
+4. **Adapt:** The household considers changing the meal, timing, quantity, or allocation.
+5. **Prepare:** One or more people undertake the work they are able and willing to do.
+6. **Serve and allocate:** Food is made available to household members and any other intended recipients. The prototype does not assume equal portions or a universal serving order.
+7. **Afterward:** Remaining food, waste, storage, cleaning, and future planning become separate tasks, not automatic extensions of the cook's responsibility.
+
+### F1.4 Three alternative outcomes
+
+These are contrasting scenario branches, not a universal menu of Osmerran responses.
+
+**A. Adapt the meal.** The household uses available supplies and changes its original plan. This may save time or avoid seeking additional resources, but someone must decide what can be substituted and whether the result meets everyone's needs.
+
+**B. Delay or seek more supplies.** The household postpones preparation or attempts to obtain what is missing. This depends on time, access, availability, and the willingness or ability of whoever might provide the missing item. No market or guaranteed supplier is assumed.
+
+**C. Reduce or redistribute.** The household prepares less, changes who receives what, or reserves some supplies for later. This makes competing needs visible. The case does not decide what allocation is fair; it asks who participates in that decision and who bears its consequences.
+
+### F1.5 Narrative test — The meal that changed
+
+Rena had expected to begin preparing the meal before Olan returned. When she checked what had been set aside, the amount was not what she expected.
+
+She did not immediately decide that someone had taken it. Lio remembered that part of it had been used earlier. Neri noticed that another portion had been moved. Neither observation explained the whole difference.
+
+Rena asked what remained usable. The household compared what was present with what the planned meal required. They could still prepare something, but not the meal they had expected.
+
+Olan arrived while they were discussing whether to change the plan or wait. He preferred to delay. Rena pointed out that the delay would shift the preparation into a time when another responsibility was already waiting. Lio offered to help with a task he knew how to do, but Rena asked him first to explain what he had noticed about the supplies. His information mattered; it did not automatically make him responsible for solving the shortage.
+
+Neri asked whether the meal would be smaller. Nobody answered immediately. They had not yet agreed whether the available food should be stretched, whether someone should seek more, or whether the plan should change.
+
+The meal was not ruined, and the disagreement was not resolved by a perfect solution. The household still had to decide what to do with limited supplies and limited time.
+
+This scene intentionally does not name a food, recipe, tool, fuel, preservation method, supplier, or customary role. It does not establish why the quantity differed from expectation.
+
+### F1.6 What the prototype reveals
+
+- Food preparation depends on prior work that may be performed by different people at different times.
+- The person who cooks may not be the person who obtained, stored, budgeted, or allocated the food.
+- A mismatch between expected and available supplies is not automatically theft, negligence, scarcity, or spoilage; evidence is needed.
+- Substitution is not purely technical. It can affect preference, dietary needs, preparation time, safety, and who is willing or able to do additional work.
+- A meal plan can shift labour onto someone who was not part of the original plan.
+- Children may contribute observations or appropriate tasks without being made responsible for household food security.
+- Allocation decisions can reveal power and unequal needs, but the prototype does not prescribe a universal fairness rule.
+- Leftovers, storage, cleaning, and preparation for the next meal are distinct work stages. Treating them as invisible can reproduce the unequal-labour problem identified in A2.
+- A shortage or mismatch can be temporary and situational; it does not establish a permanent household class or poverty identity.
+
+### F1.7 Open questions and safeguards
+
+The following must remain open until broader geography, ecology, economy, culture, and household life are grounded:
+
+- Which food sources and provisioning routes exist in a given place and season?
+- What foods are safe, edible, preferred, restricted, or unsuitable for particular people?
+- How are foodstuffs stored, transported, preserved, prepared, and shared?
+- What fuel, equipment, water, space, and time does preparation require?
+- Who has access to supplies, who controls them, and who can decide how they are allocated?
+- Are meals usually individual, household, communal, scheduled, flexible, or varied by circumstance?
+- What happens when a person cannot eat a particular food or cannot perform a preparation task?
+- What responsibilities fall on producers, gatherers, sellers, hosts, household members, or other providers?
+- How do seasonality, weather, illness, travel, work schedules, loss, and interruption affect provision?
+- What is discarded, reused, stored, exchanged, or shared, and under what conditions?
+
+No magical preservation, enchanted food, magical detection of spoilage, supernatural hunger, or magical cause is introduced. If a later scenario includes a magical claim, observation, interpretation, attributed cause, and actual cause must remain distinct. Ordinary food knowledge and preparation skill are not automatically magical.
+
+**Lead assessment:** F1 is a useful low-assumption prototype for ordinary provisioning and preparation. It is not yet a reliable model of Osmerran food culture or food economy. It should be paired later with place- and season-specific research once the relevant geography, ecology, and social context are sufficiently grounded.
+
+**Disposition:** Retain F1 as PROPOSAL/non-canon. No Owner decision, Master Bible entry, or canon status change is required.
