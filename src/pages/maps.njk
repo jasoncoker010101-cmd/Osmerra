@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+title: Map Room
+kicker: Cartography
+intro: A home for verified maps and their source notes as they become available.
+permalink: /maps/index.html
+---
+{% from "components/icons.njk" import icon %}
+{% include "components/page-intro.njk" %}
+<div class="shell body-shell">
+  <section class="page-block map-room" aria-labelledby="map-status-heading">
+    {% include "components/atlas-plate.njk" %}
+    <div>
+      <p class="eyebrow">Map register</p>
+      <h2 id="map-status-heading">Awaiting a verified map</h2>
+      <p>No map image or source file is currently tracked in the repository. The compass here is an illustration; it does not show terrain, distance, or the position of any place.</p>
+      <a class="text-link" href="{{ site.sourceBase }}world-bible/MAP_REGISTER.md">Read the Map Register {{ icon("arrow", 19) }}</a>
+      <a class="text-link" href="{{ '/lore/atlas/' | url }}">Explore the geography in writing {{ icon("arrow", 19) }}</a>
+    </div>
+  </section>
+  <section class="page-block readable" aria-labelledby="paired-heading">
+    <p class="eyebrow">Research record</p>
+    <h2 id="paired-heading">The paired map project</h2>
+    <p>The project aims to document Osmerra at two points in its history. The earlier map’s exact period and whether a geographical transformation occurred remain unresolved.</p>
+    {% if atlas.pairedMap %}<a class="text-link" href="{{ atlas.pairedMap.url | url }}">Read the paired map record {{ icon("arrow", 19) }}</a>{% endif %}
+  </section>
+</div>
