@@ -155,7 +155,7 @@ These are constraints of consistency, not new canon:
 6. **Tides:** a narrow passage can produce strong local currents without proving a particular basin-wide tidal range or mean circulation.
 7. **Planetary rotation:** directional deflection of winds and currents cannot be selected until rotation sense/period and latitude framework are defined.
 8. **Climate geography:** the Southern Coast moisture statement and Northern Shore storm exposure can coexist, but the transition between regional climate regimes must be explained by the eventual map and atmospheric model.
-9. **Map history:** earlier and present-day map configurations must not be reconciled by inventing a catastrophe or transformation. First recover the source maps and their dates/contexts.
+9. **Map history:** earlier and present-day map configurations must not be reconciled by inventing a catastrophe or transformation. Recover source maps when available; their dates and contexts are useful evidence, but their absence does not block text-first geography work.
 
 ## 7. Minimum physical parameters: research before selection
 
@@ -193,7 +193,7 @@ Parallel research may proceed, but downstream setting claims must retain their d
 
 | ID | Question / evidence needed | Current status | Blocks or informs |
 |---|---|---|---|
-| PW-01 | Locate original earlier and present-day map images; record provenance, dates and scale | Evidence unavailable / OPEN | Map comparison, geography verification |
+| PW-01 | Opportunistically locate original earlier and present-day map images; record provenance, dates and scale if found | Evidence unavailable / OPEN; non-blocking | Historical map comparison and visual cross-checking; not a prerequisite for textual geography |
 | PW-02 | Confirm Great Continent dimensions and full coastline from source map | OPEN | Scale, climate, travel, ocean geometry |
 | PW-03 | Resolve whether any geographical transformation occurred | OPEN; Owner-level if consequential | Historical map relationship |
 | PW-04 | Map Northern Ridges and test conditional snowmelt headwaters | OPEN / HYPOTHESIS dependency | Northern River regime |
