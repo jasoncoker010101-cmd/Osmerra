@@ -541,3 +541,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The latch is only a candidate focus; no bearer, operation, effect, supernatural penalty, household custom, or regional practice is established.
 - The household and all named members are temporary design constructs. The case is a research/story-design tool, not canon or a claim about typical Osmerran households.
 - Updated the project state. No Master Bible status changed; no new canon. Project completion remains approximately 30%.
+
+
+2026-11-28 — Linked household craft-and-repair case A1-B1
+
+- Added a linked non-canon case study connecting the household's unreliable latch to a visit from a temporary repair-worker character, Tavin.
+- Developed the service sequence from request and assessment through specification, material choice, work, inspection, handover, payment, and possible after-service disagreement.
+- Kept Tavin's competence ordinary and practical; no magical capacity, learned magic, magical operation, trade, guild, or workshop institution is established.
+- Distinguished household report, worker observation, assessment, repair performance, and actual cause. Neither a successful repair nor a later failure establishes a magical explanation.
+- Added social and economic tensions around affordability, material substitution, trust, expectations, unequal bargaining power, payment, and responsibility for failure.
+- The worker, transaction, and all associated arrangements remain temporary design constructs, not canon or claims about Osmerran customs. No Master Bible status changed; no new canon. Project completion remains approximately 30%.
