@@ -149,7 +149,7 @@ The surrounding explanations in this entry are paraphrases. The earlier assistan
 
 **Depends on:** Final Narrows route, ocean identity, and the physical relationship between the Narrows, Inner Sea, and Gate.
 
-**Reasoning:** The Narrows connects to the same global ocean system as the Inner Sea. This is a broad system-level relationship only. It does not establish a direct connection to the open Eastern Ocean, equate the Outer Ocean with the Eastern Ocean, specify the precise route, or resolve the physical relationship between the Gate and Narrows. The Eastern Gulf's existing no-direct-outlet-to-the-open-Eastern-Ocean constraint remains unchanged.
+**Reasoning:** The Narrows opens from the Eastern Gulf into the Inner Sea, so the Gulf and Inner Sea are part of one connected water system through the Narrows. This is a restatement of the existing connection, not an independent resolution of the wider ocean route. It does not establish a direct connection to the open Eastern Ocean, equate the Outer Ocean with the Eastern Ocean, specify the Gate's receiving water, or resolve the physical relationship between the Gate and Narrows. The Eastern Gulf's existing no-direct-outlet-to-the-open-Eastern-Ocean constraint remains unchanged.
 
 **Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST.
 
@@ -163,10 +163,10 @@ The surrounding explanations in this entry are paraphrases. The earlier assistan
 
 Two distinct Narrows statements are recorded separately:
 
-- 5a: “Narrows connects the Inner Sea to the Eastern Ocean.” This direct-connection claim is not adopted.
-- 5b: “The Narrows connects to the same global ocean system as the Inner Sea.” This broad system-level relationship is adopted as WORKING in the separate Narrows global ocean-system connection entry.
+- 5a: “Narrows connects the Inner Sea to the Eastern Ocean.” This direct-connection claim is not established and is not part of the current working model.
+- 5b: “The Narrows connects to the same global ocean system as the Inner Sea.” This is logically implied by the existing Narrows–Gulf–Inner Sea connection and is retained only as a broad description of connected water bodies; it does not resolve the open-ocean route.
 
-These statements are not interchangeable. Adopting 5b does not establish a direct route to the open Eastern Ocean or identify the Outer Ocean with the Eastern Ocean.
+These statements are not interchangeable. The current record does not establish whether the Gate provides the Inner Sea's open-ocean connection, whether another route exists, or whether the Outer Ocean and Eastern Ocean are the same body of water. The earlier report of an Owner approval for 5a remains unverified, so it is not recorded as an Owner-rejected decision.
 
 The current WORKING geography establishes that the Narrows opens into the Eastern Gulf, which connects to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean. The Eastern Gulf constraint remains unchanged.
 
@@ -192,7 +192,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Final Gate map and continental route network.
 
-**Reasoning:** Old Lands is a broad historical/geographical designation spanning both sides of the Gate. Its northern and western subregions form one land-connected sector; the Inner Sea-facing southern sector, including Steppe Edge and Gate Peninsula, is separated by the Gate. Maritime travel is the practical connection. An overland journey is physically possible but exceptionally long and difficult.
+**Reasoning:** Old Lands is a broad geographical designation spanning both sides of the Gate. Its northern and western subregions form one land-connected sector; the Inner Sea-facing southern sector, including Steppe Edge and Gate Peninsula, is separated by the Gate. Maritime travel is the practical connection. An overland journey is physically possible but exceptionally long and difficult. “Old Lands” is a label only: its in-world origin, historical rationale, and relationship to the ancient civilization or any former polity remain OPEN.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -202,7 +202,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Final topography and route mapping.
 
-**Reasoning:** The Fringe has two established principal approaches—the mountain neck and the Narrows maritime approach—plus a difficult, sparsely used southern land connection. The southern connection is geographically broad but physically difficult; it is not a routine easy trade corridor.
+**Reasoning:** The Fringe has two established principal approaches—the mountain neck and the Narrows maritime approach—plus a difficult, sparsely used southern land connection. The southern connection is geographically broad but physically difficult; it is not a routine easy trade corridor. These approach descriptions do not require the Fringe to wrap around the Narrows or Eastern Gulf. The exact position and continuity of the Fringe relative to the Narrows, Gulf, and Southern Coast remain unresolved and must be mapped before a more specific spatial relationship is asserted.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -418,7 +418,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Headwater placement, Northern Ridges elevation, snow-bearing tributaries, and seasonal rainfall.
 
-**Reasoning:** The four-stage river cycle is distinct: colder/drier season low flow; warming-transition snowmelt rise; larger moist-season rainfall-driven peak; cooling-transition recession. The snowmelt contribution depends on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes.
+**Reasoning:** The four-stage river cycle is distinct: colder/drier season low flow; a possible warming-transition rise if tributaries occupy sufficiently elevated, snow-bearing Northern Ridge slopes; larger moist-season rainfall-driven peak; cooling-transition recession. The snowmelt contribution remains conditional on final topography and is not established until suitable snow-bearing headwaters are mapped.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -438,7 +438,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Storm direction, coastal water setup, river discharge, and estuary geometry.
 
-**Reasoning:** Southerly/southeasterly storms can push water toward the Northern Shore and impede river outflow. When this coincides with high river discharge, storm setup plus river flooding is the principal coastal flood hazard. Warnings should prioritize storm forecasts, upstream rainfall, snowmelt, river levels, and flood thresholds. Tidal tables still matter for navigation.
+**Reasoning:** Southerly/southeasterly storms can push water toward the Northern Shore and impede river outflow. When this coincides with high river discharge, storm setup plus river flooding is the principal coastal flood hazard. Warnings should prioritize storm forecasts, upstream rainfall, conditional snowmelt, river levels, and flood thresholds. Tidal tables may also be relevant to navigation, depending on the local tidal range, channel depth, and vessel draft; they are not assumed to dominate river or storm conditions.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -448,7 +448,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Port governance, navigation requirements, and funding arrangements.
 
-**Reasoning:** The Northern River navigation office surveys the principal channel, issues navigation notices, and arranges dredging of the maintained channel. Pilots manage the shifting mouth bar and guide vessels through the maintained route. The Northern River Port authority maintains its natural side basin, quays, landing stages, and local harbor works. Navigation dues fund principal-channel maintenance. Secondary channels are maintained only where justified by navigation needs.
+**Reasoning:** A river-navigation office surveys the principal channel, issues navigation notices, and arranges dredging of the maintained channel. Pilots manage the shifting mouth bar and guide vessels through the maintained route. The Northern River Port authority maintains its natural side basin, quays, landing stages, and local harbor works. Navigation dues fund principal-channel maintenance. Secondary channels are maintained only where justified by navigation needs. “Office” and “authority” identify functional responsibilities, not a defined sovereign government or political relationship; institutional identity, jurisdiction, legal basis, and funding authority remain OPEN.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -470,7 +470,7 @@ The physical relationship between the Gate and Narrows, the exact route through 
 
 **Depends on:** Regional climate and final coastline/relief.
 
-**Reasoning:** One annual cycle has four stages: colder/drier season; warming transition; moist season; cooling transition. Snowmelt contributes to river rise late in the colder/drier season and into the warming transition; rainfall produces the larger flood peak during the moist season; rivers recede during the cooling transition. Saltwater intrusion during the cooling transition remains a HYPOTHESIS. Exact season lengths and the relationship between summer and the moist season remain OPEN.
+**Reasoning:** One annual cycle has four stages: colder/drier season; warming transition; moist season; cooling transition. A snowmelt contribution to river rise late in the colder/drier season and into the warming transition is conditional on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes; this topographic dependency remains unresolved. Rainfall produces the larger flood peak during the moist season; rivers recede during the cooling transition. Saltwater intrusion during the cooling transition remains a HYPOTHESIS. Exact season lengths and the relationship between summer and the moist season remain OPEN.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -517,7 +517,7 @@ Local relief, headlands, mountain gaps, and land–sea temperature differences m
 **Reasoning:** This proposal organizes the existing wind information around the four-stage annual cycle without assigning unsupported compass directions or season lengths.
 
 - **Colder/drier season:** Northern basin westerlies are stronger and steadier. This is the clearest established seasonal wind condition.
-- **Warming transition:** The existing WORKING entry "Annual seasonal cycle" states that snowmelt contributes to river rise late in the colder/drier season and into the warming transition. This is a reference to the established river cycle, not a newly established wind direction.
+- **Warming transition:** The WORKING entry "Annual seasonal cycle" describes a possible snowmelt contribution to river rise late in the colder/drier season and into the warming transition, conditional on sufficiently elevated, snow-bearing Northern Ridge tributaries. This is a reference to an unresolved hydrological dependency, not a newly established wind direction.
 - **Moist season:** Humid-season southerlies draw moisture across the Eastern Gulf and Southern Coast. This does not establish that the entire Northern Shore shares the same rainfall or wind regime.
 - **Cooling transition:** For planning purposes, this proposal treats winds as variable during the transition. This is a proposed treatment, not an established wind condition. Exact prevailing directions and storm behavior remain unresolved.
 
@@ -525,7 +525,7 @@ The separate WORKING statement that northern westerlies weaken during summer rem
 
 Seasonal rainfall, prevailing wind direction, and local coastal exposure must be assessed separately. Local terrain and coastline geometry may alter conditions, but specific wind corridors have not been established.
 
-**Provenance:** Assistant-derived proposal based on the master entries Northern-basin westerlies — year-round and colder-season strength, Northern-basin westerlies — summer weakening, Annual seasonal cycle, Southern humid-season moisture source, Southern basin seasonal winds, and Regional wind-system framework. Snowmelt is explicitly supported by the WORKING Annual seasonal cycle entry. Cooling-transition variability is a proposed treatment only. Original provenance of the legacy entries remains as recorded. Reviewer-approved for inclusion with corrections; remains unapproved as a settled model.
+**Provenance:** Assistant-derived proposal based on the master entries Northern-basin westerlies — year-round and colder-season strength, Northern-basin westerlies — summer weakening, Annual seasonal cycle, Southern humid-season moisture source, Southern basin seasonal winds, and Regional wind-system framework. The snowmelt reference remains conditional on unresolved Northern Ridge topography. Cooling-transition variability is a proposed treatment only. Original provenance of the legacy entries remains as recorded. Reviewed by the Second Worldbuilder for inclusion; remains PROPOSAL.
 
 ### Seasonal surface-current and tidal framework
 
@@ -597,7 +597,7 @@ The existing WORKING two-layer Gate exchange remains unchanged: surface water fl
 
 **Depends on:** Final designated difficult passages and governance arrangements.
 
-**Reasoning:** Unfamiliar vessels require compulsory pilotage in designated difficult passages. Harbor dues remain distinct from shared transit duties. For the Gate, the northern channel is deep and particularly valuable to large vessels; do not describe it as the deepest channel without a complete comparative bathymetric record.
+**Reasoning:** Unfamiliar vessels require compulsory pilotage in designated difficult passages. Harbor dues are distinct from any transit charges or duties; who imposes, collects, shares, or governs those charges remains OPEN. For the Gate, the northern channel is deep and particularly valuable to large vessels; do not describe it as the deepest channel without a complete comparative bathymetric record. These operational arrangements do not establish a particular government, sovereign authority, treaty, or political relationship.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -762,7 +762,9 @@ No harbor receives a Reliable, Seasonal, or Emergency classification through thi
 
 **Provenance:** Legacy entry; origin not recorded.
 
-# 7. Draft 2.4 change log — current working record
+# 7. Legacy working-record notes and pointers
+
+This section preserves concise notes from the earlier consolidated body. It is not the authoritative change log; the numbered historical record is in Section E, and later corrections are recorded in the repository change log. Where a later consolidated entry in Sections A–G explicitly corrects or replaces a legacy statement, the later entry governs.
 
 Upgraded to WORKING: Deepwater Harbor stream; Deepwater Harbor internal layout; four intermediate Northern Shore bays; bay orientations and pairings; Northern River Port's natural side-basin harbor. Exact geometry remains OPEN.
 
@@ -778,7 +780,7 @@ Bay spacing: the reconciled overall 130–170 km distance and approximately 140 
 
 Tidal calculation: explicitly conditional on proposed Inner Sea dimensions and Gate cross-section.
 
-Latest delegated decisions and watershed proposals are recorded as items 38–42 in Section E: Draft 2.4 promotion ratified after the backup check; Gulf Margin names WORKING (terminology only); gulf-head river feeding regime OPEN.
+The later delegated decisions and watershed proposals are recorded in Section E, items 47–55; see also Sections G and H for restored decisions and verification notes.
 
 # 8. Current decisions, proposals, and unresolved items
 
@@ -872,7 +874,7 @@ Provenance labels used here: “Legacy entry; origin not recorded”; “Restore
 
 **Depends on:** Port placement and the established northern-entrance wording.
 
-**Reasoning:** The Narrows runs broadly north–south. Its northern entrance connects to the southeastern Inner Sea, and it opens southward into the Eastern Gulf. The gulf lies predominantly south and southeast of the Narrows’ northern entrance. The four established Narrows ports remain fixed: Narrows North (West-North), River Mouth Port (East-River), Western Anchorage (West-South), and Southern Haven (East-South). The Narrows length of approximately 200–250 km north–south and throat/sill details remain earlier-session measurements whose original source has not yet been checked.
+**Reasoning:** The Narrows runs broadly north–south. Its northern entrance connects to the southeastern Inner Sea, and it opens southward into the Eastern Gulf. The gulf lies predominantly south and southeast of the Narrows’ northern entrance. The four established Narrows ports remain fixed: Narrows North (West-North), River Mouth Port (East-River), Western Anchorage (West-South), and Southern Haven (East-South). The Narrows length of approximately 200–250 km north–south and throat/sill details remain earlier-session measurements whose original source has not yet been checked. Length alone does not establish excessive friction or weak exchange; width, depth, cross-sectional area, sill geometry, roughness, forcing, and current observations are also required. Do not infer a numerical exchange limit from the length alone.
 
 **Provenance:** Inferred from port labels and entrance wording; confirmed in current session.
 
@@ -1260,7 +1262,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Headwater placement, Northern Ridges elevation, snow-bearing tributaries and seasonal rainfall.
 
-**Reasoning:** Colder/drier season: low flow. Warming transition: snowmelt-driven rise. Moist season: larger rainfall-driven flood peak. Cooling transition: recession. The snowmelt contribution depends on tributaries occupying sufficiently elevated, snow-bearing Northern Ridge slopes. Do not compress the snowmelt rise into a generic 'early transition' or confuse it with the larger moist-season peak.
+**Reasoning:** Colder/drier season: low flow. Warming transition: a possible snowmelt-driven rise if tributaries occupy sufficiently elevated, snow-bearing Northern Ridge slopes. Moist season: larger rainfall-driven flood peak. Cooling transition: recession. The snowmelt contribution remains conditional on final topography; do not present it as established until suitable headwaters are mapped. Do not confuse a possible snowmelt rise with the larger moist-season rainfall peak.
 
 **Provenance:** Confirmed in current session.
 
@@ -1414,7 +1416,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Freshwater inputs, precipitation, evaporation, basin geography, and final river catchments.
 
-**Reasoning:** The Inner Sea is evaporation-dominated: evaporation generally exceeds freshwater replacement. This is a qualitative water-balance decision. No numerical annual deficit, salinity value, evaporation rate, or detailed circulation pattern is established. This decision does not independently establish the Gate's receiving water or its geographical relationship with the Narrows.
+**Reasoning:** The Inner Sea is evaporation-dominated: evaporation generally exceeds freshwater replacement. This is a qualitative water-balance decision. No numerical annual deficit, salinity value, evaporation rate, or detailed circulation pattern is established. An evaporation deficit is not inherently inconsistent with the WORKING two-layer Gate exchange: inward surface flow is a potential compensating water input, while deeper outward flow is a separate exchange layer. The magnitude of that input, river discharge, direct precipitation, and net evaporation remain unquantified, so no numerical balance or salinity conclusion follows. This decision does not independently establish the Gate's receiving water or its geographical relationship with the Narrows.
 
 **Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
 
@@ -1441,17 +1443,9 @@ The following material is retained as a research lead only. It is not a geograph
 
 # H. Draft 2.4 package verification
 
-The Draft 2.4 package was checked after the in-place corrections, the addition of the three Gulf Margin proposals, and the approved legacy Provenance batch fill. The audit separately tested status validity, required-field completeness in the revised consolidated sections A–C and G, paragraph separation, missing-field placeholders, current-version labels, and image/package references. Across the full document, all 89 status-bearing entries have a Provenance field. The legacy body contains 50 entries labelled “Legacy entry; origin not recorded”: the previously updated Fringe subregions entry plus the 49 entries covered by the approved batch fill. No legacy status-bearing entry remains without Provenance. Legacy material outside the revised sections has not been certified as substantively complete.
+Historical Draft 2.4 package verification note: the earlier DOCX/package audit reported 92 status fields and 89 entries with Provenance at that historical point. Those figures are superseded by the current 102-entry master baseline and must not be used as current validation results. The historical image scan applied to the DOCX package then available; it does not verify a present-day map or image repository.
 
-PASS — 92 Status fields checked; all use one of the six permitted labels: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, or REJECTED.
-PASS — Required-field completeness: all 38 entries in revised consolidated sections A–C and G contain Status, Depends on, Reasoning, and Provenance.
-PASS — Full-document Provenance presence: all 92 status-bearing entries have a Provenance field.
-PASS — Legacy Provenance batch fill: 49 entries updated; 0 legacy status-bearing entries remain without Provenance. The earlier Fringe subregions entry accounts for the 50th legacy label.
-PASS — Combined field paragraphs: none remain in the audited sections.
-PASS — Missing-field placeholder search: no missing-field placeholders found in the audited revised sections.
-PASS — Current-version title and section headings: no stale Draft 2.2 or Draft 2.3 labels remain in current headings.
-PASS — Package image scan: zero embedded image files, zero image relationships, and zero external image hyperlinks.
-PASS — Missing-field/status exception list: none found in the audited revised sections; no invalid status labels found among the 89 checked.
+Current verification is performed by `scripts/verify.js` and the repository's GitHub Actions workflows. The validator checks all current status-bearing entries, required fields, unique anchors, derived archive counts, and generated-site consistency. Record the actual workflow result and commit in the repository change log; do not infer a pass from this historical package note.
 
 PASS — Section 2 Inner Sea dimensions summary: Status, Depends on, Reasoning, and Provenance are present in separate paragraphs.
 
