@@ -50,7 +50,7 @@ The following separation is WORKING and must be preserved:
 2. **Eastward drainage:** the Eastern River basin drains independently to the open Eastern Ocean.
 3. **Southward drainage:** a separate catchment drains into the Eastern Gulf.
 
-The gulf-head river must not rise in, cross into, or drain through the Eastern River basin. The exact watershed divides and their meeting point remain unresolved. The proposed Gulf East and westward–southward divide alignments remain PROPOSALS, not settled relief.
+The gulf-head river must not rise in, cross into, or drain through the Eastern River basin. The exact watershed divides and their meeting point remain unresolved. The River Mouth Port river is distinct from the Eastern River and gulf-head river; its classification among the three systems is unassigned, not a fourth system. The Northern River and Deepwater Harbor stream are separately recorded waterways and must not be silently folded into these three catchments. The proposed Gulf East and westward–southward divide alignments remain PROPOSALS, not settled relief.
 
 Other retained constraints:
 - The Eastern River drains independently of the Gulf; its exact estuary position is open.
@@ -142,6 +142,8 @@ The following geographic items constrain later work but are not fully mapped:
 - No complete geology model is established for tectonics, rock units, mineral distribution, soil formation, erosion, caves, volcanic activity, seismicity or geological hazards.
 
 Do not infer mountain elevation from a proposed river snowmelt effect. The snowmelt condition is a test on a future relief model, not proof that the required mountains already exist at a particular height.
+
+See [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md) for the detailed drainage-topology constraints, including the three pairwise catchment separations and separately recorded waterways.
 
 ## 6. Derived implications to test (not setting facts)
 
