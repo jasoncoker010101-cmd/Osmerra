@@ -282,3 +282,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master Bible commit: d56c46716729a6025a89f92d2a5d2d455e8fe411 (blob 0bc3accee3d597a39dff62fe98d6ab086b48699f).
 - Project State commit: eb01e271e38f4cd8ae9ed776d9726e6f451a126f (blob 2b59d7bf674004cd6f0f2eae6d4af92fe3942225).
 - No status-bearing entry count changed.
+
+
+## 2026-11-28 — Seasonal wind framework continuity correction
+
+- Rechecked the actual Master Bible after the Second Worldbuilder review and found an internal mapping error: the “Seasonal wind behavior by annual stage” PROPOSAL assigned the southern humid-season southerlies to the annual cycle's moist season even though their relationship is explicitly unresolved elsewhere. Corrected the moist-season bullet to retain the established rainfall/flood condition while leaving the humid-season-to-moist-season mapping OPEN.
+- Preserved the separate WORKING Northern Shore shelter description of moist-season southerly/southeasterly storms as a coastal-exposure condition. Clarified that this does not, by itself, prove that the southern basin's “humid season” is identical to the annual cycle's “moist season” or that the Northern Shore shares the Southern Coast's monsoon climate.
+- Clarified the regional wind-system PROPOSAL: its northern, southern, and central areas are atmospheric influence regions, not three separate oceanographic basins. Renamed the conceptual middle area as a central transition region and explicitly left its position, seasonal movement, and behavior unresolved; it is not a fixed mapped band or established third wind belt.
+- Kept the northern year-round westerlies, colder/drier-season strengthening, separate summer weakening, southern opposing seasonal directions, and humid-season southerlies unchanged. No compass directions, season lengths, wind speeds, current directions, or new climate classifications were added.
+- No status-bearing entry changed status. The regional wind-system framework, seasonal wind behavior, and seasonal-current framework remain PROPOSAL; all existing WORKING wind entries remain unchanged.
+- Master Bible commit: `54ebd09ca0e589eda7e33f01a171e2dd6b328b9d` (blob `f50677f8130fab2f926b52d4da86749edc54132d`).
+- Project State commit: `2463110f9c3e66cc4c881221d9376ddf0346a66c` (blob `7e474df6b0482198b2c2a8e6f7988b2a50bcd672`).
+- No site publication or deployment success is claimed.
