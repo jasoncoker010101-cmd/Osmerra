@@ -158,3 +158,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Map Register creation commit: 8bdacad08ac078d649f23b63ab6bf71e0f59c69e.
 - README link commit: 23d47fa61cb7bffcaa52e8e247566ed9c1403df6 (blob b68f59e638fc7d88de176862bcd2d394650cc53c).
 - Final validation and Pages deployment for the updated repository head are pending.
+
+## 2026-11-28 — Legacy provenance and world-system dependency safeguards
+
+- Clarified that legacy WORKING entries with unrecorded origins remain inherited working arrangements, not retroactively verified Owner statements. The Lead may retain, clarify, revise, or reject them under delegated authority; no mass Owner reconfirmation is required solely because provenance is incomplete.
+- Expanded the OPEN magic/creatures/evolution entry and project rules to require minimum relevant system rules before finalizing geography, climate, ecology, routes, or trade assumptions that could depend on portals, dungeons, creatures, or spiritual energy. No effects were invented.
+- Master Bible commit: b1ce6a255a7dde4ae54413f91c0777d1599e4d20 (blob 567f195633a7fb7ecd108e206a4116feb42fa93a).
+- Project Rules commit: 758d1e4b5a7dd8a1f5f40f7fcd09cfec1f69218e (blob a35d09d7823e094cb8320ea1ec53c11547c47a47).
+- Project State commit: 7fef09ed12a697a7f76907fab458f8ecc8bec76c (blob 550b276839327e1f5f6771cfe035ed4030e4ee32).
+- CI/build/Pages deployment for the current branch head is pending.
