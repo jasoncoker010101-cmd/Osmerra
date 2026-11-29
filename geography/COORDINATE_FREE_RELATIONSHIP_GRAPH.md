@@ -34,6 +34,8 @@ Arrows indicate flow or a directional relationship only where the Master explici
 - The Narrows connects the Eastern Gulf and the Inner Sea.
 - The Eastern Gulf connects to the Inner Sea only through the Narrows.
 - The Eastern Gulf has no direct outlet to the open Eastern Ocean.
+- The Eastern Gulf's maximum basin dimensions are WORKING at 450–600 km east–west and 350–500 km north–south; its exact coastline remains OPEN.
+- The Inner Sea's 850–1,000 km east–west and 650–800 km north–south maximum spans remain PROPOSALS, not approved measurements.
 - The Narrows and Gate are distinct features. Do not merge them or treat one as another name for the other.
 
 ### Gate — separate passage
@@ -43,6 +45,7 @@ Arrows indicate flow or a directional relationship only where the Master explici
 - The Gate's receiving water, exact geographical connection, relation to the Narrows, net transport, channel geometry, and seasonal persistence remain OPEN.
 - Two large islands are recorded within the Gate; Island B occupies the middle channel and hosts Island Port. Exact island and channel geometry remains unplaced.
 - The northern channel is deep and valuable to large vessels, but is not established as the deepest channel.
+- Old Lands is a broad historical/geographical designation spanning both sides of the Gate. Its northern and western subregions form one land-connected sector; the Inner Sea-facing southern sector, including Steppe Edge and Gate Peninsula, is separated by the Gate. Maritime travel is the practical connection; an overland journey is physically possible but exceptionally long and difficult. Exact geography and route geometry remain unresolved.
 
 ### Water balance
 
@@ -90,7 +93,8 @@ Neck Highlands, River Valley, Narrows Coast, Eastern Forests, Interior Uplands, 
 
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING terminology only.
 - Their coast-following lengths, exact endpoints, detailed positions, and relative-order sequences remain PROPOSALS.
-- Candidate Gulf East uplands and valleys have a proposed watershed role: west/southwest-facing slopes toward the Eastern Gulf and east/northeast-facing slopes toward the Eastern River. The divide path and junction remain unapproved.
+- Candidate Gulf East uplands and valleys have a proposed watershed role: west/southwest-facing slopes toward the Eastern Gulf and east/northeast-facing slopes toward the Eastern River. The proposed three-system junction is near the southern end of the High Country, close to the Narrows' eastern side; its exact position and the divide path remain unapproved.
+- Gulf margin terminology is WORKING only. Coast-following lengths remain PROPOSALS: Gulf West Margin 400–600 km, Gulf East Margin 450–650 km, Gulf South Margin 500–700 km; the preferred combined planning range is approximately 1,500–1,950 km. These are planning ranges, not measured coastline lengths.
 - A proposed westward–southward divide would run from a candidate three-system junction toward the eastern Narrows shore near its northern entrance. Its route and endpoints remain OPEN.
 - The Gulf South Margin's southern arc and its approach to the southern connection remain PROPOSED. Do not merge the Gulf-head lowland with the Fringe Lowland Marsh.
 
@@ -104,10 +108,10 @@ The order is a continuity sequence, not a coordinate path or a statement of exac
 
 | Bay | Recorded orientation and role |
 |---|---|
-| Western Bay | East-northeast-facing; locally sheltered only |
-| First Timber Bay | East-facing; strongest seasonal shelter and principal timber landing |
-| Second Timber Bay | South-southeast-facing; lesser and less dependable seasonal shelter |
-| Eastern Bay | Broad and shallow, mixed orientation; shelter rating OPEN |
+| Western Bay | East-northeast-facing; locally sheltered only; paired with First Timber Bay |
+| First Timber Bay | East-facing; strongest seasonal shelter and principal timber landing; paired with Western Bay |
+| Second Timber Bay | South-southeast-facing; lesser and less dependable seasonal shelter; paired with Eastern Bay |
+| Eastern Bay | Broad and shallow, mixed orientation; shelter rating OPEN; paired with Second Timber Bay |
 
 No bay is reliably sheltered in every season. Exact coastlines and bay positions remain OPEN.
 
