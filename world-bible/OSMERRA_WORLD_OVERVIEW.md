@@ -15,7 +15,7 @@ The Gate is a separate geographical feature in the current record. It contains t
 ## Regions and connections
 
 - **Northern Shore:** A northern coast with Deepwater Harbor, four intermediate bays, and the Northern River estuary and port. The bays differ in orientation and seasonal shelter; none is considered reliably sheltered in every season.
-- **Eastern Shore:** The Inner Sea coast. Its WORKING orientation turns southeast relatively soon after Eastern Anchorage and reaches the northern entrance of the Narrows. Its total allocation and detailed section lengths remain proposals.
+- **Eastern Shore:** The Inner Sea coast. Its WORKING orientation turns southeast relatively soon after Eastern Anchorage. The proposed coastal allocation ends at the northern entrance of the Narrows; that terminus remains a PROPOSAL, not part of the WORKING orientation decision. The total allocation and detailed section lengths remain proposals.
 - **Eastern land belt:** A substantial region east of the Eastern Gulf, with varied terrain and multiple watersheds. Its exact width remains a proposal.
 - **Southern Coast:** Its eastern extension meets the Gulf West Margin. This is distinct from the Fringe's difficult southern land connection.
 - **Fringe:** Its recorded approaches are a mountain neck, a Narrows maritime approach, and a difficult, sparsely used southern land connection. Its precise position and continuity relative to the Narrows, Gulf, and Southern Coast remain unresolved.
@@ -31,7 +31,7 @@ Three independent drainage systems are retained as WORKING constraints:
 
 The catchments must remain separate. The gulf-head river must not rise in, cross into, or drain through the Eastern River basin. Exact watershed-divide positions, catchment sizes, river discharges, and several river-mouth classifications remain unresolved.
 
-The Inner Sea's water balance is qualitatively evaporation-dominated: evaporation generally exceeds freshwater replacement. This is not yet a numerical budget. The Gulf's annual net water-balance sign and numerical Narrows exchange remain unresolved.
+The Inner Sea's water balance is qualitatively evaporation-dominated: evaporation generally exceeds freshwater input, meaning direct precipitation over the sea plus river inflow. This is not yet a numerical budget. The Gulf's annual net water-balance sign and numerical Narrows exchange remain unresolved.
 
 ## Climate and seasonal pattern
 
@@ -48,7 +48,7 @@ Predominantly westerly winds occur in the northern basin throughout the year and
 | **Eastern Gulf** | A large semi-enclosed gulf connected to the Inner Sea through the Narrows; it has no direct outlet to the open Eastern Ocean. |
 | **Narrows** | A broadly north–south passage between the southeastern Inner Sea and the Eastern Gulf. |
 | **Gate** | A separate passage containing two large islands and a two-layer water exchange; its exact relationship to the Narrows and receiving water remain unresolved. |
-| **Eastern Shore** | The Inner Sea coast that turns southeast after Eastern Anchorage and reaches the Narrows' northern entrance. |
+| **Eastern Shore** | The Inner Sea coast whose WORKING orientation turns southeast after Eastern Anchorage; the proposed terminus at the Narrows' northern entrance remains a PROPOSAL. |
 | **Eastern Ocean** | The open ocean beyond the substantial eastern land belt, reached by the eastward-draining Eastern River. |
 | **Eastern River** | The river system draining east across the eastern land belt to the open Eastern Ocean. |
 | **Northern Shore** | The northern coast containing Deepwater Harbor, the intermediate bays, and the Northern River estuary. |
