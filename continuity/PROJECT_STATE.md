@@ -1,19 +1,19 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `a5f2008c08e09adbe46adf338a1f721a81fd5875`, blob SHA `cdff548896ef48caa91e5f831b0b72e4c5d5c597`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `9035c1a09a023feee09f32a2c02e9cad40bf5c10`, blob SHA `c082b0cf22827d2a47c667f7184733c6d93e2d10`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The master contains 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
-- All 92 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- The current Master Bible reconciliation records 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. Historical counts elsewhere in the document are retained as dated audit records, not current totals.
+- All 102 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
 - The Gulf East watershed divide and the westward–southward watershed divide remain unapproved PROPOSAL entries.
 - River Mouth Port river classification remains OPEN. A possible southward-system placement is explicitly conditional and unapproved; it does not establish a fourth drainage system.
 - The Inner Sea dimensions remain PROPOSAL, not approved measurements.
-- The Inner Sea water balance is WORKING: evaporation generally exceeds freshwater replacement. This is qualitative only; no numerical deficit, salinity value, evaporation rate, or detailed circulation pattern has been established.
+- The Inner Sea water balance is WORKING: evaporation generally exceeds freshwater replacement. This is qualitative only; no numerical deficit, salinity value, evaporation rate, or detailed circulation pattern has been established. The Eastern Gulf annual net-balance sign remains OPEN. In the combined Inner Sea–Eastern Gulf budget, Narrows exchange cancels as an internal transfer; a Gulf deficit would add to the combined requirement, while a Gulf surplus would offset part of the Inner Sea's qualitative deficit.
 - The Gate's two-layer exchange is WORKING: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. Speeds, exchange rates, channel distribution, and detailed circulation remain unspecified.
 - The Narrows opens from the Eastern Gulf into the Inner Sea. The former 5b phrase describing a shared global ocean system was removed as a redundant status-bearing decision; it did not independently resolve an ocean route.
 - The Southern Ocean/Eastern Ocean connection conflict remains OPEN. Direct connection statement 5a is not established; statement 5b does not resolve the open-ocean route. The Gate's receiving water, Outer Ocean identity, and physical Gate–Narrows relationship remain unresolved.
@@ -37,7 +37,7 @@
 
 ## Immediate priority
 
-Complete the independent technical check of the Narrows length/exchange question and the Inner Sea water budget with Perplexity. Do not infer restricted exchange from length alone, assign ungrounded width/depth values, or invent river discharges and climate rates. Keep the qualitative evaporation-dominated decision distinct from any unquantified numerical budget.
+Provide Perplexity with the current commit-pinned Master Bible permalink for its independent technical review. The combined-budget wording has been made sign-neutral because the Eastern Gulf's annual balance sign remains OPEN. Do not infer restricted exchange from Narrows length alone, assign ungrounded width/depth values, or invent river discharges and climate rates.
 
 Continue the seasonal wind assessment without forcing a summer/moist-season mapping. Keep the Gate harbor exposure assessment as a method proposal only; do not assign final shelter ratings or invent harbor geometry.
 
