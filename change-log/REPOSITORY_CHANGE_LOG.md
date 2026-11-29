@@ -561,3 +561,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Recorded refinements on estimates and scope, changing affordability, evidence-led disputes, situational learning, and agreement-dependent return visits/liability.
 - The scene establishes no custom, currency, building tradition, trade, warranty, legal remedy, magical effect, or regional fact. It remains PROPOSAL/non-canon; no Master Bible status changed.
 - Next comparison: a household unable to commission its preferred repair, with alternatives kept hypothetical until grounded in the setting's economy and social structures. Overall completion remains approximately 30%.
+
+
+2026-11-28 — Affordability contrast A1-B1-S2
+
+- Added a non-canon contrast case for the household that cannot presently commission even the limited repair.
+- Tested three possible responses without making any one a universal custom: defer the repair, temporarily change household routines, or ask someone in an existing relationship network for limited assistance.
+- Added an illustrative scene and analysis of dignity, unpaid labour, refusal, access to skill, children's participation, and the fact that material needs persist when paid service is inaccessible.
+- Explicitly left currency, credit, mutual aid, tenancy, public maintenance, legal remedies, and other institutions open for grounded economic and social development.
+- No new magic claim or canon. No Master Bible status changed. Project completion remains approximately 30%.
