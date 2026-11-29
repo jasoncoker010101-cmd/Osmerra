@@ -103,3 +103,20 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Distinguished freshwater input (direct precipitation plus river inflow) from external net inflow. Clarified that the WORKING Gate two-layer directions describe gross opposing layer transports and do not establish net Gate inflow.
 - Clarified the Inner Sea local balance: its qualitative evaporation-dominated status does not alone determine net Gate exchange because Narrows transfer and any other external exchanges also affect its local budget.
 - The Eastern Gulf annual sign, combined-system annual sign, steady-storage condition, external connection graph, net Gate exchange, and detailed salinity/circulation remain unresolved as specified in the Master Bible. No status was promoted or demoted.
+
+
+## Research foundations opened — 28 November 2026
+
+- Created `world-bible/MAGIC_FOUNDATIONS_RESEARCH.md`, an evidence-led dossier based on anthropology and historical studies of magic. It records the lack of a universal scholarly definition, the contested boundary between magic/religion/ritual/science, the importance of practitioner terminology and historical context, and a structured method for studying effects, access, operation, transmission, limits, social setting, regional variation, and evidence. It adds no magic source, mechanism, spell form, practitioner class, cost, limitation, school, institution, or regional distribution.
+- Created `world-bible/CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md`, a research framework grounded in evolutionary ecology, niche theory, species interactions, and animal social-learning research. It defines a creature-development method and the naturalist encyclopedia record standard, including anatomy, physiology, life history, ecology, behaviour, provenance, image-source labels, disputed sightings, and uncertainty. It does not add any species or universal evolution rule.
+- Recorded the Owner's website vision for a Pokédex-style bestiary as a searchable naturalist encyclopedia with reference imagery, detailed descriptions, incomplete records, disputed sightings, and mysteries. Creature design must precede catalogue population; artwork is a reference aid and must not be mistaken for evidence.
+- These are research and documentation foundations, not completed magic mechanics or creature entries. The overall progress estimate therefore remains approximately 30%; do not increase it merely because companion documents were created.
+- Next milestone target: approximately 35% after the first evidence-reviewed magic framework/proposals and meaningful creature/evolution development are completed and integrated into the Master Bible. Keep proposals distinct from accepted working facts.
+
+## Immediate next-step order
+
+1. Continue magic research with comparative historical case studies; identify how practitioners, communities, and authorities describe specific practices, and what the sources can and cannot establish.
+2. Draft bounded present-day magic proposals for review, without attempting to reconstruct the unknowable older system or assuming a shared current source with murim/cultivation.
+3. Continue creature-evolution research and design the first species or lineage only after checking its ecological and geographical dependencies; keep biological evolution separate from supernatural/system-driven evolution.
+4. Use the bestiary framework to prepare entries only after creature designs and evidence statuses exist.
+5. Return to seasonal currents, watershed, regional geography, history, politics, and cultures as the power-system dependencies become clear.
