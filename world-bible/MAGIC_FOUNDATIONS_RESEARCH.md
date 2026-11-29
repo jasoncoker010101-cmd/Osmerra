@@ -100,3 +100,10 @@ An attributed belief can be culturally important without being objectively true.
 - Niehaus, Isak. 2026. “Magic and Witchcraft: Changing Anthropological Interpretations.” *The Oxford Handbook of the Anthropology of Religion*, 367–382. https://doi.org/10.1093/9780191822285.003.0021
 
 These sources are scholarly syntheses and theoretical discussions, not direct evidence about Osmerra. They establish the need for contextual and critical method; they do not provide fantasy mechanics.
+
+
+## Owner-established clarification — magic access (2026-11-28)
+
+- **CANON / Owner decision:** Magic can be both learned and innate.
+- This establishes that both learned and innate forms or routes of access exist in Osmerra. It does not establish their prevalence, whether they overlap in one practitioner, how innate access manifests, what is learned, who can learn it, or any source, mechanism, cost, limitation, institution, or regional distribution.
+- Research should investigate learned and innate access without assuming mutually exclusive practitioner populations or a universal rule. Keep the exact relationship open until supported by Owner decisions and setting evidence.
