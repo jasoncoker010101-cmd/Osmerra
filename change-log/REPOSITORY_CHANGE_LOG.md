@@ -627,3 +627,10 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Preserved that entry's OPEN status and all existing setting claims. No status count changed.
 - Re-ran the structural audit: all 93 entries now contain Status, Depends on, Reasoning, and Provenance; all generated entry slugs are unique; the single permitted statusless research note remains present.
 - The validator now expects 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, 0 REJECTED (93 total). The derived records and dashboard remain data-driven from the Master Bible.
+
+
+2026-11-28 — Published research companion link repair
+
+- The site build's generated-link audit found two relative research-dossier links resolving from the archive page rather than the source document directory.
+- Changed the Master Bible's magic and creature research companion links to explicit repository URLs. This preserves their GitHub source destinations and avoids broken links in the rendered lore archive.
+- No setting content, Master Bible status, or canon decision changed. Rebuild and deployment verification are required.
