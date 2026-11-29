@@ -128,3 +128,45 @@ This is the preferred first test because it uses existing broad references to ea
 6. Keep the conditional Northern River snowmelt hypothesis unconfirmed until its tributaries and elevation are demonstrated.
 
 If this model fails one of the tests, revise or discard the model rather than bending an accepted drainage constraint to save it.
+
+
+## 9. Detailed relative arrangement to test against the existing proposals
+
+This section translates the existing divide proposals into a single topological test. It does not promote them, select their exact route, or add a Master Bible status.
+
+### Candidate watershed junction
+
+The current Gulf East divide proposal places a possible three-system junction near the southern end of the High Country, close to the eastern side of the Narrows. Treat this as a candidate junction **J**, not an adopted location. It may be a crest intersection, saddle, or broader highland transition; no peak, elevation, or exact point is established.
+
+### Three boundaries around the candidate junction
+
+1. **Westward / eastward boundary:** a divide must separate the Inner-Sea-draining western-facing slopes of the eastern highlands from the Eastern River basin on the ocean-facing side. The existence of this separation follows from the WORKING independent drainage destinations; its precise crest, route, and compass trace are not yet defined by a separate adopted line.
+2. **Eastward / southward boundary:** the existing PROPOSAL places this divide along the Gulf East uplands. West- and southwest-facing slopes drain toward the Eastern Gulf; east- and northeast-facing slopes drain toward the Eastern River. The crest and its northern connection to J remain PROPOSAL/OPEN.
+3. **Westward / southward boundary:** the existing PROPOSAL runs from J toward the Narrows' eastern shore near its northern entrance. Shore Rivers A/B/C lie north of this proposed boundary; the west-facing Gulf East upland slopes lie south of it. The precise path, endpoint, and any intervening saddles remain OPEN.
+
+This arrangement gives the three recorded drainage systems a coherent set of pairwise boundaries without assuming that the Great Continent has only three basins.
+
+### Catchment placement implied by the test
+
+- **Inner Sea system:** receives the westward drainage from the eastern slopes. Shore Rivers A/B/C remain neutral PROPOSAL placeholders for rivers on the Inner-Sea-facing side; they do not define the complete number of rivers.
+- **Eastern River system:** occupies the ocean-facing side of its divide and drains independently across the eastern land belt to the open Eastern Ocean. Its exact source, course, tributaries, and estuary remain OPEN. The proposed 250–450 km land-belt width is not an approved measurement.
+- **Eastern Gulf system:** occupies the southward-facing catchment separated from both neighbouring systems. The principal gulf-head river's source and course remain OPEN; its mouth is proposed near the eastern/southeastern gulf-head transition from separated uplands to lower ground.
+- **River Mouth Port river:** remains a separate unnamed river with an OPEN, unassigned classification among the three systems. Its mouth remains associated with the east side of the Narrows, north of the Gulf East Margin; it must not be moved into the Eastern River or gulf-head river merely to simplify the model.
+- **Northern River:** remains a separate Northern Shore waterway whose catchment is not assigned by this eastern watershed model.
+- **Deepwater Harbor stream:** remains a small local stream from the southeastern Great Forest uplands into the inner harbor head, not a major navigable river.
+
+### Compatibility tests
+
+1. The three boundaries must form a continuous hydrological separation even if the southern mountain ranges remain physically separated. Saddles, low connecting uplands, or other terrain may carry a watershed divide between separate range masses; the model must not join the ranges into one continuous chain merely for convenience.
+2. J and the westward/southward boundary must fit the Eastern Shore's WORKING southeastward orientation and the Narrows' northern entrance without moving the proposed coastal terminus or inventing a new gulf outlet.
+3. The Gulf East uplands must leave room for the proposed separated valleys opening toward the Gulf while keeping the eastward and southward catchments distinct.
+4. The Eastern River must have a continuous route to the open Eastern Ocean across the eastern land belt without passing through the Eastern Gulf.
+5. The gulf-head catchment must reach the Eastern Gulf without crossing the Eastern River basin or relying on an unrecorded external outlet.
+6. The model must not force River Mouth Port's river or the Northern River into a major catchment whose relationship remains OPEN.
+7. The Northern Ridges must be assessed separately before the conditional Northern River snowmelt contribution can be retained as physically supported.
+
+### Lead assessment
+
+The existing proposals form a coherent *candidate* watershed topology at the level of relative relationships: a possible junction near the High Country, a Gulf East divide separating eastward and southward drainage, and a westward/southward divide reaching the Narrows' eastern shore. The remaining westward/eastward divide is a necessary boundary implied by the WORKING drainage destinations, but its exact line is not yet documented.
+
+No contradiction with the WORKING drainage destinations has been identified in the relative topology alone. Feasibility against actual relief, separated mountain-range spacing, Eastern Shore geometry, and river headwaters remains untested. Therefore, the correct next action is to test this network against candidate relief profiles—not to promote the divide proposals or draw a final map.

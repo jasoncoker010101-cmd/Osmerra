@@ -148,3 +148,8 @@ No Master Bible status, accepted geographical decision, or canon entry changed.
 6. Investigate planetary parameters only after the physical inputs and constraints are sufficiently defined.
 7. Develop geology, soils, biomes, and ecosystems from the resulting physical model.
 8. Draft and register provisional maps only after the written geographical relationships are stable enough to represent.
+
+
+### Follow-up topology test
+
+The detailed candidate arrangement is now recorded in [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md), Section 9. It treats the proposed High Country junction, Gulf East divide, and westward–southward divide as unapproved geometry, and identifies the westward/eastward divide as a required but not yet traced boundary. The candidate preserves the separated southern ranges and keeps the Northern River, River Mouth Port river, and Deepwater Harbor stream distinct. No status or map geometry was adopted.
