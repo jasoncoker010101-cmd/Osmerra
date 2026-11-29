@@ -283,3 +283,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - The scene intentionally contains no magical detection, operation, or confirmed effect. It establishes no household custom, currency, building tradition, trade, warranty, legal remedy, or regional fact.
 - The next comparison is a household unable to commission its preferred repair, testing deferred work, temporary measures, or non-paid assistance without inventing an established mutual-aid custom.
 - All material remains PROPOSAL/non-canon. No Owner decision or Master Bible status change was required. Overall completion remains approximately 30%.
+
+
+## 2026-11-28 — Affordability contrast A1-B1-S2 completed
+
+- Added **A1-B1-S2 — When the household cannot commission the repair** to the magic research dossier.
+- Tested the linked household/repair case when the household cannot presently afford either repair option. Developed three alternative responses: defer the work, temporarily change household routines, or ask someone in an existing relationship network for limited assistance.
+- Kept these as alternatives, not an established custom or universal menu. No mutual-aid system, credit, currency, tenancy arrangement, public maintenance duty, or legal institution was assumed.
+- Added an illustrative scene preserving dignity for both household and worker, and distinguishing a child's useful observations from adult responsibility or formal apprenticeship.
+- Lead assessment: the contrast improves the model by showing that material needs persist when paid service is inaccessible, and that deferral and unpaid help also redistribute labour, inconvenience, and social obligation.
+- Recorded future research targets for economy, repair access, payment, relationships, building responsibility, property interests, and seasonal/resource pressures. These must be grounded in Osmerra's actual setting development.
+- All material remains PROPOSAL/non-canon. No Owner decision or Master Bible status change was required. Existing magic and bestiary CANON decisions and the unknowability of the older system remain unchanged.
+- Overall completion remains approximately 30%; these are research and narrative prototypes, not integrated setting content.
