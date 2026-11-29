@@ -28,7 +28,7 @@ The repository's Map Register records no Owner-supplied or otherwise authoritati
 
 ## Current map status
 
-The [coordinate-free geographic relationship graph](COORDINATE_FREE_RELATIONSHIP_GRAPH.md) organizes the Master Bible's established relationships and unresolved edges without assigning coordinates or geometry. It is a continuity aid, not a map or a new source of decisions.
+The [Candidate 03 engineering review](CANDIDATE_03_ENGINEERING_REVIEW.md) documents what the current metric model's automated checks do and do not prove. The [coordinate-free geographic relationship graph](COORDINATE_FREE_RELATIONSHIP_GRAPH.md) organizes the Master Bible's established relationships and unresolved edges without assigning coordinates or geometry. It is a continuity aid, not a map or a new source of decisions.
 
 
 **Metric and topology-tested candidate, not geographically verified.** See the [Candidate 03 foundation](CONTINENTAL_FOUNDATION.md) for the shared 2D/3D elevation and drainage grids, tested conditions, and deliberately unplaced features. See [Candidate 02 verification](ATLAS_CANDIDATE_VERIFICATION.md) for the previous visualization baseline, reproducibly pinned to commit `b6c4be84b3a4239956355d95236b893bec2c6ad7`.
