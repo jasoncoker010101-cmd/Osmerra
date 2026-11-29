@@ -634,3 +634,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The site build's generated-link audit found two relative research-dossier links resolving from the archive page rather than the source document directory.
 - Changed the Master Bible's magic and creature research companion links to explicit repository URLs. This preserves their GitHub source destinations and avoids broken links in the rendered lore archive.
 - No setting content, Master Bible status, or canon decision changed. Rebuild and deployment verification are required.
+
+
+2026-11-28 — Coverage roadmap publication verification
+
+- The site validator passed all 93 Master Bible entries and their required metadata; the static site and Pagefind index built successfully.
+- Generated-link, asset, search-index, and base-path verification passed after the two research companion links were corrected.
+- GitHub Pages deployment completed successfully for the audited repository state.
+- No setting statuses or canon decisions changed during publication verification.
