@@ -117,7 +117,7 @@ The repository tree contained 65 tracked paths before this audit report was adde
 
 The map-first ordering in earlier Phase 1 text was inconsistent with the later text-first clarification. The current roadmap and Project State now make text-first geographical and watershed work the critical path. Source-map recovery is opportunistic and remains useful for later historical comparison and visual verification.
 
-The pre-audit `main` baseline checked was `da49b37bea6830a312a8955b52c44015751f0ed2`; both workflows passed on that baseline. The cross-document audit commit and the subsequent link-audit correction each triggered fresh workflow runs; the latest head's results are checked separately.
+The pre-audit `main` baseline checked was `da49b37bea6830a312a8955b52c44015751f0ed2`; both workflows passed on that baseline. The cross-document audit, link-audit correction, and detailed topology-test commits each triggered fresh workflow runs. The detailed topology-test commit `caac7661e579d34ba28a58dc1465257fb5d57af7` passed both workflows: GitHub Pages validation/build/deployment succeeded, and the parallel build/Pagefind/preview checks succeeded.
 
 - **Deploy Osmerra to GitHub Pages:** success. The build job passed runtime verification, dependency installation, Master Bible validation, static-site build, generated link/entry checks, and artifact upload. The publish job also succeeded.
 - **Osmerra Site Build and Verify:** success. Runtime verification, dependency installation, Master Bible validation, static-site/Pagefind build, generated link/asset/search/base-path checks, and preview artifact upload all succeeded.
@@ -153,3 +153,6 @@ No Master Bible status, accepted geographical decision, or canon entry changed.
 ### Follow-up topology test
 
 The detailed candidate arrangement is now recorded in [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md), Section 9. It treats the proposed High Country junction, Gulf East divide, and westward–southward divide as unapproved geometry, and identifies the westward/eastward divide as a required but not yet traced boundary. The candidate preserves the separated southern ranges and keeps the Northern River, River Mouth Port river, and Deepwater Harbor stream distinct. No status or map geometry was adopted.
+
+
+The candidate topology's first-pass compatibility matrix is in Section 10 of [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md). It passes only at the abstract drainage-destination level; it is not ready for adoption or map production.

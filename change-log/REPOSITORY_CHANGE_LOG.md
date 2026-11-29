@@ -735,3 +735,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified that watershed-divide continuity does not require joining the broad WORKING separated southern mountain ranges into one continuous chain.
 - Listed compatibility tests against Eastern Shore/Narrows geometry, Gulf East valleys, the eastern land belt, and river headwaters.
 - No Master Bible status, accepted geographical decision, elevation, coordinate, river course, or map geometry changed.
+
+
+## 2026-11-28 — First-pass watershed compatibility matrix and final build verification
+
+- Added a constraint-by-constraint compatibility matrix to the drainage topology assessment. The three drainage destinations pass at abstract topology level; exact divide geometry, headwaters, river courses, and relief remain unverified.
+- Confirmed that the candidate can preserve the broad WORKING separation of southern mountain ranges only if the watershed divide remains continuous across any required saddles or lower connecting uplands; no such terrain is assumed to exist yet.
+- Recorded qualitative relative-relief requirements without assigning numerical elevations, slopes, or distances.
+- Verified commit `caac7661e579d34ba28a58dc1465257fb5d57af7`: GitHub Pages validation/build/deployment and the parallel build/Pagefind/preview workflow both completed successfully.
+- No Master Bible status or accepted geographical decision changed.

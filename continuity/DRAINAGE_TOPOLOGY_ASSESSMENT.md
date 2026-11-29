@@ -170,3 +170,41 @@ This arrangement gives the three recorded drainage systems a coherent set of pai
 The existing proposals form a coherent *candidate* watershed topology at the level of relative relationships: a possible junction near the High Country, a Gulf East divide separating eastward and southward drainage, and a westward/southward divide reaching the Narrows' eastern shore. The remaining westward/eastward divide is a necessary boundary implied by the WORKING drainage destinations, but its exact line is not yet documented.
 
 No contradiction with the WORKING drainage destinations has been identified in the relative topology alone. Feasibility against actual relief, separated mountain-range spacing, Eastern Shore geometry, and river headwaters remains untested. Therefore, the correct next action is to test this network against candidate relief profiles—not to promote the divide proposals or draw a final map.
+
+
+## 10. First-pass compatibility results
+
+| Constraint | Result | Assessment |
+|---|---|---|
+| Three independent drainage destinations | **Pass at abstract topology level** | The candidate assigns separate westward, eastward, and southward catchment faces without merging their destinations. |
+| Westward/eastward separation | **Required, exact trace open** | The WORKING destinations require a divide, but the Master Bible does not yet adopt its route or crest. |
+| Eastward/southward separation | **Proposal only** | Gulf East uplands provide a coherent candidate boundary; its crest and junction remain unapproved. |
+| Westward/southward separation | **Proposal only** | The proposed line to the Narrows' eastern shore is coherent in relative terms; its route and endpoint need testing. |
+| Three-system junction near High Country | **Proposal / unverified** | The location is a useful candidate node, not a confirmed geographical point. |
+| Separated southern mountain ranges | **Compatible in principle; terrain untested** | A watershed divide can pass through saddles or lower connecting uplands without joining separate ranges into one continuous chain. No actual saddle or elevation is established. |
+| Eastern Shore and Narrows geometry | **Relationally compatible; exact geometry open** | The proposed divide endpoint near the Narrows' eastern shore can be tested against the WORKING southeastward Eastern Shore orientation; no coastline or endpoint is moved. |
+| Gulf East valleys and gulf-head river | **Compatible in principle; catchment untested** | Valleys may open toward the Gulf while remaining on the Gulf-facing side of the divide. The river source, course, and catchment size remain open. |
+| Eastern River to open Eastern Ocean | **Required; route unverified** | The eastward catchment must cross the eastern land belt and reach the open coast independently. The 250–450 km belt width remains PROPOSAL. |
+| River Mouth Port river | **Unresolved; preserved separately** | No basin assignment is made. The model does not merge it with the Eastern River, Shore Rivers A/B/C, or gulf-head river. |
+| Northern River catchment | **Unresolved; kept separate** | The eastern watershed model does not assign its northern catchment or prove snow-bearing headwaters. |
+| Deepwater Harbor stream | **Compatible as local runoff; exact local catchment open** | Its small scale is preserved; it is not promoted to a major drainage system. |
+| No direct Eastern Gulf outlet to Eastern Ocean | **Pass** | The candidate introduces no such outlet; the Narrows remains the only established Gulf–Inner Sea connection. |
+| Gate–Narrows and external ocean route | **Unresolved; not used by this model** | The candidate does not use the Gate to solve drainage or water-budget questions. |
+
+### Relative relief requirements — no numerical elevations
+
+A future text or map model must demonstrate these qualitative relationships:
+
+- The westward/eastward divide is locally higher than the adjacent slopes that drain toward the Inner Sea and Eastern River basin.
+- The Gulf East divide is locally higher than the Gulf-facing and Eastern-River-facing slopes on either side.
+- The westward/southward divide remains a continuous hydrological boundary to its proposed Narrows-side endpoint, even if it crosses saddles between separated mountain masses.
+- The Gulf-facing valleys descend toward the Eastern Gulf and do not breach the eastward watershed divide.
+- The Eastern River has a continuous eastward route across the land belt to the open Eastern Ocean.
+- The gulf-head catchment has a continuous route into the Eastern Gulf and does not require an unrecorded outlet.
+- The Northern River's possible snowmelt contribution is not used to set Northern Ridge height; its headwaters must be assessed independently.
+
+These are geometric and drainage tests, not adopted elevation facts. No height, slope angle, distance, or mountain form is assigned.
+
+### Overall result
+
+The candidate passes the first abstract drainage-destination test and has no identified contradiction with the WORKING constraints at the level of relative relationships. It is **not ready for adoption**: the westward/eastward divide is not traced, the other two divides remain PROPOSAL, and the real relief, river courses, separated-range saddles, and headwaters have not been tested. The next task is a text-based relative relief profile for the eastern highland, High Country junction, Gulf East uplands, and Narrows-side divide—not a finished map or numerical planetary model.
