@@ -7,13 +7,13 @@ permalink: /lore/index.html
 ---
 {% include "components/page-intro.njk" %}
 <div class="shell body-shell">
-  <section class="page-block split-section" aria-labelledby="subjects-title">
-    <div><p class="eyebrow">01 / Browse</p><h2 id="subjects-title">Subject archives</h2><p class="section-intro">Explore one subject at a time, or <a href="{{ '/search/' | url }}">search across the whole archive</a>.</p></div>
+  <section class="page-block" aria-labelledby="subjects-title">
+    <div class="section-heading"><div><p class="eyebrow">01 / Browse</p><h2 id="subjects-title">Subject archives</h2><p class="section-intro">Explore one subject at a time, or <a href="{{ '/search/' | url }}">search across the whole archive</a>.</p></div></div>
     {% set archives = site.loreSections %}
     {% include "components/archive-list.njk" %}
   </section>
-  <section class="page-block split-section" aria-labelledby="project-records-title">
-    <div><p class="eyebrow">02 / Registers</p><h2 id="project-records-title">Unresolved &amp; unfiled</h2><p class="section-intro">Open Questions gathers unresolved entries across subjects. Other Records includes entries without their own subject archive.</p></div>
+  <section class="page-block" aria-labelledby="project-records-title">
+    <div class="section-heading"><div><p class="eyebrow">02 / Registers</p><h2 id="project-records-title">Unresolved &amp; unfiled</h2><p class="section-intro">Open Questions gathers unresolved entries across subjects. Other Records includes entries without their own subject archive.</p></div></div>
     {% set archives = site.additionalArchives %}
     {% include "components/archive-list.njk" %}
   </section>

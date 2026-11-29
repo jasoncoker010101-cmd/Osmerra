@@ -7,48 +7,47 @@ permalink: /index.html
 <section class="hero" aria-labelledby="page-title">
   <div class="shell hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow hero-kicker"><span></span> A fantasy worldbuilding atlas</p>
-      <h1 id="page-title">A World<br><em>in the Making</em></h1>
-      <p class="lead">Begin with the Great Continent. Follow its coasts, seas, and settlements through the working records of Osmerra.</p>
+      <p class="eyebrow hero-kicker"><span aria-hidden="true"></span> THE WORLD ATLAS</p>
+      <h1 id="page-title">The world of<br><em>Osmerra.</em></h1>
+      <p class="lead">Trace the coasts of the Great Continent, follow its rivers and sea passages, and explore the records of a fantasy world still taking shape.</p>
       <div class="hero-actions">
-        <a class="button button-gold" href="{{ '/lore/atlas/' | url }}">{{ icon("compass", 19) }} Explore the Atlas {{ icon("arrow", 19) }}</a>
+        <a class="button button-gold" href="{{ '/lore/atlas/' | url }}">{{ icon("compass", 20) }} Explore the Atlas {{ icon("arrow", 19) }}</a>
         <a class="button button-outline" href="{{ '/overview/' | url }}">World Overview</a>
       </div>
+      <p class="hero-note"><span aria-hidden="true"></span> An open worldbuilding archive</p>
     </div>
     {% include "components/atlas-plate.njk" %}
   </div>
 </section>
 <div class="field-strip">
   <div class="shell field-strip-inner">
-    <div class="field-item"><span class="field-mark" aria-hidden="true">✦</span><span><strong>Osmerra field guide</strong><small>Geography &amp; worldbuilding</small></span></div>
+    <div class="field-item field-brand">{{ icon("book", 24) }}<span><strong>Field index</strong><small>THE OSMERRA ARCHIVE</small></span></div>
     <div class="field-item"><strong>{{ records.entryCount }}</strong><span>Source entries</span></div>
-    <div class="field-item"><strong>{{ records.openQuestions | length }}</strong><span>Open questions</span></div>
-    <a href="{{ '/maps/' | url }}">Visit the Map Room {{ icon("arrow", 19) }}</a>
+    <a class="field-item" href="{{ '/lore/open-questions/' | url }}"><strong>{{ records.openQuestions | length }}</strong><span>Open questions</span></a>
+    <a class="field-room" href="{{ '/maps/' | url }}">{{ icon("compass", 20) }} Map Room {{ icon("arrow", 19) }}</a>
   </div>
 </div>
 <div class="shell body-shell">
   <section class="page-block" aria-labelledby="geography-heading">
     <div class="section-heading">
-      <div><p class="eyebrow">01 / Geography</p><h2 id="geography-heading">Begin with the land &amp; sea</h2><p class="section-intro">Three places to start, each linked to its record in the Master World Bible.</p></div>
-      <a class="text-link" href="{{ '/lore/atlas/' | url }}">Browse the full atlas {{ icon("arrow", 19) }}</a>
+      <div><p class="eyebrow">01 / LAND &amp; SEA</p><h2 id="geography-heading">Where to begin</h2><p class="section-intro">Start with three places in the Master World Bible.</p></div>
+      <a class="text-link" href="{{ '/lore/atlas/' | url }}">Browse the atlas {{ icon("arrow", 19) }}</a>
     </div>
     {% include "components/feature-list.njk" %}
   </section>
-  <section class="page-block split-section" aria-labelledby="library-heading">
-    <div>
-      <p class="eyebrow">02 / Lore Library</p>
-      <h2 id="library-heading">Beyond the coastline</h2>
-      <p class="section-intro">Read about waters, ports, and the histories and societies still being pieced together.</p>
-      <a class="text-link" href="{{ '/lore/' | url }}">Open the Lore Library {{ icon("arrow", 19) }}</a>
+  <section class="page-block" aria-labelledby="library-heading">
+    <div class="section-heading">
+      <div><p class="eyebrow">02 / LORE LIBRARY</p><h2 id="library-heading">Beyond the coastline</h2><p class="section-intro">Explore the waters, settlements, cultures, and histories still being pieced together.</p></div>
+      <a class="text-link" href="{{ '/lore/' | url }}">All archives {{ icon("arrow", 19) }}</a>
     </div>
     {% set archives = site.loreSections %}
     {% include "components/archive-list.njk" %}
   </section>
   <section class="page-block split-section" aria-labelledby="desk-heading">
     <div>
-      <p class="eyebrow">03 / Development</p>
+      <p class="eyebrow">03 / DEVELOPMENT</p>
       <h2 id="desk-heading">From the project desk</h2>
-      <p class="section-intro">Follow the ongoing work in the Project State and browse the entries it highlights.</p>
+      <p class="section-intro">Follow work in progress and see which decisions are still open.</p>
       <a class="text-link" href="{{ '/records/' | url }}">View progress &amp; source records {{ icon("arrow", 19) }}</a>
     </div>
     <ul class="record-list">

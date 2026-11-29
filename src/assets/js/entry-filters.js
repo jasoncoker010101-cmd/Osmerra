@@ -24,17 +24,19 @@ if (filters) {
     empty.hidden = visible !== 0;
   }
 
+  function clearFilters() {
+    search.value = "";
+    status.value = "";
+    applyFilters();
+  }
+
   function revealEntry() {
     let fragment;
     try { fragment = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
     const target = document.getElementById(fragment);
     const card = target?.closest("[data-entry-card]");
     if (!card) return;
-    if (card.hidden) {
-      search.value = "";
-      status.value = "";
-      applyFilters();
-    }
+    if (card.hidden) clearFilters();
     card.querySelector("details").open = true;
     target.scrollIntoView({ block: "start" });
   }
@@ -42,6 +44,10 @@ if (filters) {
   filters.hidden = false;
   search.addEventListener("input", applyFilters);
   status.addEventListener("change", applyFilters);
+  filters.querySelector("[data-entry-clear]").addEventListener("click", () => {
+    clearFilters();
+    search.focus();
+  });
   window.addEventListener("hashchange", revealEntry);
   applyFilters();
   revealEntry();

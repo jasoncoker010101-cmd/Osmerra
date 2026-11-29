@@ -1,12 +1,15 @@
 <div class="page-intro">
-  <div class="shell">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span>
-      {% if section and section.key %}<a href="{{ '/lore/' | url }}">Lore Library</a><span aria-hidden="true">/</span>{% endif %}
-      <span aria-current="page">{{ title }}</span>
-    </nav>
-    <p class="eyebrow">{{ kicker }}</p>
-    <h1>{{ title }}</h1>
-    <p class="lead">{{ intro }}</p>
+  <div class="shell intro-grid">
+    <div>
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span>
+        {% if section and section.key %}<a href="{{ '/lore/' | url }}">Lore Library</a><span aria-hidden="true">/</span>{% endif %}
+        <span aria-current="page">{{ title }}</span>
+      </nav>
+      <p class="eyebrow">{{ kicker }}</p>
+      <h1>{{ title }}</h1>
+      <p class="lead">{{ intro }}</p>
+    </div>
+    <div class="intro-emblem" aria-hidden="true"></div>
   </div>
 </div>

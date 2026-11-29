@@ -641,4 +641,17 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The site validator passed all 93 Master Bible entries and their required metadata; the static site and Pagefind index built successfully.
 - Generated-link, asset, search-index, and base-path verification passed after the two research companion links were corrected.
 - GitHub Pages deployment completed successfully for the audited repository state.
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:ff73a1fb520ea9a7e093eafad317d594870a07675eed022fedca23b66c0b93b6 -->
+
 - No setting statuses or canon decisions changed during publication verification.
+
+## 2026-11-29 — Osmerra atlas design
+
+- Redesigned the site around a navy and copper field atlas, with a new home page, shared reading and navigation styles, archive cards, accessible filters, a map room, and a clearer connection to the coverage roadmap.
+- Kept the Master Bible, all current statuses, and existing archive routes and anchors. The relief artwork is decorative and supplies no geography.
+- Local validation passed for 93 records, 20 OPEN entries, 14 pages, 677 internal references, and generated entry links. Cloud Chromium verified desktop filtering, the mobile menu, and search results that open the matching record.
+- The redesign is available in Preview. Publishing requires GitHub Pages to use the Actions artifact; the repository's Pages source was still the branch root when checked.
+
+<!-- /coderabbit-ai-generated:v1 -->

@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#142123">
+  <meta name="theme-color" content="#0b1520">
   <meta name="description" content="{{ description or site.description }}">
   <title>{% if title and currentPath != '/' %}{{ title }} — {% endif %}Osmerra | Worldbuilding Atlas</title>
   <link rel="icon" href="{{ '/assets/images/compass.svg' | url }}" type="image/svg+xml">
@@ -33,7 +33,7 @@
   <main id="main" tabindex="-1">{{ content | safe }}</main>
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <div class="footer-brand">{{ icon("compass", 24) }} <span><strong>OSMERRA</strong><small>A living worldbuilding archive</small></span></div>
+      <div class="footer-brand">{{ icon("compass", 24) }} <span><strong>OSMERRA</strong><small>AN OPEN WORLDBUILDING ARCHIVE</small></span></div>
       <div class="footer-links"><a href="{{ '/records/' | url }}">Source records</a><a href="{{ site.repository }}">GitHub</a><a href="#top">Back to top</a></div>
     </div>
   </footer>

@@ -6,7 +6,14 @@
 
 - Draft 2.4 is the active consolidated working record.
 - A full coverage audit has now verified the current Master Bible contains 93 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED. The single CANON entry is `Instinctive reference-form phenomenon`.
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:fa3a9ac1ec5739041ef00148a25d9e6d2ac3e5cd5712732db4abb24f9b53e4ab -->
+
 - The site parser derives its archive and dashboard counts from the Master Bible. The repository validator's hard-coded expected count was stale (92 entries and 0 CANON) and has been corrected to 93 entries and 1 CANON. Every new substantive Master Bible entry must still include Status, Depends on, Reasoning, and Provenance.
+- The redesigned atlas retains Master-derived entries and existing archive links. Its relief plate is an illustration, not a map source. The GitHub Actions build must be selected as the Pages source to publish this version.
+
+<!-- /coderabbit-ai-generated:v1 -->
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
