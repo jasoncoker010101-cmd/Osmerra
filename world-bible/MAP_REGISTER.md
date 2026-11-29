@@ -28,7 +28,7 @@ Do not invent missing metadata. If a field is unknown, record it as unknown rath
 
 - A map image can support visible spatial relationships, but it does not automatically establish exact distances, scale, elevation, watershed boundaries, or historical chronology.
 - Distinguish features visibly drawn on a map from interpretations inferred from the drawing.
-- Keep the earlier and present-day maps separate until their historical relationship is established.
+- Register earlier and present-day map assets as distinct reference points. The earlier map's exact snapshot, feature correspondences, and whether any geographical transformation occurred remain unresolved; do not infer a transformation from the paired-map goal alone.
 - Do not treat an absent feature as proof that it does not exist unless the map's scope and completeness justify that conclusion.
 - When map evidence conflicts with a WORKING Bible entry, record the conflict and investigate it; do not silently overwrite the established entry.
 
