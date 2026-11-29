@@ -48,8 +48,9 @@ jobs:
         run: npm run build
       - name: Generate the candidate terrain GLB with Blender
         run: |
-          blender --background --factory-startup --python scripts/blender/build_osmerra_scene.py -- --output _site/assets/models/osmerra-terrain.glb
+          blender --background --factory-startup --python scripts/blender/build_osmerra_scene.py -- --output _site/assets/models/osmerra-terrain.glb --blend-output _site/assets/models/osmerra-terrain.blend
           test -s _site/assets/models/osmerra-terrain.glb
+          test -s _site/assets/models/osmerra-terrain.blend
       - name: Verify generated site
         run: |
           npm run check:links
