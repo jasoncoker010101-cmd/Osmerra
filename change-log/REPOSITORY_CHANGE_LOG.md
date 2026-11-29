@@ -608,3 +608,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Carried forward the household-maintenance findings about distributed labour, invisible work, competing responsibilities, and children's observations without assigning them adult responsibility.
 - Recorded open research questions on food sources, seasonality, preservation, dietary needs, food safety, allocation, access, provisioning routes, and the wider ecology/economy/culture needed to ground them.
 - Introduced no magical food effect, preservation method, detection, or mechanism. No canon or Master Bible status changed. Project completion remains approximately 30%.
+
+
+2026-11-28 — Master coverage audit and roadmap
+
+- Completed a project-wide coverage audit against the current Master Bible, World Overview, Map Register, magic and creature research dossiers, Project State, Project Rules, Change Log, site parser/dashboard, and validator.
+- Added `continuity/MASTER_COVERAGE_ROADMAP.md` as the full coverage register and dependency-aware roadmap; linked it from the repository README.
+- Verified the current Master Bible has 93 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED. The single CANON entry is `Instinctive reference-form phenomenon`.
+- Corrected `scripts/verify.js` from stale expected totals (92 entries, 0 CANON) to the verified Master Bible totals (93 entries, 1 CANON). The archive parser and dashboard already derive their counts from the Master Bible.
+- Updated Project State with the audit findings and dependency-aware next-step order. Updated dashboard priorities to physical-world constraints, ecology/first creature lineage, and parallel descendant-tradition/special-system research.
+- Confirmed the repository Map Register has no tracked map image; visual map verification remains unavailable. Existing household and food-provisioning scenarios remain non-canon prototypes.
+- No Master Bible entry or status changed; no proposal was promoted to canon; no Owner decision was required. Overall project progress remains approximately 30%.
