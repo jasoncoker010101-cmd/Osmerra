@@ -107,3 +107,69 @@ These sources are scholarly syntheses and theoretical discussions, not direct ev
 - **CANON / Owner decision:** Magic can be both learned and innate.
 - This establishes that both learned and innate forms or routes of access exist in Osmerra. It does not establish their prevalence, whether they overlap in one practitioner, how innate access manifests, what is learned, who can learn it, or any source, mechanism, cost, limitation, institution, or regional distribution.
 - Research should investigate learned and innate access without assuming mutually exclusive practitioner populations or a universal rule. Keep the exact relationship open until supported by Owner decisions and setting evidence.
+
+
+## Comparative research: innate capacity, learned practice, and specialist knowledge
+
+### Owner-established premise
+
+- **CANON / Owner decision (2026-11-28):** Magic can be both innate and learned.
+- This is a broad setting fact, not a complete taxonomy. It does not establish whether innate and learned routes overlap in one person, whether all people can learn some forms, whether innate capacity is inherited biologically, how either route manifests, or what mechanisms, costs, limits, institutions, or regional patterns exist.
+- Do not equate “innate” with hereditary family bloodlines. An ability present without training, a trait biologically inherited from parents, a capacity recognized by a community, and a status inherited through family are four different claims.
+- Likewise, “learned” does not necessarily mean formal schooling, a master/apprentice relationship, written instruction, or a guild. Learning can involve observation, participation, repetition, oral teaching, restricted initiation, self-directed practice, or collaboration. Which forms exist in Osmerra remains open.
+
+### Analytical distinctions for future magic design
+
+When studying any proposed Osmerran practice, keep these questions separate:
+
+1. **Capacity:** Is the relevant ability innate, acquired, mixed, or unknown? What evidence in the setting supports that classification?
+2. **Development:** Does a person need practice, instruction, experience, or another form of development to use the capacity competently?
+3. **Transmission:** If knowledge is involved, how does it pass between people—observation, oral instruction, demonstration, texts, objects, participation, formal teaching, or other means?
+4. **Recognition:** Who considers someone capable, and what counts as evidence? The practitioner's own account, community recognition, demonstrated outcome, specialist assessment, or institutional certification may differ.
+5. **Authorization and access:** Is the practice openly available, restricted, privately held, inherited as social knowledge, taught selectively, or not controlled by any group? Do not assume one rule applies to all practices.
+6. **Competence and reliability:** Distinguish possessing a capacity from performing consistently, and distinguish a reported effect from an independently documented one.
+7. **Social distribution:** Is expertise held by individuals, families, networks, institutions, communities, or collaborative groups? Different knowledge domains may be distributed differently.
+8. **Change and loss:** How are practices adapted, contested, forgotten, reconstructed, or lost? Do not assume traditions remain unchanged merely because participants describe them as ancient.
+
+These are research dimensions, not a proposed universal magic system. A single practice may have answers on several dimensions at once, and different practices may have different answers.
+
+### Comparative findings and limits
+
+- **Knowledge is not simply “in a culture” equally.** Fredrik Barth's “An Anthropology of Knowledge” argues that knowledge has substantive content, representational media, and social organization. His New Guinea and Bali examples show how knowledge can be distributed unevenly, embodied in practices and objects, and governed by specific transmission relationships. This supports examining who knows what, how they know it, and how knowledge is validated. It does not establish any supernatural capacity in Osmerra.
+- **Expertise can be both shared and restricted.** Lightner, Heckelsmiller, and Hagen (2021) analysed 547 ethnographic text records from 55 cultures. Their exploratory findings support multiple, partly compatible models: cultural transmission, restricted/proprietary knowledge, and collaborative expertise. They report that knowledge distribution varies by domain; common observable skills and rare consequential specialist problems may have different transmission patterns. The authors stress that the dataset represents ethnographic writing rather than direct standardized observations, and that coding and sampling impose limitations. Do not turn their associations into universal laws.
+- **Apprenticeship is not the only way people learn.** Lancy's review of craft learning describes a continuum from informal observation and participation to guided apprenticeship. This cautions against assuming every learned magic practice requires a formal master or academy.
+- **Oral transmission can be organized and demanding.** Research on Tsimane storytelling describes older adults transmitting stories and accumulated knowledge to younger relatives, especially grandparents to grandchildren. This supports examining age, memory, storytelling, and family/community networks as possible knowledge channels—not assuming oral traditions are casual, inaccurate, or unstructured.
+- **Specialist traditions have multiple routes of recognition and development.** Singh's 2018 cultural-evolutionary account of shamanism proposes an explanatory model for recurrent social roles and initiation patterns. It is a theory about human social institutions and cultural evolution, not proof of literal supernatural powers, not a universal account of all ritual specialists, and not a template for Osmerran magic. Treat “shaman” as a culturally specific term, not a generic synonym for magic user.
+
+### Anti-conflation safeguards
+
+- Innate capacity ≠ hereditary bloodline.
+- Family inheritance of knowledge/status ≠ biological inheritance of ability.
+- A person's claim to an innate gift ≠ independent proof of that gift.
+- Social recognition ≠ actual capability.
+- Training ≠ guaranteed competence.
+- Restricted knowledge ≠ innate ability.
+- A learned practice may be widely shared, privately taught, collaboratively maintained, or institutionally regulated.
+- A person with innate capacity may or may not receive training; a person who learns a practice may or may not possess an innate capacity relevant to it.
+- Do not assume innate access is rare, superior, more powerful, socially privileged, or easier to use.
+- Do not assume learned access is weaker, slower, more reliable, more egalitarian, or more common.
+- Do not assume these categories map neatly onto practitioners, schools, regions, or social classes.
+
+### Recommended next research sequence
+
+1. Build a comparative matrix of real-world knowledge-transmission cases, recording the society, period, domain, source type, learning route, access restrictions, recognition process, and limitations.
+2. Add cases from different historical periods and regions rather than relying only on shamanism or one familiar tradition.
+3. Study magical texts and objects alongside oral and embodied knowledge so written evidence does not dominate the model.
+4. For each proposed Osmerran practice, state separately what is innate, what is learned, how competence develops, how knowledge is transmitted, and how claims are evaluated.
+5. Draft several contrasting practice models only after the comparative research; label them PROPOSAL, not canon.
+6. Send those bounded proposals to the Second Worldbuilder for independent critique before asking the Owner to settle genuine world-defining choices.
+
+### Additional research references
+
+- Barth, Fredrik. 2002. “An Anthropology of Knowledge.” *Current Anthropology* 43(1): 1–18. https://doi.org/10.1086/324131
+- Lightner, Aaron D., Cynthiann Heckelsmiller, and Edward H. Hagen. 2021. “Ethnoscientific Expertise and Knowledge Specialisation in 55 Traditional Cultures.” *Evolutionary Human Sciences* 3, e37. https://doi.org/10.1017/ehs.2021.31
+- Lancy, David F. 2012. “‘First You Must Master Pain’: The Nature and Purpose of Apprenticeship.” *Anthropology of Work Review* 33(2): 113–126. https://doi.org/10.1111/j.1548-1417.2012.01084.x
+- Schniter, Eric, Nathan T. Wilcox, Bret A. Beheim, Hillard S. Kaplan, and Michael Gurven. 2018. “Information Transmission and the Oral Tradition: Evidence of a Late-Life Service Niche for Tsimane Amerindians.” *Evolution and Human Behavior* 39: 94–105. https://doi.org/10.1016/j.evolhumbehav.2017.10.006
+- Singh, Manvir. 2018. “The Cultural Evolution of Shamanism.” *Behavioral and Brain Sciences* 41, e66. https://doi.org/10.1017/S0140525X17001893
+
+These sources inform questions about expertise, knowledge, learning, and social organization. None verifies supernatural abilities in the real world or determines how magic functions in Osmerra.
