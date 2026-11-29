@@ -402,3 +402,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Distinguished this from ordinary uncertainty about a known group: the usage itself is instinctive, while its referent is consciously unavailable.
 - Did not identify “they” as people, a race, civilization, gods, creators, users, rulers, or necessarily a group. Did not assign a cause such as memory manipulation, a curse, or supernatural influence.
 - Left the usage's geographic, linguistic, social, and historical distribution OPEN. No status-bearing entry changed; no ontology or mechanism was added.
+
+
+## 2026-11-28 — Second Worldbuilder review: refine the instinctive “they” reference
+
+- Reviewed Perplexity's clarity and continuity assessment against the Owner's original clarification. Accepted the key distinction: the unusual feature is not simply inability to explain a word choice, but an instinctively used reference form that feels definite while yielding no identifiable referent on conscious examination.
+- Recorded “they” as an English gloss only. It does not establish an equivalent pronoun, number, gender, animacy, person, or other grammatical properties in any Osmerran language.
+- Clarified that the Owner's example sentence is illustrative, not a confirmed in-world quotation, fixed saying, historical title, or additional claim about the older system. Its grammar must not be used to infer an agent separate from the system.
+- Added unresolved questions for geographic, linguistic, social, and historical distribution; acquisition/transmission; speaker awareness; and whether other expressions behave similarly. No universal usage or language pattern is assumed.
+- Added a narrative continuity guard: narration must not use the English gloss as a resolved identification of the older system or imply a known referent through unqualified plural agreement. Character speech may demonstrate the form while leaving its referent blank.
+- The feature is recorded as one Owner-established CANON entry. No existing entry changed status; total status-bearing entries now 93 (39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, 0 REJECTED).
+- No ontology, referent, supernatural cause, mechanism, or link to other Osmerra systems was introduced. Perplexity's linguistic examples are not adopted as rules for Osmerra without separate evidence.
