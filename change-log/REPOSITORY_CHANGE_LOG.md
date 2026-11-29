@@ -691,3 +691,10 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified the detailed WORKING four-stage flood-cycle entry to align with the broader annual seasonal-cycle wording: generally low flow during the colder/drier stage, possible late-stage snowmelt contribution if the required high, snow-bearing tributaries exist, possible continuation into the warming transition, larger rainfall-driven peak in the moist season, and cooling-transition recession.
 - Kept the snowmelt dependency HYPOTHESIS and conditional on future topography. No river course, elevation, season length, or climate mechanism was added.
 - Updated the physical-world register, geographical structure audit, and Project State. Master status counts did not change.
+
+
+## 2026-11-28 — Master Bible timing clarification record correction
+
+- Renumbered the Northern River seasonal timing clarification as item 61 to preserve the existing historical change-log sequence.
+- Added the current validator-authorized status counts to that record: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED (93 total). Earlier figures in item 60 are retained as a historical snapshot, not the current totals.
+- Updated the Project State reference baseline to the current Master Bible commit and blob.
