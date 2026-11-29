@@ -1292,3 +1292,137 @@ The case also prevents a common fantasy shortcut: a craft worker is not automati
 Keep A1-B1 as a non-canon linked design study. It establishes no actual Osmerran repair worker, trade, guild, workshop, payment custom, material, tool, building method, warranty, legal remedy, magical craft, or household economy. Tavin and the transaction are temporary constructs used to test Prototype B against the same ordinary-life standards as A1.
 
 No Owner decision is required. No new canon or Master Bible status change follows from this case.
+
+
+## Narrative stress test A1-B1-S1 — The latch that caught twice
+
+**Status:** PROPOSAL — illustrative non-canon scene and design evaluation  
+**Depends on:** Prototype A1 and linked Prototype A1-B1; no setting-specific geography, economy, craft institution, material standard, or magical mechanism is assumed.  
+**Reasoning:** A short scene tests whether the household and repair encounter can carry character, practical stakes, unequal knowledge, and uncertainty through action and dialogue rather than through an explanatory report.  
+**Provenance:** Lead decision under delegated authority; Assistant-derived in current session. All characters and events are temporary design constructs.
+
+### S1.1 Illustrative scene
+
+The first time the latch caught, Lio called for Olan.
+
+The second time, Lio did not call. Lio pulled the door back, lifted it a little, and tried again. The latch slid into place with a small, unsatisfying click.
+
+Olan looked up from the work at the table. “Did it catch?”
+
+“It did.”
+
+“Then why are you still holding it?”
+
+Lio let go. The door shifted in its frame. The latch slipped free.
+
+Olan set the work aside and crossed the room. One test, then another. The same result.
+
+“That's worse,” Olan said.
+
+“It was doing that yesterday.”
+
+“Yesterday it caught on the second try.”
+
+“It caught on the third.”
+
+Olan tried once more. The fitting held. Neither of them looked convinced.
+
+When Tavin arrived, Rena was already waiting by the entrance. The request had been simple when she made it: come and look, tell them what was wrong, and tell them what a proper repair would cost. Now that he was there, she found herself wanting the answer to be inexpensive.
+
+Tavin listened without interrupting. He asked when the trouble began, whether it happened every time, and what they had already tried. He asked Lio to show him.
+
+Lio demonstrated the pull, the lift, the click, and the failure.
+
+“You've been lifting the door?” Tavin asked.
+
+“Only a little.”
+
+“Good that you told me.”
+
+He tested the latch himself, then examined the fitting and the place where it met the frame. He did not announce a cause at once. He tested it again with the door moved slightly, then looked along the edge.
+
+“The fitting has wear,” he said. “And it isn't meeting cleanly. I can adjust it now. That may settle it for a while. If the worn part is the trouble, though, an adjustment won't make it new.”
+
+“How long is ‘for a while’?” Rena asked.
+
+“I can't promise you a number from looking at it once.”
+
+Olan folded their arms. “Then how do we choose?”
+
+Tavin showed them the difference between the smaller adjustment and replacing the worn part. The second option meant more time and more material. He gave them the cost of each as clearly as he could. Rena looked at Olan. Olan looked at the door.
+
+“We can manage the smaller one,” Rena said.
+
+“Then that's what I'll do,” Tavin replied. “But I want you to understand what you're buying. It may improve the catch. It may not last.”
+
+Lio watched his hands. “Can I see how?”
+
+“If your household says it's all right, and you stay clear while I'm working.”
+
+Rena nodded. Lio moved closer, but not into Tavin's way. Neri was sent to the other side of the room with a task that kept them occupied and away from the fitting.
+
+Tavin worked without ceremony. When he finished, he called Rena and Olan over. He tested the door, then stepped aside so they could do the same. It caught. It caught again.
+
+“That's better,” Olan said.
+
+“For now,” Tavin answered. “If it starts slipping the same way, tell me what you notice. Don't force it.”
+
+Rena paid what they had agreed. Tavin repeated what he had adjusted and what he had not replaced. Then he left.
+
+For several days, the latch held.
+
+On the fourth evening, Lio called from the entrance. “It's doing it again.”
+
+Olan came first. The latch caught once, then slipped. Rena tried. The same thing happened.
+
+When Tavin returned, he did not touch the fitting immediately.
+
+“Show me,” he said.
+
+Lio demonstrated. Tavin watched the door, then asked whether anyone had continued lifting it. Lio shook their head. Olan said the door had been used as usual. Rena asked whether the adjustment had failed.
+
+“It may have,” Tavin said. “Or something else may have shifted. I need to check before I tell you which.”
+
+“You said it might not last,” Olan replied.
+
+“I did.”
+
+Rena's voice tightened. “Does that mean we pay again?”
+
+Tavin looked at the latch, not at her. “I won't charge you for an answer I haven't worked out. Let me see what changed.”
+
+No one apologised. No one accused anyone of lying. The door stood open between them, refusing to settle the question.
+
+### S1.2 What the scene tests successfully
+
+- **The problem is concrete:** the latch's inconsistent behaviour gives each person something observable to discuss.
+- **Knowledge is distributed:** Lio knows the repeated experience; Olan compares it with prior attempts; Rena manages the household decision; Tavin brings relevant practical skill. These are scene-specific roles, not fixed family duties.
+- **Expertise is demonstrated rather than declared:** Tavin asks questions, observes, tests, explains uncertainty, and allows the household to inspect the result.
+- **Economic pressure changes the choice:** the household chooses a less expensive intervention while understanding its limitation. This creates a credible later disagreement without requiring extreme poverty or a formal credit system.
+- **The worker is neither infallible nor automatically dishonest:** Tavin states a limitation, returns to investigate, and does not pretend to know the cause before examining it.
+- **The child learns by observing:** Lio gains practical understanding without being declared an apprentice or assigned a predetermined future.
+- **The scene does not need magic to be meaningful:** ordinary work, competing priorities, trust, and uncertainty already produce narrative tension.
+
+### S1.3 What remains deliberately untested
+
+This scene does not prove how an actual Osmerran household would behave. It does not establish the family's class, region, language, legal status, household economy, building tradition, or relationship to Tavin. The payment is represented without naming a currency or payment custom. The fitting and repair method remain materially generic.
+
+No character detects, performs, or confirms magic. That is intentional: the scene tests whether ordinary life remains coherent without supernatural explanation being forced into it. A later magical variant would need independent evidence and a separate account of who claims what, what is observed, and what the actual cause is.
+
+### S1.4 Lead evaluation and revisions to carry forward
+
+**Result:** The linked A1-B1 model passes this initial narrative stress test. It produces a practical conflict, a meaningful household decision, a skilled service encounter, and an unresolved but manageable after-service question without requiring invented institutions or magical mechanics.
+
+Carry forward these refinements:
+1. A worker's estimate should state uncertainty and scope, not promise a lifespan unsupported by inspection.
+2. A household's ability to pay should be treated as a changing constraint, not a permanent identity or shorthand for poverty.
+3. A repair dispute should begin with a precise account of what was agreed and what failed, not with automatic blame.
+4. A learner's access to observation should be negotiated and situational; it does not itself establish apprenticeship, formal training, or magical instruction.
+5. The worker's return, fee, and responsibility must be determined by the actual agreement and evidence, not by an assumed universal warranty.
+6. Keep ordinary explanation fully available. Do not add a magical cause merely because the wider setting contains magic.
+
+The next useful development is not another invented trade or magical repair technique. It is a **contrast case** in which a household cannot commission the preferred repair: perhaps the work is deferred, a temporary measure is used, or help is sought through a relationship other than a paid service. Which alternative is plausible must eventually be grounded in the setting's actual economy and social structures. Until then, it remains a comparison question, not a new custom.
+
+### S1.5 Disposition
+
+Retain A1-B1-S1 as a non-canon illustrative scene and a successful preliminary design test. It adds no canon and requires no Owner decision. No Master Bible entry or status changes.
