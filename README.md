@@ -13,6 +13,7 @@ This repository is the shared, directly editable home for the project's world bi
 - [Current project state](continuity/PROJECT_STATE.md) — active priorities, dependencies, and unresolved work.
 - [Master coverage audit and roadmap](continuity/MASTER_COVERAGE_ROADMAP.md) — complete project coverage, current gaps, dependencies, and phased development plan.
 - [Physical-world constraint register](continuity/PHYSICAL_WORLD_CONSTRAINT_REGISTER.md) — consolidated geography, drainage, climate, water-budget constraints, dependencies, and evidence queue.
+- [Geographical structure audit](continuity/GEOGRAPHICAL_STRUCTURE_AUDIT.md) — text-first spatial relationships, drainage topology, unresolved connections, and the corrected map-later workflow.
 - [Repository change log](change-log/REPOSITORY_CHANGE_LOG.md) — changes made to this GitHub repository after its creation.
 
 ## Important status rule
