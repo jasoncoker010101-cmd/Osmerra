@@ -532,3 +532,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Audited citations and limitations: Graham & Thrift (2007), Russell & Vinsel (2018), Steve Hindle on early modern English parish perambulations, Kleinman et al. (1978), Kleinman (1978), and Lynch & Medin (2006). Corrected Russell & Vinsel's publication status/venue details and qualified the historical and medical-anthropological analogies.
 - The prevalence of ordinary people's contact with magic remains an open future world-level question. No Owner decision is needed before the household case is developed; the Lead will not infer prevalence from design prototypes.
 - No new canon or status-bearing Master Bible changes. Existing magic scope decisions, bestiary transformation-chain decision, and unknowability of the older system remain unchanged. Overall completion remains approximately 30%.
+
+
+2026-11-28 — Household case study A1
+
+- Added a detailed non-canon household case study to the magic research dossier, centred on a frequently used entrance latch and an informal evening check.
+- The case examines recurring care labour, distributed responsibility, practical learning, absence, disagreement, material constraints, and ordinary consequences without presuming a magical event.
+- The latch is only a candidate focus; no bearer, operation, effect, supernatural penalty, household custom, or regional practice is established.
+- The household and all named members are temporary design constructs. The case is a research/story-design tool, not canon or a claim about typical Osmerran households.
+- Updated the project state. No Master Bible status changed; no new canon. Project completion remains approximately 30%.
