@@ -1167,6 +1167,8 @@ The second map and documents that depend on a defined geographical change remain
 
 57. Role and delegated-authority clarification: recorded ChatGPT as Lead Worldbuilder with broad delegated decision authority; Perplexity as Second Worldbuilder and independent reviewer; and Claude as Advanced Continuity and Presentation Reviewer with read-only responsibilities. Clarified that reviewers do not make decisions or approve statuses, and that the Lead independently verifies reviewer findings and implements justified corrections. Updated the status-transition and provenance rules to reflect the Owner's instruction that routine and major decisions need no separate approval when the Lead can justify them. The Owner retains final veto. No worldbuilding status was changed by this process update.
 
+58. Master structure and status separation: converted nine duplicated or superseded status-bearing entries into statusless navigation pointers to their authoritative consolidated entries; separated cooling-transition saltwater intrusion into its own HYPOTHESIS entry instead of embedding it in the WORKING annual seasonal cycle; and removed mixed-status duplication from the legacy Eastern Shore summary. Updated the current entry total to 94: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. The underlying accepted decisions and their status distinctions were retained; no established decision was reversed.
+
 
 # F. Draft 2.4 completeness and verification note
 
