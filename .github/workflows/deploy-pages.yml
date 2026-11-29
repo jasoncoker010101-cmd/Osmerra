@@ -60,6 +60,7 @@ jobs:
           npm run check:links
           npm run check:entries
           npm run check:foundation
+          npm run check:living
           npm run check:atlas-assets
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js

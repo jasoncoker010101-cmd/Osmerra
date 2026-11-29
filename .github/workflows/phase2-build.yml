@@ -44,6 +44,7 @@ jobs:
           npm run check:entries
           npm run check:geography
           npm run check:foundation
+          npm run check:living
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js
           test -f _site/pagefind/pagefind-ui.js

@@ -1,0 +1,67 @@
+---
+layout: layouts/base.njk
+title: The Living Atlas
+description: Explore the Great Continent, a proposed historical sequence, seasonal model fields, and calculated water in Osmerra.
+permalink: /living/index.html
+---
+<link rel="stylesheet" href="{{ '/assets/css/living.css' | url }}">
+<div class="shell living" data-living data-world="{{ '/assets/living/world.json' | url }}" data-base="{{ '/' | url }}" data-relief="{{ '/assets/maps/candidate-relief.png' | url }}">
+  <header class="living-head">
+    <div><p class="eyebrow">Field atlas · Western Ledgers</p><h1 id="page-title">The Living Atlas</h1><p>Follow the roads that bound three charter lands together. Then descend into Alder Crossing or watch water move over its terrain.</p></div>
+    <nav aria-label="Related atlas views"><a href="{{ '/maps/' | url }}">Survey map</a><a href="{{ '/maps/3d/?living=1' | url }}">Open 3D world ↗</a></nav>
+  </header>
+  <aside class="living-disclaimer"><strong>Candidate 03 · Proposed world content</strong> <span>Relative eras, not dated history. The missing earlier-world geography and the Gate remain unresolved.</span></aside>
+  <nav class="living-modes" aria-label="Atlas modes">
+    <button type="button" data-lmode="physical">Physical</button><button type="button" data-lmode="political">Political</button><button type="button" data-lmode="history" aria-pressed="true">History</button><button type="button" data-lmode="season">Seasons</button><button type="button" data-lmode="water">Water lab</button>
+  </nav>
+  <div class="living-workspace">
+    <section class="living-board" aria-label="Interactive atlas plate">
+      <div class="living-topbar">
+        <div class="living-controls" aria-label="Map navigation"><button data-nav="in" aria-label="Zoom in">+</button><button data-nav="out" aria-label="Zoom out">−</button><button data-nav="reset">Continent</button><button data-nav="local">Alder Crossing</button><button data-nav="measure" aria-pressed="false">Measure</button></div>
+        <details class="living-layers"><summary>Layers</summary><div>
+          <label><input type="checkbox" data-layer="grid"> Metric grid</label><label><input type="checkbox" data-layer="nature" checked> Landforms</label><label><input type="checkbox" data-layer="waters" checked> Streams</label><label><input type="checkbox" data-layer="roads" checked> Roads</label><label><input type="checkbox" data-layer="places" checked> Settlements</label><label><input type="checkbox" data-layer="politics" checked> Territories</label><label><input type="checkbox" data-layer="buildings" checked> Local plan</label>
+        </div></details>
+      </div>
+      <div class="living-maps">
+        <figure><figcaption data-caption="a">Scenario / present</figcaption><svg data-plate="a" tabindex="0" aria-label="Interactive continent map. Arrow keys pan, plus and minus zoom."></svg></figure>
+        <figure data-comparison hidden><figcaption data-caption="b">Comparison</figcaption><svg data-plate="b" tabindex="0" aria-label="Historical comparison map"></svg></figure>
+      </div>
+      <div class="living-mapfoot"><span data-scale></span><span data-legend>◈ Seats · dotted roads · colored claim areas</span><span data-probe></span></div>
+      <section class="living-time" data-time="history" aria-label="Historical controls">
+        <label for="history-slider">Historical scenario <output id="era-output">Present candidate</output></label>
+        <input id="history-slider" type="range" min="0" max="5" value="5" step="1">
+        <div class="living-ticks" data-era-ticks></div>
+        <div class="living-controls"><button data-play="rewind" aria-label="Rewind to first era">|◀</button><button data-play="reverse">Reverse</button><button data-play="pause">Pause</button><button data-play="forward">Play</button><button data-play="end">Present</button>
+          <label>Speed <select data-speed><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+          <label><input type="checkbox" data-compare> Compare eras</label><label data-compare-pick hidden>Against <select aria-label="Comparison era" data-other-era></select></label>
+        </div>
+        <p data-era-note></p><div class="living-event-links" data-era-places></div>
+      </section>
+      <section class="living-time" data-time="season" hidden aria-label="Environmental timeline">
+        <label for="season-slider">Seasonal scenario <output id="season-output"></output></label>
+        <input id="season-slider" type="range" min="0" max="3" value="0" step="1">
+        <div class="living-controls"><button data-season-play>Play cycle</button><label>Field <select data-climate-view><option value="0">Temperature</option><option value="1">Precipitation sensitivity</option><option value="2">Evaporation sensitivity</option><option value="3">Habitat tendency</option><option value="4">Wind input</option></select></label></div>
+        <p data-season-note>Four relative stages, not dated months. Fields are a terrain-driven sensitivity scenario, not a planetary climate model.</p>
+      </section>
+      <section class="living-time" data-time="water" hidden aria-label="Numerical water controls">
+        <label for="water-slider">Alder Crossing runoff <output id="water-output"></output></label>
+        <input id="water-slider" type="range" min="0" max="30" value="0" step="1">
+        <div class="living-controls"><button data-water-play>Play water</button><button data-water-reset>Reset pulse</button></div>
+        <p data-water-note>Loading computed depth and velocity…</p>
+      </section>
+    </section>
+    <aside class="living-inspector" aria-labelledby="living-inspector-title">
+      <p class="eyebrow">Location ledger</p><h2 id="living-inspector-title">Chart index</h2>
+      <label class="sr-only" for="living-search">Search location records</label><input id="living-search" type="search" placeholder="Search a place or type…" autocomplete="off">
+      <ul data-location-results aria-label="Matching locations"></ul>
+      <div data-location-detail aria-live="polite"><p>Select a place to inspect its record or find it in 3D.</p></div>
+    </aside>
+  </div>
+  <details class="living-catalog" data-pagefind-body>
+    <summary>Full gazetteer · {{ living.records | length }} records</summary>
+    <ul>{% for item in living.records %}<li><a data-location="{{ item.id }}" href="?place={{ item.id }}#living-inspector-title">{{ item.name }}</a><small>{{ item.type }} · {{ item.status }}</small></li>{% endfor %}</ul>
+  </details>
+  <p class="living-sources"><a href="{{ site.sourceBase }}geography/LIVING_ATLAS_REGISTER.md">Implementation and continuity register</a> · <a href="{{ '/assets/living/world.json' | url }}">Download shared registry</a></p>
+  <p data-living-error role="status" hidden>The live layers could not load. The <a href="{{ '/maps/' | url }}">survey map</a> and gazetteer remain available.</p>
+</div>
+<script type="module" src="{{ '/assets/js/living-atlas.mjs' | url }}"></script>

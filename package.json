@@ -8,13 +8,14 @@
   },
   "scripts": {
     "validate": "node scripts/verify.js master",
-    "build": "node scripts/build-plate.js && eleventy && pagefind --site _site --glob \"**/*.html\" --exclude-selectors \"header,nav,footer,.mobile-dock\"",
+    "build": "node scripts/build-plate.js && node scripts/build-living.mjs && eleventy && pagefind --site _site --glob \"**/*.html\" --exclude-selectors \"header,nav,footer,.mobile-dock\"",
     "check:links": "node scripts/verify.js links",
     "clean": "node -e \"require('node:fs').rmSync('_site', { recursive: true, force: true })\"",
     "check:entries": "node scripts/verify.js generated",
     "check:geography": "node scripts/verify-geography.js",
     "check:atlas-assets": "node scripts/verify-atlas-assets.js",
     "check:foundation": "node scripts/verify-foundation.js",
+    "check:living": "node scripts/verify-living.mjs",
     "scenario:runoff": "node scripts/runoff-scenario.js"
   },
   "devDependencies": {

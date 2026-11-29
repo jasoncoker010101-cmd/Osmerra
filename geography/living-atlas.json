@@ -1,0 +1,52 @@
+{
+  "id": "western-ledgers-v1",
+  "title": "The Western Ledgers",
+  "status": "PROPOSAL",
+  "provenance": "New worldbuilding proposals under the Complete World Construction directive; placed on Candidate 03. No adoption into the Master Bible.",
+  "eras": [
+    {"name":"Land before the ledgers","note":"Candidate land and habitat, before the mapped settlements. This is not the missing ancient world map. The pre-kingdom civilization is not located here as a fact.","places":["granite-spur","rainwood","tarn-valley"]},
+    {"name":"Hearths and waystones","note":"The scenario’s first farming and exchange sites grow apart. The Old Weighhouse belongs to this local sequence, not to the established ancient civilization.","places":["alder-crossing","old-weighhouse","lowmere"]},
+    {"name":"Three charter lands","note":"The March, Crown, and League take distinct forms around their seats. Their edges are modeled claims, not verified borders.","places":["sable-march","amber-crown","stillwater-league"]},
+    {"name":"The roads of measure","note":"New overland links bring timber, tin, grain and preserved food into a common market. The old weighhouse falls out of use; its mapped footprint survives.","places":["charter-hall","tinwake","route-barleyroad"]},
+    {"name":"The broken charter","note":"The March withdraws its claim around High Cairn in this proposed dispute. The north road falls out of use, but the older eastward market corridor remains.","places":["high-cairn","sable-march"]},
+    {"name":"Present candidate","note":"A revised boundary and reopened north road support a mixed frontier of charter towns and unaffiliated uplands. The untouched map is not assumed uninhabited.","places":["alder-crossing","maple-gate","route-cairnroad"]}
+  ],
+  "realms": [
+    {"id":"sable-march","name":"Sable March","seat":"blackbriar","color":"#a381b8","population":"80,000–140,000","government":"Council of pass-wardens with a rotating first warden","economy":"Timber rights, tin, peat and paid pass maintenance","culture":"Winter road budgets matter more than inherited acreage; dry-stone plinths and steep timber roofs.","history":"An agreement among upland market towns fractured over road dues, then resumed with narrower claims.","neighbors":"Grain exchange with the Crown; toll and timber negotiations with the League.","defense":"Pass stations and mutually maintained shelter houses.","rangeKm":[0,0,310,350,245,320]},
+    {"id":"amber-crown","name":"Amber Crown","seat":"alder-crossing","color":"#deae63","population":"160,000–290,000","government":"Chartered crown with elected grain-market assessors","economy":"Cereal, flax, storage contracts and market weights","culture":"Public grain measures are kept in open arcades. Pale plaster and wide brick gables distinguish its prosperous towns.","history":"Village storehouses precede the charter; a network of audited granaries makes later rule durable.","neighbors":"Barley and flax go west and north; tin and timber return.","defense":"Food stores and crossings anchor the interior rather than a continuous frontier wall.","rangeKm":[0,0,330,395,395,425]},
+    {"id":"stillwater-league","name":"Stillwater League","seat":"bent-quay","color":"#6cc6b5","population":"55,000–115,000","government":"Federation of harbor and interior market assemblies","economy":"Boat repair, seasoned wood, salt-preserved food and warehousing","culture":"Long yards, brick party walls and raised wooden stores. Flood marks are painted on warehouse posts.","history":"Independent shore markets agree mutual berth access before sharing a tariff.","neighbors":"Purchases grain from the Crown and upland timber from the March.","defense":"Well-spaced lookouts and redundant stores rather than permanent inland occupation.","rangeKm":[0,0,270,340,350,355]}
+  ],
+  "sites": [
+    ["alder-crossing","Alder Crossing","capital",-1020,-190,"amber-crown",1,"A market on the edge of the broad farming country. Its charter square and competing grain houses anchor the local study."],
+    ["lowmere","Lowmere","farming village",-900,-220,"amber-crown",1,"Flax plots and long barns occupy gentle terrain below the market road."],
+    ["willow-fold","Willow Fold","hamlet",-980,-300,"amber-crown",1,"A dispersed cluster of fold yards avoids the lowest ground."],
+    ["barley-stairs","Barley Stairs","town",-830,-105,"amber-crown",2,"A bench above a low pass gives granary carts two viable approaches."],
+    ["maple-gate","Maple Gate","market town",-680,-185,"amber-crown",3,"A road market on the inland approach toward the Inner Sea. No established shoreline road is moved."],
+    ["red-loom","Red Loom","village",-1110,-280,"amber-crown",3,"Household flax processing supports a weekly cloth market."],
+    ["blackbriar","Blackbriar","capital",-1050,640,"sable-march",1,"An upland market collects pass dues and keeps seasonal road stores."],
+    ["high-cairn","High Cairn","frontier town",-850,680,"sable-march",2,"A route stop with competing charter and village claims; placed outside the March claim in the Broken Charter state."],
+    ["tinwake","Tinwake","mining town",-1190,550,"sable-march",2,"A proposed ridge-foot tin settlement. Mapped relief informs the siting; ore is a creative proposal, not a geological result."],
+    ["rime-fold","Rime Fold","seasonal camp",-985,755,"sable-march",3,"A seasonally occupied upland shelter and exchange site."],
+    ["sedge-watch","Sedge Watch","outpost",-1130,710,"sable-march",2,"Stores provisions and passes messages between upland roads."],
+    ["bent-quay","Bent Quay","port capital",-1430,-500,"stillwater-league",1,"A west-facing coastal market with raised stores above the working quay. The exact harbor basin is not yet surveyed."],
+    ["pitch-haven","Pitch Haven","fishing settlement",-1450,-325,"stillwater-league",1,"A candidate outer-coast landing and small boat-repair community."],
+    ["copper-slip","Copper Slip","port",-1250,-540,"stillwater-league",3,"Coastal trade and wood storage sit above the first line of sheds."],
+    ["marl-end","Marl End","town",-1280,-375,"stillwater-league",2,"Wagon yards connect the shore markets to gentler inland routes."],
+    ["sawyers-rest","Sawyers' Rest","hamlet",-1310,-220,"stillwater-league",3,"A sheltered work camp thickened into a small permanent settlement."],
+    ["free-furrow","Free Furrow","independent village",-1100,20,null,2,"A dispersed grain-growing community that keeps its seasonal common ground outside the charter scenario."],
+    ["white-post","White Post","waystation",-830,82,null,3,"A sheltered stopping point along the northward market trail, beyond any assigned government in this atlas."],
+    ["old-weighhouse","Old Weighhouse","ruin",-1025,-195,null,1,"The surviving platform of an early produce exchange. This proposed local ruin is not evidence about the ancient civilization."],
+    ["granite-spur","Granite Spur","ridge",-1120,355,null,0,"An exposed shoulder of the candidate western plateau."],
+    ["rainwood","Rainwood","forest",-1280,150,null,0,"The sheltered foot of the western highlands supports a proposed mixed woodland, distinct from the established Great Forest."],
+    ["tarn-valley","Tarn Vale","valley",-950,355,null,0,"A candidate valley below the transverse ridges. The name does not establish a permanent lake."]
+  ],
+  "roads": [
+    ["route-barleyroad","Barley Road","alder-crossing","barley-stairs",2],["route-lowmere","Flax Way","alder-crossing","lowmere",1],["route-fold","Fold Track","lowmere","willow-fold",2],["route-maple","Maple Road","barley-stairs","maple-gate",3],["route-loom","Loom Road","alder-crossing","red-loom",3],["route-cairnroad","Cairn Road","blackbriar","high-cairn",2,[4]],["route-tin","Tin Way","blackbriar","tinwake",2],["route-rime","Winter Store Track","blackbriar","rime-fold",3],["route-sedge","Warden's Road","blackbriar","sedge-watch",2],["route-quay","Quay Coast Road","bent-quay","pitch-haven",2],["route-copper","Slip Road","bent-quay","copper-slip",3],["route-marl","Marl Road","bent-quay","marl-end",2],["route-saw","Sawyers' Track","marl-end","sawyers-rest",3],["route-charter","Charter Road","marl-end","red-loom",3],["route-furrow","Furrow Way","alder-crossing","free-furrow",3],["route-white","White Post Trail","free-furrow","white-post",3],["route-upland","Upland Market Road","white-post","high-cairn",5]
+  ],
+  "seasons":[
+    {"name":"Colder / drier","offsetC":-7,"moisture":0.46,"evapMm":9,"wind":[0.86,0.18]},
+    {"name":"Warming transition","offsetC":1,"moisture":0.84,"evapMm":21,"wind":[0.67,0.1]},
+    {"name":"Moist season","offsetC":6,"moisture":1.36,"evapMm":33,"wind":[0.74,-0.24]},
+    {"name":"Cooling transition","offsetC":0,"moisture":0.71,"evapMm":18,"wind":[0.69,0.16]}
+  ]
+}
