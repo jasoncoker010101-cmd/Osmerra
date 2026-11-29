@@ -186,3 +186,8 @@ No written record located in this pass requires a continuous southern mountain c
 **Climate conclusion:** The candidate relief does not presently contradict the established regional wind and seasonal-rainfall statements. This is only a compatibility pre-screen. Because the wind-influence areas, exact seasonal directions, latitude framework, mountain heights, and rainfall distribution remain unresolved, the profile cannot yet support or reject specific rain shadows, orographic rainfall patterns, snowlines, or biome boundaries.
 
 The next climate pass should follow—not precede—reconciliation of the southern range spacing and independent river corridors. It should test local effects without treating the three atmospheric influence areas as three oceanographic basins or assigning the Northern Shore to the northern wind area without evidence.
+
+
+## 10. Follow-on corridor test
+
+The subsequent [EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md](EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md) separates the three drainage routes and tests them against the current coast/basin constraints. Its conclusion is that the three destinations remain conceptually compatible, with the Eastern River able to occupy an independent ocean-facing basin in the substantial eastern land belt and the gulf-head river remaining in a separate gulf-facing catchment. Exact river courses and the fit of the divides among the separated southern ranges remain unverified. The southern-range result is undetermined because exact positions are not established; it is not evidence of a contradiction. No Master Bible status or accepted geography changed.
