@@ -186,3 +186,5 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The published commit includes the Master Bible continuity fixes, 92-entry status consolidation, updated decision protocol, Project State, validator, README links, World Overview, and Map Register.
 - Final status counts: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 - The map source itself remains unavailable in the tracked repository; the Map Register records this accurately. The site deployment does not claim map-based coastline verification.
+
+- Authority-history clarification: Master item 57 now explicitly supersedes the older process limitations in items 48–49 where they reserved major changes for prior Owner approval. Project State now says the Lead may make and document justified revisions under delegated authority, with the Owner retaining final veto. Master commit 6ab5aec2c91ee47d9e2d60cecbb9e10bd4e81275 (blob 92b8c7d9afad90c2711be2085737f0823a152f41); Project State commit a5f75e0ec30c317d5a8613002738ccf2eecdaf05 (blob a7cf3648f3d8d615d286ecd5967501eca8ad9f90).
