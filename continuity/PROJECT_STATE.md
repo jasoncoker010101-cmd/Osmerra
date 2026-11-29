@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `d5516f214c058577a888ebfd0a5e85b9176ad890`, blob SHA `68e5a84022c9510ca7e9db1edcb67c986a0b20c7`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `6ab5aec2c91ee47d9e2d60cecbb9e10bd4e81275`, blob SHA `92b8c7d9afad90c2711be2085737f0823a152f41`.
 
 ## Current working position
 
@@ -47,7 +47,7 @@ Continue the seasonal wind assessment without forcing a summer/moist-season mapp
 - Continue restoring missing world material: cosmology, fuller Gate and Narrows geography, full Southern and Eastern basin records, politics, cultures, history, magic, creatures, and the evolution system.
 - Before finalizing geography, climate, ecology, routes, or trade assumptions that could depend on magic, portals, creatures, dungeons, or spiritual energy, restore or establish the minimum relevant system rules. Do not assume such effects exist or do not exist without evidence.
 - Legacy WORKING entries with unrecorded origin remain inherited working arrangements, not retroactively verified Owner statements. Their status may be revised by the Lead when a contradiction or new constraint justifies it; no mass Owner reconfirmation is required.
-- Continue detailed geography and watershed mapping without changing the Great Continent's overall outline or reversing accepted WORKING decisions.
+- Continue detailed geography and watershed mapping while preserving the Great Continent's current outline and accepted WORKING decisions unless evidence or dependencies justify revision. The Lead may make and document justified revisions under delegated authority; the Owner retains final veto.
 - Keep unresolved river divides, catchments, exact coastline geometry, and the Gate–Narrows physical relationship explicitly open until their dependencies are mapped.
 - Do not assume a planetary shift occurred. Continue reconstructing the paired-map history; only develop a second map or dependent documents once the relevant geographical differences and their evidence or decisions are established.
 - Government and town documents may be developed before the shift is defined only when they are independent of the shift and grounded in established worldbuilding.
