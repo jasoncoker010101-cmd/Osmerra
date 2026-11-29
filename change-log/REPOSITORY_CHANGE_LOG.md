@@ -312,3 +312,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - This changes no wind or current direction and does not add a planetary parameter. It makes the existing uncertainty explicit.
 - Master Bible commit: `fdb40f65fb1e924e5c94ead753b4085d0e24a0d0` (blob `ce3dcaa267079d70e1a2615830ab083d82440a97`).
 - Project State commit: `32133ad8e1d561f9d04c19d65504b413fa0736d6` (blob `d2fbf5a9a60f7b8fb35b83d1e8648664d871cc13`).
+
+
+## 2026-11-28 — Independent seasonal-wind plausibility check
+
+- Independently checked the regional-wind concept against Davis et al. (2019), “The Land-Sea Breeze of the Red Sea: Observations, Simulations, and Relationships to Regional Moisture Transport,” Journal of Geophysical Research: Atmospheres, https://doi.org/10.1029/2019JD031007, and Yao et al. (2014), “Seasonal overturning circulation in the Red Sea: 1. Model validation and summer circulation,” Journal of Geophysical Research: Oceans, https://doi.org/10.1002/2013JC009004.
+- The analogues support the physical plausibility of distinct northern and southern wind regimes coexisting over one semi-enclosed sea, a seasonally shifting transition/convergence region, and local coastal wind differences influenced by topography and land–sea thermal contrasts. They also show that seasonal wind forcing can affect circulation and exchange, while basin circulation remains spatially complex.
+- These analogues do not establish Osmerra's latitude, rotation, season timing, compass directions, convergence location, wind speeds, current directions, or Gate behavior. The Red Sea's monsoon mechanism and exact wind directions are not transferred to Osmerra.
+- The qualitative wind model therefore remains a constrained PROPOSAL: northern background westerlies and southern seasonal opposition coexist; the central transition region is mobile/unmapped; storm exposure is distinguished from prevailing winds; and the humid-season/moist-season and summer/four-stage mappings remain unresolved.
+- No status-bearing entry changed status.
