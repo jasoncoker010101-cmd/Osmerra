@@ -1,12 +1,12 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `aa0bd3a1cef612f868a282c06d65874f0947c972`, blob SHA `e27102bda8b9b4b22fce8c8d0c96ea9743770e40`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `594e5936d41a1f1bdeb65b18c34de8ee71fff5e4`, blob SHA `df7db5803640d5a4fa750f972de54e96605f53ec`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The master contains 94 status-bearing entries: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
-- All 94 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- The master contains 93 status-bearing entries: 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- All 93 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
@@ -15,7 +15,7 @@
 - The Inner Sea dimensions remain PROPOSAL, not approved measurements.
 - The Inner Sea water balance is WORKING: evaporation generally exceeds freshwater replacement. This is qualitative only; no numerical deficit, salinity value, evaporation rate, or detailed circulation pattern has been established.
 - The Gate's two-layer exchange is WORKING: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. Speeds, exchange rates, channel distribution, and detailed circulation remain unspecified.
-- The Narrows opens from the Eastern Gulf into the Inner Sea. The broader statement that it belongs to the same connected water system is a restatement of this existing geography, not an independent ocean-route decision.
+- The Narrows opens from the Eastern Gulf into the Inner Sea. The former 5b phrase describing a shared global ocean system was removed as a redundant status-bearing decision; it did not independently resolve an ocean route.
 - The Southern Ocean/Eastern Ocean connection conflict remains OPEN. Direct connection statement 5a is not established; statement 5b does not resolve the open-ocean route. The Gate's receiving water, Outer Ocean identity, and physical Gate–Narrows relationship remain unresolved.
 - The Eastern Gulf remains connected to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean.
 - The Gate contains two large islands. Island B commands the middle channel and hosts Island Port. The northern channel is deep and valuable to large vessels, but it has not been established as the deepest channel.
@@ -76,7 +76,7 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Clarified that the qualitative Inner Sea evaporation-dominated decision is not inherently inconsistent with the inward surface layer at the Gate; numerical budget terms remain unquantified.
 - Clarified that 5b restates the existing Narrows–Gulf–Inner Sea connectivity and does not resolve the open-ocean route. Clarified Fringe approach wording, Old Lands as a label, and functional port authorities versus political institutions.
 - Updated authority and status-transition rules to reflect the Owner's broad delegation to ChatGPT as Lead. Perplexity and Claude are independent reviewers, not decision-makers or editors.
-- Current counts remain 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED. No status-bearing entry changed status in this audit.
+- Current counts at the time of that audit were 102 status-bearing entries; subsequent structural consolidation is recorded below. No status-bearing entry changed status in this audit.
 
 
 ## Master structure and status separation — 28 November 2026
@@ -86,3 +86,5 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Removed the mixed-status Eastern Shore legacy summary and pointed it to the authoritative WORKING orientation entry and separate PROPOSAL entries. The same treatment was applied to superseded northern-wind text, repeated Gulf descriptions, repeated Northern River flood-cycle text, and obsolete dimensional/tidal pointers.
 - The resulting master contains 94 status-bearing entries: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. The content and status distinctions were retained; no accepted decision was reversed.
 - The validator expected counts were updated to match. The records and dashboard derive their counts from the Master Bible and required no hard-coded count edits.
+
+- Removed the redundant 5b WORKING entry because it merely restated the already established Narrows–Gulf–Inner Sea connection. The current ocean-route conflict remains OPEN. The Master Bible now has 93 status-bearing entries: 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED.
