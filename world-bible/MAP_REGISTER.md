@@ -4,7 +4,7 @@
 
 No map image or map source file is currently tracked in this GitHub repository. As a result, references in the Master World Bible to an “existing map,” “earlier map,” “present-day map,” or “final coastline” cannot yet be tied to a versioned repository asset.
 
-This is a documentation and source-traceability gap. It does not mean the maps do not exist elsewhere, and it does not establish or change any geographical fact.
+This is a documentation and source-traceability gap. It does not mean the maps do not exist elsewhere, and it does not establish or change any geographical fact. The repository does contain decorative site illustrations, including `src/assets/images/contour-study.svg`; the Map Room labels this plate “Decorative illustration · No map data.” It is not an Osmerra map, source sketch, or evidence of coastline or terrain.
 
 ## Registration standard
 

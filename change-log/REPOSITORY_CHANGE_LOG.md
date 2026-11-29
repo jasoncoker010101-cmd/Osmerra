@@ -706,3 +706,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The model is a preferred first topology to test because it can potentially satisfy the three recorded drainage destinations while using existing broad references to eastern slopes, High Country, and Gulf East uplands. It does not adopt a mountain range, ridge alignment, divide line, elevation, river course, or watershed-junction position.
 - Listed validation tests and explicit non-decisions. If the model fails an accepted constraint, discard or revise the model rather than changing the constraint to preserve it.
 - Updated Project State and the master coverage roadmap. No Master Bible status or accepted geography changed.
+
+
+## 2026-11-28 — Phase 1 cross-document and deployment verification
+
+- Cross-checked the Master Bible's geography, drainage, climate, water-budget, Gate/Narrows, and consolidated geometry records against the World Overview, Map Register, physical-world register, geographical structure audit, drainage topology assessment, roadmap, Project State, Project Rules, README, site parser, validator, map-room page, and atlas illustration.
+- Confirmed that the repository has no authoritative Osmerra map asset. The contour-study SVG is explicitly a decorative illustration with no map data.
+- Corrected stale map-first wording in the main Phase 1 roadmap and Project State; text-first geography and watershed design now precede map creation.
+- Clarified that older 102-entry and 94-entry Master Bible reconciliation counts are historical snapshots, not the current state. The current 93-entry validator baseline remains 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED.
+- Refined the candidate watershed model to avoid implying a continuous mountain range, preserving the broad WORKING separation of the southern ranges.
+- Verified both GitHub Actions workflows on current `main` commit `da49b37bea6830a312a8955b52c44015751f0ed2`: GitHub Pages build and deployment succeeded; the parallel site-build/preview workflow also succeeded. Earlier rapid-push deployments were cancelled by concurrency; the latest head deployment passed.
+- No Master Bible status or accepted geographical decision changed; no map geometry, elevation, coordinate, river course, planetary parameter, or canon was added.

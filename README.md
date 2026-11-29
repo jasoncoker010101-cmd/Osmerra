@@ -15,6 +15,7 @@ This repository is the shared, directly editable home for the project's world bi
 - [Physical-world constraint register](continuity/PHYSICAL_WORLD_CONSTRAINT_REGISTER.md) — consolidated geography, drainage, climate, water-budget constraints, dependencies, and evidence queue.
 - [Geographical structure audit](continuity/GEOGRAPHICAL_STRUCTURE_AUDIT.md) — text-first spatial relationships, drainage topology, unresolved connections, and the corrected map-later workflow.
 - [Drainage topology assessment](continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md) — three-catchment separation tests and the unresolved classification of other recorded waterways.
+- [Phase 1 cross-document audit](continuity/PHASE1_CROSS_DOCUMENT_AUDIT.md) — verified continuity checks, remaining dependencies, map-source limits, and latest site-build/deployment results.
 - [Repository change log](change-log/REPOSITORY_CHANGE_LOG.md) — changes made to this GitHub repository after its creation.
 
 ## Important status rule

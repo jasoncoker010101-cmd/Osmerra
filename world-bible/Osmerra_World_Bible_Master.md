@@ -1542,12 +1542,12 @@ Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf Ea
 
 Historical verification above records earlier Draft 2.4 checks and counts; those figures are retained as historical audit results, not current totals.
 
-Current reconciliation record — 28 November 2026:
-- Current status-bearing entry count: 102.
-- Current status counts: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+Historical reconciliation snapshot — 28 November 2026 (superseded by the validator-checked 93-entry state recorded in item 61):
+- Status-bearing entry count at this historical snapshot: 102.
+- Status counts at this historical snapshot: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 - Every status-bearing entry has a Provenance field.
 - No status was promoted or demoted by this reconciliation.
-- The revised master has not yet been run through the repository's automated validator modes; the historical PASS lines above do not validate this revision.
+- At the time of this historical snapshot, the revised master had not yet been run through the repository's automated validator modes; the historical PASS lines above do not validate that earlier revision.
 
 ## Owner-established decisions — 2026-11-28
 

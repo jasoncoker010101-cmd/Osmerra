@@ -95,19 +95,21 @@ The next work product should be a candidate relief/watershed arrangement express
 
 **Model status:** Non-canon working hypothesis for testing only. This is not a Master Bible HYPOTHESIS entry and does not change any setting status.
 
-The most economical first model to test is **one connected eastern highland watershed complex with three distinct drainage faces**, rather than three unrelated mountain systems:
+The most economical first model to test is **a connected eastern highland watershed-divide network with three distinct drainage faces**, not necessarily one continuous mountain range and not three unrelated mountain systems:
 
 - The Inner-Sea-facing side supplies the westward drainage system.
 - The ocean-facing side beyond its divide supplies the eastward Eastern River basin.
 - A southern or southeastern-facing catchment, separated from both neighbouring basins by the connected watershed network, supplies the Eastern Gulf.
 
-In this model, the principal divide between the westward and eastward basins forms part of the eastern highland spine. A connected southern branch or adjoining upland divide separates the gulf-head catchment from the Eastern River basin, while the westward–southward divide closes the third boundary. The three divide traces may meet at a watershed junction or form a more extended connected crest network. The exact topology of that junction is not selected.
+In this model, the principal divide between the westward and eastward basins forms part of the eastern highland spine. The Gulf East uplands are the existing PROPOSAL for the divide between the southward gulf-head catchment and the eastward Eastern River basin. A separate westward–southward divide is also PROPOSED, running from a possible three-system junction toward the Narrows' eastern shore near its northern entrance. The proposed junction lies near the southern end of the High Country, close to the Narrows' eastern side; its exact position and feasibility remain unverified. These are candidate divide relationships, not adopted lines.
 
-This is the preferred first test because it uses existing broad references to eastern slopes, High Country, and Gulf East uplands while satisfying the three independent drainage destinations with a single coherent relief framework. It avoids inventing separate mountain chains solely to explain each river.
+**Mountain-range compatibility:** the Master Bible retains a broad WORKING arrangement of separated southern mountain ranges, while their precise alignment and spacing remain PROPOSAL. Therefore, “connected watershed-divide network” must not be interpreted as a continuous mountain chain. The drainage divide may cross or connect multiple upland/range components through saddles, lower divides, or other terrain; the precise form remains OPEN. The candidate must preserve the separated-range decision rather than joining the ranges merely to simplify drainage.
+
+This is the preferred first test because it uses existing broad references to eastern slopes, High Country, and Gulf East uplands while testing the already-recorded divide proposals against the three independent drainage destinations. It seeks a coherent watershed network without inventing a single continuous mountain chain or separate mountain chains solely to explain each river.
 
 ### What this test model does not decide
 
-- It does not establish that all three catchments share one mountain range or one triple-point junction.
+- It does not establish that all three catchments share one mountain range or one triple-point junction; the proposed junction near the High Country remains unverified.
 - It does not locate the watershed junction, crest lines, headwaters, valleys, or river mouths.
 - It does not set mountain height, snowline, elevation, or relief scale.
 - It does not determine the Northern River's catchment.

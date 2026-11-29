@@ -356,16 +356,17 @@ Apply these to every domain:
 **Technical register created:** [`PHYSICAL_WORLD_CONSTRAINT_REGISTER.md`](PHYSICAL_WORLD_CONSTRAINT_REGISTER.md). It consolidates the current textual geography, drainage, climate, water-budget, wind, current, tide, and relief constraints; separates established decisions from proposals/hypotheses/open questions; records derived consistency tests; and provides an 18-item evidence/dependency queue. It does not amend the Master Bible or promote any status.
 
 Work sequence:
-1. Recover and register the earlier and present-day source maps, including provenance, date/context, scale, and orientation.
-2. Reconcile textual geography against source evidence; do not infer missing features from absent map images.
-3. Develop relief and watershed topology while preserving the three independent drainage systems.
-4. Investigate the unresolved Gate–Narrows–ocean relationship and basin geometry.
-5. Test the four-stage annual cycle and regional climate constraints against relief and water bodies.
-6. Research compatible planetary parameter ranges only after geography and climate dependencies are explicit; do not force Earth-like values.
+1. Reconcile the text-established geographical relationships and distinguish WORKING constraints from PROPOSAL, HYPOTHESIS, OPEN, and unverified-source material.
+2. Build a text-first relief and watershed network that preserves the three independent drainage systems without assuming a continuous mountain chain.
+3. Test the existing Gulf East and westward–southward divide proposals against the Eastern Shore, Narrows, High Country, separated southern mountain ranges, and all separately recorded waterways.
+4. Investigate the unresolved Gate–Narrows–ocean relationship and basin geometry without forcing an external connection.
+5. Test the four-stage annual cycle and regional climate constraints against the developing relief and water-body model.
+6. Research compatible planetary parameter ranges only after geographical and climate dependencies are explicit; do not force Earth-like values.
 7. Reassess winds, currents, tides, river regimes, evaporation, and precipitation with adequate boundary conditions.
 8. Develop geology, soils, biomes, and ecology from the resulting physical model.
+9. Draft provisional maps from the developed text model, verify them against the relevant decisions, register their provenance, and only then produce polished atlas maps.
 
-The first immediate evidence priority is PW-01: locate and register the original paired map images. The Map Register currently reports no tracked map image, so visual coastline and terrain verification is unavailable. Any consequential geographical conflict will be brought to the Owner before changing accepted geography.
+Source-map recovery (PW-01) remains useful opportunistic evidence gathering, especially for historical comparison and later visual cross-checking, but it is not a prerequisite for steps 1–8. The Map Register currently reports no authoritative Osmerra map asset in the repository; the site's decorative relief illustration contains no map data. Visual coastline and terrain verification is therefore unavailable, but text-first work can proceed. Do not silently change accepted geography: the Lead may resolve routine conflicts under delegated authority, while consequential changes to the Great Continent's overall geography, reversals of accepted WORKING decisions, or major changes to a region's character must be brought to the Owner before adoption.
 
 ### Phase 2 — Ecology and biological foundations
 Develop biome distribution, plant/ecosystem foundations, food webs, disease ecology, and the first creature lineage. Use the existing bestiary framework. Keep actual species design tied to regional habitat and climate.
@@ -467,3 +468,8 @@ The assessment identifies the three pairwise catchment separations that a comple
 
 
 The first relief-design test model is now documented in the drainage assessment: one connected eastern highland watershed complex with three distinct drainage faces. It is a non-canon test model only; no mountain arrangement or divide geometry has been adopted. Test it against the three independent drainage destinations and the separately recorded Northern River, River Mouth Port river, and Deepwater Harbor stream before considering any Master Bible change.
+
+
+### Cross-document verification update — 2026-11-28
+
+The Phase 1 sequence above supersedes the earlier map-first ordering in this document. The 65-path repository inventory contains no authoritative Osmerra map asset; the decorative `src/assets/images/contour-study.svg` is explicitly labelled “No map data.” This limits visual verification but does not block textual geography and watershed design. The latest `main` commit `da49b37bea6830a312a8955b52c44015751f0ed2` passed both the GitHub Pages deployment workflow and the parallel site-build/preview workflow. See [PHASE1_CROSS_DOCUMENT_AUDIT.md](PHASE1_CROSS_DOCUMENT_AUDIT.md) for the bounded cross-document and website verification record.
