@@ -1,0 +1,431 @@
+# Osmerra — Master Coverage Audit and Development Roadmap
+
+**Purpose:** This is the project's planning and coverage register. It maps the full worldbuilding scope against the current repository, identifies what is established versus merely researched or proposed, and orders future work by dependency. It does not establish canon, change any Master Bible status, or turn a research framework into setting fact.
+
+**Authority:** The Owner retains final veto. ChatGPT is Lead Worldbuilder with delegated authority to make routine decisions, corrections, and documented working choices. Perplexity is an independent Second Worldbuilder; its recommendations are evidence for review, not decisions.
+
+## 1. Audit scope and limits
+
+The audit checked the current full Master World Bible, World Overview, Map Register, Magic Foundations Research dossier, Creature Ecology/Bestiary framework, Project State, Project Rules, Repository Change Log, site data parser/dashboard, and repository validator. It also checked the tracked top-level structure and the relevant research/documentation folders.
+
+This is a coverage audit of the setting records, not a line-by-line audit of every website template, asset, or build dependency. No map image is currently tracked in the repository, so coastline and terrain cannot be visually re-verified against a source map here.
+
+### Current Master Bible status count
+
+The current Master Bible contains **93 status-bearing entries**:
+
+| Status | Entries |
+|---|---:|
+| WORKING | 39 |
+| PROPOSAL | 27 |
+| HYPOTHESIS | 6 |
+| OPEN | 20 |
+| CANON | 1 |
+| REJECTED | 0 |
+| **Total** | **93** |
+
+The single CANON entry is **Instinctive reference-form phenomenon**. The Master Bible and derived archive parser contain 93 entries, but the repository validator still expects 92 entries and zero CANON. This is a stale validator expectation, not a reason to alter the Master Bible. The validator must be synchronized to the verified current count.
+
+### Coverage labels used below
+
+These labels describe project coverage, not Master Bible statuses:
+
+- **Established / substantial:** multiple relevant setting decisions or a coherent working framework exist.
+- **Partial:** some foundations exist, but important dependencies or detail remain.
+- **Research framework:** methods and evidence standards exist; the setting itself is not yet populated.
+- **Prototype only:** a non-canon scenario tests questions or assumptions; it is not a cultural or world fact.
+- **Not yet developed:** no adequate setting-level treatment has been found in the audited records.
+- **Deliberately unknowable:** the project has explicitly set a boundary against complete recovery or explanation.
+- **Evidence unavailable:** a needed source, such as a map image or original conversation wording, is not currently available for verification.
+
+## 2. Coverage audit
+
+### A. Planet, cosmology, and world structure
+
+**Coverage: Partial.**
+
+Established or recorded:
+- Osmerra is one continuous world with multiple landmasses, regions, and cultures.
+- Earth is a separate world connected to Osmerra by portals.
+- The present-day documented map inventory establishes the Great Continent as one connected landmass; it does not establish that no other present-day major landmasses exist.
+- An ancient civilization existed before the later kingdoms, based on the recovered Owner decision record.
+- The older system existed, but its exact original nature is deliberately unknowable.
+- The Owner-established instinctive reference-form phenomenon is recorded as the sole CANON entry.
+
+Still open or unsupported:
+- Planetary size, gravity, rotation period and direction, axial orientation, orbit, latitude framework, moons, stars, and astronomical details.
+- Portal origin, operation, access, distribution, and historical role.
+- The ancient civilization's location, extent, organization, population, fate, and relation to later societies.
+- Whether any geographical transformation occurred; its timing and relationship to the ancient shattering are unresolved.
+- Exact chronology and cosmology beyond the recovered constraints.
+
+Do not assume Earth-like physical parameters simply because they are convenient. Derive compatible options from established geography and climate before making a consequential choice.
+
+### B. Maps, continents, regional geography, and geology
+
+**Coverage: Substantial working geographical skeleton; incomplete map verification and geology.**
+
+Established or recorded:
+- Great Continent and Eastern Ocean framework.
+- Old Lands and Gate division.
+- Fringe approaches and southern connection framework.
+- Inner Sea, Eastern Gulf, Narrows, Eastern land belt, Eastern River, and several coastal/river arrangements.
+- Northern Shore coastal order, Deepwater Harbor, intermediate bays, Northern River estuary, and associated flood/shelter dependencies.
+- Eastern Shore, Gulf margins, and several regional allocations are partly WORKING or PROPOSAL.
+- Earlier and present-day maps are intended to represent the same world at different historical points. The earlier arrangement was selected as mostly joined, with some islands or smaller separate lands.
+
+Still open:
+- Exact earlier-to-present feature correspondences and the earlier map's precise snapshot.
+- Whether a geographical transformation occurred at all.
+- Several coastlines, watershed divides, river sources, mountain alignments, the Gate–Narrows physical relationship, and open-ocean route.
+- Geological history, tectonics, rock types, mineral distribution, soil formation, erosion, caves, and geological hazards.
+- Exact dimensions where entries remain proposals or open.
+
+**Evidence unavailable:** the Map Register reports no map asset tracked in the repository. Do not claim visual map verification or infer missing features from an unavailable image.
+
+### C. Climate, weather, hydrology, winds, and currents
+
+**Coverage: Partial to substantial working framework.**
+
+Established or recorded:
+- A four-stage annual seasonal cycle.
+- Some regional seasonal wind and moisture-source constraints.
+- Northern Shore storm exposure and Northern River flood/snowmelt dependencies.
+- Inner Sea qualitative water-balance framework.
+- Eastern Gulf water-budget framework and Gate gross two-layer exchange description.
+- Seasonal wind/current and tidal frameworks exist as proposals or hypotheses.
+
+Still open:
+- Planetary rotation and latitude inputs needed for directional atmospheric/oceanic modeling.
+- Exact season lengths and mappings between seasonal labels.
+- Numerical rainfall, temperature, wind, current, discharge, evaporation, and tidal values.
+- Detailed circulation, external ocean connections, and several watershed/catchment boundaries.
+- Climate regions and microclimates outside the currently described areas.
+- Extreme weather, drought, long-term climate variation, and regional climate histories.
+
+Do not convert qualitative constraints into invented numerical precision.
+
+### D. Ecosystems, plants, fungi, and environmental change
+
+**Coverage: Research framework exists for creatures; setting-level ecosystems are not yet developed.**
+
+Still to develop:
+- Biome distribution and transition zones.
+- Forest, grassland, wetland, desert, mountain, freshwater, coastal, marine, island, and underground ecosystems.
+- Plant and fungal diversity, reproduction, growth cycles, ecological roles, and seasonal behaviour.
+- Pollination, seed dispersal, decomposition, nutrient cycles, and other ecosystem processes.
+- Human and other intelligent populations' effects on habitats, soil, water, biodiversity, and resource renewal.
+- Invasive species, extinctions, habitat change, and conservation or stewardship practices where appropriate.
+
+Dependencies: geography, geology, climate, hydrology, and the actual species roster.
+
+### E. Creatures, biology, and evolution
+
+**Coverage: Research framework exists; actual species and lineage development remain outstanding.**
+
+Established or recorded:
+- A creature ecology/bestiary research framework and naturalist encyclopedia record standard.
+- Biological phylogeny across generations must be kept separate from individual development or transformation.
+- Individual transformation chains are optional and should appear only for creatures that genuinely undergo them.
+- Creature/monster evolution is a separate setting system, not automatically a learned regional tradition.
+- Shoma-specific game facts are recorded: creatures receive power-linked commands; Shoma's command is “EVOLVE”; his skeleton form reaches a branching choice at level 10; a maxed Demon King character copy exists with the same name and powers but is not Shoma. Unprovided branches, creator, purpose, and mechanisms remain unresolved.
+- The game's depiction is not a reliable atlas or complete historical record.
+
+Still to develop:
+- First actual creature lineage and its ecological context.
+- Species roster, taxonomy, anatomy, physiology, diet, habitat, behaviour, reproduction, development, lifespan, predators, prey, and geographic distribution.
+- Which creatures are ordinary biological species, transformed individuals, system-evolved creatures, magical bearers, or only disputed/rumoured sightings.
+- Biological evolution, individual development, and system-driven evolution must remain distinct.
+- Plant, animal, and microbial foundations supporting food webs and disease ecology.
+
+### F. Intelligent species, populations, and interspecies relations
+
+**Coverage: Not yet developed at setting level.**
+
+Still to establish:
+- Intelligent species roster and whether humans are present in Osmerra.
+- Species origins, biology, life history, senses, communication, reproduction, and population distributions.
+- Population sizes/density, age structure, mortality, migration, displacement, and demographic change.
+- Interspecies communication, law, work, kinship, trade, conflict, cooperation, mixed communities, and political status.
+- Internal diversity: no species should be treated as one culture or political bloc.
+
+A species roster is a genuinely consequential Owner-level decision if it has not already been supplied elsewhere. Do not invent it to fill the checklist.
+
+### G. Shared power-system foundations and descendant traditions
+
+**Coverage: Core historical relationship established; present-day systems only partly developed.**
+
+Established:
+- Magic, martial arts/murim, and cultivation are named descendant tradition categories sharing historical descent from one older system.
+- Their shared ancestry does not establish that their present-day mechanisms, resources, or active power sources remain unified.
+- Magic can be innate and learned.
+- Magic may potentially be borne by persons, creatures, objects, places, or other entities. This possibility applies to magic alone; it does not extend automatically to murim or cultivation.
+- The older system's exact original nature is deliberately unknowable. Do not research or invent its original ontology, function, mechanism, access, users, limits, or cause of unknowability.
+- Dungeon/hunter practices and RPG-like structures are related but distinct categories.
+- Not all inhabitants perceive a literal game interface.
+- Distinguish objective in-world rules, in-world beliefs/interpretations, game depictions, and Lead inference/proposals.
+
+Still to develop:
+- Present-day histories, practices, transmission, access, limits, institutions (if any), social distribution, regional variation, and interactions of magic, murim, and cultivation.
+- Evidence for similarities and differences without assuming shared active mechanisms.
+- Minimum rules needed to determine whether these systems affect geography, ecology, settlement, travel, medicine, politics, or everyday life.
+- Dungeon/hunter practices and RPG-like structures as distinct phenomena: scope, users, perception, and social consequences remain to be grounded.
+- Magical bearer, agent/operator, medium/instrument, target/recipient, and context must remain separate analytical roles.
+
+### H. Earth, portals, Shoma, and game-to-world connection
+
+**Coverage: Core premise recorded; operation and history unresolved.**
+
+Established:
+- Earth and Osmerra are separate worlds connected by portals of unknown origin.
+- Shoma played a fantasy game on Earth for ten years.
+- The game contains distorted fragments of Osmerra's real history.
+- Shoma knows the game's version, not the actual world.
+- The game-to-world connection and how those fragments entered the game remain unexplained.
+
+Still open:
+- Portal origins, rules, access, stability, locations, frequency, and who knows about them.
+- How Shoma's game acquired distorted historical fragments.
+- Which game details are accurate, distorted, incomplete, or false.
+- The creator and purpose of the Demon King copy.
+- The scope of commands/interfaces beyond the facts specifically established for Shoma.
+- Whether and how Earth contact affects Osmerra's history or societies.
+
+Do not use the game as an authoritative source for Osmerra.
+
+### I. Settlements, architecture, infrastructure, and transport
+
+**Coverage: Partial in selected coastal/port areas; broad civilization not developed.**
+
+Recorded:
+- Several port, harbor, navigation, and route entries.
+- Functional navigation/dues arrangements in the Gate record; these do not establish a government or sovereign authority.
+- Some roads, estuaries, channels, and harbor responsibilities.
+
+Still to develop:
+- Settlement hierarchy and distribution, housing, architecture, construction materials, public spaces, water supply, sanitation, waste, energy/fuel, fire response, maintenance, and emergency services.
+- Inland settlements, rural communities, seasonal settlements, mobile communities, and settlement-environment relationships.
+- Roads, bridges, river/coastal/ocean transport, travel times, navigation knowledge, and seasonal access.
+- Infrastructure ownership, maintenance responsibilities, and access.
+
+### J. Food, agriculture, ecology of subsistence, and household life
+
+**Coverage: Prototype only; no established cuisine or provisioning institution.**
+
+Non-canon prototypes already developed:
+- A1 household upkeep and evening check.
+- A1-B1 craft/repair visit.
+- S1-R1 narrative stress test.
+- S2 affordability contrast.
+- A1-A2 absence and maintenance handover.
+- F1 everyday food-provisioning and meal adaptation.
+
+These test labour, responsibility, information, affordability, handover, provisioning, allocation, and invisible work. They do not establish universal customs or typical Osmerran households.
+
+Still to develop:
+- Place- and season-specific crops, livestock, fishing, hunting, gathering, food sources, cuisine, ingredients, food safety, storage, preservation, preparation, fuel, tools, dietary needs, and food distribution.
+- Land access, tenure, water access, resource rights, labour, food security, and responses to shortage.
+- Household variation, family/kinship forms, caregiving, childhood, ageing, disability, death, and funerary practices.
+- Ordinary routines grounded in actual regional ecology, technology, and culture.
+
+### K. Economy, labour, materials, and production
+
+**Coverage: Not yet developed beyond prototypes and selected port functions.**
+
+Still to develop:
+- Production, distribution, exchange, trade, resource access, surplus, scarcity, and economic interdependence.
+- Currency only if appropriate; do not assume money, markets, banks, wages, credit, guilds, or contracts.
+- Labour arrangements, occupations, compensation, training, apprenticeship, domestic and care work, seasonal work, and work conditions.
+- Materials, mining, refining, woodworking, textiles, ceramics, glass, construction, manufacturing, repair, reuse, and recycling.
+- Property, land tenure, inheritance, commons, resource rights, and competing claims.
+- Measurement systems for time, distance, weight, volume, and quantity.
+
+### L. Technology, education, knowledge, and communication
+
+**Coverage: Not yet developed as a coherent setting baseline.**
+
+Still to develop:
+- Regional technology differences and the practical capabilities/limitations of tools, machines, construction, agriculture, transport, communication, and energy.
+- Education and knowledge transmission: family teaching, apprenticeship, formal instruction, specialist learning, oral traditions, archives, and literacy.
+- Record-keeping, maps, historical knowledge, public information, news, translation, and misinformation.
+- In-world knowledge of geography, ecology, history, and power traditions; distinguish what is true from what inhabitants know, believe, infer, or dispute.
+- Units and measurement standards that support coherent trade, construction, travel, and scientific description.
+
+### M. Medicine, disease ecology, disability, and public health
+
+**Coverage: Not yet developed.**
+
+Still to develop:
+- Disease ecology, pathogens, parasites, vectors, nutrition, sanitation, injuries, chronic conditions, disability, ageing, childbirth, mental health, and care.
+- Medical knowledge and practice, medicines, healthcare access, public health, epidemics, and species-specific physiology.
+- What magic can and cannot do in health contexts only after its actual capabilities are established. Do not assume magic removes illness, disability, ageing, or death.
+
+### N. Politics, law, diplomacy, security, and conflict
+
+**Coverage: Not yet developed at regional level.**
+
+The Master Bible explicitly leaves politics, cultures, history, and regional societies open.
+
+Still to develop:
+- Political organization, leadership, administration, representation, local authority, legitimacy, succession, public obligations, and accountability.
+- Law and dispute resolution as functions, without assuming courts, police, written codes, or familiar institutions.
+- Property and resource rights, evidence, agreements, restitution, enforcement, and access to justice.
+- Diplomacy, alliances, treaties, borders, migration agreements, and interregional relations.
+- Security and conflict at a worldbuilding level: causes, organization, logistics, civilian consequences, displacement, and recovery. Keep descriptions non-operational and focused on social/world effects.
+
+### O. Cultures, languages, beliefs, identity, and arts
+
+**Coverage: Not yet developed at regional level.**
+
+Still to develop:
+- Regional and internal cultural diversity, values, customs, clothing, foodways, art, music, performance, recreation, etiquette, festivals, mourning, and life-course practices.
+- Language families, dialects, writing systems, naming conventions, multilingualism, translation, language change, and endangered or historical languages.
+- Religious and non-religious beliefs, institutions if any, sacred places, rituals, cosmologies, and differences between belief and actual setting truth.
+- Identity, belonging, migration, diaspora, minority status, and cultural exchange.
+
+Avoid importing one real-world culture wholesale or making every member of a group behave alike.
+
+### P. History, chronology, and historical knowledge
+
+**Coverage: Partial foundation; full chronology and regional histories remain outstanding.**
+
+Recorded:
+- An ancient civilization existed before later kingdoms.
+- The earlier map is associated with the before-kingdoms period, with a mostly joined land arrangement and some islands or smaller separate lands.
+- The current map is present-day Osmerra.
+- The ancient civilization's shattering is a legacy claim, but its meaning, cause, timing, and relationship to geographical change remain unresolved.
+- The traditions' shared descent from the older system is established, but the older system's exact nature is deliberately unknowable.
+- The game Shoma played on Earth contains distorted fragments of Osmerra's history.
+
+Still to develop:
+- Relative chronology before assigning dates.
+- Ancient period, kingdom emergence, later historical eras, present day, and the placement of portals, tradition divergence, and major events where evidence permits.
+- Regional histories, migrations, conflicts, discoveries, disasters, cultural change, and historical figures.
+- Competing accounts and the limits of historical knowledge.
+- A clear distinction between recoverable documentation gaps, undecided facts, in-world mysteries, and deliberate authorial unknowability.
+
+### Q. Regional profiles and interregional systems
+
+**Coverage: Partial geographical profiles; societies largely absent.**
+
+Each region eventually needs an integrated profile: boundaries, terrain, climate, water, ecosystems, species, population, settlements, resources, food, economy, transport, history, politics, culture, language, beliefs, power traditions, neighbours, dependencies, and open questions.
+
+Regional profiles should be built only as their dependencies become grounded. They must not become disconnected mini-worlds.
+
+### R. Atlas, bestiary, and publication infrastructure
+
+**Coverage: Documentation framework established; content incomplete.**
+
+Recorded:
+- Public GitHub repository and Master Bible.
+- World Overview and geographic glossary.
+- Map Register, which currently records no tracked map image.
+- Creature ecology/bestiary framework and magic research dossier.
+- Website with searchable lore archives, status labels, progress areas, and generated entry links.
+- Validator for status-bearing entries and generated archive consistency.
+
+Still to do:
+- Restore and register map assets when available.
+- Build a verified atlas and regional gazetteer.
+- Populate the bestiary only after actual species/lineages are developed.
+- Keep visual references separate from evidence of biological traits or sightings.
+- Audit the site build, links, archive categorization, and dashboard values after substantive record changes.
+
+## 3. Cross-cutting safeguards
+
+Apply these to every domain:
+
+1. **Status separation:** CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, and REJECTED are distinct. A planning label in this document never changes a Master Bible status.
+2. **Epistemic separation:** distinguish Owner-established facts, documented/observed in-world evidence, attributed in-world explanations, and Lead inference/proposal.
+3. **Cause separation:** an observed result does not prove its cause; a reported magical explanation does not prove a magical effect.
+4. **Biology separation:** evolutionary ancestry across generations, individual development, individual transformation, and system-driven creature evolution are different categories.
+5. **Power-system separation:** shared historical descent does not prove a shared present-day source, mechanism, compatibility, or access model.
+6. **Geography separation:** map appearance, measured geography, inferred geography, and historical reconstruction must be labelled separately.
+7. **Cultural restraint:** no universal customs, family model, gender roles, political system, economy, or technology level.
+8. **Evidence discipline:** real-world research supplies comparative models, not proof of Osmerra-specific facts.
+9. **Deliberate unknowns:** preserve the older system's unknowability; do not mistake it for an ordinary missing document.
+10. **Delegated authority:** the Lead resolves routine matters independently and brings the Owner only genuine veto-level decisions or essential missing personal choices.
+
+## 4. Dependency-aware roadmap
+
+### Phase 0 — Coverage and record integrity
+**Audit completed in this document.** Synchronize the validator with the verified 93-entry Master Bible count, link this roadmap from the repository README, and record the audit in Project State and Change Log. Preserve all existing Master Bible statuses.
+
+### Phase 1 — Physical-world constraint model
+Consolidate the existing geography and water/climate constraints; identify the minimum planetary parameters required; resolve map evidence and watershed dependencies where source material permits; develop geology and a coherent climate/season model. Do not invent a planetary shift or force an Earth-like model.
+
+### Phase 2 — Ecology and biological foundations
+Develop biome distribution, plant/ecosystem foundations, food webs, disease ecology, and the first creature lineage. Use the existing bestiary framework. Keep actual species design tied to regional habitat and climate.
+
+### Phase 3 — Intelligent life and population
+Restore the species roster from source material if available; otherwise identify the exact Owner decisions needed. Develop biology, population distribution, migration, demography, and interspecies relations.
+
+### Phase 4 — Descendant traditions and special systems
+Continue research and bounded development of magic, murim, and cultivation independently before comparing them. Separately develop dungeon/hunter practices, RPG-like structures, creature evolution, portals, and Earth/game connections. Do not reconstruct the older system or infer a common active mechanism.
+
+### Phase 5 — Subsistence and civilization
+Develop food production, settlement, household life, labour, materials, technology, transport, economy, health, education, and infrastructure using established regional ecology and species.
+
+### Phase 6 — Society and history
+Develop law, politics, cultures, languages, beliefs, diplomacy, chronology, and regional histories. Use relative chronology before calendar dates.
+
+### Phase 7 — Regional integration
+Build complete regional profiles and test trade, migration, ecology, politics, cultural exchange, and environmental interdependence across boundaries.
+
+### Phase 8 — Atlas, bestiary, and final continuity
+Complete map registration, atlas/gazetteer, bestiary population, glossary, site presentation, cross-reference audit, and whole-world continuity review.
+
+## 5. Parallel work and critical path
+
+Can proceed in parallel:
+- Coverage/continuity maintenance.
+- Comparative research for magic, murim, and cultivation, without inventing mechanics.
+- Bestiary schema and creature ecology research.
+- Regional profile templates.
+- Ordinary-life prototypes as analytical test cases.
+- Language and measurement research at framework level.
+- Atlas/site infrastructure that does not imply unverified geography.
+
+Must respect dependencies:
+- Planetary parameters → climate/season constraints → winds/currents and hydrology → biomes → species → subsistence → settlement/economy.
+- Geology → soils/minerals/materials → construction and production.
+- Species roster → interspecies society and demography.
+- Power-system capabilities → only those environmental/social effects that the evidence supports.
+- Relative chronology → detailed historical sequence and map comparison.
+- Regional ecology and resources → grounded culture, food, economy, and settlement.
+
+## 6. Owner-decision triggers
+
+Do not ask the Owner to decide every open item. The Lead handles routine research, synthesis, and working-level choices. Bring the Owner in only when a choice changes or defines a major part of the world, including:
+- A consequential departure from the physical baseline after compatible options have been researched.
+- Reversal of accepted Great Continent geography or other accepted major geography.
+- The intelligent species roster if no recoverable decision exists.
+- Major changes to a region's tone or identity.
+- Reversal of an accepted WORKING decision.
+- An essential personal preference that cannot be inferred or delegated.
+
+Batch genuine Owner decisions rather than asking one at a time.
+
+## 7. Completion standard
+
+Osmerra does not need every minor fact, village, species, or custom exhaustively specified to be a complete world bible. It needs:
+- A coherent physical and ecological model.
+- A sufficiently grounded roster of intelligent life and major creatures.
+- Clear boundaries and documented rules for major world systems.
+- A relative chronology and integrated regional histories.
+- Distinct, believable societies with working everyday-life models.
+- Functional accounts of resources, food, technology, transport, health, knowledge, and institutions.
+- Complete major regional profiles and interregional relationships.
+- Traceable evidence, status, provenance, dependencies, and deliberate unknowns.
+- No unresolved contradiction that undermines a major established premise.
+- Explicitly preserved mysteries where the project intends them.
+
+Minor details may remain OPEN. Deliberate mysteries are not failures of completion.
+
+## 8. Audit disposition
+
+- No Master Bible status was changed by this audit.
+- No proposal was promoted to canon.
+- The existing 30% overall progress estimate is retained as an approximate planning estimate; this audit does not itself justify a percentage increase.
+- The one known technical integrity issue is the stale validator expectation (92 entries, 0 CANON) versus the current Master Bible (93 entries, 1 CANON). Synchronize the validator to the actual master record.
+- The next work should follow Phase 1 and the parallel strands described above, not invent kingdoms or cultures ahead of their geographic, ecological, demographic, and historical foundations.
