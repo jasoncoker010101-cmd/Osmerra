@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `54ebd09ca0e589eda7e33f01a171e2dd6b328b9d`, blob SHA `f50677f8130fab2f926b52d4da86749edc54132d`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `4877deaad0288b15a9effc0e58209caafe8805fe`, blob SHA `e7ee8a6a53929b532f01343664e3cfc1ebff75a3`.
 
 ## Current working position
 
@@ -25,7 +25,7 @@
   - Seasonal surface-current and tidal framework.
   - Gate peninsula, coastline, and harbor restoration.
   - Gate harbor seasonal exposure assessment.
-- The regional wind proposal retains the existing northern westerlies and southern seasonal opposition. Its three areas are atmospheric influence regions, not three separate oceanographic basins; the central transition region is not a fixed band or mapped third wind belt. It does not classify the southern pattern as a monsoon or resolve the relationship between summer and the moist season.
+- The regional wind proposal retains the existing northern westerlies and southern seasonal opposition. Its three areas are atmospheric influence regions, not three separate oceanographic basins; the central transition region is not a fixed band or mapped third wind belt. The northern westerlies describe predominant background winds and do not exclude the separately recorded moist-season southerly/southeasterly storm exposure on the Northern Shore. That storm exposure does not establish a basin-wide reversal or a shared monsoon climate. The proposal does not classify the southern pattern as a monsoon or resolve the relationship between summer and the moist season.
 - The seasonal wind behavior proposal organizes the four-stage annual cycle without assigning unsupported compass directions or season lengths. It no longer maps the southern humid-season southerlies onto the annual cycle's moist season; that relationship remains unresolved. A separate WORKING Northern Shore shelter entry describes moist-season southerly/southeasterly storms as a coastal-exposure condition, but this does not by itself settle the terminology or establish a shared monsoon climate. The snowmelt reference is explicitly conditional on sufficiently elevated, snow-bearing Northern Ridge tributaries; that topographic dependency remains unresolved. Cooling-transition wind variability is explicitly a proposed treatment, not an established condition.
 - The seasonal current and tidal proposal preserves the existing WORKING two-layer Gate exchange. It now distinguishes wind-driven circulation, astronomical tides and residual effects, density-driven exchange, river-discharge effects, and the Gate's gross two-layer exchange. It allows for different coastal and sub-basin responses and possible lag during seasonal transitions without assigning current directions, speeds, a permanent gyre, tidal range, or Narrows exchange. The Gate's WORKING two-layer description is not assumed to persist unchanged through every season; seasonal persistence and possible changes in layer structure remain unresolved.
 - The Gate restoration proposal separates existing WORKING island and channel decisions from new coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are a new proposal; no Gate harbor has been assigned a shelter rating.
