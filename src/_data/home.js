@@ -44,7 +44,7 @@ module.exports = {
     {
       title: "Seasonal winds & currents",
       label: "Current priority",
-      description: "Establish defensible qualitative seasonal wind behavior without forcing the summer/moist-season or humid-season/moist-season mappings. Then identify the missing geography and forcing inputs required before assigning directional currents. Do not invent current directions, speeds, circulation loops, or seasonal reversals."
+      description: "Record and assess only what is established about seasonal winds and currents. Keep the summer/moist-season and humid-season/moist-season mappings unresolved, and identify missing geography and forcing inputs before any directional currents are considered. Do not invent current directions, speeds, circulation loops, or seasonal reversals."
     }
   ],
   // The five entries highlighted in the Project State. Resolve current titles and
