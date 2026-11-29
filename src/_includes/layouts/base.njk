@@ -5,11 +5,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1520">
+  <meta name="theme-color" content="#f5efdf">
   <meta name="description" content="{{ description or site.description }}">
   <title>{% if title and currentPath != '/' %}{{ title }} — {% endif %}Osmerra | Worldbuilding Atlas</title>
   <link rel="icon" href="{{ '/assets/images/compass.svg' | url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/edition.css' | url }}">
   {% if currentPath == '/search/' %}<link rel="stylesheet" href="{{ '/pagefind/pagefind-ui.css' | url }}">{% endif %}
 </head>
 <body id="top">
@@ -19,7 +20,7 @@
       <a class="brand" href="{{ '/' | url }}">{{ icon("compass", 34) }}<span><strong>OSMERRA</strong><small>THE WORLD ATLAS</small></span></a>
       {% macro navigation() %}
         {% for item in site.navigation %}
-          <a href="{{ item.url | url }}" {% if currentPath == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>
+          <a href="{{ item.url | url }}" {% if currentPath == item.url %}aria-current="page"{% elif item.url in currentPath %}aria-current="true"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       {% endmacro %}
       <nav class="desktop-nav" aria-label="Main navigation">{{ navigation() }}</nav>

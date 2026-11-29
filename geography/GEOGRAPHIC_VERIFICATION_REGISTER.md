@@ -28,7 +28,7 @@ The repository's Map Register records no Owner-supplied or otherwise authoritati
 
 ## Current map status
 
-**Constraint-audited visual candidate — not geographically verified.**
+**Constraint-audited visual candidate — not geographically verified.** See [Candidate 02 verification](ATLAS_CANDIDATE_VERIFICATION.md) for the shared 2D/3D heightfield, tested conditions, and deliberately unplaced features.
 
 The Blender scene is suitable for visual review and iterative terrain design. It must not be used as evidence for exact coastline shape, mountain placement, river route, elevation, basin boundary, scale, or distance. The website and generated GLB must continue to display this limitation.
 

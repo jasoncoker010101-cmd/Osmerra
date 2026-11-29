@@ -8,14 +8,19 @@
   },
   "scripts": {
     "validate": "node scripts/verify.js master",
-    "build": "eleventy && pagefind --site _site --glob \"**/*.html\" --exclude-selectors \"header,nav,footer,.mobile-dock\"",
+    "build": "node scripts/build-plate.js && eleventy && pagefind --site _site --glob \"**/*.html\" --exclude-selectors \"header,nav,footer,.mobile-dock\"",
     "check:links": "node scripts/verify.js links",
     "clean": "node -e \"require('node:fs').rmSync('_site', { recursive: true, force: true })\"",
     "check:entries": "node scripts/verify.js generated",
-    "check:geography": "node scripts/verify-geography.js"
+    "check:geography": "node scripts/verify-geography.js",
+    "check:atlas-assets": "node scripts/verify-atlas-assets.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.8",
-    "pagefind": "1.6.0"
+    "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "pagefind": "1.6.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.170.0"
   }
 }

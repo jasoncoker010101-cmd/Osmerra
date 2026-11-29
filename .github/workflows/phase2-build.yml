@@ -40,7 +40,7 @@ jobs:
         run: npm run build
       - name: Verify generated links, assets, search, and base path
         run: |
-          npm run check:links
+          node scripts/verify.js links --static-only
           npm run check:entries
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js

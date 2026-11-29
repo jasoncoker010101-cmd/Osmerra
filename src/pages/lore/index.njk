@@ -12,6 +12,14 @@ permalink: /lore/index.html
     {% set archives = site.loreSections %}
     {% include "components/archive-list.njk" %}
   </section>
+  <section class="page-block split-section" aria-labelledby="study-title">
+    <div><p class="eyebrow">Field guides</p><h2 id="study-title">Traditions &amp; natural history</h2><p class="section-intro">A guide to what is established and what still needs evidence. These are not spell lists or completed species catalogues.</p></div>
+    <ul class="record-list">
+      <li><a href="{{ '/lore/magic/' | url }}">Magic &amp; the older system <span aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/lore/creatures/' | url }}">Creatures, evolution &amp; Shoma <span aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/lore/history/' | url }}#cosmology-and-ancient-history">Earth contact &amp; historical evidence <span aria-hidden="true">→</span></a></li>
+    </ul>
+  </section>
   <section class="page-block" aria-labelledby="project-records-title">
     <div class="section-heading"><div><p class="eyebrow">02 / Registers</p><h2 id="project-records-title">Unresolved &amp; unfiled</h2><p class="section-intro">Open Questions gathers unresolved entries across subjects. Other Records includes entries without their own subject archive.</p></div></div>
     {% set archives = site.additionalArchives %}

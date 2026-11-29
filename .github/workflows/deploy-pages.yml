@@ -4,13 +4,16 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: github-pages
+  group: osmerra-atlas-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -56,6 +59,7 @@ jobs:
         run: |
           npm run check:links
           npm run check:entries
+          npm run check:atlas-assets
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js
           test -f _site/search/index.html
@@ -65,12 +69,14 @@ jobs:
           grep -q 'href="/Osmerra/assets/css/site.css"' _site/index.html
           grep -q 'href="/Osmerra/lore/"' _site/index.html
       - name: Upload GitHub Pages artifact
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: _site/
           include-hidden-files: true
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     name: Publish public website
     environment:
       name: github-pages

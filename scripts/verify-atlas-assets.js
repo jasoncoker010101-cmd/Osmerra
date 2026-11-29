@@ -1,0 +1,37 @@
+const fs = require("node:fs");
+const assert = require("node:assert/strict");
+const { PNG } = require("pngjs");
+const field = require("../_site/assets/maps/heightfield.json");
+const plate = require("../geography/candidate-plate.json");
+const glb = fs.readFileSync("_site/assets/models/osmerra-terrain.glb");
+assert.equal(glb.toString("ascii",0,4),"glTF");
+assert.equal(glb.readUInt32LE(4),2);
+assert.equal(glb.readUInt32LE(8),glb.length);
+const jsonEnd = 20+glb.readUInt32LE(12);
+const json = JSON.parse(glb.toString("utf8",20,jsonEnd));
+const land = json.nodes.find(n=>n.extras?.plate_id===plate.id && n.extras?.geography_status==="PROPOSAL");
+assert(land,"Missing candidate provenance in GLB");
+const prim = json.meshes[land.mesh].primitives[0];
+assert(prim.attributes.COLOR_0 !== undefined,"Missing terrain colors");
+const position = json.accessors[prim.attributes.POSITION];
+const view = json.bufferViews[position.bufferView];
+assert.equal(position.type,"VEC3");
+assert.equal(position.componentType,5126);
+const offset = jsonEnd + 8 + (view.byteOffset||0) + (position.byteOffset||0);
+const [xmin,ymin,xmax,ymax]=field.bounds;
+let positive=0;
+for(let i=0;i<position.count;i++){
+  const k=offset+i*(view.byteStride||12);
+  const x=glb.readFloatLE(k), h=glb.readFloatLE(k+4), y=-glb.readFloatLE(k+8);
+  const col=Math.round((x-xmin)/(xmax-xmin)*field.nx),row=Math.round((y-ymin)/(ymax-ymin)*field.ny);
+  assert(col>=0&&col<=field.nx&&row>=0&&row<=field.ny,"GLB vertex outside shared plate");
+  assert(Math.abs(h-field.values[row*(field.nx+1)+col])<.0001,"GLB height differs from plate");
+  if(h>0)positive++;
+}
+assert(positive>50000,"Terrain unexpectedly sparse");
+for(const name of ["candidate-relief","candidate-plan"]){
+  const p=PNG.sync.read(fs.readFileSync(`_site/assets/maps/${name}.png`));
+  assert.equal(p.width,1380);assert.equal(p.height,903);
+}
+assert(fs.statSync("_site/assets/models/osmerra-terrain.blend").size>0);
+console.log(`PASS — ${position.count} GLB positions match the shared candidate heightfield; colors, PNGs and editable Blender scene present.`);

@@ -89,6 +89,22 @@ for (const entry of entries) {
   if (seenSlugs.has(entry.slug)) throw new Error("Duplicate generated anchor: " + entry.slug);
   seenSlugs.add(entry.slug);
 }
+// In the Master the research-method paragraphs resume the parent record
+// after the nested CANON subsection, without a heading to close the subsection.
+const refForm = entries.find(entry => entry.slug === "instinctive-reference-form-phenomenon");
+const systems = entries.find(entry => entry.slug === "magic-creatures-and-evolution-system");
+const methodStart = refForm?.bodyMarkdown.indexOf("\nInvestigate only bounded historical claims");
+if (methodStart > 0 && systems) {
+  systems.bodyMarkdown += "\n\n" + refForm.bodyMarkdown.slice(methodStart).trim();
+  refForm.bodyMarkdown = refForm.bodyMarkdown.slice(0, methodStart).trim();
+}
+for (const target of entries) {
+  const escape = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const title = new RegExp(`(?<![\\p{L}\\p{N}])${escape(target.title)}(?![\\p{L}\\p{N}])`, "u");
+  target.mentionedIn = entries.filter(entry => entry !== target && title.test(entry.bodyMarkdown)).map(entry => ({
+    title: entry.title, url: `/lore/${entry.category}/#${entry.slug}`
+  }));
+}
 const openQuestions = entries.filter((entry) => entry.status === "OPEN");
 const categories = Object.fromEntries(primaryCategoryKeys.map((key) => [key, entries.filter((entry) => entry.category === key)]));
 categories["open-questions"] = openQuestions;

@@ -36,11 +36,15 @@ check(drainage.validation_rules.some((rule) => rule.includes("Keep the southern 
 
 const blender = fs.readFileSync("scripts/blender/build_osmerra_scene.py", "utf8");
 const page = fs.readFileSync("src/pages/maps.njk", "utf8");
+const terrainPage = fs.readFileSync("src/pages/terrain.njk", "utf8");
+const plate = read("geography/candidate-plate.json");
 const workflow = fs.readFileSync(".github/workflows/deploy-pages.yml", "utf8");
 check(blender.includes("not approved geographic data"), "Blender generator must label its geometry as unapproved.");
-check(blender.includes("RIDGES"), "Blender generator must contain the explicit candidate relief profile.");
+check(plate.status === "PROPOSAL" && plate.ridges.length > 0 && blender.includes("heightfield.json"), "Blender must consume the shared candidate relief.");
+check(plate.places.every((p) => !/river|gate|fringe|forest|ridge/.test(p.id)), "Do not plot unresolved rivers, Gate, Fringe, forest or named Northern Ridges.");
+check(require("../src/_data/cartography.js").list.every(f=>f.url && f.status && f.geometry_status), "Gazetteer links every feature to a Bible record.");
 check(page.includes("not yet approved"), "Public Map Room must disclose candidate geometry status.");
-check(page.includes("osmerra-terrain.glb"), "Public Map Room must load the Blender-generated GLB.");
+check(terrainPage.includes("osmerra-terrain.glb") && terrainPage.includes("not yet approved"), "Public relief viewer must load and label the Blender-generated GLB.");
 check(workflow.includes("scripts/blender/build_osmerra_scene.py"), "Pages workflow must generate the Blender GLB.");
 check(workflow.includes("test -s _site/assets/models/osmerra-terrain.glb"), "Pages workflow must verify the generated GLB exists.");
 check(workflow.includes("test -s _site/assets/models/osmerra-terrain.blend"), "Pages workflow must verify the editable Blender project exists.");
