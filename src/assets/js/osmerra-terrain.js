@@ -17,8 +17,9 @@ if(stage&&canvas){
   const outline=[[-9,-4],[-8,-1],[-9,2],[-7,5],[-4,5.4],[-2,6.1],[1,5.4],[3,6],[5.7,4.9],[8,3.6],[9,1],[8.4,-1],[9,-3],[7,-5],[4.5,-6],[1.5,-5.8],[-1,-6.2],[-4,-5.2],[-6.6,-4.5]];
   const innerSea=[[-1.4,1.5],[-.5,2.9],[1.3,2.8],[2.5,1.5],[2.3,-.2],[1.1,-1.1],[-.6,-.6],[-1.5,.5]];
   const easternGulf=[[4.7,-2.3],[5.5,-1.2],[7.2,-1.1],[8.0,-2.0],[7.5,-3.5],[6.2,-4.0],[5.0,-3.5]];
+  const narrowsChannel=[[2.0,-.1],[2.9,-.5],[3.7,-1.1],[4.8,-2.2],[5.1,-2.8],[4.4,-3.0],[3.9,-2.1],[3.1,-1.5],[2.3,-.8]];
   function inPoly(poly,x,z){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if(((a[1]>z)!==(b[1]>z))&&(x<(b[0]-a[0])*(z-a[1])/(b[1]-a[1])+a[0]))c=!c;}return c;}
-  function inside(x,z){return inPoly(outline,x,z)&&!inPoly(innerSea,x,z)&&!inPoly(easternGulf,x,z);}
+  function inside(x,z){return inPoly(outline,x,z)&&!inPoly(innerSea,x,z)&&!inPoly(easternGulf,x,z)&&!inPoly(narrowsChannel,x,z);}
   const peaks=[[-4.4,1.7,1.2,2.5],[-2.5,3.1,1.5,2.1],[.3,3.8,1.25,2.6],[3.5,2.6,1.7,2.2],[5.5,-1.1,1.4,2.1],[-2.5,-2.8,1.1,1.5],[1.2,-3.4,1.3,1.7]];
   function heightAt(x,z){let h=.13*Math.sin(x*.85+z*.28)+.12*Math.cos(z*.8-x*.3);for(const [px,pz,s,a] of peaks){const d=((x-px)**2+(z-pz)**2)/(s*s);h+=a*Math.exp(-d*1.3);}h+=.16*Math.sin(x*2.3+z*1.4)*Math.cos(z*1.9-x*.7);return Math.max(.05,h*.74);}
   const nx=150,nz=110,verts=[],reliefColors=[],heightColors=[],indices=[];
@@ -32,7 +33,7 @@ if(stage&&canvas){
   const geometry=new THREE.BufferGeometry();geometry.setAttribute("position",new THREE.Float32BufferAttribute(verts,3));geometry.setAttribute("color",new THREE.Float32BufferAttribute(reliefColors,3));geometry.setAttribute("reliefColor",new THREE.Float32BufferAttribute(reliefColors,3));geometry.setAttribute("heightColor",new THREE.Float32BufferAttribute(heightColors,3));geometry.setIndex(indices);geometry.computeVertexNormals();
   const material=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.96,side:THREE.DoubleSide});const terrain=new THREE.Mesh(geometry,material);terrain.castShadow=true;terrain.receiveShadow=true;scene.add(terrain);
   const edges=new THREE.LineSegments(new THREE.EdgesGeometry(geometry,38),new THREE.LineBasicMaterial({color:"#d7c69d",transparent:true,opacity:.11}));edges.position.y=.012;scene.add(edges);
-  for(const shore of [outline,innerSea,easternGulf]){const coastPts=shore.map(([x,z])=>new THREE.Vector3(x,.035,z));coastPts.push(coastPts[0]);const coastGeo=new THREE.BufferGeometry().setFromPoints(coastPts);scene.add(new THREE.Line(coastGeo,new THREE.LineBasicMaterial({color:"#e5d5ac",transparent:true,opacity:.9})));}
+  for(const shore of [outline,innerSea,easternGulf,narrowsChannel]){const coastPts=shore.map(([x,z])=>new THREE.Vector3(x,.035,z));coastPts.push(coastPts[0]);const coastGeo=new THREE.BufferGeometry().setFromPoints(coastPts);scene.add(new THREE.Line(coastGeo,new THREE.LineBasicMaterial({color:"#e5d5ac",transparent:true,opacity:.9})));}
   const grid=new THREE.GridHelper(28,28,"#55717a","#294b5a");grid.position.y=-.23;grid.material.transparent=true;grid.material.opacity=.2;scene.add(grid);
   const resize=()=>{const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);};new ResizeObserver(resize).observe(stage);resize();
   document.querySelectorAll("[data-terrain-view]").forEach(btn=>btn.addEventListener("click",()=>{const mode=btn.dataset.terrainView;document.querySelectorAll("[data-terrain-view]").forEach(b=>{const active=b===btn;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active));});terrain.material.wireframe=mode==="wire";geometry.setAttribute("color",mode==="height"?geometry.getAttribute("heightColor"):geometry.getAttribute("reliefColor"));edges.visible=mode!=="wire";}));
