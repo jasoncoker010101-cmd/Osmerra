@@ -1426,3 +1426,127 @@ The next useful development is not another invented trade or magical repair tech
 ### S1.5 Disposition
 
 Retain A1-B1-S1 as a non-canon illustrative scene and a successful preliminary design test. It adds no canon and requires no Owner decision. No Master Bible entry or status changes.
+
+
+## Contrast study A1-B1-S2 — When the household cannot commission the repair
+
+**Status:** PROPOSAL — non-canon contrast case  
+**Depends on:** A1, A1-B1, and narrative stress test A1-B1-S1; no established Osmerran currency, credit system, mutual-aid custom, legal obligation, or repair institution is assumed.  
+**Reasoning:** A service model is incomplete if it only works when a household can afford the recommended intervention. This contrast tests how material need, dignity, labour, relationships, and risk change when no paid repair is presently possible.  
+**Provenance:** Lead decision under delegated authority; Assistant-derived in current session. All circumstances are constructed alternatives, not attested Osmerran practice.
+
+### S2.1 The constraint
+
+Use the same household and latch. The problem has not become more dramatic; the household's available resources have changed. Rena and Olan have other immediate expenses and cannot commission even the limited adjustment now.
+
+This is not a permanent label of poverty, nor does it establish a particular class. A household can be temporarily short of money, have competing obligations, lack access to a worker, or judge another need more urgent. Those are distinct situations and should not be collapsed into one social identity.
+
+Tavin explains the same options as before. Rena tells him plainly that neither is possible at present. He does not invent a magical consequence or imply that the household is irresponsible. The visit ends without a repair commission. Whether an assessment visit itself is paid, waived, or handled another way remains an open feature of the eventual economic setting; this contrast does not silently decide it.
+
+### S2.2 Three distinct responses — not a universal menu
+
+**A. Defer the work**
+
+The household accepts that the latch remains unreliable and postpones the repair. This may be rational if the problem is manageable for a short time and another need is more urgent. The cost is not zero: household members may spend more attention checking the entrance, experience inconvenience, or disagree over how long delay is acceptable.
+
+Deferral should not automatically be portrayed as foolishness. It can be a reasoned decision under competing needs. It can also become costly if the problem worsens or if the household misjudges the risk.
+
+**B. Change the household routine temporarily**
+
+The household changes how it handles the entrance while waiting. The exact arrangement depends on the dwelling and its ordinary options, which are not established here. The important social question is who absorbs the extra attention and inconvenience.
+
+If one person becomes the default checker, the practical burden may quietly become unequal. If everyone shares it, the arrangement may be fairer but harder to remember. If the household abandons the check, that may reflect fatigue or disagreement rather than ignorance.
+
+No special ritual, magical safeguard, or universal household procedure is implied.
+
+**C. Ask someone in their existing network**
+
+The household may ask a neighbour, relative, acquaintance, or another person they already know for advice, temporary assistance, or access to relevant skill. This is a possible relationship-based response, not proof that Osmerra has a general mutual-aid custom.
+
+Several arrangements are possible, and none should be presumed:
+- the person offers a limited favour;
+- the household offers some form of return help;
+- assistance is deferred until a later time;
+- the person declines because they lack skill, time, tools, or resources;
+- the person recommends a worker but cannot pay on the household's behalf;
+- the relationship becomes strained if expectations differ.
+
+A request does not create an entitlement to another person's labour. A refusal does not automatically mean the community is uncaring. The terms depend on the relationship and circumstances.
+
+### S2.3 Illustrative scene
+
+Rena counted the household's available money twice.
+
+The first count had been hopeful. The second was accurate.
+
+Olan stood beside the table, waiting. Tavin had given them the two prices and the difference between the jobs. Neither option was unreasonable. Neither could be paid for now.
+
+“We can't do it,” Rena said.
+
+Tavin nodded once. “Then don't commission it today.”
+
+Olan glanced at the door. “How long can it wait?”
+
+“I can tell you what I saw. I can't tell you how long it will behave as it is.”
+
+“That isn't much help,” Olan said.
+
+“No,” Tavin answered. “It isn't.”
+
+For a moment, Rena expected him to defend himself. Instead, he gathered his things.
+
+“Ask again when you can decide what you want done,” he said. “If it changes before then, tell me what changed. Don't assume it is the same fault.”
+
+After he had gone, Olan looked at the latch.
+
+“We could ask next door whether they know someone who can look at it.”
+
+“And if they don't?”
+
+“Then we wait.”
+
+Rena disliked the answer because it was not an answer at all. She also knew there was no hidden sum to be found by counting a third time.
+
+Lio had been listening. “I can check it.”
+
+“You can tell us what it does,” Rena said. “That isn't the same as being responsible for fixing it.”
+
+Lio looked toward the entrance again. “I know.”
+
+“Good,” Olan said. “Then we'll decide together what we can manage until we can have it repaired.”
+
+The latch caught when Olan tested it. This time, nobody called that a solution.
+
+### S2.4 What this contrast reveals
+
+- **Need and ability to pay are separate:** the household's need remains even when it cannot purchase a service.
+- **Deferral is an active choice:** it redistributes inconvenience and attention rather than making the problem disappear.
+- **Unpaid assistance is not free of social cost:** favours can create obligation, awkwardness, unequal exchange, or refusal. Do not assume that all assistance is reciprocal or that reciprocity is always immediate.
+- **Skill and access are different:** knowing someone with a relevant skill does not mean that person is available, willing, equipped, or able to help.
+- **Children can contribute observations without inheriting adult responsibility:** Lio's knowledge is useful, but the household must not offload the entire problem onto the child.
+- **Dignity matters:** inability to pay should not automatically make the household foolish, dishonest, helpless, or morally deficient; nor should the worker be portrayed as cruel for requiring compensation for labour.
+- **The unresolved problem persists:** an ordinary inconvenience can shape daily behaviour over time without requiring a supernatural penalty.
+
+### S2.5 Questions reserved for grounded setting development
+
+These are not Owner decisions yet; they are research targets for when the relevant economy and social structures are established:
+
+1. What forms of payment, deferred payment, credit, or exchange actually exist in the relevant place?
+2. How common is independent repair work, and who can access it?
+3. What relationships make unpaid assistance plausible, and what limits it?
+4. Are there public, household, landlord, communal, or other responsibilities for maintaining buildings? Do not assume any of these arrangements exists.
+5. What happens when a repair affects safety, property rights, tenancy, or another person's interests?
+6. How do seasonal work, migration, illness, debt, or sudden household expenses alter access to skilled labour?
+7. Who has the authority to refuse work, set terms, inspect it, or resolve a dispute?
+
+Do not answer these from generic medieval or fantasy conventions. They must be grounded in Osmerra's actual settlement, political, legal, and economic development.
+
+### S2.6 Lead evaluation
+
+**Result:** The contrast improves the prototype. A1-B1 now accounts for both a commissioned service and the absence of a commission. It shows that ordinary material problems continue to shape time, labour, relationships, and household decisions when money or access is limited.
+
+The case should not choose between deferral, altered routine, and network assistance as a universal Osmerran response. These are alternative story paths. Which one fits a particular community must follow its established economy, relationships, built environment, and law.
+
+### S2.7 Disposition
+
+Retain S2 as a non-canon contrast study. It establishes no poverty category, class system, credit practice, currency, mutual-aid custom, tenancy rule, public maintenance duty, or legal institution. It adds no magical bearer, operation, effect, or consequence. No Owner decision or Master Bible status change is required.
