@@ -1210,7 +1210,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Port governance and navigation requirements.
 
-**Reasoning:** Deepwater Harbor's local authority handles harbor dues, its basin, quays, slips, local harbor works and local sediment clearing. The Northern River Port authority maintains its natural side basin, quays, landing stages and local harbor works. A river-navigation office surveys the principal channel, issues navigation notices and arranges principal-channel dredging. Pilots manage the shifting mouth bar and guide vessels through the maintained route. Navigation dues fund principal-channel maintenance; secondary channels are maintained only where justified by navigation needs.
+**Reasoning:** Deepwater Harbor's local authority handles harbor dues, its basin, quays, slips, local harbor works and local sediment clearing. The Northern River Port authority maintains its natural side basin, quays, landing stages and local harbor works. A river-navigation office surveys the principal channel, issues navigation notices and arranges principal-channel dredging. Pilots manage the shifting mouth bar and guide vessels through the maintained route. Navigation dues fund principal-channel maintenance; secondary channels are maintained only where justified by navigation needs. These office and authority labels describe functional responsibilities, not defined sovereign governments or political relationships; institutional identity, jurisdiction, legal basis, and funding authority remain OPEN.
 
 **Provenance:** Confirmed in current session.
 
