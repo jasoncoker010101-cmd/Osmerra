@@ -390,3 +390,6 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Explicitly retained the Northern River and Deepwater Harbor stream as separately recorded waterways. The River Mouth Port river remains distinct from the Eastern River and gulf-head river; its classification among the three systems is unassigned, not a fourth system.
 - Identified the three pairwise watershed separations required by the three-catchment topology (west/east, east/south, west/south), while leaving exact divides and junction geometry unresolved.
 - No Master Bible statuses or accepted geographical decisions changed. No new geography, river course, elevation, or map geometry was adopted.
+
+
+- Reconciled a minor timing ambiguity between the annual seasonal-cycle entry and the detailed Northern River flood-cycle entry. Colder/drier season remains generally low-flow, with a possible late-stage snowmelt contribution and/or continuation into the warming transition if suitable snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven peak remains in the moist season. The snowmelt dependency remains HYPOTHESIS; no elevation or river course was added.
