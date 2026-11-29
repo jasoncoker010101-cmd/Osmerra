@@ -418,3 +418,102 @@ The protocol is diagnostic, not a requirement that every entry answer every ques
 Historical scholarship provides rich examples of how people use, classify, interpret, and attribute significance or efficacy to objects, places, and animals. It does not establish objective supernatural bearers in the real world. For Osmerra, the Owner has established that non-person bearers are possible; actual examples must be developed from setting evidence and clearly labelled proposals. No magical object, place, creature, power, effect, mechanism, or social institution is established by this research section.
 
 The older system remains deliberately unknowable. Nothing in this comparative research is used to reconstruct it.
+
+
+
+## Second Worldbuilder review — source audit and expanded analytical distinctions (2026-11-28)
+
+### Review outcome
+
+Perplexity's critique is accepted as a research-method improvement, with qualifications below. It does not establish any new Osmerran magical bearer, effect, mechanism, or tradition. No status-bearing worldbuilding entry is promoted or demoted.
+
+### Bibliographic checks and source limitations
+
+- **Igor Kopytoff, “The Cultural Biography of Things: Commoditization as Process,”** in Arjun Appadurai (ed.), *The Social Life of Things* (1986), chapter DOI 10.1017/CBO9780511819582.004. Cambridge University Press currently records pp. 64–92. Some secondary records list pp. 64–91; use the publisher's chapter record for this dossier. The chapter concerns changing cultural/economic classifications of things; it does not propose that objects literally possess supernatural agency.
+- **Alfred Gell, *Art and Agency: An Anthropological Theory* (Oxford University Press, 1998),** DOI 10.1093/oso/9780198280132.001.0001. Use Gell's index/agency framework to analyse how agency is inferred and mediated in social relations. It is not evidence that artefacts objectively contain supernatural power, and its theory of art should not be treated as a universal account of all ritual objects.
+- **Jay Johnston, “Objects and Ancient Religions” (Oxford Research Encyclopedia of Religion, 2016),** DOI 10.1093/acrefore/9780199340378.013.22. This is a useful overview of objects' varied ritual roles, including identity markers, loci for metaphysical agents in participants' understandings, talismans, and objects assigned specific ritual functions. Its summary describes scholarly interpretations, not experimentally verified supernatural effects.
+- **Jay Johnston, *Amulets in Magical Practice* (Cambridge University Press, 2024),** DOI 10.1017/9781108953412. Particularly useful for amulets with little or no directive text, including stones, gems, and animal-derived materials. Its case studies concern British, Celtic, and Scandinavian contexts; do not generalize them into a universal amulet model.
+- **Keith H. Basso, *Wisdom Sits in Places: Landscape and Language among the Western Apache* (University of New Mexico Press, 1996).** A strong ethnographic case for place-names, memory, narrative, and social instruction. It is not evidence that named places are supernatural bearers.
+- **Andrew Fleming, “Post-processual Landscape Archaeology: A Critique,” *Cambridge Archaeological Journal* 16(3) (2006): 267–280, DOI 10.1017/S0959774306000163.** This is a specific critique of phenomenological landscape archaeology, not a final consensus that all phenomenological methods are invalid. Treat reconstructed past experience as a debated interpretation, not direct observation.
+- **Joanna Brück, “Ritual and Rationality: Some Problems of Interpretation in European Archaeology,” *European Journal of Archaeology* 2(3) (1999): 313–344, DOI 10.1179/eja.1999.2.3.313.** Important warning that archaeologists can label actions “ritual” because they do not fit modern assumptions about practical rationality. It is an interpretive critique, not a claim that ritual and practical action are always indistinguishable.
+- **Nerissa Russell, *Social Zooarchaeology: Humans and Animals in Prehistory* (Cambridge University Press, 2012), DOI 10.1017/CBO9781139019712.** A substantial synthesis of human-animal relationships, including wealth, companionship, ritual, sacrifice, taboo, feasting, and subsistence. Zooarchaeological evidence is filtered by preservation, recovery, sampling, and depositional processes; animal remains do not transparently reveal the whole social relationship.
+- **Aidan Dodson, “Rituals Related to Animal Cults” (UCLA Encyclopedia of Egyptology, 2009).** Distinguishes specific living cult animals associated with deities from animals killed and mummified as votive offerings. This is a bounded ancient Egyptian case, not a universal animal-cult pattern.
+- **Stephanie Atherton-Woolham, Lidija McKnight, Campbell Price, and Judith Adams, “Imaging the Gods: Animal Mummies from Tomb 3508, North Saqqara, Egypt,” *Antiquity* 93(367) (2019): 128–143, DOI 10.15184/aqy.2018.189.** Radiographic and macroscopic analysis of a specific assemblage suggests that incomplete animal remains could fulfil a votive function and discusses possible centralized production. It does not establish the intentions or beliefs of every purchaser or depositor.
+- **Paul T. Nicholson, Salima Ikram, and Steve Mills, “The Catacombs of Anubis at North Saqqara,” *Antiquity* 89(345) (2015): 645–661, DOI 10.15184/aqy.2014.53.** Useful for the scale, chronology, economic role, and later exploitation of animal-mummy catacombs. It concerns a particular archaeological context.
+- **Marshall Sahlins, “On the Ontological Scheme of Beyond Nature and Culture,” *HAU* 4(1) (2014), DOI 10.14318/hau4.1.013.** A critique and alternative reading of Descola's categories. Use it to show that anthropological ontological schemes are debated and can coexist in varied forms, not as a definitive refutation of Descola or a universal classification of societies.
+
+### Objects: expanded role distinctions
+
+An object in a reported magical event may be:
+- **Bearer:** the capacity or property is attributed to or demonstrated to reside in the object itself.
+- **Instrument/medium:** it is used to perform, focus, transmit, record, or modify an action, without being the bearer.
+- **Locus/host:** participants understand an agent or presence to be located in or associated with it; this is not automatically equivalent to the object itself being the bearer.
+- **Index/sign:** it is taken as evidence of another agent, event, maker, or relationship.
+- **Referent/prototype:** it depicts, names, or stands for something else.
+- **Recipient/target:** it is acted upon.
+- **Offering/deposit/commodity/heirloom:** its social and economic status shapes who makes, owns, exchanges, maintains, or deposits it.
+- **Product of a maker or empowerer:** a maker, commissioner, ritual specialist, or other participant may be involved in its production or preparation. Their role must not be presumed to be the cause of any effect.
+
+Greek-Egyptian magical gems and amulets are evidence for material forms, inscriptions, intended uses, and attributed protection or agency. Catalogues document objects and scholarly classification; they do not demonstrate that the claimed protection occurred. Distinguish intended function, recorded use, later interpretation, and independently observed effect.
+
+Egyptian animal mummies illustrate distinct roles: a living cult animal associated with a deity is not the same thing as a votive animal mummy offered or deposited in a sacred context. The mummy can be an offering or medium of address; this does not make the animal or mummy an objectively verified magical bearer. Archaeological studies also point to production networks, procurement, labour, and economic consequences. Do not assume all votive mummies were individually prepared by pilgrims or that all participants understood the process in the same way.
+
+### Places: significance is not bearer status
+
+A place can be:
+- a setting or context where an event occurs;
+- a target of action or consecration;
+- a route or access point;
+- a place remembered through names, stories, and social instruction;
+- a place where an agent is believed to reside;
+- an instrument or medium in a practice;
+- a candidate bearer, but only if evidence supports that specific claim.
+
+Basso's Western Apache study demonstrates how place-names and narratives can carry social memory and moral instruction. It does not establish place-based supernatural power. Landscape phenomenology can generate questions about movement, visibility, sound, access, and lived experience, but Tilley's approach and related interpretive methods have faced substantive criticism. Reconstruct past experience cautiously and triangulate it with material, environmental, textual, and ethnographic evidence where available.
+
+### Creatures: avoid collapsing representation, biology, and agency
+
+For animals and other creatures, distinguish:
+- living animal or creature as an agent acting in an event;
+- bearer of a capacity, whether or not it acts intentionally;
+- instrument, medium, or source material used by others;
+- target or recipient of an action;
+- sacrificial/votive participant or deposit;
+- symbol, emblem, ancestor, companion, wealth, taboo, or narrative figure;
+- represented supernatural creature in art or text, which is not automatically evidence for a biological species.
+
+Zooarchaeological remains require contextual interpretation. Taphonomy, preservation, sampling, butchery, deposition, trade, and recovery methods shape the assemblage. Ethnographic and historical analogies can suggest questions but cannot fill gaps in a particular archaeological record.
+
+Descola's and related ontological approaches are debated. They can help examine how a community distinguishes humans, animals, spirits, objects, and environments, but must not be used to assume that nonhuman creatures have human-like minds, institutions, language, or social organization. A society may also contain multiple competing understandings rather than one uniform ontology.
+
+### Additional dimensions added to the protocol
+
+Add the following where relevant:
+1. **Maker/preparer/empowerer:** who produced, modified, commissioned, or prepared the candidate object or site? This is a role to investigate, not an assumption that the maker caused the effect.
+2. **Referent/prototype:** does an image, name, or object stand for another entity? Keep representation distinct from bearer status.
+3. **Biography and changing classification:** record changes in manufacture, ownership, use, custody, exchange, repair, deposition, recovery, and later interpretation. Kopytoff's cultural-biography approach supports tracking changes in social classification; it does not mean a thing's magical bearer status necessarily changes.
+4. **Production, procurement, and political economy:** identify material sources, specialist labour, trade, cost, ownership, access, and institutions where evidence exists.
+5. **Taphonomy and depositional history:** distinguish original use from what survives, what was moved, what was destroyed, and what archaeologists recover.
+6. **Multiple and contested ontologies:** record who holds which explanation, whether interpretations differ by group or period, and whether the analyst's categories are being imposed.
+7. **Actual causal status:** record the objective causal account separately from in-world explanations and attributions. For Osmerra's fictional setting, this may eventually be authorially established, unknown to inhabitants, disputed in-world, or still only a proposal. Never infer the actual cause solely from what inhabitants believe.
+8. **Ecological and material consequences:** where a practice uses animal bodies, rare materials, or specific locations, investigate sourcing, population effects, environmental constraints, and supply chains rather than treating materials as inexhaustible props.
+
+### Design directions retained as research prompts only
+
+The following are questions for later proposal development, not established mechanisms or traditions:
+- **Custodial relationships:** do people maintain or care for a bearer?
+- **Addressing relationships:** do people use an instrument to address or approach an agent, if any?
+- **Co-practice:** can a person and a nonhuman entity participate together, and what evidence would distinguish cooperation from human attribution?
+- **Emplaced practice:** does a practice depend on a location, its history, or repeated maintenance, or is the place merely a context?
+- **Craft and preparation:** can making, repair, selection, or preparation matter to a practice, and is the maker distinct from any bearer?
+These are relationship structures to investigate, not labels to assign to magic, murim, or cultivation without separate evidence.
+
+### Continuity and scope clarification
+
+- The Owner's non-person-bearer decision applies to **magic only**. It does not extend to martial arts/murim or cultivation.
+- Magic's possible non-person bearers do not establish that any particular creature, object, or place is actually a bearer.
+- A bearer, agent, maker, instrument, referent, target, and context may be distinct; their roles must be evidenced separately.
+- No inference is made about the unknowable older system, its inhabitants, ontology, mechanism, or relationship to current traditions.
+- No unified mechanism or universal category of magic is assumed.
+- No assumption is made that nonhuman intelligence entails human-like social organization.
+- No Owner decision is required by this review. These are research-method and scope clarifications; detailed design choices remain with the Lead unless they reach the Owner's established veto threshold.
