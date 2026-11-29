@@ -684,3 +684,10 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Identified the three pairwise watershed separations that a complete relief model must account for; exact divide traces and junction geometry remain unresolved.
 - Updated the geographical audit, physical-world register, README, roadmap, and Project State with these clarifications.
 - No Master Bible entry, status, accepted geography, or canon decision changed.
+
+
+## 2026-11-28 — Northern River seasonal timing clarification
+
+- Clarified the detailed WORKING four-stage flood-cycle entry to align with the broader annual seasonal-cycle wording: generally low flow during the colder/drier stage, possible late-stage snowmelt contribution if the required high, snow-bearing tributaries exist, possible continuation into the warming transition, larger rainfall-driven peak in the moist season, and cooling-transition recession.
+- Kept the snowmelt dependency HYPOTHESIS and conditional on future topography. No river course, elevation, season length, or climate mechanism was added.
+- Updated the physical-world register, geographical structure audit, and Project State. Master status counts did not change.
