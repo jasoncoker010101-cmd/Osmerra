@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the same unitless candidate heightfield used by the 2D plate."""
+"""Export the full signed candidate bed and its nested overview, without resampling."""
 import argparse
 import json
 import math
@@ -17,27 +17,26 @@ def material(name, rgb, roughness):
     bsdf.inputs["Roughness"].default_value = roughness
     return mat, bsdf
 
-def terrain(data):
+def terrain(data, step):
     nx, ny = data["nx"], data["ny"]
     xmin, ymin, xmax, ymax = data["bounds"]
     heights = data["values"]
     stride = nx + 1
+    width = nx//step+1
     faces = []
-    for y in range(ny):
-        for x in range(nx):
-            a = y * stride + x
-            for face in [(a, a + 1, a + stride + 1), (a, a + stride + 1, a + stride)]:
-                if any(heights[p] > 0 for p in face):
-                    faces.append(face)
-    used = sorted({p for face in faces for p in face})
-    indices = {p: i for i, p in enumerate(used)}
+    for y in range(ny//step):
+        for x in range(nx//step):
+            a = y*width+x
+            faces.extend([(a,a+1,a+width+1),(a,a+width+1,a+width)])
+    used = [y*stride+x for y in range(0,ny+1,step) for x in range(0,nx+1,step)]
     mesh = bpy.data.meshes.new("Shared 2D/3D candidate heightfield")
     mesh.from_pydata([(xmin + (xmax-xmin)*(p%stride)/nx, ymin + (ymax-ymin)*(p//stride)/ny, heights[p]) for p in used],
-                     [], [tuple(indices[p] for p in face) for face in faces])
+                     [], faces)
     mesh.update()
     mesh.polygons.foreach_set("use_smooth", [True]*len(faces))
     colors = mesh.color_attributes.new(name="Col", type="FLOAT_COLOR", domain="POINT")
-    stops = [(0,(.47,.36,.19)),(.12,(.40,.39,.23)),(.42,(.20,.29,.16)),(.85,(.29,.30,.20)),(1.55,(.55,.48,.34)),(2.4,(.67,.63,.52))]
+    stops = [(-2,(.017,.042,.082)),(-.45,(.03,.10,.15)),(-.002,(.10,.27,.27)),
+             (0,(.47,.36,.19)),(.12,(.40,.39,.23)),(.42,(.20,.29,.16)),(.85,(.29,.30,.20)),(1.55,(.55,.48,.34)),(2.4,(.67,.63,.52))]
     buffer = []
     for p in used:
         h = heights[p]
@@ -49,7 +48,7 @@ def terrain(data):
         shade = 1 + .065*math.sin(p*19.17)
         buffer.extend([v*shade for v in color]+[1])
     colors.data.foreach_set("color", buffer)
-    obj = bpy.data.objects.new("Great Continent | candidate terrain", mesh)
+    obj = bpy.data.objects.new(f"Great Continent | candidate bed | stride {step}", mesh)
     bpy.context.collection.objects.link(obj)
     mat, bsdf = material("Land | relative relief tint", (.4,.4,.3), .95)
     nodes = mat.node_tree.nodes
@@ -59,7 +58,10 @@ def terrain(data):
     mesh.materials.append(mat)
     obj["plate_id"] = data["id"]
     obj["geography_status"] = "PROPOSAL"
-    obj["source_note"] = "Visual candidate; not approved geographic data. Unitless drawing coordinates and heights."
+    obj["source_note"] = "Metric candidate; not approved geographic data. Display Z exaggerated; consult scale fields."
+    obj["horizontal_m_per_unit"] = data["horizontalMetersPerUnit"]
+    obj["vertical_m_per_unit"] = data["verticalMetersPerRenderUnit"]
+    obj["grid_stride"] = step
     return obj
 
 def build(args):
@@ -67,17 +69,24 @@ def build(args):
         data = json.load(file)
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete(use_global=False)
-    land = terrain(data)
-    bpy.ops.mesh.primitive_plane_add(size=70, location=(0,0,-.002))
+    land = terrain(data, data["overviewStride"])
+    full = terrain(data, 1)
+    full.hide_set(True)
+    full.hide_render = True
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(-2.5,1.5,0))
     water = bpy.context.object
-    water.name = "Water | visual sea level"
+    water.name = "Water Datum"
+    water["water_datum"] = True
+    xmin,ymin,xmax,ymax=data["bounds"]
+    water.location.x,water.location.y=(xmin+xmax)/2,(ymin+ymax)/2
+    water.scale.x,water.scale.y=xmax-xmin,ymax-ymin
     water_mat, water_bsdf = material("Water | deep teal", (.024,.106,.133),.78)
     water_bsdf.inputs["Specular IOR Level"].default_value = .23
     water.data.materials.append(water_mat)
     scene = bpy.context.scene
     scene.world.color = (.12,.16,.17)
     scene["plate_id"] = data["id"]
-    bpy.ops.object.camera_add(location=(9,-18,20))
+    bpy.ops.object.camera_add(location=(5,-25,30))
     cam = bpy.context.object
     cam.rotation_euler = (Vector((0,0,0))-cam.location).to_track_quat("-Z","Y").to_euler()
     cam.data.lens = 44
@@ -89,7 +98,7 @@ def build(args):
     for path in [args.output,args.blend_output]:
         os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     bpy.context.preferences.filepaths.save_version = 0
-    bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(args.blend_output))
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(args.blend_output), compress=True)
     bpy.ops.object.select_all(action="DESELECT")
     land.select_set(True)
     water.select_set(True)

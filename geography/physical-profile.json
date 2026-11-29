@@ -1,0 +1,56 @@
+{
+  "schema": "osmerra.physical-profile.v1",
+  "status": "PROPOSAL",
+  "frame": {
+    "horizontalMetersPerUnit": 100000,
+    "verticalMetersPerRenderUnit": 2500,
+    "gridIntervals": [620, 420],
+    "overviewStride": 2,
+    "datum": "Candidate reference water level, z=0; not an approved geoid or mean sea level",
+    "projection": "Local Cartesian engineering grid; signed east/north, origin arbitrary, no planetary registration"
+  },
+  "bathymetry": {
+    "oceanDepthM": 4300,
+    "innerSeaDepthM": 620,
+    "gulfDepthM": 330,
+    "connectorDepthM": 125,
+    "note": "Synthetic bed-shape coefficients, not observed basin maxima, sill measurements or world facts."
+  },
+  "planet": {
+    "equatorialRadiusM": null,
+    "polarRadiusM": null,
+    "gravityMps2": null,
+    "rotationPeriodS": null,
+    "rotationSense": null,
+    "axisTiltDeg": null,
+    "atlasLatitudeDeg": null,
+    "atlasLongitudeDeg": null,
+    "solarIrradianceWm2": null,
+    "orbitalEccentricity": null,
+    "yearPeriodS": null,
+    "seasonEpoch": null,
+    "atmosphereSurfacePressurePa": null,
+    "atmosphereComposition": null,
+    "temperatureForcing": null,
+    "windAndPressureForcing": null,
+    "precipitationAndEvaporationForcing": null,
+    "waterDensityKgM3": null,
+    "waterDynamicViscosityPaS": null,
+    "salinityAndStratification": null,
+    "tideGeneratingBodiesAndOrbits": null,
+    "externalOceanLevelAndVelocity": null,
+    "approvedBedAndSillSurveys": null,
+    "gateReceivingWaterAndCrossSection": null,
+    "shoreAndChannelRoughness": null,
+    "soilAndGroundwaterProperties": null,
+    "snowIceAndMeltProperties": null
+  },
+  "syntheticFixturesOnly": {
+    "gravityMps2": 9.81,
+    "rainMm": 24,
+    "evaporationMm": 2,
+    "infiltrationMm": 8,
+    "surfaceStorageMm": 4,
+    "durationS": 86400
+  }
+}

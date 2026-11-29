@@ -7,3 +7,5 @@
 - Atlas: open `/maps/` and `/maps/3d/`. Use the plan-view zoom buttons, drag, reset, toggle relief and labels, search the place index, select a mapped point and an unplaced river. Confirm the inspector never assigns the river a location. Read the drainage relationships below the map.
 - Terrain: open the 3D route directly. Check model loading, orbit, zoom, elevation and wireframe, reset, and the keyboard-accessible controls. Block the GLB and confirm a still plate and plan-view link remain usable.
 - Repeat viewport-fit and controls checks at desktop, Samsung-tablet representative portrait/landscape, and 375 px mobile. Test at the `/Osmerra/` base path and on the deployed site.
+- Candidate 03: zoom the 2D scale bar, inspect bed elevation, measure two points and their profile, reset, and switch the bathymetry and receiving-water layers. Confirm unplaced Gate and named rivers remain unplaced.
+- Relief: inspect the seabed using Bathymetry, switch overview/detail resolution using camera zoom, and sample the same coordinates using the map point probe. Restore the water surface with Relief.
