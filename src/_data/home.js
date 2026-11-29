@@ -42,14 +42,9 @@ module.exports = {
   entryCount: records.entryCount,
   currentPriorities: [
     {
-      title: "Inner Sea tidal dependency",
-      label: "Current priority",
-      description: "Reassess the existing tidal hypothesis only when the basin-dimension and Gate-cross-section dependencies are sufficiently defined. Do not substitute an unsupported tidal range."
-    },
-    {
       title: "Seasonal winds & currents",
-      label: "Following priority",
-      description: "Continue regional wind assessment while keeping the summer/moist-season relationship unresolved. Assess currents and tidal implications without inventing speeds or basin-wide circulation."
+      label: "Current priority",
+      description: "Establish defensible qualitative seasonal wind behavior without forcing the summer/moist-season or humid-season/moist-season mappings. Then identify the missing geography and forcing inputs required before assigning directional currents. Do not invent current directions, speeds, circulation loops, or seasonal reversals."
     }
   ],
   // The five entries highlighted in the Project State. Resolve current titles and
