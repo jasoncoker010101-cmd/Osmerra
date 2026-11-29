@@ -328,3 +328,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The dashboard now directs work toward establishing defensible qualitative seasonal wind behavior while preserving unresolved summer/moist-season and humid-season/moist-season mappings, then identifying the geography and forcing inputs needed before directional currents can be assigned.
 - No worldbuilding entry, status, geography, climate parameter, or current direction was changed. The root `index.html` remains untouched.
 - Dashboard source commit: c60021e1b8708322b9f523366ecd0b06f3a698b5 (blob c6229d899aef43fa0bd4cf4dd03834e39e1a0afb).
+
+## 2026-11-28 — Water-budget equation formatting
+
+- Wrapped the water-budget equations and sign-condition expressions in inline code spans in the Master Bible and Project State so Markdown cannot interpret their underscores or operators as formatting.
+- Preserved the equations, signs, variable definitions, and unresolved numerical terms exactly; this is a presentation correction only.
+- No worldbuilding status, hydrological assumption, or numerical parameter changed.
+- Master Bible commit: dc1a5f2110a04dbe07f649c365b26f17ef3b69ce (blob c35df10ad5e8f63dfc0cd318bb790489028489c5).
+- Project State commit: 7da909f5e855b6312cd90f88d26ab7e608c4fb0b (blob 5cc55dcef218d35fb3ef785273f30a2d473f9c50).
