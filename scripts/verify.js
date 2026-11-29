@@ -10,13 +10,13 @@ function validateMaster() {
   // Update these expected values in the same commit as any master status-count change.
   // The build fails rather than allowing stale dashboard counts or incomplete entries.
   const expected = {
-    WORKING: 40,
+    WORKING: 39,
     PROPOSAL: 27,
     HYPOTHESIS: 6,
     OPEN: 20,
     CANON: 0,
     REJECTED: 0,
-    total: 93
+    total: 92
   };
 
   const allowed = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
