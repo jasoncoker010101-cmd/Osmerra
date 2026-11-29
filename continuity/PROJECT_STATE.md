@@ -174,3 +174,14 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - This is a statement of possible scope, not a claim that every member of any category or any specific example actually bears magic.
 - Keep bearer, agent/operator, instrument/medium, target/recipient, and context distinct in analysis. They may coincide or differ; no universal arrangement is established.
 - Actual examples, prevalence, identification, capabilities, mechanisms, sources, costs, and limitations remain OPEN. No new mechanic or link to the unknowable older system is inferred.
+
+
+
+## 2026-11-28 — Comparative research: non-person magic bearers
+
+- Expanded the Magic Foundations Research Dossier with historical comparisons involving material objects, sacred/ritual places, and animals in ancient magic, religion, archaeology, and folklore.
+- Kept attributed significance, ritual use, represented agency, objectively observed effects, bearer attribution, and causal explanation separate. Historical sources do not prove real-world supernatural efficacy and are not templates for Osmerra.
+- Added a non-person bearer evidence protocol distinguishing candidate entity, bearer claim, agency, instrument/medium, target, observed event/repeatability, attribution, ordinary properties, context/provenance, and confidence/unknowns.
+- Owner-established possibility remains CANON: magic may potentially be borne by persons, creatures, objects, places, or other entities. No particular non-person bearer, magical object, power site, creature ability, effect, mechanism, or institution has been established.
+- Sources include Johnston on ancient religious objects and amulets; the Oxford Handbook of Religious Space; Wasilewska on ancient Near Eastern sacred space; Gilhus and the Oxford Handbook chapter on animal magic; Pearson on animal agency; Woolf on curse tablets; and archaeological work on material evidence at Sagalassos. Source scope and interpretive limits are recorded in the dossier.
+- No status-bearing entry was promoted or demoted. Overall completion remains approximately 30%; comparative research alone does not complete an Osmerra magic tradition.
