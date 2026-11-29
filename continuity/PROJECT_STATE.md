@@ -260,3 +260,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - The household, names, relationships, work patterns, and task are temporary design choices, not established Osmerran demographics, customs, regional details, or social rules.
 - No Owner decision was needed. No Master Bible status changed and no canon was added. The existing magic decisions, separate bestiary transformation-chain decision, and unknowability of the older system remain unchanged.
 - Overall project completion remains approximately 30%; this case is a research prototype, not integrated setting content.
+
+
+## 2026-11-28 — Linked household craft-and-repair case A1-B1 drafted
+
+- Added **Prototype A1-B1 — The repair visit: household need meets skilled work** to the magic research dossier, linking the existing household latch case to a temporary repair-worker encounter.
+- Introduced Tavin only as a constructed example of a worker with ordinary practical repair experience. No magical capacity, magical training, magical operation, trade status, guild, workshop institution, or professional norm is assigned to him.
+- Developed the service sequence: household request, worker assessment, specification and options, material availability/substitution, agreed work, inspection, handover, payment, after-service, and possible dispute.
+- Separated household report, worker observation, worker assessment, observed repair performance, and actual cause. A successful repair does not prove magic; a later failure does not prove magical failure or incompetence.
+- Added social/economic pressures involving affordability, trust, unequal bargaining power, time, materials, expectations, payment, and responsibility for failure. All arrangements remain case-specific possibilities, not established Osmerran customs.
+- Kept the linked case non-canon. No actual craft worker, trade, guild, workshop, payment custom, material, tool, building method, warranty, legal remedy, magical craft, or household economy was established.
+- No Owner decision was required. No Master Bible status changed and no canon was added. Existing magic decisions, separate bestiary transformation-chain decision, and unknowability of the older system remain unchanged.
+- Overall project completion remains approximately 30%; this is a research/story-design prototype, not integrated setting content.
