@@ -24,7 +24,10 @@ try {
   scene.background=new THREE.Color("#152b32");
   scene.fog=new THREE.FogExp2("#152b32",.018);
   const camera=new THREE.PerspectiveCamera(37,1,.1,100);
-  const preset=(ratio)=>camera.position.set(6,Math.max(20,22/Math.min(1.15,ratio)),Math.max(15,18/Math.min(1.15,ratio)));
+  const preset=(ratio)=>{
+    const framing=Math.min(1.15,ratio)*(ratio<1?.86:1);
+    camera.position.set(6,Math.max(20,22/framing),Math.max(15,18/framing));
+  };
   renderer=new THREE.WebGLRenderer({canvas,antialias:true, powerPreference:"low-power"});
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,1.5));
   renderer.shadowMap.enabled=true;
