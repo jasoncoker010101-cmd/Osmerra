@@ -37,6 +37,8 @@ The Owner has delegated broad decision authority to the Lead Worldbuilder. The L
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
+**Owner-established bestiary documentation rule:** Individual transformation chains are optional bestiary content. Include one only when a creature genuinely undergoes that individual transformation in the setting. Keep individual transformation separate from biological phylogeny across generations. This is a documentation rule, not a universal world-evolution mechanic; it does not establish that any creature transforms. Provenance: Owner decision, 28 November 2026.
+
 As of the current reconciled Draft 2.4 record, all 93 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
@@ -119,7 +121,7 @@ The surrounding explanations in this entry are paraphrases. The earlier assistan
 
 **Depends on:** Earlier magic, creature, and evolution-system notes.
 
-**Reasoning:** The existence of magic, martial arts/murim, and cultivation as named tradition categories is established in the recovered brief. Dungeon/hunter practices and RPG-like structures are also part of the setting's recovered descriptive framework, but should not be collapsed into the same category as the three named traditions. Whether those traditions are learned disciplines, innate capabilities, or mixed forms has not yet been established. Creature evolution is documented separately as a creature/system phenomenon. The labels “murim,” “cultivation/xianxia,” “dungeon/hunter,” and “RPG-like” are descriptive shorthand in this Bible unless an in-world name is independently established.
+**Reasoning:** The existence of magic, martial arts/murim, and cultivation as named tradition categories is established in the recovered brief. Dungeon/hunter practices and RPG-like structures are also part of the setting's recovered descriptive framework, but should not be collapsed into the same category as the three named traditions. Magic is both learned and innate; see the separate CANON entry below. This does not establish how those routes relate within any individual or practice. Whether martial arts/murim and cultivation are learned disciplines, innate capabilities, or mixed forms remains OPEN. Creature evolution is documented separately as a creature/system phenomenon. The labels “murim,” “cultivation/xianxia,” “dungeon/hunter,” and “RPG-like” are descriptive shorthand in this Bible unless an in-world name is independently established.
 
 **Provenance:** Recovered story brief and prior-session continuity summaries; the original source wording has not been independently checked in this repository audit.
 
@@ -154,6 +156,27 @@ Before finalizing geography, climate, ecology, settlement routes, or trade assum
 **Research companions:** The evidence-led present-day magic research method is maintained in [MAGIC_FOUNDATIONS_RESEARCH.md](https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/MAGIC_FOUNDATIONS_RESEARCH.md). The evolutionary ecology, creature-development method, and naturalist bestiary record standard are maintained in [CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md](https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md). These companion documents guide research and documentation; they do not establish unapproved magic mechanics or creature facts.
 
 **Provenance:** Legacy entry; origin not recorded; Confirmed in an earlier session (per summary), source not checked.
+
+### Magic: innate and learned forms
+
+**Status:** CANON
+
+**Depends on:** The Owner's explicit clarification of magic's possible access forms (2026-11-28).
+
+**Reasoning:** Magic can be both learned and innate. Both forms or routes of access exist in Osmerra. This does not establish whether they overlap in one person or practice, how either route manifests, what can be learned, who can learn it, their prevalence, or any source, mechanism, cost, limitation, institution, or regional distribution. Do not treat “innate” as synonymous with hereditary bloodline or assume that learned and innate access are mutually exclusive populations.
+
+**Provenance:** Confirmed in current session; Owner-established decision (2026-11-28).
+
+### Potential non-person magic bearers
+
+**Status:** CANON
+
+**Depends on:** The Owner's explicit clarification of the possible scope of magic-bearing entities (2026-11-28).
+
+**Reasoning:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities. This establishes a possibility of scope, not a claim that every category contains a bearer or that any specific non-person bearer exists. Keep bearer, agent/operator, instrument/medium, target/recipient, and surrounding context analytically distinct; these roles may coincide or differ, and no arrangement is universal. This decision applies to magic alone. It does not extend non-person bearer status to martial arts/murim or cultivation. Actual examples, identification, capabilities, prevalence, mechanisms, sources, costs, and limitations remain OPEN. The decision does not alter the older system's deliberately unknowable nature or establish a connection to another descendant tradition.
+
+**Provenance:** Confirmed in current session; Owner-established decision and scope clarification (2026-11-28).
+
 
 # 2. Continents, regions, and seas
 
@@ -774,7 +797,7 @@ Bay spacing: the reconciled overall 130–170 km distance and approximately 140 
 
 Tidal calculation: explicitly conditional on proposed Inner Sea dimensions and Gate cross-section.
 
-The later delegated decisions and watershed proposals are recorded in Section E, items 47–55; see also Sections G and H for restored decisions and verification notes.
+The later delegated decisions and watershed proposals are recorded in Section E, items 47–63; see also Sections G and H for restored decisions and verification notes.
 
 # 8. Current decisions, proposals, and unresolved items
 
@@ -810,7 +833,7 @@ No rejected decisions are recorded in this draft. This does not mean no ideas ha
 
 # 10. Completeness warning
 
-This is a consolidated Draft 2.4 working record, not the complete Osmerra World Bible. It retains and corrects the available Draft 1.1 material and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Do not treat absence from this document as evidence that a subject has no established canon.
+This is the consolidated Master World Bible, but it is not yet a complete world encyclopedia. Selected cosmological and historical facts, physical-world constraints, and system boundaries have been restored. Important work remains: full Gate and Narrows geometry and hydrology; complete Southern and Eastern basin records; detailed politics, cultures, and chronology; present-day magic practices and mechanics; a developed creature catalogue and ecological record; and any general evolution-system rules. Shoma-specific evolution details are recorded but must not be generalized. Companion research dossiers provide methods and bounded proposals; they do not fill these gaps or establish unapproved mechanics. Do not treat absence from this document as evidence that a subject has no established canon.
 
 
 
@@ -832,7 +855,7 @@ Provenance labels used here: “Legacy entry; origin not recorded”; “Restore
 
 ## Inner Sea east–west maximum span
 
-See Section G — Inner Sea east–west dimensions for the authoritative dimensional proposal. This is a navigation pointer only and carries no separate status or dimensional values..
+See Section G — Inner Sea east–west dimensions for the authoritative dimensional proposal. This is a navigation pointer only and carries no separate status or dimensional values.
 
 ## Eastern Shore allocation and orientation
 
@@ -1207,10 +1230,14 @@ The second map and documents that depend on a defined geographical change remain
 
 61. Estuary authority consolidation: converted the duplicate legacy “Estuary dredging and authority” WORKING entry into a statusless pointer to the fuller Section G “Northern Shore harbor and dredging responsibilities” entry. All functional assignments remain recorded in the authoritative entry; no responsibility or political authority was added or removed. Current status-bearing total is 92: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 
+62. Northern River seasonal timing clarification: reconciled the detailed four-stage flood-cycle wording with the broader annual seasonal-cycle entry. Colder/drier conditions remain generally low-flow, while a snowmelt contribution may occur late in that stage and/or continue into the warming transition if sufficiently elevated, snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven flood peak remains in the moist season, followed by cooling-transition recession. This is a wording/continuity clarification only: the snowmelt condition remains conditional, the Snowmelt dependency remains HYPOTHESIS, and no topography, elevation, river course, or status changed. The validator-checked status counts at this point were 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED (93 total).
+
+63. Owner-established magic-scope decisions formalized in the status system: added separate CANON entries for the fact that magic can be both learned and innate, and for the possibility that magic may be borne by persons, creatures, objects, places, or other entities. The latter is explicitly limited to magic and does not extend to martial arts/murim or cultivation; it does not establish any actual non-person bearer or mechanism. Corrected the parent magic-system entry so it no longer says the learned/innate question is wholly unresolved. Recorded the Owner's separate individual-transformation-chain instruction as a bestiary documentation rule rather than a universal world-evolution rule. Current status counts after this formalization are 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, and 0 REJECTED (95 total), pending the repository validation run.
+
 
 # F. Draft 2.4 completeness and verification note
 
-Draft 2.4 is a consolidated working record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Absence from this document is not evidence that a subject has no established canon.
+Draft 2.4 is the consolidated Master World Bible record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Selected cosmological and historical facts, physical-world constraints, and system boundaries have been restored, but the record remains incomplete: full Gate and Narrows geometry and hydrology; complete Southern and Eastern basin records; detailed politics, cultures, and chronology; present-day magic practices and mechanics; a developed creature catalogue and ecological record; and any general evolution-system rules remain unfinished. Shoma-specific evolution details are recorded but are not universal rules. Companion research dossiers provide methods and bounded proposals, not established mechanics. Absence from this document is not evidence that a subject has no established canon.
 
 Image verification: the completed DOCX package was scanned after all edits. Results are recorded in Section H.
 
@@ -1447,7 +1474,7 @@ The following material is retained as a research lead only. It is not a geograph
 
 # H. Draft 2.4 package verification
 
-Historical Draft 2.4 package verification note: the earlier DOCX/package audit reported 92 status fields and 89 entries with Provenance at that historical point. Those figures describe that earlier package and must not be used as current validation results. The subsequent 102-entry baseline was later consolidated to the current 92-entry baseline. The historical image scan applied to the DOCX package then available; it does not verify a present-day map or image repository.
+Historical Draft 2.4 package verification note: the earlier DOCX/package audit reported 92 status fields and 89 entries with Provenance at that historical point. Those figures describe that earlier package and must not be used as current validation results. The subsequent 102-entry baseline was later consolidated to 92 entries, then expanded to the validator-checked 93-entry state in item 62; item 63 records the later formalization of two additional Owner-established CANON entries. The current total is recorded after validation. The historical image scan applied to the DOCX package then available; it does not verify a present-day map or image repository.
 
 Current verification is performed by `scripts/verify.js` and the repository's GitHub Actions workflows. The validator checks all current status-bearing entries, required fields, unique anchors, derived archive counts, and generated-site consistency. Record the actual workflow result and commit in the repository change log; do not infer a pass from this historical package note.
 
@@ -1542,33 +1569,19 @@ Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf Ea
 
 Historical verification above records earlier Draft 2.4 checks and counts; those figures are retained as historical audit results, not current totals.
 
-Historical reconciliation snapshot — 28 November 2026 (superseded by the validator-checked 93-entry state recorded in item 61):
+Historical reconciliation snapshot — 28 November 2026 (superseded by the validator-checked 93-entry state recorded in item 62):
 - Status-bearing entry count at this historical snapshot: 102.
 - Status counts at this historical snapshot: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 - Every status-bearing entry has a Provenance field.
 - No status was promoted or demoted by this reconciliation.
 - At the time of this historical snapshot, the revised master had not yet been run through the repository's automated validator modes; the historical PASS lines above do not validate that earlier revision.
 
-## Owner-established decisions — 2026-11-28
+## Owner-established decision index — 2026-11-28
 
-- **CANON:** Magic can be both learned and innate. The relative prevalence, overlap, manifestations, mechanisms, access conditions, costs, limits, and institutions remain OPEN.
-- **CANON:** Individual transformation chains are optional bestiary content, included only where a creature genuinely undergoes such a transformation. They remain categorically separate from biological phylogeny across generations.
+The Owner-established decisions below are formally recorded in the status system or record-keeping rules above:
 
+- Magic can be both learned and innate — see Section 1, “Magic: innate and learned forms” (CANON).
+- Magic may potentially be borne by persons, creatures, objects, places, or other entities — see Section 1, “Potential non-person magic bearers” (CANON). This scope applies to magic alone, not martial arts/murim or cultivation, and does not establish an actual non-person bearer.
+- Individual transformation chains are optional bestiary content and remain separate from biological phylogeny across generations — see the Owner-established bestiary documentation rule under “Record-keeping rules.” This is an editorial/documentation constraint, not a universal world-evolution mechanic.
 
-## Owner-established clarification — potential non-person magic bearers (2026-11-28)
-
-- **CANON / Owner decision:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities. Magic-bearing possibility is not restricted to persons.
-- This is a statement of possible scope, not a claim that every member of any category bears magic or that any specific creature, object, place, or other entity currently does.
-- Keep the following roles distinct in future analysis: bearer (if any), agent or operator (if any), instrument or medium (if any), target or recipient (if any), and surrounding context. These roles may coincide or differ; no arrangement is established universally.
-- Whether non-person bearers actually occur, how they are identified, what they can do, and whether different bearer types operate differently remain OPEN. No mechanism, source, cost, limitation, or prevalence is established.
-- This decision does not alter the older system's deliberately unknowable nature or establish any connection to other descendant traditions.
-
-
-
-## Scope clarification — non-person bearers (2026-11-28)
-
-- The Owner's decision that magic may potentially be borne by persons, creatures, objects, places, or other entities applies to **magic alone**. It does not extend this possibility to martial arts/murim or cultivation.
-- This does not establish that any particular non-person entity is an actual bearer. Specific examples, roles, effects, and mechanisms remain open.
-
-
-61. Northern River seasonal timing clarification: reconciled the detailed four-stage flood-cycle wording with the broader annual seasonal-cycle entry. Colder/drier conditions remain generally low-flow, while a snowmelt contribution may occur late in that stage and/or continue into the warming transition if sufficiently elevated, snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven flood peak remains in the moist season, followed by cooling-transition recession. This is a wording/continuity clarification only: the snowmelt condition remains conditional, the Snowmelt dependency remains HYPOTHESIS, and no topography, elevation, river course, or status changed. Current status counts remain 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED (93 total), as checked against the repository validator. Earlier counts in item 60 describe that earlier snapshot and are not the current totals.
+This index preserves the date of the Owner clarifications; the formal entries above are authoritative if wording is updated later.
