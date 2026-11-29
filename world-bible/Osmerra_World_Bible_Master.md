@@ -168,7 +168,7 @@ The Gate's two-layer exchange and the Inner Sea's evaporation-dominated water ba
 
 The physical relationship between the Gate and Narrows, the exact route through the wider ocean system, and the identity of the Outer Ocean remain unresolved. This conflict entry therefore remains OPEN.
 
-**Provenance:** Restored from earlier notes — source not checked; recovered conversation summaries dated 28 November 2026; current delegated design decision dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current adoption of 5b and the rejection of 5a are design decisions, not claims of historical transcript verification.
+**Provenance:** Restored from earlier notes — source not checked; recovered conversation summaries dated 28 November 2026; current delegated design decision dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current adoption of 5b and non-adoption of 5a are design decisions, not claims of historical transcript verification.
 
 ### Inner Sea dimensions
 
@@ -872,7 +872,7 @@ See Section G — Inner Sea east–west dimensions for the authoritative dimensi
 
 **Reasoning:** The coast-following planning lengths remain unapproved: Gulf West Margin 400–600 km, Gulf East Margin 450–650 km, and Gulf South Margin 500–700 km. Their straight sum is 1,350–1,950 km, not an independent perimeter estimate. A preferred combined planning range is approximately 1,500–1,950 km. The earlier 1,350 km lower total is retained only as a possibility for a smaller basin outline and less irregular coastline. A smooth ellipse of approximately 525 × 400 km has an approximate perimeter of 1,460 km; this is only a rough shape check, not a measurement of the final irregular coast. The names attached to these planning lengths are WORKING terminology only; none of these lengths or coastline implications is thereby approved.
 
-**Provenance:** New proposal based on reviewer perimeter check.
+**Provenance:** New proposal; based on reviewer perimeter check.
 
 ## Gulf shoreline zones
 
@@ -1348,7 +1348,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** Predominantly westerly winds occur throughout the year and are stronger and steadier during the colder/drier season. This is a retained working assumption.
 
-**Provenance:** Restored from broader working notes; source not checked.
+**Provenance:** Restored from earlier notes — source not checked; restored from broader working notes.
 
 ## Northern-basin westerlies — summer weakening
 
@@ -1358,7 +1358,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** A separate retained statement says the westerlies are weaker during summer. Keep this separate from the colder/drier-season statement. The relationship between summer and the warmer/moist season remains OPEN; do not merge them or assume they refer to the same interval.
 
-**Provenance:** Restored from broader working notes; source not checked.
+**Provenance:** Restored from earlier notes — source not checked; restored from broader working notes.
 
 ## Inner Sea tidal-range hypothesis — dependency correction
 
