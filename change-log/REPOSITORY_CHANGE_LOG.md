@@ -585,3 +585,16 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified that household decision-making is not assumed to be unitary and that unpaid assistance does not necessarily create reciprocal obligation.
 - Recorded open questions on tenure, maintenance responsibility, authority to commission work, inspection compensation, success criteria, worker referral/evaluation, remedies, material/technology grounding, and context-specific stakes.
 - All material remains PROPOSAL/non-canon. No Master Bible status changed, no Owner-established decision changed, and no new canon was added. Overall project completion remains approximately 30%.
+
+
+
+
+2026-11-28 — Household stress test A1-A2: absence and maintenance handover
+
+- Added **A1-A2 — Absence, competing duties, and maintenance handover** to the research dossier.
+- Tested three possible household outcomes during a temporary absence and competing responsibility: explicit handover, quiet burden transfer, and a missed check with ordinary inconvenience. These are scenario branches, not established Osmerran customs.
+- Added the illustrative scene **The nights Olan was away**, revealing how an informal shared task may in practice depend on one person's attention.
+- Clarified that children's observations and reminders do not automatically make them responsible for adult maintenance or household decisions.
+- Connected household continuity to the repair case through questions of who reports a fault, communicates the prior agreement, authorizes further work, and coordinates with the worker.
+- Kept the latch's actual cause unresolved and introduced no magical attribution, effect, or mechanism.
+- All material remains PROPOSAL/non-canon. No Master Bible status changed, no Owner decision was required, and overall project completion remains approximately 30%.
