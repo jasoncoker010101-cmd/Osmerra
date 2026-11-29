@@ -393,3 +393,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Similarities between traditions may be recorded descriptively; their cause (descent, borrowing, convergence, or another process) remains qualified unless supported. Do not assume each tradition already has a distinct established origin story.
 - Perplexity's cited linguistic reconstruction time range was not adopted as a universal limit; no numerical historical-reconstruction threshold is assigned to Osmerra.
 - No status-bearing entries changed status, and no new mechanics or canon were introduced.
+
+
+## 2026-11-28 — Owner clarification: instinctive “they” reference to the older system
+
+- Recorded the Owner's clarification that speakers instinctively refer to the older system using “they,” as in “They were powerful back then; it was called the old system.”
+- The pronoun is used automatically and feels natural, but when speakers consciously stop to ask who or what “they” refers to, the referent is blank; they cannot explain why they used the word and may not remember learning or choosing the usage.
+- Distinguished this from ordinary uncertainty about a known group: the usage itself is instinctive, while its referent is consciously unavailable.
+- Did not identify “they” as people, a race, civilization, gods, creators, users, rulers, or necessarily a group. Did not assign a cause such as memory manipulation, a curse, or supernatural influence.
+- Left the usage's geographic, linguistic, social, and historical distribution OPEN. No status-bearing entry changed; no ontology or mechanism was added.
