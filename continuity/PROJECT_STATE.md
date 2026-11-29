@@ -432,3 +432,13 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 - Follow-up source-alignment and climate pre-screen added to `CANDIDATE_RELATIVE_RELIEF_PROFILE.md`: checked the candidate against the written Eastern Shore orientation, Gulf East Margin and divide proposals, separated southern-range constraint, four-stage rainfall cycle, southern humid-season southerlies, northern westerlies, Northern Shore storm exposure, and conditional Northern River snowmelt.
 - Result: no contradiction identified at the current qualitative level. No rain shadow, orographic rainfall pattern, snowline, biome boundary, or windward side can yet be inferred. The northern and southern wind statements remain regionally distinct; the Northern Shore is not assigned to the northern wind area. No Master Bible status changed.
+
+
+## 2026-11-29 — Eastern and Gulf drainage corridor test
+
+- Added `continuity/EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md` and cross-linked it from the relief profile, drainage topology assessment, and Phase 1 cross-document audit.
+- Tested the three independent drainage corridors separately against the WORKING coast/basin relationships and the existing proposed divides.
+- Result: no conceptual contradiction identified. The Eastern River can occupy a separate ocean-facing basin within the substantial eastern land belt; the gulf-head river can drain to the eastern/southeastern Gulf head from a separate gulf-facing catchment. Neither requires a direct Eastern Gulf outlet to the Eastern Ocean.
+- Important limitation: exact river routes and divide geometry remain OPEN. The broad separated arrangement of southern ranges is WORKING, but their precise positions remain PROPOSAL; their ability to carry lower divide corridors is undetermined, not proven or disproven.
+- River Mouth Port river remains OPEN/unassigned; Northern River snowmelt remains conditional on unresolved Northern Ridge placement/elevation; Deepwater Harbor stream remains local.
+- No Master Bible status, accepted geography, coastline, elevation, river course, or map geometry changed. Next: reconcile remaining written range/High Country descriptions, then proceed to climate compatibility only after the terrain constraints are sufficiently bounded.
