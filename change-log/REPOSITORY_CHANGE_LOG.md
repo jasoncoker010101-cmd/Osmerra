@@ -226,3 +226,5 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master Bible commit: d51f06aae000dc59d6ebb462eaff0244d78143ac (blob 61863e931bf6c2a99ccad6977c936c56c2e204da).
 - Project State commit: 53e3651beac88a180745993e29471cb4a129e448 (blob 6a6d92b1817eac96dad45493f401803e7a4c41ff).
 - Site build and publication verification for this change are pending.
+
+- Follow-up Project State correction: refreshed its reference baseline to Master commit d51f06aae000dc59d6ebb462eaff0244d78143ac and current 92-entry status counts; clarified freshwater input and that the WORKING Gate layer directions do not establish net inward exchange. Project State commit: 77d742dcbea96993e64c2fe0767e50a9d2f4abba (blob 894afa12d259a03816238be53e50bc5f6c4e504d).
