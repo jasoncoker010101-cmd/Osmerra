@@ -619,3 +619,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Updated Project State with the audit findings and dependency-aware next-step order. Updated dashboard priorities to physical-world constraints, ecology/first creature lineage, and parallel descendant-tradition/special-system research.
 - Confirmed the repository Map Register has no tracked map image; visual map verification remains unavailable. Existing household and food-provisioning scenarios remain non-canon prototypes.
 - No Master Bible entry or status changed; no proposal was promoted to canon; no Owner decision was required. Overall project progress remains approximately 30%.
+
+
+2026-11-28 — Coverage-audit integrity follow-up
+
+- A full metadata pass over all 93 status-bearing Master Bible entries found one missing `Provenance` field under `Magic, creatures, and evolution system`. Added a bounded note identifying the recovered story brief and prior-session continuity summaries while stating that original source wording has not been independently checked.
+- Preserved that entry's OPEN status and all existing setting claims. No status count changed.
+- Re-ran the structural audit: all 93 entries now contain Status, Depends on, Reasoning, and Provenance; all generated entry slugs are unique; the single permitted statusless research note remains present.
+- The validator now expects 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, 0 REJECTED (93 total). The derived records and dashboard remain data-driven from the Master Bible.
