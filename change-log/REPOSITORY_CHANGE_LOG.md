@@ -439,3 +439,11 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Recorded Owner decision: magic can be both learned and innate. Detailed access rules and mechanics remain open.
 - Recorded Owner decision: individual transformation chains are optional bestiary content, included only where supported for a particular creature and kept separate from biological phylogeny.
 - No species, transformation mechanism, or magic mechanics were inferred from these decisions.
+
+
+2026-11-28 — Magic access research expansion
+
+- Expanded the magic dossier with a comparative analytical framework separating capacity, development, transmission, recognition, authorization/access, competence/reliability, social distribution, and change/loss.
+- Added anti-conflation safeguards: innate does not automatically mean biologically inherited; family inheritance of status/knowledge is distinct from biological inheritance; learning does not require a formal academy or master; social recognition is not proof of capability.
+- Added Barth (2002), Lightner et al. (2021), Lancy (2012), Schniter et al. (2018), and Singh (2018) as comparative sources, with caveats about evidence and scope.
+- No Osmerran magic mechanism or new status-bearing world fact was invented. Owner's broad decision that magic can be both innate and learned remains the sole established access premise.
