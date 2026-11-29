@@ -13,7 +13,7 @@ This repository is the shared, directly editable home for the project's world bi
 
 ## Important status rule
 
-A status describes the level of approval, not how certain or polished an idea sounds. **CANON**, **WORKING**, **PROPOSAL**, **HYPOTHESIS**, **OPEN**, and **REJECTED** must remain distinct. Do not silently promote an idea or reverse an accepted decision.
+A status describes the maturity and adoption of a worldbuilding decision, not how polished an idea sounds. **CANON**, **WORKING**, **PROPOSAL**, **HYPOTHESIS**, **OPEN**, and **REJECTED** must remain distinct. The Lead Worldbuilder has delegated authority to adopt or reject proposals when the evidence and world logic justify it; every material decision must be recorded, and the Owner retains final veto.
 
 ## Public visibility
 
