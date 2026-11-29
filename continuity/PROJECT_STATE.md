@@ -113,6 +113,16 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - These are research and documentation foundations, not completed magic mechanics or creature entries. The overall progress estimate therefore remains approximately 30%; do not increase it merely because companion documents were created.
 - Next milestone target: approximately 35% after the first evidence-reviewed magic framework/proposals and meaningful creature/evolution development are completed and integrated into the Master Bible. Keep proposals distinct from accepted working facts.
 
+## 2026-11-28 — Independent Second Worldbuilder review
+
+- Perplexity's independent review identified a wording overreach: the current Bible establishes three named traditions and their shared descent, but does not establish that all three are learned disciplines. Corrected the magic research dossier, creature framework, and Master Bible wording; learning, access, and transmission remain open research questions.
+- Added an explicit bestiary distinction between biological phylogeny across generations and individual development or transformation. Any Pokédex-style transformation chain must be displayed separately and only where supported by setting evidence.
+- Accepted the value of historical case studies on everyday practical magic, material/written records, and magical manuscripts. These are research additions, not evidence for Osmerra's mechanics. The curse-tablet and manuscript examples are bounded case studies, not universal models.
+- Added adaptationism safeguards: do not assume every trait is an optimal adaptation; consider ancestry, developmental constraints, by-products, drift, historical contingency, and multiple interacting causes where relevant.
+- Perplexity's cetacean-culture discussion is useful but should not be reduced to a single contested 2001 exchange. The literature contains differing evidentiary standards; distinguish observed social transmission, experimental demonstrations, and stronger claims about culture. No Osmerran species or culture has been established by these analogies.
+- No Owner-level decision is required at this stage. The Owner has not specified that the bestiary must include individual transformation chains; the website's Pokédex-like presentation alone does not establish that feature. Keep it as an optional, separately labelled interface possibility.
+- No status-bearing worldbuilding entry was promoted or demoted. Overall completion remains approximately 30%; this review improves research and documentation quality but does not itself complete the magic framework or creature lineage.
+
 ## Immediate next-step order
 
 1. Continue magic research with comparative historical case studies; identify how practitioners, communities, and authorities describe specific practices, and what the sources can and cannot establish.
