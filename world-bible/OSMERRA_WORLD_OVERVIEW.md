@@ -62,7 +62,7 @@ Predominantly westerly winds occur in the northern basin throughout the year and
 
 - The earlier map's exact snapshot and the historical timing of any geographical change remain unresolved.
 - The ancient civilization's location, extent, and fate are not established by this overview.
-- Magic, creatures, evolution systems, politics, cultures, and detailed historical records still require restoration.
+- Magic's broad scope is established, but its present-day practices, mechanics, prevalence, and institutions remain open. The creature research framework exists, but the species catalogue, ecological distributions, and general evolution rules remain undeveloped. Politics, cultures, and detailed historical records still require substantial development.
 - The tracked GitHub repository currently contains no map file. This overview therefore does not claim to verify coastlines or terrain against a map image.
 
 For detailed statuses, dependencies, provenance, and the full decision history, consult the [Master World Bible](Osmerra_World_Bible_Master.md).
