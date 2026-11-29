@@ -1551,3 +1551,12 @@ Current reconciliation record — 28 November 2026:
 
 - **CANON:** Magic can be both learned and innate. The relative prevalence, overlap, manifestations, mechanisms, access conditions, costs, limits, and institutions remain OPEN.
 - **CANON:** Individual transformation chains are optional bestiary content, included only where a creature genuinely undergoes such a transformation. They remain categorically separate from biological phylogeny across generations.
+
+
+## Owner-established clarification — potential non-person magic bearers (2026-11-28)
+
+- **CANON / Owner decision:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities. Magic-bearing possibility is not restricted to persons.
+- This is a statement of possible scope, not a claim that every member of any category bears magic or that any specific creature, object, place, or other entity currently does.
+- Keep the following roles distinct in future analysis: bearer (if any), agent or operator (if any), instrument or medium (if any), target or recipient (if any), and surrounding context. These roles may coincide or differ; no arrangement is established universally.
+- Whether non-person bearers actually occur, how they are identified, what they can do, and whether different bearer types operate differently remain OPEN. No mechanism, source, cost, limitation, or prevalence is established.
+- This decision does not alter the older system's deliberately unknowable nature or establish any connection to other descendant traditions.
