@@ -219,3 +219,10 @@ The profile distinguishes hydrological continuity from physical mountain-chain c
 **Assessment:** the candidate is coherent at conceptual level and does not currently require a change to a WORKING decision. Feasibility is still conditional. The most important unresolved checks are whether the restored southern range positions permit the necessary lower divide corridors, and whether the eastern land belt provides an independent route for the Eastern River to the open Eastern Ocean. Gulf East valleys must not breach the east/south divide. The Northern River and River Mouth Port river remain unassigned; Deepwater Harbor stream remains local.
 
 This is a technical candidate, not a Master Bible status entry. No proposal is promoted, no exact terrain or river course is adopted, and no map is drawn. Next: compare the candidate against all remaining written relief/range records, then test the eastern river and gulf-head routes independently before the climate pass.
+
+
+## 12. Eastern and Gulf drainage corridor test — 2026-11-29
+
+The separate corridor feasibility review is recorded in [EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md](EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md). It tests the Inner Sea westward corridor, the independent Eastern River route across the eastern land belt to the open Eastern Ocean, and the independent gulf-head river route to the Eastern Gulf. It also preserves the unresolved River Mouth Port river, the separate Northern River and Deepwater Harbor stream, and the conditional status of Northern Ridge snowmelt.
+
+**Result:** no conceptual contradiction among the three WORKING drainage destinations was identified. The Eastern River can occupy a separate ocean-facing basin in the substantial eastern land belt without creating an Eastern Gulf outlet or sharing the gulf-head catchment. The gulf-head river can reach the eastern/southeastern head on its own gulf-facing slopes in principle. Exact routes remain OPEN. Southern-range compatibility is **undetermined, not failed**, because exact range positions are not established. No WORKING decision or Master Bible status changed.
