@@ -1666,3 +1666,138 @@ These options are not inherently available, fair, safe, or customary. Their plau
 - Which stakes follow from this household's actual dwelling, location, and circumstances?
 
 **Disposition:** A1-B1 is retained as a useful baseline research model, but its earlier “preliminary pass” is narrowed: the craft-and-repair encounter works as a baseline, while the linked household-labour and economic-access model needs further context-specific testing. No canon, Master Bible status, or Owner-established decision changes.
+
+
+## Household stress test A1-A2 — Absence, competing duties, and maintenance handover
+
+**Status:** PROPOSAL — non-canon stress test linked to A1, A1-B1, S1-R1, and S2.  
+**Purpose:** Test whether a recurring household check survives the temporary absence of a usual participant and whether the work is genuinely shared or merely transferred to whoever remains available.  
+**Provenance:** Lead-developed scenario under delegated authority. The event, characters, household, and outcomes are constructed test material, not attested Osmerran practice.
+
+### A2.1 Test conditions
+
+For several evenings, Olan is away from the household. The reason is deliberately unspecified; the test does not require a particular occupation, journey, illness, duty, or social institution.
+
+During the same period, Rena has another time-consuming responsibility. Its exact nature is left open because the test concerns competing demands, not a newly established custom or event.
+
+The latch remains unreliable. The household's check has no assigned office-holder, written schedule, magical safeguard, or guaranteed replacement. The household knows the door needs attention, but knowing that does not create additional time or capacity.
+
+Lio can demonstrate the latch's behaviour and has some familiarity with the usual check. Neri may notice changes and report them. Neither child is automatically the replacement adult responsible for maintaining the entrance.
+
+### A2.2 Three possible household outcomes
+
+These are deliberately different outcomes from the same starting conditions. None is declared the normal Osmerran response.
+
+**Outcome A — Explicit handover**
+
+Rena tells Lio which observation would be useful and tells him to report it, while she retains responsibility for deciding what to do. She asks another adult in the household's existing network whether they can help with the check on one evening. That person may agree, decline, or offer a narrower form of help.
+
+The task is made visible and its limits are understood. This can reduce confusion, but it does not guarantee that the latch will be checked every evening or that help will be available.
+
+**Outcome B — Quiet burden transfer**
+
+No one discusses the absence. Rena notices the latch most nights because she is the person still awake or nearest the entrance. The task gradually becomes hers by repetition rather than agreement.
+
+Lio notices the pattern and begins to offer reminders. Rena appreciates the help but becomes uncomfortable when the household starts relying on his attention. The arrangement works for a while, but the labour is less shared than the household had assumed.
+
+This outcome tests how an apparently neutral routine can become unequal without anyone explicitly assigning unequal roles.
+
+**Outcome C — A missed check and a practical consequence**
+
+The household is distracted. Nobody checks the entrance one evening. The latch slips later, causing inconvenience and a disagreement about whether someone should have remembered.
+
+The missed check does not cause a supernatural penalty, prove negligence, or establish the underlying fault. The consequence is limited to what the particular dwelling and circumstances support: lost time, interrupted rest, renewed uncertainty, or another ordinary inconvenience.
+
+The household may decide to resume the check, change the routine, seek help, or accept the risk for a time. The model does not prescribe one correct response.
+
+### A2.3 Narrative stress test — “The nights Olan was away”
+
+By the second evening, Rena had stopped expecting the house to settle at the same time twice.
+
+Olan was away for several days. Nothing about the absence was unusual enough to explain the latch, but it changed who was present when the common room emptied. Rena had another responsibility waiting each night, and the small check at the entrance kept arriving just when she thought she could finally sit down.
+
+On the first night, she tested the door herself.
+
+On the second, Lio called from the common room. “Did you check it?”
+
+“I heard you,” Rena said.
+
+“That isn't what I asked.”
+
+She looked at him. He was right, and she disliked that he had to remind her.
+
+“I'll check it.”
+
+The latch caught after she pulled the door into alignment. She tried it again. It slipped.
+
+Lio stood. “I can do it.”
+
+“You can show me what it does,” she said. “You don't have to take over every night.”
+
+“I wasn't asking every night.”
+
+Rena had no answer ready. She had been treating his offer as a solution because it was easier than admitting that the task had no reliable place in the evening now that Olan was away.
+
+Neri came to the doorway. “It made the jump before.”
+
+“When?” Rena asked.
+
+“Before Lio asked.”
+
+Rena tested the door again. It caught, then shifted. She made a note of what they had observed and left the fitting alone.
+
+The next evening, she asked a person they already knew whether they could check the entrance once while she was occupied. They could not that night. They did not make an excuse, and Rena did not press. She asked whether another evening might work. They said they would let her know.
+
+By the fourth evening, Rena had missed the check entirely. She heard the door move after she had settled and had to get up again. Nothing worse had happened, but the interruption left her irritated with the latch, with the evening, and with herself.
+
+Lio was already awake.
+
+“I heard it,” he said.
+
+“I know.”
+
+“I could have checked.”
+
+“You could have told me. That's enough.”
+
+He looked unconvinced, but he did not argue.
+
+Rena stood at the entrance for a moment. The household had called the check shared because nobody had been formally assigned to it. Now she could see that the absence of an assignment had not made the work disappear. It had only made the person carrying it harder to name.
+
+When Olan returned, they would have to decide whether to keep the routine, change it, or stop pretending it worked the same way every night.
+
+For tonight, Rena tested the latch once more and wrote down what happened. She did not write down who was to blame.
+
+### A2.4 What the test reveals
+
+- **A recurring task needs continuity, not merely good intentions.** A routine can fail when the person who often notices or performs it is absent.
+- **Unassigned work is not necessarily shared work.** It may fall repeatedly to the person with the least ability to refuse, the most proximity, or the strongest concern.
+- **Handover is a social act.** It requires some communication about what needs doing, what counts as enough, and who retains responsibility when the task is not completed.
+- **Observation and responsibility differ.** Children can provide useful information without becoming default maintainers or being held accountable for adult decisions.
+- **Replacement is not guaranteed.** A neighbour or acquaintance may be unavailable, unwilling, or able to offer only limited help. The existence of a relationship does not guarantee labour.
+- **Absence changes the routine without explaining the fault.** Olan's absence affects labour distribution, not the actual cause of the latch problem.
+- **A missed check has no predetermined moral meaning.** It may reflect overload, unclear responsibility, fatigue, disagreement, or simple forgetfulness. The scene must establish which, if any, applies.
+- **A household's stated arrangement and actual practice may diverge.** The difference is a source of believable tension and should be observed rather than assumed away.
+
+### A2.5 Link back to the repair case
+
+If the latch continues to fail during Olan's absence, several questions arise without requiring a new institution:
+
+- Who is available to contact Tavin, and who is authorized or willing to do so?
+- Does the household want another inspection now, or does the changed routine make the inconvenience temporarily manageable?
+- Can the person who witnessed the failure describe it accurately to the worker?
+- Does the worker's availability fit the household's timing?
+- If another household member disagrees about further work, how is that disagreement handled?
+- Does the worker need to speak to the person who commissioned the earlier work, or can another member explain the agreement?
+
+No answer is universal. The case does not assume that the household has one decision-maker, that Tavin is always available, or that the person reporting a fault can authorize further work.
+
+### A2.6 Evaluation and limits
+
+**Result:** The stress test exposes a meaningful weakness in the original A1 routine: an informal check can appear shared while depending on one person's attention. Absence makes that dependence visible. It also shows that handover, replacement, and children's participation are separate questions.
+
+The scene is intentionally modest. It does not resolve the latch fault, define the household's permanent division of labour, or establish a wider social custom. It demonstrates a reusable narrative and worldbuilding test: when someone is absent, identify the work that remains, who notices it, who can perform it, who has authority to change the arrangement, and who bears the consequence if nobody does.
+
+**No actual cause is established.** The observed latch behaviour remains intermittent; ordinary explanations remain available; no magical attribution, effect, or mechanism is introduced.
+
+**Disposition:** Retain A2 as a non-canon stress test. A1 is stronger after this addition, but the case remains conditional until the dwelling, household economy, maintenance responsibility, and surrounding social context are grounded. No Owner decision or Master Bible status change is required.
