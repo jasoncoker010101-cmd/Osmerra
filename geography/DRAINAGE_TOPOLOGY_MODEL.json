@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Osmerra",
+  "purpose": "Non-spatial drainage topology constraints for map development. This file records destinations and required separations, not river courses or watershed geometry.",
+  "authority": {
+    "master_bible": "world-bible/Osmerra_World_Bible_Master.md",
+    "version": "Draft 2.4",
+    "rule": "Master Bible statuses control. This model does not establish coordinates, routes, basin boundaries, elevations, or additional geography."
+  },
+  "geometry": {
+    "coordinates": null,
+    "watershed_polylines": null,
+    "river_centerlines": null,
+    "elevation_model": null,
+    "meaning": "Null geometry is intentional. Conceptual relationships must not be rendered as verified spatial lines."
+  },
+  "major_drainage_systems": [
+    {
+      "id": "inner_sea_system",
+      "status": "WORKING",
+      "destination": "Inner Sea",
+      "flow_requirement": "Westward drainage from the eastern highland divide toward the Inner Sea.",
+      "separation": "Must remain distinct from the Eastern River and gulf-head catchments in the three-system model.",
+      "open": "Exact basin extent, sources, tributaries, routes, and watershed boundaries.",
+      "candidate_divide_relationship": "The west/east divide is a candidate continuous watershed boundary; its geometry remains unapproved."
+    },
+    {
+      "id": "eastern_river_system",
+      "status": "WORKING",
+      "destination": "Open Eastern Ocean",
+      "flow_requirement": "Eastern River independently reaches the open Eastern Ocean.",
+      "separation": "Must not be captured by or merge with the gulf-head river catchment.",
+      "open": "Source, route, tributaries, estuary, catchment extent, and exact corridor.",
+      "candidate_divide_relationship": "The east/south divide is a candidate boundary separating the Eastern River from the Eastern Gulf catchment."
+    },
+    {
+      "id": "eastern_gulf_head_system",
+      "status": "WORKING",
+      "destination": "Eastern Gulf",
+      "river_status": "OPEN",
+      "flow_requirement": "An independent gulf-head river drains to the eastern/southeastern head of the Eastern Gulf.",
+      "separation": "Must not rise in, cross into, or drain through the Eastern River basin.",
+      "open": "River source, route, tributaries, catchment geometry, mouth details, and feeding regime.",
+      "candidate_divide_relationship": "The east/south and west/south divides are candidate boundaries; their paths and junction remain unapproved."
+    }
+  ],
+  "waterbody_connections": [
+    {
+      "from": "Eastern Gulf",
+      "to": "Inner Sea",
+      "feature": "Narrows",
+      "status": "WORKING",
+      "relationship": "The Narrows connects the Eastern Gulf and Inner Sea; it is not the Gate.",
+      "flow_direction": "Not specified by this topology model.",
+      "geometry": "OPEN"
+    },
+    {
+      "from": "Gate",
+      "to": "Unresolved receiving water",
+      "feature": "Gate",
+      "status": "WORKING",
+      "relationship": "Separate passage with gross two-layer exchange: surface inward toward the Inner Sea and deeper outward through the Gate.",
+      "flow_direction": "Layer directions only; net exchange and receiving water unresolved.",
+      "geometry": "OPEN"
+    }
+  ],
+  "separate_watercourses": [
+    {
+      "id": "northern_river",
+      "status": "WORKING",
+      "role": "Northern Shore river and estuary; not classified by the eastern three-system topology.",
+      "open": "Catchment and headwaters."
+    },
+    {
+      "id": "river_mouth_port_river",
+      "status": "OPEN",
+      "role": "Distinct river at River Mouth Port; classification among the three major systems remains unassigned.",
+      "open": "Catchment membership, source, and route."
+    },
+    {
+      "id": "deepwater_harbor_stream",
+      "status": "WORKING",
+      "role": "Small local stream descending from southeastern Great Forest uplands into the inner harbor head.",
+      "open": "Exact source and slope."
+    },
+    {
+      "id": "eastern_shore_rivers_abc",
+      "status": "PROPOSAL",
+      "role": "Placeholder set for proposed westward rivers toward the Inner Sea.",
+      "open": "Number, sources, courses, and catchments."
+    }
+  ],
+  "validation_rules": [
+    "Do not draw a direct Eastern Gulf outlet to the open Eastern Ocean.",
+    "Do not merge the Eastern River and gulf-head river catchments.",
+    "Do not treat the three named major systems as proof that the entire continent has only three drainage basins.",
+    "Do not classify River Mouth Port river as a fourth system or assign it to one of the three without evidence.",
+    "Do not absorb the Northern River or Deepwater Harbor stream into the eastern three-system model.",
+    "Do not infer river courses or watershed polylines from the current schematic 2D map or procedural 3D terrain.",
+    "A continuous watershed divide may pass through separated uplands and lower terrain; it does not require a continuous mountain chain.",
+    "Keep the southern mountain ranges physically separated under their WORKING arrangement."
+  ],
+  "sources": [
+    "world-bible/Osmerra_World_Bible_Master.md",
+    "continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md",
+    "continuity/EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md",
+    "continuity/CANDIDATE_RELATIVE_RELIEF_PROFILE.md"
+  ]
+}
