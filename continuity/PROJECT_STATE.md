@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `25911aa52d8fa7e3e2341e658b9555d1e072647e`, blob SHA `100d389e409fe36f3ca831fd7034493cfb2c4b5f`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `2154c29573febc5eb30348475d4e0728c8a073fe`, blob SHA `628e03a0480ceab88250afd8021360c7d00f8efe`.
 
 ## Current working position
 
@@ -15,8 +15,8 @@
 - The Inner Sea dimensions remain PROPOSAL, not approved measurements.
 - The Inner Sea water balance is WORKING: evaporation generally exceeds freshwater replacement. This is qualitative only; no numerical deficit, salinity value, evaporation rate, or detailed circulation pattern has been established.
 - The Gate's two-layer exchange is WORKING: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. Speeds, exchange rates, channel distribution, and detailed circulation remain unspecified.
-- The Narrows connecting to the same global ocean system as the Inner Sea is WORKING. This does not establish a direct route to the open Eastern Ocean or identify the Outer Ocean with the Eastern Ocean.
-- The Southern Ocean/Eastern Ocean connection conflict remains OPEN. The direct-connection statement 5a was not adopted; the broader same-global-ocean-system statement 5b was adopted. The exact route, Outer Ocean identity, and physical Gate–Narrows relationship remain unresolved.
+- The Narrows opens from the Eastern Gulf into the Inner Sea. The broader statement that it belongs to the same connected water system is a restatement of this existing geography, not an independent ocean-route decision.
+- The Southern Ocean/Eastern Ocean connection conflict remains OPEN. Direct connection statement 5a is not established; statement 5b does not resolve the open-ocean route. The Gate's receiving water, Outer Ocean identity, and physical Gate–Narrows relationship remain unresolved.
 - The Eastern Gulf remains connected to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean.
 - The Gate contains two large islands. Island B commands the middle channel and hosts Island Port. The northern channel is deep and valuable to large vessels, but it has not been established as the deepest channel.
 - Five PROPOSAL entries are now recorded:
@@ -26,20 +26,20 @@
   - Gate peninsula, coastline, and harbor restoration.
   - Gate harbor seasonal exposure assessment.
 - The regional wind proposal retains the existing northern westerlies and southern seasonal opposition. It does not classify the southern pattern as a monsoon or resolve the relationship between summer and the moist season.
-- The seasonal wind behavior proposal organizes the four-stage annual cycle without assigning unsupported compass directions or season lengths. Its snowmelt reference is tied to the existing WORKING Annual seasonal cycle entry. Cooling-transition wind variability is explicitly a proposed treatment, not an established condition.
+- The seasonal wind behavior proposal organizes the four-stage annual cycle without assigning unsupported compass directions or season lengths. Its snowmelt reference is explicitly conditional on sufficiently elevated, snow-bearing Northern Ridge tributaries; that topographic dependency remains unresolved. Cooling-transition wind variability is explicitly a proposed treatment, not an established condition.
 - The seasonal current and tidal proposal preserves the existing WORKING two-layer Gate exchange. Basin-wide circulation, numerical current speeds, tidal range, and Narrows exchange remain unresolved.
 - The Gate restoration proposal separates existing WORKING island and channel decisions from new coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are a new proposal; no Gate harbor has been assigned a shelter rating.
 - The Gate harbor seasonal exposure proposal establishes an assessment method only. Island Port's entrance direction and seasonal shelter remain unknown. No harbor receives a Reliable, Seasonal, or Emergency rating, and Northern Shore shelter ratings are not transferred to Gate harbors.
 - The paired-map project goal and possible geographical change remain OPEN. The maps represent the same world at different historical points: the earlier map is associated with the before-kingdoms era by the recovered Pangaea comparison, and the existing map is present-day Osmerra. The earlier map's exact snapshot and whether the ancient civilization existed at that moment are unresolved. The selected ancient land option is "Mostly joined, with some islands or smaller separate lands." No geographical transformation is established as having occurred. "Planetary shift" is a historical assistant-generated label, not recovered as verbatim Owner wording or an independently verified Owner decision. The second map and documents dependent on a defined geographical change remain deferred.
-- Gate/Narrows relative geography beyond the adopted broad ocean-system relationship, Outer Ocean identity, and river-source details remain unresolved or recorded only as unverified source notes.
+- Gate/Narrows relative geography, Outer Ocean identity, and river-source details remain unresolved or recorded only as unverified source notes. The repository currently contains no map file, so map-based coastline verification remains unavailable.
 - The Great Continent is one connected landmass in the present-day map (WORKING).
-- ChatGPT is the Lead Worldbuilder; Perplexity is the Second Worldbuilder and independent reviewer. ChatGPT maintains the repository and Master Bible. Perplexity reviews only the evidence and excerpts supplied to it and does not have direct access to the repository or Bible. The user's final veto remains in force. Routine continuity and wording decisions may be handled by the Lead; major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision.
+- ChatGPT is the Lead Worldbuilder and holds broad delegated decision authority, including adopting or rejecting proposals and making major decisions when evidence and world logic justify them. The Owner retains final veto but routine approval is not required. Perplexity is the Second Worldbuilder and independent reviewer; it receives excerpts/evidence from the Owner and does not directly edit the repository. Claude is the Advanced Continuity and Presentation Reviewer; it performs deep read-only reviews and does not edit or commit. Neither reviewer makes decisions or approves statuses. ChatGPT independently checks their findings, fixes justified issues, and records the basis.
 
 ## Immediate priority
 
-Continue the seasonal wind assessment. The regional wind-system framework and seasonal wind behavior by annual stage are recorded as PROPOSAL entries, not approved models. Preserve the distinction between summer and the moist season. Do not assign unsupported compass directions or season lengths. The cooling-transition variability statement remains a proposed treatment.
+Complete the independent technical check of the Narrows length/exchange question and the Inner Sea water budget with Perplexity. Do not infer restricted exchange from length alone, assign ungrounded width/depth values, or invent river discharges and climate rates. Keep the qualitative evaporation-dominated decision distinct from any unquantified numerical budget.
 
-Next, assess Gate harbor exposure as a method proposal only. Do not assign final harbor shelter ratings, invent harbor geometry, or transfer Northern Shore ratings to Gate harbors.
+Continue the seasonal wind assessment without forcing a summer/moist-season mapping. Keep the Gate harbor exposure assessment as a method proposal only; do not assign final shelter ratings or invent harbor geometry.
 
 ## Other outstanding work
 
@@ -57,11 +57,23 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 ## Next-step order
 
-1. Continue the seasonal wind assessment, keeping all new conclusions at PROPOSAL status.
-2. Examine Gate harbor exposure and possible shelter conditions as proposals only.
-3. Refine the seasonal current and tidal framework without inventing speeds, routes, or exchange rates.
-4. Use the reviewed seasonal model to evaluate shipping-route options later.
-5. Continue dependent watershed and regional geography work.
+1. Complete the Perplexity technical review of Narrows geometry and Inner Sea water balance; independently evaluate its calculations.
+2. Reassess the Inner Sea tidal hypothesis only when its dimensional and Gate-cross-section dependencies are sufficiently defined.
+3. Continue the seasonal wind assessment while preserving the unresolved summer/moist-season relationship.
+4. Assess Gate harbor exposure without inventing harbor geometry or assigning shelter ratings.
+5. Continue watershed, Fringe position, and regional geography work; preserve unresolved geometry where no map evidence exists.
 6. Restore missing lore and world-system records from earlier source material.
 7. Continue the paired-map evidence review without presupposing a planetary shift or geographical transformation.
 8. Update this file and the master change log after each completed task.
+
+
+## Advanced continuity audit — 28 November 2026
+
+- Claude's review was independently checked against the full current Master Bible, Project Rules, Project State, repository change log, validator, and tracked repository tree. Claude's review copy ended before Sections F–H; those sections were checked separately.
+- Corrected the annual-cycle and Northern River entries so snowmelt is conditional on mapped snow-bearing Northern Ridge tributaries; corrected the dependent seasonal-wind proposal wording.
+- Clarified that tidal tables may matter to navigation without implying that tides dominate river or storm conditions. The 0.2–0.4 m tidal estimate remains an outdated, unverified hypothesis tied to superseded dimensions; no new numerical estimate was invented.
+- Clarified that Narrows length alone does not establish restricted exchange; width, depth, cross-section, sill, roughness, and forcing remain necessary inputs.
+- Clarified that the qualitative Inner Sea evaporation-dominated decision is not inherently inconsistent with the inward surface layer at the Gate; numerical budget terms remain unquantified.
+- Clarified that 5b restates the existing Narrows–Gulf–Inner Sea connectivity and does not resolve the open-ocean route. Clarified Fringe approach wording, Old Lands as a label, and functional port authorities versus political institutions.
+- Updated authority and status-transition rules to reflect the Owner's broad delegation to ChatGPT as Lead. Perplexity and Claude are independent reviewers, not decision-makers or editors.
+- Current counts remain 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED. No status-bearing entry changed status in this audit.
