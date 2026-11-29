@@ -362,3 +362,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Follow-up metadata correction: the coverage audit found that the OPEN `Magic, creatures, and evolution system` entry lacked a required Provenance field. Added a bounded provenance note identifying the recovered story brief and prior-session continuity summaries, while explicitly stating that original source wording has not been independently checked. Status remains OPEN. The final metadata audit confirmed that all 93 status-bearing entries contain Status, Depends on, Reasoning, and Provenance; generated anchors are unique, and the permitted statusless source note is present.
 
 - Website verification found two broken relative links to the magic and creature research dossiers in the rendered lore archive. Replaced them with explicit GitHub source links. The latest site build, generated-link/asset/search/base-path checks, and GitHub Pages deployment all succeeded for the audited repository state.
+
+
+## 2026-11-28 — Phase 1 physical-world constraint register created
+
+- Added `continuity/PHYSICAL_WORLD_CONSTRAINT_REGISTER.md` as the technical companion to the master coverage roadmap.
+- Consolidated established geographical, drainage, climate, wind, water-budget, Gate/Narrows, current, tidal, relief, and geology constraints from the Master Bible while preserving their original maturity and uncertainty.
+- Added derived consistency tests, a minimum planetary-parameter research checklist, an eight-step dependency sequence, and an 18-item evidence queue.
+- Explicitly preserved the three independent drainage systems, the distinction between the Gate's gross two-layer exchange and net basin transport, the unresolved summer/moist-season terminology, and the conditional Northern River snowmelt contribution.
+- Recorded that the repository currently lacks tracked source map images; source-map recovery and registration is the first evidence priority. No visual map verification is claimed.
+- Linked the register from the README and expanded Phase 1 in the master coverage roadmap.
+- No Master Bible content or status changed; no proposal was promoted to WORKING or CANON; no Owner-level geographical decision was made. The register is a technical synthesis, not new setting canon.
+- Overall project completion remains approximately 30%; creating the register improves control of Phase 1 but does not complete the physical model.
