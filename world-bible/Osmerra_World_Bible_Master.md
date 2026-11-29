@@ -37,7 +37,7 @@ The Owner has delegated broad decision authority to the Lead Worldbuilder. The L
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
-As of the current reconciled Draft 2.4 record, all 93 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+As of the current reconciled Draft 2.4 record, all 92 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -1162,6 +1162,8 @@ The second map and documents that depend on a defined geographical change remain
 59. Provenance normalization: corrected the controlled provenance-label inventory, replaced ad hoc dated reviewer-decision labels with the canonical Lead-delegated-decision label, standardized assistant-derived and restored-source prefixes, and clarified that statement 5a was not adopted rather than recording an unverified Owner rejection. Provenance remains distinct from status and approval.
 
 60. Narrows 5b redundancy correction: removed the separate WORKING “Narrows global ocean-system connection” entry because it only restated the already established Narrows–Eastern Gulf–Inner Sea connection and did not resolve an ocean route. Replaced it with a statusless navigation note pointing to the authoritative connection and OPEN ocean-conflict entries. The direct Eastern Ocean route and Gate–Narrows geography remain unresolved. Current status-bearing total is 93: 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+
+61. Estuary authority consolidation: converted the duplicate legacy “Estuary dredging and authority” WORKING entry into a statusless pointer to the fuller Section G “Northern Shore harbor and dredging responsibilities” entry. All functional assignments remain recorded in the authoritative entry; no responsibility or political authority was added or removed. Current status-bearing total is 92: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 
 
 # F. Draft 2.4 completeness and verification note
