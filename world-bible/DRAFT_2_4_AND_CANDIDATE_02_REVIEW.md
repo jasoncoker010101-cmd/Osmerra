@@ -69,6 +69,10 @@ When the source is recovered, register the exact file and version, date/source i
 
 Because the Owner's source map was not available to register, a coordinate-free relationship graph has been created at [`geography/COORDINATE_FREE_RELATIONSHIP_GRAPH.md`](../geography/COORDINATE_FREE_RELATIONSHIP_GRAPH.md). It organizes the Master Bible's land, water, coast, relief, and drainage relationships without assigning coordinates or drawing proposed geometry as fact. It is a preparation tool for source-map comparison, not a substitute for the missing map.
 
+
+
+**Candidate 03 engineering review:** [`geography/CANDIDATE_03_ENGINEERING_REVIEW.md`](../geography/CANDIDATE_03_ENGINEERING_REVIEW.md) now records the current model's grid, vertical exaggeration, synthetic bathymetry, anonymous drainage limitations, and physical-solver boundaries. It confirms that Candidate 03 is a reproducible engineering proposal, not source geography or calibrated physics.
+
 ## 5. Recommended next sequence
 
 1. Recover and register the Owner's present-day map source. Do not replace it with Candidate 02 or Candidate 03.
