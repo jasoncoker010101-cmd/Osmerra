@@ -8,7 +8,7 @@
     "rule": "The Master Bible controls all statuses and decisions. Registry geometry fields describe visualization readiness only."
   },
   "geometry_policy": {
-    "coordinates": "None assigned.",
+    "coordinates": "No approved spatial coordinates. Candidate viewing anchors are kept separately in candidate-plate.json.",
     "scale": "Not established.",
     "elevation": "No canonical elevation values established.",
     "map_prototype": "Any current spatial arrangement or terrain shape in the public prototype is explicitly schematic and exploratory, not a verified map.",

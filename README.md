@@ -32,7 +32,9 @@ This repository is public. Do not put private information, credentials, personal
 
 ## Website build and publishing
 
-The atlas is built from `src/` and the Master World Bible. With the Node version in `.nvmrc`, run `npm ci`, `npm run validate`, `npm run build`, `npm run check:links`, and `npm run check:entries`. Serve the generated `_site/` directory at the `/Osmerra/` path to preview its links and search.
+The atlas is built from `src/`, the Master World Bible, and `geography/candidate-plate.json`. With the Node version in `.nvmrc`, run `npm ci`, `npm run validate`, `npm run check:geography`, and `npm run build`. Generate the editable Blender scene and its web export with `blender --background --factory-startup --python scripts/blender/build_osmerra_scene.py`. Then run `npm run check:atlas-assets`, `npm run check:links`, and `npm run check:entries`. To check a static-only build without Blender, use `node scripts/verify.js links --static-only`; the 3D route will offer its still-image fallback. Serve `_site/` at `/Osmerra/` to preview links and search.
+
+The 2D plan and the 3D terrain are independent routes backed by the same unitless **candidate** heightfield. See the [continuity audit](continuity/DRAFT_2_4_ATLAS_AUDIT.md), [candidate verification report](geography/ATLAS_CANDIDATE_VERIFICATION.md), and [release QA flows](FLOWS.md). Do not use this drawing as a registered source map.
 
 In GitHub Pages settings, select **GitHub Actions** as the source before publishing the atlas. The **Deploy Osmerra to GitHub Pages** workflow publishes the validated `_site/` artifact. Branch source `main:/` serves the older root dashboard instead. After publishing, check the public homepage, one lore entry, Open Questions, and search.
 

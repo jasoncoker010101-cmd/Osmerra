@@ -13,12 +13,10 @@ module.exports = {
   title: "Osmerra",
   description: "Explore the geography and working lore of Osmerra, a fantasy world in the making.",
   navigation: [
-    { title: "Home", url: "/" },
-    { title: "World Overview", url: "/overview/" },
-    { title: "Atlas", url: "/lore/atlas/" },
-    { title: "Lore Library", url: "/lore/" },
+    { title: "The World", url: "/overview/" },
     { title: "Map Room", url: "/maps/" },
-    { title: "Development", url: "/records/" }
+    { title: "Lore Library", url: "/lore/" },
+    { title: "Source Records", url: "/records/" }
   ],
   loreSections, additionalArchives, archiveSections: loreSections.concat(additionalArchives),
   repository: "https://github.com/jasoncoker010101-cmd/Osmerra",

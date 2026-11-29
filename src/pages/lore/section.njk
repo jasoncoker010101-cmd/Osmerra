@@ -60,7 +60,10 @@ eleventyComputed:
           </div>
           <details class="entry-details">
             <summary data-pagefind-ignore><span class="entry-open-label">Read entry</span><span class="entry-close-label">Close entry</span></summary>
-            <div class="entry-body">{{ entry.bodyMarkdown | renderEntryMarkdown(entry) | safe }}</div>
+            <div class="entry-body">{{ entry.bodyMarkdown | renderEntryMarkdown(entry) | safe }}
+              <p data-pagefind-ignore><a href="{{ site.sourceBase }}world-bible/Osmerra_World_Bible_Master.md#L{{ entry.sourceLine }}">Location in the Master Bible</a></p>
+              {% if entry.mentionedIn | length %}<div data-pagefind-ignore><strong>Title mentioned in</strong><ul>{% for mention in entry.mentionedIn %}<li><a href="{{ mention.url | url }}">{{ mention.title }}</a></li>{% endfor %}</ul></div>{% endif %}
+            </div>
           </details>
           <a class="entry-permalink" href="#{{ entry.slug }}" data-pagefind-ignore aria-label="Link to {{ entry.title }}">#</a>
         </article>

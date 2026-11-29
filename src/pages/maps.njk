@@ -1,85 +1,60 @@
 ---
 layout: layouts/base.njk
 title: Map Room
-kicker: Cartography
-intro: Explore the developing geography of Osmerra in two dimensions and in interactive 3D.
 permalink: /maps/index.html
 ---
-{% from "components/icons.njk" import icon %}
 <link rel="stylesheet" href="{{ '/assets/css/atlas.css' | url }}">
-{% include "components/page-intro.njk" %}
-<div class="shell body-shell atlas-workbench">
-  <section class="atlas-notice" aria-label="Map accuracy notice">
-    <span class="atlas-notice-mark">!</span>
-    <div><strong>Geographic verification in progress · candidate geometry is not yet approved</strong><p>The Bible establishes major relationships and drainage destinations, but the source map is not yet registered and exact coastlines, ridge positions, river courses and elevations remain unresolved. The Blender terrain is a detailed visual candidate built around those constraints, not a verified or canonical map.</p></div>
-  </section>
-  <section class="atlas-panel" aria-labelledby="two-d-heading">
-    <div class="atlas-panel-heading"><div><p class="eyebrow">Plate I · Plan view</p><h2 id="two-d-heading">The Great Continent</h2><p class="atlas-panel-intro">A fantasy-atlas schematic showing the major named waters and regions. Relative placement is illustrative.</p></div><span class="atlas-plate-number">01 / 03</span></div>
-    <div class="terrain-toolbar map-layer-toolbar" role="group" aria-label="2D map layers"><button type="button" class="terrain-control is-active" data-map-layer="relief" aria-pressed="true">Relief</button><button type="button" class="terrain-control" data-map-layer="rivers" aria-pressed="false">Placeholder rivers</button><button type="button" class="terrain-control is-active" data-map-layer="labels" aria-pressed="true">Labels</button></div>
-    <div class="atlas-map-frame">
-      <svg class="osmerra-map" viewBox="0 0 1200 760" role="img" aria-labelledby="map-title map-desc">
-        <title id="map-title">Exploratory schematic of Osmerra</title><desc id="map-desc">A fantasy cartographic illustration of a large continent, inner sea, eastern gulf, narrows and eastern ocean. Exact geography is not established.</desc>
-        <defs>
-          <pattern id="map-grain" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="4" cy="7" r="1" fill="#b9a77c" opacity=".22"/><circle cx="23" cy="26" r=".8" fill="#b9a77c" opacity=".18"/></pattern>
-          <pattern id="sea-lines" width="58" height="30" patternUnits="userSpaceOnUse"><path d="M0 14 Q14 5 29 14 T58 14" fill="none" stroke="#7595a0" stroke-width="1" opacity=".23"/></pattern>
-          <linearGradient id="land-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5b78e"/><stop offset=".55" stop-color="#a99d76"/><stop offset="1" stop-color="#857c60"/></linearGradient>
-          <linearGradient id="sea-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17384b"/><stop offset="1" stop-color="#0c2435"/></linearGradient>
-          <filter id="map-shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
-        </defs>
-        <rect width="1200" height="760" fill="url(#sea-fill)"/><rect width="1200" height="760" fill="url(#sea-lines)"/>
-        <path class="map-land-shadow" d="M130 145 L250 90 405 104 520 75 660 115 780 86 930 150 1020 255 980 360 1035 450 940 555 810 620 670 650 520 620 390 665 250 600 170 500 105 390Z" filter="url(#map-shadow)"/>
-        <path class="map-land" d="M130 135 L250 92 405 112 515 78 650 116 785 91 925 150 1018 252 982 345 1032 438 953 535 822 610 685 646 540 615 400 661 266 605 176 503 110 390 88 267Z" fill="url(#land-fill)" stroke="#e2d3a9" stroke-width="7"/>
-        <path d="M130 135 L250 92 405 112 515 78 650 116 785 91 925 150 1018 252 982 345 1032 438 953 535 822 610 685 646 540 615 400 661 266 605 176 503 110 390 88 267Z" fill="url(#map-grain)"/>
-        <path class="map-contour" d="M175 230 Q320 150 430 190 T690 190 T930 235 M150 300 Q290 225 430 260 T700 255 T950 300 M160 390 Q300 320 440 350 T710 340 T970 385 M210 480 Q350 410 480 440 T740 425 T940 475 M290 555 Q410 500 540 520 T770 510 T875 540"/>
-        <path class="map-range" d="M310 215 Q365 190 410 226 Q445 258 485 223 Q520 192 555 230 M580 165 Q625 135 660 170 Q690 195 725 162 M350 440 Q390 408 425 438 M465 470 Q510 430 548 465 M625 495 Q670 450 705 484 M770 300 Q812 260 850 292"/>
-        <path class="map-water" d="M475 280 Q520 230 595 246 Q676 258 704 318 Q730 380 675 422 Q620 460 552 420 Q490 388 475 330Z"/>
-        <path class="map-water-inner" d="M475 280 Q520 230 595 246 Q676 258 704 318 Q730 380 675 422 Q620 460 552 420 Q490 388 475 330Z"/>
-        <path class="map-water" d="M800 438 Q850 400 915 420 Q965 438 957 490 Q940 548 870 555 Q810 552 780 505Z"/>
-        <path class="map-water-inner" d="M800 438 Q850 400 915 420 Q965 438 957 490 Q940 548 870 555 Q810 552 780 505Z"/>
-        <path d="M720 390 Q760 405 795 438" class="map-passage"/>
-        <path class="map-river" style="display:none" d="M825 235 Q840 280 820 325 T850 420 M375 240 Q350 290 385 340 T440 405 M250 300 Q290 335 315 390"/>
-        <g class="map-label"><text x="575" y="338">INNER SEA</text><text x="870" y="486">EASTERN GULF</text><text x="1090" y="360" transform="rotate(90 1090 360)">EASTERN OCEAN</text><text x="750" y="420" class="small">NARROWS</text><text x="605" y="570" class="region">SOUTHERN COAST</text><text x="275" y="320" class="region">HIGH COUNTRY</text><text x="830" y="195" class="region">EASTERN LAND BELT</text><text x="300" y="535" class="region">FRINGE · POSITION OPEN</text></g>
-        <g class="map-compass"><path d="M1090 92 L1105 135 1090 125 1075 135Z"/><text x="1090" y="78" text-anchor="middle">N</text></g>
-        <text x="52" y="710" class="map-footnote">OSMERRA · DEVELOPMENT PLATE · NOT TO SCALE</text>
-      </svg>
+<div class="shell atlas-workbench">
+  <header class="atlas-heading">
+    <div><p class="eyebrow">Cartographic collection / Plate I</p><h1 id="page-title">The Map Room</h1><p>Explore the Great Continent in plan and relief.</p></div>
+    {% set mapMode = "plan" %}{% include "components/map-tabs.njk" %}
+  </header>
+  <p class="map-notice"><strong>Candidate geometry · not yet approved.</strong> The Bible establishes relationships, not these outlines or positions. The drawing is not to scale.</p>
+  <div class="map-layout" data-atlas data-bounds="{{ cartography.plate.bounds | join(',') }}">
+    <section class="atlas-board" aria-label="Interactive plan view">
+      <div class="map-tools" role="group" aria-label="Plan view controls">
+        <div><button type="button" data-zoom="in" aria-label="Zoom in">+</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="reset">Reset</button></div>
+        <div><button type="button" data-layer="relief" aria-pressed="true">Relief</button><button type="button" data-layer="labels" aria-pressed="true">Labels</button></div>
+      </div>
+      <div class="chart-window" tabindex="0" aria-label="Map. Drag or use arrow keys to pan. Plus and minus zoom.">
+        <div class="chart-paper">
+          <img class="chart-flat" data-image="{{ '/assets/maps/candidate-plan.png' | url }}" width="1380" height="903" alt="" hidden>
+          <img class="chart-relief" src="{{ '/assets/maps/candidate-relief.png' | url }}" width="1380" height="903" alt="Candidate relief showing the Inner Sea and Eastern Gulf connected through the Narrows within one continental landmass.">
+          <svg class="chart-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div class="chart-marks">
+            {% for p in cartography.plate.places %}
+            <button type="button" class="chart-marker" data-map-target="{{ p.id }}" data-tier="{{ p.tier }}" data-at="{{ p.at | join(',') }}" {% if p.label %}data-label="{{ p.label | join(',') }}"{% endif %} aria-label="Inspect {{ p.name }}"><span>{{ p.name }}</span></button>
+            {% endfor %}
+          </div>
+        </div>
+        <span class="chart-north" aria-hidden="true">↑ N</span><span class="chart-stamp">CANDIDATE · NO SCALE</span>
+      </div>
+      <div class="map-key"><span><i></i> Coastal edge</span><span><i></i> Candidate terrain</span><span><i></i> Water</span><span>Rivers and divides are unplotted.</span></div>
+    </section>
+    <aside class="map-index" aria-labelledby="inspector-heading">
+      <div class="map-index-heading"><p class="eyebrow">Gazetteer</p><h2 id="inspector-heading">Find a feature</h2><label class="sr-only" for="feature-search">Search map features</label><input type="search" id="feature-search" placeholder="Try Eastern River…" autocomplete="off"></div>
+      <p class="feature-empty" hidden>No matching features. Try a different name.</p>
+      <ul class="map-results" aria-label="Geographic features">{% for f in cartography.list %}<li><button type="button" data-feature="{{ f.id }}">{{ f.name }} <span>{{ "On plate" if f.at else "Unplaced" }}</span></button></li>{% endfor %}</ul>
+      <div class="feature-detail" aria-live="polite"><p>Select a feature to compare the drawing with the written record.</p></div>
+      <noscript><p>JavaScript is needed to interact with the plate. Read the <a href="{{ '/lore/atlas/' | url }}">geography archive</a> instead.</p></noscript>
+    </aside>
+    <template id="feature-records">{% for f in cartography.list %}
+      <article data-detail="{{ f.id }}">
+        <p class="eyebrow">{{ f.type }}</p><h3>{{ f.name }}</h3>
+        <span class="status status-{{ f.status | lower }}">{{ f.status }}</span>
+        <p>{{ f.summary }}</p><p class="placement">{{ "Shown at a candidate position, not a verified location." if f.at else "Not placed on either plate." }} Record geometry: {{ f.geometry_status }}.</p>
+        {% if f.related | length %}<div class="related-features"><span>See also</span>{% for other in cartography.list %}{% if other.id in f.related %}<button type="button" data-feature="{{ other.id }}">{{ other.name }}</button>{% endif %}{% endfor %}</div>{% endif %}
+        <a href="{{ f.url | url }}">Read the Bible entry →</a>
+      </article>
+    {% endfor %}</template>
+  </div>
+  <section class="map-register page-block" aria-labelledby="drainage-heading">
+    <div><p class="eyebrow">Hydrology / Relationship view</p><h2 id="drainage-heading">Where the water goes</h2><p>These three principal systems do not account for every waterway on the continent. Destinations below are relationships, not mapped courses.</p></div>
+    <div class="drainage-list">
+      {% for system in cartography.systems %}<div><span class="eyebrow">System {{ loop.index }}</span><h3>{{ system.name }}</h3><p>Drains to <strong>{{ system.destination }}</strong></p></div>{% endfor %}
     </div>
-    <div class="atlas-map-legend"><span><i class="legend-land"></i>Land (schematic)</span><span><i class="legend-water"></i>Named water body</span><span><i class="legend-range"></i>Illustrative relief</span><span><i class="legend-river"></i>Placeholder river path</span></div>
+    <p>The Gulf-head catchment must not enter or cross the Eastern River basin. The Northern River, River Mouth Port river and Deepwater Harbor stream remain distinct records. No direct Gulf–Eastern Ocean outlet is shown. The Gate is separate from the Narrows and is not placed.</p>
+    <a class="text-link" href="{{ site.sourceBase }}geography/ATLAS_CANDIDATE_VERIFICATION.md">Candidate verification and unplaced features →</a>
   </section>
-  <section class="atlas-panel" aria-labelledby="three-d-heading">
-    <div class="atlas-panel-heading"><div><p class="eyebrow">Plate II · Terrain model</p><h2 id="three-d-heading">Osmerra in relief</h2><p class="atlas-panel-intro">A Blender-built, high-resolution relief model with layered elevation materials and detailed mountain forms. Drag to orbit, pinch or scroll to zoom.</p></div><span class="atlas-plate-number">02 / 03</span></div>
-    <div class="terrain-toolbar" role="group" aria-label="Terrain controls"><button type="button" class="terrain-control is-active" data-terrain-view="relief" aria-pressed="true">Relief</button><button type="button" class="terrain-control" data-terrain-view="height" aria-pressed="false">Elevation</button><button type="button" class="terrain-control" data-terrain-view="wire" aria-pressed="false">Wireframe</button><button type="button" class="terrain-control" id="terrain-reset">Reset view</button></div>
-    <div class="terrain-stage" id="terrain-stage" data-model-src="{{ '/assets/models/osmerra-terrain.glb' | url }}"><div class="terrain-loading" id="terrain-loading">Preparing terrain model…</div><div class="terrain-error" id="terrain-error" hidden>The Blender terrain model could not load. Please reload the Map Room after the site finishes updating.</div><canvas id="osmerra-terrain" aria-label="Interactive three-dimensional exploratory terrain model of Osmerra"></canvas><div class="terrain-compass">N <span>↑</span></div><div class="terrain-scale">BLENDER GLB · CANDIDATE RELIEF · NOT VERIFIED</div></div>
-    <p class="terrain-caption">Built in Blender and exported as glTF for the public 3D viewer. The mountain positions, relative heights and coast outline remain candidate visualization only; no numerical elevation or river course is established by this model.</p>
-  </section>
-  <section class="atlas-panel atlas-status-panel" aria-labelledby="status-heading">
-    <div><p class="eyebrow">Geographic integrity</p><h2 id="status-heading">What the model knows</h2><p class="atlas-panel-intro">The visual model is subordinate to the Master Bible. These are the constraints the map must preserve as it develops.</p></div>
-    <div class="atlas-constraint-grid">
-      <article><span class="constraint-number">01</span><h3>Independent drainage</h3><p>The Eastern River reaches the open Eastern Ocean independently. The gulf-head river drains into the Eastern Gulf and must remain in a separate catchment.</p></article>
-      <article><span class="constraint-number">02</span><h3>Separate passages</h3><p>The Gate and Narrows are distinct features. Their exact physical relationship is still unresolved.</p></article>
-      <article><span class="constraint-number">03</span><h3>Separated ranges</h3><p>The broad arrangement of southern mountain ranges remains separated. A continuous watershed does not require a continuous mountain chain.</p></article>
-      <article><span class="constraint-number">04</span><h3>Unresolved terrain</h3><p>Northern Ridges, river sources, detailed coastlines, elevations and many watershed routes remain open or proposed.</p></article>
-    </div>
-    <a class="text-link" href="{{ site.sourceBase }}world-bible/Osmerra_World_Bible_Master.md">Read the authoritative Master Bible {{ icon("arrow", 19) }}</a><a class="text-link" href="{{ site.repository }}/blob/main/geography/GEOGRAPHIC_VERIFICATION_REGISTER.md">Read the geographic verification register {{ icon("arrow", 19) }}</a><a class="text-link" href="{{ '/assets/models/osmerra-terrain.blend' | url }}">Open/download the editable Blender project {{ icon("arrow", 19) }}</a><a class="text-link" href="{{ site.repository }}/blob/main/scripts/blender/build_osmerra_scene.py">View the Blender scene generator {{ icon("arrow", 19) }}</a>
-  </section>
-  <section class="atlas-panel drainage-panel" aria-labelledby="drainage-heading">
-    <div class="atlas-panel-heading"><div><p class="eyebrow">Plate III · Hydrology</p><h2 id="drainage-heading">The drainage framework</h2><p class="atlas-panel-intro">Three independent destination systems are kept separate in the working model. This is a relationship diagram, not a geographic route map.</p></div><span class="atlas-plate-number">03 / 03</span></div>
-    <div class="drainage-grid">
-      <article class="drainage-card"><span class="drainage-kicker">SYSTEM A · WORKING</span><h3>Inner Sea drainage</h3><p>Westward drainage toward the evaporation-dominated Inner Sea. Exact catchment and courses remain unresolved.</p><span class="drainage-destination">Destination · Inner Sea</span></article>
-      <article class="drainage-card"><span class="drainage-kicker">SYSTEM B · WORKING</span><h3>Eastern River</h3><p>An independent river system reaching the open Eastern Ocean. Its source, route and estuary are not mapped yet.</p><span class="drainage-destination">Destination · Eastern Ocean</span></article>
-      <article class="drainage-card"><span class="drainage-kicker">SYSTEM C · WORKING</span><h3>Gulf-head drainage</h3><p>An independent catchment draining to the Eastern Gulf. It must not enter or cross the Eastern River basin.</p><span class="drainage-destination">Destination · Eastern Gulf</span></article>
-    </div>
-    <div class="drainage-note"><strong>Kept separate from this three-system model:</strong> Northern River; River Mouth Port river (still unassigned); Deepwater Harbor stream; proposed Shore Rivers A/B/C. The Narrows connects the Eastern Gulf and Inner Sea, but does not establish a direct gulf-to-ocean outlet. The Gate remains a separate passage with unresolved receiving water.</div>
-    <a class="text-link" href="{{ site.repository }}/blob/main/geography/DRAINAGE_TOPOLOGY_MODEL.json">Open the machine-readable drainage constraints {{ icon("arrow", 19) }}</a>
-  </section>
-  <p class="atlas-source-note">Map development registry: <a href="{{ site.repository }}/blob/main/geography/feature_registry.json">geography/feature_registry.json</a> · Map status: exploratory prototype.</p>
 </div>
-<script>
-  document.querySelectorAll("[data-map-layer]").forEach(button => button.addEventListener("click", () => {
-    const layer = button.dataset.mapLayer;
-    const active = button.getAttribute("aria-pressed") !== "true";
-    button.setAttribute("aria-pressed", String(active)); button.classList.toggle("is-active", active);
-    document.querySelectorAll(".osmerra-map ." + (layer === "relief" ? "map-contour,.map-range" : layer === "rivers" ? "map-river" : "map-label")).forEach(item => item.style.display = active ? "" : "none");
-  }));
-</script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
-<script type="module" src="{{ '/assets/js/osmerra-terrain.js' | url }}"></script>
+<script src="{{ '/assets/js/map-room.js' | url }}" defer></script>

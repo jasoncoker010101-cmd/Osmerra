@@ -1,132 +1,108 @@
 import * as THREE from "three";
-import { OrbitControls } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js";
-import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
+import { OrbitControls } from "../three/OrbitControls.js";
+import { GLTFLoader } from "../three/GLTFLoader.js";
 
-const stage = document.querySelector("#terrain-stage");
-const canvas = document.querySelector("#osmerra-terrain");
-const loading = document.querySelector("#terrain-loading");
-const error = document.querySelector("#terrain-error");
-
-if (stage && canvas) {
-  let renderer, controls, frame, model;
-  const resources = [];
-  try {
-    const scene = new THREE.Scene();
-    scene.background = new THREE.Color("#0b1c2a");
-    scene.fog = new THREE.FogExp2("#0b1c2a", 0.018);
-    const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
-    camera.position.set(13, 13, 16);
-    renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:false, powerPreference:"high-performance"});
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-    renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-    renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.18;
-    controls = new OrbitControls(camera, renderer.domElement);
-    controls.enableDamping = true;
-    controls.dampingFactor = 0.07;
-    controls.minDistance = 6;
-    controls.maxDistance = 34;
-    controls.maxPolarAngle = Math.PI * 0.49;
-    controls.target.set(0, 0.45, 0);
-
-    scene.add(new THREE.HemisphereLight("#dce9e6", "#243323", 2.25));
-    const sun = new THREE.DirectionalLight("#ffe0b5", 3.6);
-    sun.position.set(-9, 17, 11);
-    sun.castShadow = true;
-    sun.shadow.mapSize.set(2048, 2048);
-    sun.shadow.camera.left = -14;
-    sun.shadow.camera.right = 14;
-    sun.shadow.camera.top = 12;
-    sun.shadow.camera.bottom = -12;
-    scene.add(sun);
-    const coolFill = new THREE.DirectionalLight("#76b5d0", 1.5);
-    coolFill.position.set(9, 8, -12);
-    scene.add(coolFill);
-    const rim = new THREE.DirectionalLight("#e8c18a", 0.65);
-    rim.position.set(-4, 3, -10);
-    scene.add(rim);
-
-    function resize() {
-      const width = stage.clientWidth, height = stage.clientHeight;
-      if (!width || !height) return;
-      camera.aspect = width / height;
-      camera.updateProjectionMatrix();
-      renderer.setSize(width, height, false);
-    }
-    const observer = new ResizeObserver(resize);
-    observer.observe(stage);
-    resize();
-
-    new GLTFLoader().load(stage.dataset.modelSrc, (gltf) => {
-      model = gltf.scene;
-      model.traverse((object) => {
-        if (!object.isMesh) return;
-        object.castShadow = true;
-        object.receiveShadow = true;
-        resources.push(object.geometry);
-        const materials = Array.isArray(object.material) ? object.material : [object.material];
-        materials.forEach((material) => { resources.push(material); material.needsUpdate = true; });
-        const colorAttribute = object.geometry.getAttribute("color");
-        const position = object.geometry.getAttribute("position");
-        if (colorAttribute && position) {
-          object.userData.reliefColors = colorAttribute.clone();
-          const heights = Array.from({length:position.count}, (_,i) => position.getY(i));
-          const min = Math.min(...heights), max = Math.max(...heights);
-          const low = new THREE.Color("#244d70"), high = new THREE.Color("#f0e7cf");
-          const colors = new Float32Array(position.count * 3);
-          for (let i=0;i<position.count;i++) {
-            const color = low.clone().lerp(high, THREE.MathUtils.clamp((heights[i]-min)/(max-min || 1),0,1));
-            colors.set([color.r,color.g,color.b], i*3);
-          }
-          object.userData.heightColors = new THREE.BufferAttribute(colors,3);
-        }
-      });
-      scene.add(model);
-      loading.hidden = true;
-      resize();
-    }, undefined, (loadError) => {
-      console.error("Osmerra Blender terrain model failed to load", loadError);
-      loading.hidden = true;
-      error.hidden = false;
-    });
-
-    document.querySelectorAll("[data-terrain-view]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const mode = button.dataset.terrainView;
-        document.querySelectorAll("[data-terrain-view]").forEach((item) => {
-          const active = item === button;
-          item.classList.toggle("is-active", active);
-          item.setAttribute("aria-pressed", String(active));
-        });
-        if (!model) return;
-        model.traverse((object) => {
-          if (!object.isMesh) return;
-          const mats = Array.isArray(object.material) ? object.material : [object.material];
-          mats.forEach((material) => { material.wireframe = mode === "wire"; material.needsUpdate = true; });
-          if (object.userData.reliefColors && object.userData.heightColors) {
-            object.geometry.setAttribute("color", mode === "height" ? object.userData.heightColors : object.userData.reliefColors);
-          }
-        });
-      });
-    });
-    document.querySelector("#terrain-reset")?.addEventListener("click", () => {
-      camera.position.set(13, 13, 16);
-      controls.target.set(0, 0.45, 0);
-      controls.update();
-    });
-    const animate = () => { frame = requestAnimationFrame(animate); controls.update(); renderer.render(scene,camera); };
-    animate();
-    window.addEventListener("pagehide", () => {
-      cancelAnimationFrame(frame);
-      observer.disconnect();
-      resources.forEach((resource) => resource.dispose?.());
-      renderer.dispose();
-    });
-  } catch (initializationError) {
-    console.error("Osmerra terrain initialization failed", initializationError);
-    loading.hidden = true;
-    error.hidden = false;
+const stage=document.querySelector("#terrain-stage");
+const canvas=document.querySelector("#osmerra-terrain");
+const loading=document.querySelector("#terrain-loading");
+const failure=document.querySelector("#terrain-error");
+const modes=[...document.querySelectorAll("[data-terrain-view]")];
+const buttons=[...document.querySelectorAll("[data-camera], #terrain-reset")];
+for (const button of [...modes,...buttons]) button.disabled=true;
+let renderer,observer,controls;
+const fail=()=>{
+  stage.classList.remove("terrain-ready");
+  loading.hidden=true;
+  failure.hidden=false;
+  observer?.disconnect();
+  controls?.dispose();
+  renderer?.dispose();
+  for(const button of [...modes,...buttons])button.disabled=true;
+};
+try {
+  const scene=new THREE.Scene();
+  scene.background=new THREE.Color("#152b32");
+  scene.fog=new THREE.FogExp2("#152b32",.018);
+  const camera=new THREE.PerspectiveCamera(37,1,.1,100);
+  const preset=(ratio)=>camera.position.set(6,Math.max(20,22/Math.min(1.15,ratio)),Math.max(15,18/Math.min(1.15,ratio)));
+  renderer=new THREE.WebGLRenderer({canvas,antialias:true, powerPreference:"low-power"});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,1.5));
+  renderer.shadowMap.enabled=true;
+  renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure=1.13;
+  controls=new OrbitControls(camera,canvas);
+  controls.minDistance=4.6;
+  controls.maxDistance=62;
+  controls.maxPolarAngle=Math.PI*.47;
+  const sun=new THREE.DirectionalLight("#ffe0b6",2.8);
+  sun.position.set(-13,17,-11);
+  sun.castShadow=true;
+  sun.shadow.mapSize.set(1024,1024);
+  Object.assign(sun.shadow.camera,{left:-14,right:14,top:13,bottom:-13,far:54});
+  sun.shadow.normalBias=.027;
+  scene.add(sun,new THREE.HemisphereLight("#cfeaff","#514c3f",1.62));
+  let model,land,relief,elevation,frame;
+  function render(){
+    if(!model || frame)return;
+    frame=requestAnimationFrame(()=>{frame=0;renderer.render(scene,camera);});
   }
-}
+  function reset(){preset(camera.aspect);controls.target.set(.05,.25,0);controls.update();render();}
+  function fit(){
+    if(!stage.clientWidth||!stage.clientHeight)return;
+    camera.aspect=stage.clientWidth/stage.clientHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(stage.clientWidth,stage.clientHeight,false);
+    render();
+  }
+  observer=new ResizeObserver(fit);
+  observer.observe(stage);
+  fit();
+  reset();
+  controls.addEventListener("change",render);
+  controls.listenToKeyEvents(canvas);
+  const gltf=await new GLTFLoader().loadAsync(stage.dataset.modelSrc);
+  model=gltf.scene;
+  model.traverse(o=>{
+    if(!o.isMesh)return;
+    o.receiveShadow=true;
+    const color=o.geometry.getAttribute("color"),p=o.geometry.getAttribute("position");
+    if(!color)return;
+    land=o;o.castShadow=true;
+    relief=color;
+    // glTF's exported positions use Y-up. Avoid variadic Math.max on dense meshes.
+    let top=0;
+    for(let i=0;i<p.count;i++)top=Math.max(top,p.getY(i));
+    const rgb=new Float32Array(p.count*3);
+    const low=new THREE.Color("#4d7d70"),middle=new THREE.Color("#bd9764"),high=new THREE.Color("#f1e5c8"),tint=new THREE.Color();
+    for(let i=0;i<p.count;i++){
+      const h=THREE.MathUtils.clamp(p.getY(i)/(top||1),0,1);
+      if(h<.55)tint.copy(low).lerp(middle,h/.55);else tint.copy(middle).lerp(high,(h-.55)/.45);
+      tint.toArray(rgb,i*3);
+    }
+    elevation=new THREE.BufferAttribute(rgb,3);
+  });
+  if(!land)throw new Error("Candidate terrain is missing its elevation colors.");
+  scene.add(model);
+  stage.classList.add("terrain-ready");
+  loading.hidden=true;
+  for(const button of [...modes,...buttons])button.disabled=false;
+  modes.forEach(button=>button.addEventListener("click",()=>{
+    const mode=button.dataset.terrainView;
+    for(const b of modes)b.setAttribute("aria-pressed",String(b===button));
+    land.material.wireframe=mode==="wire";
+    land.geometry.setAttribute("color",mode==="height"?elevation:relief);
+    render();
+  }));
+  function move(action){
+    if(action==="reset"){reset();return;}
+    const offset=camera.position.clone().sub(controls.target);
+    if(action==="left"||action==="right")offset.applyAxisAngle(new THREE.Vector3(0,1,0),action==="left"?-.24:.24);
+    else offset.setLength(THREE.MathUtils.clamp(offset.length()*(action==="in"?.8:1.25),controls.minDistance,controls.maxDistance));
+    camera.position.copy(controls.target).add(offset);controls.update();render();
+  }
+  buttons.forEach(b=>b.addEventListener("click",()=>move(b.dataset.camera||"reset")));
+  canvas.addEventListener("keydown",e=>{if(!["+","=","-"].includes(e.key))return;e.preventDefault();move(e.key==="-"?"out":"in");});
+  canvas.addEventListener("webglcontextlost",event=>{event.preventDefault();fail();});
+  render();
+} catch {fail();}

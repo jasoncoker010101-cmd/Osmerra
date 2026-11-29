@@ -1,0 +1,4 @@
+<nav class="map-tabs" aria-label="Map views">
+  <a href="{{ '/maps/' | url }}"{% if mapMode == "plan" %} aria-current="page"{% endif %}>2D Plan</a>
+  <a href="{{ '/maps/3d/' | url }}"{% if mapMode == "relief" %} aria-current="page"{% endif %}>3D Terrain</a>
+</nav>

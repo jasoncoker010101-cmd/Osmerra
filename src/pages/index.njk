@@ -7,25 +7,24 @@ permalink: /index.html
 <section class="hero" aria-labelledby="page-title">
   <div class="shell hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow hero-kicker"><span aria-hidden="true"></span> THE WORLD ATLAS</p>
-      <h1 id="page-title">The world of<br><em>Osmerra.</em></h1>
-      <p class="lead">Trace the coasts of the Great Continent, follow its rivers and sea passages, and explore the records of a fantasy world still taking shape.</p>
+      <p class="eyebrow hero-kicker"><span aria-hidden="true"></span> ATLAS &amp; ENCYCLOPEDIA</p>
+      <h1 id="page-title">Osmerra<span>.</span></h1>
+      <p class="lead">Explore the shores of the Inner Sea, the ports of the Narrows, and the records of a world still taking shape.</p>
       <div class="hero-actions">
-        <a class="button button-gold" href="{{ '/lore/atlas/' | url }}">{{ icon("compass", 20) }} Explore the Atlas {{ icon("arrow", 19) }}</a>
-        <a class="button button-outline" href="{{ '/maps/' | url }}">{{ icon("compass", 20) }} Open the Map Room {{ icon("arrow", 19) }}</a>
+        <a class="button button-gold" href="{{ '/maps/' | url }}">Open the Map Room {{ icon("arrow", 19) }}</a>
+        <a class="button button-outline" href="{{ '/lore/' | url }}">Browse the Lore Library {{ icon("arrow", 19) }}</a>
       </div>
-      <p class="hero-note"><span aria-hidden="true"></span> An open worldbuilding archive</p>
+      <p class="hero-note">Present-day atlas · World Bible Draft 2.4</p>
     </div>
     {% include "components/atlas-plate.njk" %}
   </div>
 </section>
 <div class="field-strip">
-  <div class="shell field-strip-inner">
-    <div class="field-item field-brand">{{ icon("book", 24) }}<span><strong>Field index</strong><small>THE OSMERRA ARCHIVE</small></span></div>
-    <div class="field-item"><strong>{{ records.entryCount }}</strong><span>Source entries</span></div>
-    <a class="field-item" href="{{ '/lore/open-questions/' | url }}"><strong>{{ records.openQuestions | length }}</strong><span>Open questions</span></a>
-    <a class="field-room" href="{{ '/maps/' | url }}">{{ icon("compass", 20) }} Open Map Room {{ icon("arrow", 19) }}</a>
-  </div>
+  <nav class="shell volume-line" aria-label="Atlas reading paths">
+    <a href="{{ '/overview/' | url }}"><span>01 /</span> World orientation</a>
+    <a href="{{ '/maps/3d/' | url }}"><span>02 /</span> Terrain in 3D</a>
+    <a href="{{ '/records/' | url }}"><span>03 /</span> Bible &amp; source records</a>
+  </nav>
 </div>
 <div class="shell body-shell">
   <section class="page-block" aria-labelledby="geography-heading">
@@ -48,7 +47,7 @@ permalink: /index.html
       <p class="eyebrow">03 / DEVELOPMENT</p>
       <h2 id="desk-heading">From the project desk</h2>
       <p class="section-intro">Follow work in progress and see which decisions are still open.</p>
-      <a class="text-link" href="{{ '/records/' | url }}">View progress &amp; source records {{ icon("arrow", 19) }}</a>
+      <a class="text-link" href="{{ '/records/' | url }}">View source records {{ icon("arrow", 19) }}</a>
     </div>
     <ul class="record-list">
       {% for item in home.recentAdditions %}

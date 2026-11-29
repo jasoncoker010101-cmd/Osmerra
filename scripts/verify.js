@@ -190,11 +190,12 @@ function checkGeneratedLinks() {
 
   const failures = [];
   let checked = 0;
-  const attributes = /\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi;
+  const attributes = /\b(?:href|src|data-image)\s*=\s*(["'])(.*?)\1/gi;
   for (const [htmlFile, html] of pages) {
     let match;
     while ((match = attributes.exec(html)) !== null) {
       const target = match[2].trim();
+      if (process.argv.includes("--static-only") && /^\/Osmerra\/assets\/models\/osmerra-terrain\.(?:glb|blend)$/.test(target)) continue;
       const result = resolveTarget(target, htmlFile);
       if (result === null) continue;
       checked += 1;
