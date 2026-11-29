@@ -42,6 +42,8 @@ jobs:
           blender --version
       - name: Validate master data
         run: npm run validate
+      - name: Verify geographic constraints
+        run: npm run check:geography
       - name: Build static site and search index
         run: npm run build
       - name: Generate the candidate terrain GLB with Blender
