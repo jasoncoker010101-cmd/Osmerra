@@ -11,6 +11,7 @@ This repository is the shared, directly editable home for the project's world bi
 - [Map Register](world-bible/MAP_REGISTER.md) — tracks map filenames, versions, sources, and verification notes; currently records that no map asset is tracked in the repository.
 - [Project rules and decision protocol](PROJECT_RULES.md) — how the record is maintained and how decisions are handled.
 - [Current project state](continuity/PROJECT_STATE.md) — active priorities, dependencies, and unresolved work.
+- [Master coverage audit and roadmap](continuity/MASTER_COVERAGE_ROADMAP.md) — complete project coverage, current gaps, dependencies, and phased development plan.
 - [Repository change log](change-log/REPOSITORY_CHANGE_LOG.md) — changes made to this GitHub repository after its creation.
 
 ## Important status rule
