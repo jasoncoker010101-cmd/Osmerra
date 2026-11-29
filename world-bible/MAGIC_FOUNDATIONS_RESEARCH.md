@@ -1136,3 +1136,159 @@ These questions are intentionally left open. They are not Owner decisions requir
 ### A1.10 Disposition
 
 Keep A1 as a non-canon test case. It establishes no actual Osmerran household, family arrangement, entrance design, maintenance custom, magical bearer, magical operation, effect, cost, or penalty. Its only purpose is to test whether the existing household-upkeep lens can support ordinary-life storytelling while preserving evidentiary discipline.
+
+
+## Prototype A1-B1 — The repair visit: household need meets skilled work
+
+**Status:** PROPOSAL — non-canon linked design study  
+**Depends on:** Prototype A1; Prototype B's focus on production, assessment, service, and accountability; the established analytical distinctions between ordinary skill, magical capacity, claimed practice, observed result, and actual cause.  
+**Reasoning:** Connecting a household's recurring maintenance problem to a skilled worker tests how ordinary expertise enters domestic life. It develops the material and economic relationship without requiring a magical craft, a specialist institution, or an established trade system.  
+**Provenance:** Lead decision under delegated authority; Assistant-derived in current session. The worker, transaction, names, and events below are temporary design constructs, not restored lore or attested Osmerran practice.
+
+### B1.1 The request
+
+The latch has continued to catch inconsistently. The household has tried the simple adjustments it understands, but the problem returns. Rena asks a local repair worker, **Tavin**, to look at it.
+
+Tavin is not introduced as a magical specialist. The case gives him practical experience with household fittings and small repairs, but does not decide whether he has any magical capacity, whether he has ever learned magic, or whether he would describe his work in magical terms. His expertise is initially relevant because the household has a material problem that exceeds its confidence.
+
+The request itself is modest: inspect the latch, explain what appears to be wrong, and say what a durable repair might require. The household has not yet agreed to a price or promised to commission the work.
+
+Tavin's presence does not establish a formal repair trade, licensing, guild membership, workshop network, or standard service contract. He is simply one person whom this household has asked for help in this particular case.
+
+### B1.2 Assessment before intervention
+
+Tavin first asks what the household has noticed:
+- When did the latch begin catching inconsistently?
+- Does the problem happen every time or only sometimes?
+- Has anyone already adjusted or repaired it?
+- Has the door or its frame changed in any visible way?
+- What does the household need the entrance to do reliably?
+
+He examines the fitting and tests the ordinary operation. For this prototype, his working assessment is that the latch and its alignment are worn or inconsistent. This is a practical assessment within the fictional case, not a magical diagnosis and not a universal claim about Osmerran building methods.
+
+Keep four records distinct:
+
+1. **Household report:** the latch sometimes catches and sometimes does not.
+2. **Worker's observation:** Tavin finds signs consistent with ordinary wear or misalignment.
+3. **Worker's assessment:** he believes an ordinary repair is likely to improve it.
+4. **Actual cause and outcome:** not fully established until the work is done and observed over time.
+
+Tavin may be experienced and still be mistaken. The household may have described the problem incompletely. His assessment is evidence from a relevant worker, not omniscient narration.
+
+### B1.3 Specification and choice
+
+Tavin explains two broad options in ordinary language:
+
+- A limited adjustment that costs less and may be enough for now, but might not last.
+- A more substantial repair or replacement of the worn fitting, which requires more time and material but has a better chance of lasting.
+
+The exact construction method, material, tool, and price are intentionally unspecified. Those details would depend on the eventual region, available resources, building practice, and economy; none has been established for this case.
+
+The choice creates a meaningful household decision. Rena wants a dependable entrance. Olan is concerned about spending money before they know whether a smaller repair would work. Lio wants to understand what Tavin is doing. Neri is more interested in the tools than the discussion. None of these reactions is assigned as a universal family role.
+
+The household can:
+- accept the limited repair;
+- commission the more substantial work;
+- ask for time to consider;
+- seek another opinion;
+- decide that the current problem is manageable for now.
+
+The worker should not pressure the household through an invented magical warning. The choice is about reliability, time, material, and cost.
+
+### B1.4 Materials, substitution, and trust
+
+If the chosen repair requires a particular fitting or material that Tavin does not have, he must explain the delay or offer an alternative. A substitute may be cheaper or more readily available but may differ in durability, appearance, or ease of future repair.
+
+This creates a useful distinction between:
+- what the household requested;
+- what the worker recommended;
+- what material is actually available;
+- what the household agreed to;
+- what was ultimately installed or repaired.
+
+A substitution is not automatically fraud or poor workmanship. It becomes a trust problem if the worker conceals a meaningful difference, the household believes it approved something else, or the substitute performs differently from what was represented.
+
+Do not assume all materials are scarce, that all craft workers control their own supply, or that every household can bargain on equal terms. The case asks how those conditions affect this one transaction; it does not establish a universal market.
+
+### B1.5 Work, inspection, and handover
+
+The work is carried out at an agreed time. Tavin performs the repair using ordinary practical skill. Lio may watch if the household and worker permit it; watching does not automatically make Lio an apprentice. Neri may be asked to keep clear of the work area, which is an ordinary safety boundary rather than a special rule of magic.
+
+Before leaving, Tavin demonstrates the repaired latch and explains any remaining limitation. Rena and Olan test it themselves. They should not be required to accept the repair merely because the worker says it is finished.
+
+The handover records:
+- what work was agreed;
+- what was actually done;
+- whether any material was substituted;
+- what the worker says the repair should achieve;
+- what the household observed during its own test;
+- whether any follow-up was promised or requested.
+
+A successful test at handover establishes that the latch worked at that moment. It does not yet prove long-term reliability.
+
+### B1.6 Payment and accountability
+
+The household and Tavin must agree what is owed for the work, but the form of payment is left open. It might be a stated sum, an agreed exchange, deferred payment, or another arrangement appropriate to a future, grounded economy. None is established as the default for Osmerra.
+
+The case distinguishes several possible sources of later disagreement:
+- the household misunderstood the scope of the agreed work;
+- the worker underestimated the time or material required;
+- the repair works, but the household expected a more complete result;
+- a new problem appears and is mistaken for failure of the original repair;
+- the repair fails sooner than either party reasonably expected;
+- payment is delayed because the household's circumstances change;
+- the worker believes the household altered or misused the fitting after handover.
+
+Do not assume the worker always bears the cost of failure, or that payment automatically ends all responsibility. The agreement and the circumstances matter. Liability, warranties, customary remedies, and dispute resolution remain open worldbuilding questions.
+
+### B1.7 The possible magic question remains separate
+
+The repair is ordinary craft work unless a later version introduces evidence that something magical is involved. Even if a character later makes that claim, the claim must not rewrite the ordinary work record.
+
+Keep these possibilities distinct:
+
+- Tavin has ordinary craft competence and no relevant magical practice.
+- Tavin has a magical capacity but does not use it in this job.
+- Tavin has learned some magical practice, but it is unrelated to this repair.
+- Tavin claims that a separate action is relevant to the work, but the claim is disputed.
+- The household attributes an unexpected result to magic, while Tavin gives an ordinary explanation.
+- An independently established magical effect is involved, but its bearer, operator, and mechanism remain to be determined.
+
+These are alternative design possibilities, not facts about Tavin. Do not select one merely to make the scene more fantastical. Innate capacity, learned knowledge, practical competence, authorization, recognition, and the role of operator are separate questions.
+
+If the repaired latch works well, that is evidence about the repair's observed performance. It does not by itself demonstrate magic. If it fails, that does not prove a magical practice failed or that the worker lacked skill.
+
+### B1.8 A scene of disagreement
+
+After the repair, the latch works smoothly for several days. Then, one evening, it catches again.
+
+Rena thinks Tavin's repair may not have addressed the underlying problem. Olan wonders whether the door has shifted further. Lio remembers that the fitting worked when Tavin tested it and argues that something changed afterward. Tavin, when asked, does not immediately accept blame or dismiss the household. He asks what happened and whether the latch failed in the same way as before.
+
+This is a useful scene because the disagreement is about evidence and responsibility:
+- What exactly failed?
+- How long did the repair work?
+- Was the agreed repair temporary or intended to be durable?
+- Did the worker explain a limitation?
+- Has something new happened to the door?
+- What would count as a fair remedy?
+
+A character may privately suspect magic, but that suspicion does not settle the dispute. The household still needs a workable entrance, and the worker still needs to decide whether another visit is justified.
+
+### B1.9 What the linked case adds to Osmerra design
+
+Together, A1 and A1-B1 can support stories about:
+- the relationship between household labour and paid or exchanged skilled work;
+- how expertise is demonstrated and trusted;
+- how children encounter work without being assigned a fixed apprenticeship system;
+- how material availability shapes a repair;
+- how households make choices under limited resources;
+- how makers and users can disagree about quality, expectations, and responsibility;
+- how a practical service can remain entirely ordinary even in a world where magic exists.
+
+The case also prevents a common fantasy shortcut: a craft worker is not automatically an enchanter, a crafted object is not automatically magical, and a repair dispute is not automatically a supernatural mystery.
+
+### B1.10 Disposition and limits
+
+Keep A1-B1 as a non-canon linked design study. It establishes no actual Osmerran repair worker, trade, guild, workshop, payment custom, material, tool, building method, warranty, legal remedy, magical craft, or household economy. Tavin and the transaction are temporary constructs used to test Prototype B against the same ordinary-life standards as A1.
+
+No Owner decision is required. No new canon or Master Bible status change follows from this case.
