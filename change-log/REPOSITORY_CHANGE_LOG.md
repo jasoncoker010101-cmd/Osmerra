@@ -167,3 +167,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Project Rules commit: 758d1e4b5a7dd8a1f5f40f7fcd09cfec1f69218e (blob a35d09d7823e094cb8320ea1ec53c11547c47a47).
 - Project State commit: 7fef09ed12a697a7f76907fab458f8ecc8bec76c (blob 550b276839327e1f5f6771cfe035ed4030e4ee32).
 - CI/build/Pages deployment for the current branch head is pending.
+
+## 2026-11-28 — Estuary authority duplicate consolidation
+
+- Converted the legacy Section 3 “Estuary dredging and authority” WORKING entry into a statusless pointer to the fuller Section G “Northern Shore harbor and dredging responsibilities” entry. All operational duties remain in the authoritative record; no institution or political relationship was added.
+- Current Master Bible total: 92 status-bearing entries — 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED.
+- Master Bible commit: fc0b22dcf303ef3cc56e151caae4861c471b9c5c (blob 5723e0a064147e1192473343d8c58b0037a4725b).
+- Validator commit: 50d4702a0165084c8c0e090b8b07ac0e7e185574 (blob c5240abc58f5aa641ae197926fb53c1ce7f01d8e).
+- Project State commit: a62d6937d5f52f3ade54e968077a4618dc77764e (blob 03b0f70565c786de3d4d5400e1058ffb76879dde).
+- CI/build/Pages deployment for the current branch head is pending.
