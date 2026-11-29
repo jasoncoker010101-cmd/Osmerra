@@ -315,3 +315,12 @@ Every field may be unknown, disputed, context-specific, or not applicable. This 
 ### Owner decisions
 
 No additional Owner decision is required at this stage. The meaning of "innate" and whether anything other than persons can bear a magical capacity remain OPEN. Defer these questions until a concrete, evidence-informed proposal makes a decision useful. The broad Owner-established premise that magic can be both innate and learned remains unchanged.
+
+
+## Owner-established clarification — potential non-person magic bearers (2026-11-28)
+
+- **CANON / Owner decision:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities; the possibility is not person-exclusive.
+- This does not establish that every person, creature, object, or place bears magic, nor that any specific non-person bearer exists in the present setting.
+- Keep bearer, agent/operator, instrument/medium, target/recipient, and context as distinct analytical roles. They may coincide or differ; no universal arrangement is established.
+- Actual bearer examples, identification, capabilities, prevalence, mechanisms, and differences between bearer types remain OPEN. No source, cost, limitation, or operational rule is added.
+- The older system remains deliberately unknowable.
