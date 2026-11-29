@@ -272,3 +272,14 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Kept the linked case non-canon. No actual craft worker, trade, guild, workshop, payment custom, material, tool, building method, warranty, legal remedy, magical craft, or household economy was established.
 - No Owner decision was required. No Master Bible status changed and no canon was added. Existing magic decisions, separate bestiary transformation-chain decision, and unknowability of the older system remain unchanged.
 - Overall project completion remains approximately 30%; this is a research/story-design prototype, not integrated setting content.
+
+
+## 2026-11-28 — Narrative stress test A1-B1-S1 completed
+
+- Added **A1-B1-S1 — The latch that caught twice**, a short illustrative non-canon scene testing the household/craft-worker connection through dialogue, observed behaviour, repair options, affordability, handover, and a later disagreement.
+- Evaluated the scene against character plausibility, ordinary-life coherence, role distribution, practical expertise, economic pressure, accountability, and epistemic restraint.
+- Lead assessment: the linked case passes this preliminary narrative test. Its conflict works without magic, invented institutions, or a predetermined supernatural explanation.
+- Recorded refinements: workers should state the scope and uncertainty of estimates; affordability is a changing constraint, not a fixed class identity; disputes begin with the agreed work and observed failure; observation does not establish apprenticeship; return visits and liability depend on the actual agreement and evidence.
+- The scene intentionally contains no magical detection, operation, or confirmed effect. It establishes no household custom, currency, building tradition, trade, warranty, legal remedy, or regional fact.
+- The next comparison is a household unable to commission its preferred repair, testing deferred work, temporary measures, or non-paid assistance without inventing an established mutual-aid custom.
+- All material remains PROPOSAL/non-canon. No Owner decision or Master Bible status change was required. Overall completion remains approximately 30%.
