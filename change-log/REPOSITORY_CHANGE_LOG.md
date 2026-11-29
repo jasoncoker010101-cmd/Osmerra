@@ -321,3 +321,10 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - These analogues do not establish Osmerra's latitude, rotation, season timing, compass directions, convergence location, wind speeds, current directions, or Gate behavior. The Red Sea's monsoon mechanism and exact wind directions are not transferred to Osmerra.
 - The qualitative wind model therefore remains a constrained PROPOSAL: northern background westerlies and southern seasonal opposition coexist; the central transition region is mobile/unmapped; storm exposure is distinguished from prevailing winds; and the humid-season/moist-season and summer/four-stage mappings remain unresolved.
 - No status-bearing entry changed status.
+
+## 2026-11-28 — Dashboard priority correction
+
+- Replaced the completed Inner Sea tidal-dependency audit as the dashboard's current priority with the active seasonal winds and currents work, matching the Project State's Immediate priority.
+- The dashboard now directs work toward establishing defensible qualitative seasonal wind behavior while preserving unresolved summer/moist-season and humid-season/moist-season mappings, then identifying the geography and forcing inputs needed before directional currents can be assigned.
+- No worldbuilding entry, status, geography, climate parameter, or current direction was changed. The root `index.html` remains untouched.
+- Dashboard source commit: c60021e1b8708322b9f523366ecd0b06f3a698b5 (blob c6229d899aef43fa0bd4cf4dd03834e39e1a0afb).
