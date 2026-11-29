@@ -188,3 +188,9 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The map source itself remains unavailable in the tracked repository; the Map Register records this accurately. The site deployment does not claim map-based coastline verification.
 
 - Authority-history clarification: Master item 57 now explicitly supersedes the older process limitations in items 48–49 where they reserved major changes for prior Owner approval. Project State now says the Lead may make and document justified revisions under delegated authority, with the Owner retaining final veto. Master commit 6ab5aec2c91ee47d9e2d60cecbb9e10bd4e81275 (blob 92b8c7d9afad90c2711be2085737f0823a152f41); Project State commit a5f75e0ec30c317d5a8613002738ccf2eecdaf05 (blob a7cf3648f3d8d615d286ecd5967501eca8ad9f90).
+
+## 2026-11-28 — Final delegated-authority publication verification
+
+- Final branch head f8f1957527e86d1a3e47ad61d0d205b24b28a571 passed Osmerra Site Build and Verify, run 46211891157 (SUCCESS). The 92-entry Master Bible validation, site build, search index, generated links/assets/base path, and phone-preview artifact checks all passed.
+- GitHub Pages deployment run 46211891109 also concluded SUCCESS. Both the public-site build/verification job and the Publish public website job succeeded.
+- This final run includes the authority-history clarification: items 48–49 are historical and are superseded by the broad delegated authority recorded in item 57 and the current Project Rules.
