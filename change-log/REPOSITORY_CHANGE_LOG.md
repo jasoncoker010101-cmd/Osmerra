@@ -655,3 +655,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - The redesign is available in Preview. Publishing requires GitHub Pages to use the Actions artifact; the repository's Pages source was still the branch root when checked.
 
 <!-- /coderabbit-ai-generated:v1 -->
+
+
+## 2026-11-28 — Phase 1 physical-world constraint register
+
+- Added `continuity/PHYSICAL_WORLD_CONSTRAINT_REGISTER.md` as the technical working register for Phase 1.
+- Consolidated textual constraints on continental/regional geography, seas and passages, three independent drainage systems, the four-stage annual cycle, regional winds and moisture, river floods, Inner Sea and Eastern Gulf water budgets, Gate exchange, tides, currents, relief, and geology.
+- Distinguished established WORKING decisions from PROPOSAL, HYPOTHESIS, OPEN, evidence-unavailable, and derived-implication material. Added an 18-item evidence queue and dependency-aware research sequence.
+- Linked the register from README and expanded Phase 1 in the master coverage roadmap, with original map recovery/registration identified as the first evidence priority.
+- No Master Bible content or status changed; no proposal was promoted; no new canon or Owner-level geographical decision was introduced. Overall progress remains approximately 30%.
