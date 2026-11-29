@@ -3,8 +3,8 @@ import {makeMaterials} from "./materials.mjs";
 import {workshop,architecture,shelves} from "./models.mjs";
 import {furnish} from "./furnishings.mjs";
 import {canStep,spawn,zoneAt} from "./plan.mjs";
+import {bookPose,damp,interval} from "./animation.mjs";
 
-const ease = v => v*v*(3-2*v);
 const qualities = {low:[.83,false],medium:[1.15,false],high:[1.65,true]};
 
 export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,onPause,onDevice,onError,onStep}){
@@ -45,13 +45,15 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   const boxes=colliders.map(([x,z,w,d,y=0,top=y+3.1])=>new T.Box3(new T.Vector3(x-w/2,y,z-d/2),new T.Vector3(x+w/2,top,z+d/2)));
   const raycast=new T.Raycaster();raycast.far=3.25;
   const center=new T.Vector2(), test=new T.Vector3();
-  let p={...spawn},yaw=0,pitch=0,mode="intro",door=0,doorGoal=0,aim=null,bookMotion=null,held=null,zone,rafTime,time=0,frame;
+  let p={...spawn},yaw=0,pitch=0,mode="intro",door=0,doorGoal=0,aim=null,bookMotion=null,held=null,readingPose=null,zone,rafTime,time=0,frame;
   let joystick={x:0,y:0},lookPointer=null,walked=0,touch=false,lookActive=false;
-  let lastFrame=0;
+  let vx=0,vz=0,gait=0,gaitWeight=0,eyeFloor=0;
+  const side=new T.Vector3(), bookUp=new T.Vector3();
+  let lastFrame=0,manualClock=false;
   const keys=new Set(), canvas=renderer.domElement;
   const dragging=new Map();
   const controlKeys=new Set(["KeyW","KeyS","KeyA","KeyD","ShiftLeft","ShiftRight"]);
-  function clearInput(){keys.clear();joystick={x:0,y:0};lookPointer=null;lookActive=false;dragging.clear();
+  function clearInput(){keys.clear();joystick={x:0,y:0};lookPointer=null;lookActive=false;dragging.clear();vx=0;vz=0;
     const stick=document.querySelector("#joystick > div");if(stick)stick.style.translate="0px 0px";
   }
   const isWalking=()=>mode==="walk";
@@ -148,25 +150,18 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     if(!bookMotion)return;
     const a=bookMotion,b=a.book;
     a.elapsed+=dt;
-    const t=Math.min(1,a.elapsed/a.duration);
-    if(a.direction===1){
-      if(t<.25){
-        b.group.position.copy(b.home).lerp(a.extracted,ease(t*4));
-      }else{
-        b.group.position.copy(a.extracted).lerp(a.near,ease((t-.25)/.75));
-        b.group.quaternion.copy(b.turn).slerp(a.facing,ease((t-.25)/.75));
-        b.spine.rotation.y=Math.PI/2*(1-ease((t-.25)/.75));
-      }
-      b.hinge.rotation.y=-Math.PI*.93*ease(T.MathUtils.clamp((t-.73)/.27,0,1));
-    }else{
-      b.hinge.rotation.y=-Math.PI*.93*(1-ease(Math.min(1,t*3)));
-      const k=ease(T.MathUtils.clamp((t-.23)/.77,0,1));
-      b.group.position.copy(a.from).lerp(b.home,k);b.group.quaternion.copy(a.facing).slerp(b.turn,k);
-      b.spine.rotation.y=Math.PI/2*k;
-    }
+    const t=Math.min(1,a.elapsed/a.duration), q=bookPose(t,a.direction===-1);
+    const {extracted,near,facing}=readingPose;
+    const bend=4*q.travel*(1-q.travel);
+    b.group.position.copy(b.home).lerp(extracted,q.extract).lerp(near,q.travel);
+    b.group.position.addScaledVector(bookUp,.085*bend).addScaledVector(side,.034*bend);
+    b.group.quaternion.copy(b.turn).slerp(facing,q.turn);
+    b.spine.rotation.y=Math.PI/2*(1-q.turn);
+    b.hinge.rotation.y=-Math.PI*.955*q.cover;
+    for(const [i,leaf] of b.leaves.entries())leaf.rotation.y=-(.14-i*.04)*q.leaves;
     if(t===1){
       bookMotion=null;
-      if(a.direction===-1){b.group.position.copy(b.home);b.group.quaternion.copy(b.turn);held=null;}
+      if(a.direction===-1){b.group.position.copy(b.home);b.group.quaternion.copy(b.turn);held=null;readingPose=null;}
       a.done();
     }
   }
@@ -174,37 +169,64 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     const book=volumes.get(id);
     if(!book||held){done();return;}
     held=book;setMode("pickup");
-    const extracted=new T.Vector3(0,0,.32).applyQuaternion(book.turn).add(book.home);
-    const near=new T.Vector3(.09,-.034,-.47).applyQuaternion(camera.quaternion).add(camera.position);
-    bookMotion={book,extracted,near,facing:camera.quaternion.clone(),direction:1,elapsed:0,duration:preferences.reduce?.03:.82,done};
+    const extracted=new T.Vector3(0,0,.34).applyQuaternion(book.turn).add(book.home);
+    const near=new T.Vector3(.093,-.040,-.61).applyQuaternion(camera.quaternion).add(camera.position);
+    const facing=camera.quaternion.clone().multiply(new T.Quaternion().setFromEuler(new T.Euler(-.11,.04,.04)));
+    side.set(1,0,0).applyQuaternion(camera.quaternion);
+    bookUp.set(0,1,0).applyQuaternion(camera.quaternion);
+    readingPose={extracted,near,facing};
+    bookMotion={book,direction:1,elapsed:0,duration:preferences.reduce?.035:1.08,done};
   }
   function returnBook(done){
     if(!held){done();return;}
     setMode("return");
-    bookMotion={book:held,from:held.group.position.clone(),facing:held.group.quaternion.clone(),
-      direction:-1,elapsed:0,duration:preferences.reduce?.03:.65,done};
+    bookMotion={book:held,direction:-1,elapsed:0,duration:preferences.reduce?.035:.83,done};
   }
   function update(dt){
     time+=dt;
     if(isWalking()){
       const x=+keys.has("KeyD")-+keys.has("KeyA")+joystick.x;
       const z=+keys.has("KeyS")-+keys.has("KeyW")+joystick.y;
-      const magnitude=Math.max(1,Math.hypot(x,z)),speed=(keys.has("ShiftLeft")||keys.has("ShiftRight")?4.5:3.05)*preferences.speed*dt/magnitude;
-      const c=Math.cos(yaw),s=Math.sin(yaw),dx=(x*c+z*s)*speed,dz=(z*c-x*s)*speed,doorOpen=door>.83;
-      let moved=0;
-      if(dx){const y=canStep(p.x+dx,p.z,p.y,colliders,doorOpen);if(y!==null){p.x+=dx;p.y=y;moved+=Math.abs(dx);}}
-      if(dz){const y=canStep(p.x,p.z+dz,p.y,colliders,doorOpen);if(y!==null){p.z+=dz;p.y=y;moved+=Math.abs(dz);}}
+      const magnitude=Math.max(1,Math.hypot(x,z)),speed=(keys.has("ShiftLeft")||keys.has("ShiftRight")?4.5:3.05)*preferences.speed/magnitude;
+      const c=Math.cos(yaw),s=Math.sin(yaw),doorOpen=door>.88;
+      const dxGoal=(x*c+z*s)*speed,dzGoal=(z*c-x*s)*speed;
+      vx=preferences.reduce?dxGoal:damp(vx,dxGoal,x||z?15:23,dt);
+      vz=preferences.reduce?dzGoal:damp(vz,dzGoal,x||z?15:23,dt);
+      if(Math.abs(vx)<.012)vx=0;
+      if(Math.abs(vz)<.012)vz=0;
+      const dx=vx*dt,dz=vz*dt;
+      let travelledX=0,travelledZ=0;
+      if(dx){
+        const y=canStep(p.x+dx,p.z,p.y,colliders,doorOpen);
+        if(y!==null){p.x+=dx;p.y=y;travelledX=dx;}else vx=0;
+      }
+      if(dz){
+        const y=canStep(p.x,p.z+dz,p.y,colliders,doorOpen);
+        if(y!==null){p.z+=dz;p.y=y;travelledZ=dz;}else vz=0;
+      }
+      const moved=Math.hypot(travelledX,travelledZ);
       walked+=moved;
-      if(walked>.64){walked=0;onStep();}
+      if(walked>.67){walked-=.67;onStep();}
+      gait+=moved*Math.PI/.67;
+      gaitWeight=damp(gaitWeight,dt?Math.min(1,moved/dt/3):0,14,dt);
     }
     if(mode==="intro"){camera.position.set(.02,2.22,11.55);camera.rotation.set(.23,0,0,"YXZ");}
     else if(mode==="walk"||mode==="paused"){
-      camera.position.set(p.x,p.y+1.65,p.z);camera.rotation.set(pitch,yaw,0,"YXZ");
+      eyeFloor=preferences.reduce?p.y:damp(eyeFloor,p.y,22,dt);
+      const weight=!preferences.reduce&&isWalking()?gaitWeight:0;
+      const sway=Math.sin(gait)*.015*weight,bob=Math.cos(gait*2)*.027*weight;
+      camera.position.set(p.x+sway*Math.cos(yaw),eyeFloor+1.65+bob,p.z-sway*Math.sin(yaw));
+      const roll=Math.sin(gait)*.0038*weight;
+      camera.rotation.set(pitch,yaw,roll,"YXZ");
     }
-    if(door<doorGoal){door=Math.min(1,door+dt*(preferences.reduce?17:1.2));effects.doors.forEach((d,i)=>d.rotation.y=(i===0?1:-1)*1.43*ease(door));}
+    if(door<doorGoal){
+      door=Math.min(1,door+dt*(preferences.reduce?25:1.12));
+      effects.doors.forEach((d,i)=>d.rotation.y=(i===0?1:-1)*1.43*interval(door,i*.052,.98+i*.02));
+    }
     if(!preferences.reduce){
-      effects.orb.rotation.y=time*.17;effects.dust.position.y=Math.sin(time*.21)*.16;
-      effects.flames.forEach((g,i)=>g.scale.y=.91+.14*Math.sin(time*5+i*1.8)+.06*Math.cos(time*10+i));
+      effects.orb.rotation.y=time*.105;effects.dust.position.y=Math.sin(time*.21)*.135;
+      effects.dust.position.x=Math.cos(time*.16)*.105;
+      effects.flames.forEach((g,i)=>g.scale.y=.96+.095*Math.sin(time*4+i*1.8)+.038*Math.cos(time*8+i));
     }
     marker.visible=Boolean(isWalking()&&markedBook&&camera.position.distanceTo(markedBook.home)<7.2);
     if(marker.visible){
@@ -225,17 +247,21 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   function loop(t){
     frame=requestAnimationFrame(loop);
     const dt=Math.min(.055,(t-(rafTime??t))/1000);rafTime=t;
-    if(document.hidden)return;
+    if(document.hidden||manualClock)return;
     if(mode==="paused" && !bookMotion && lastFrame && t-lastFrame<180)return;
     update(dt);render();lastFrame=t;
   }
   function reset(){
-    p={...spawn};yaw=0;pitch=0;door=doorGoal=0;effects.doors.forEach(d=>d.rotation.y=0);zone=null;
+    p={...spawn};yaw=0;pitch=0;gait=gaitWeight=eyeFloor=walked=0;door=doorGoal=0;
+    effects.doors.forEach(d=>d.rotation.y=0);zone=null;
   }
   function state(){
     const f=n=>Math.round(n*1000)/1000;
     return {mode,x:f(p.x),y:f(p.y),z:f(p.z),yaw:f(yaw),pitch:f(pitch),door:f(door),zone,
       aimed:aim?.id||aim?.type||null,held:[...volumes].find(([,b])=>b===held)?.[0]??null,
+      eyeY:f(camera.position.y),gait:f(gaitWeight),doorAngles:effects.doors.map(d=>f(d.rotation.y)),
+      bookAnimation:held?{cover:f(-held.hinge.rotation.y),fromShelf:f(held.group.position.distanceTo(held.home)),
+        caseAngle:f(held.spine.rotation.y),progress:bookMotion?f(Math.min(1,bookMotion.elapsed/bookMotion.duration)):1}:null,
       volumes:volumes.size,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,
       home:held?false:[...volumes.values()].every(b=>b.group.position.equals(b.home))};
   }
@@ -243,5 +269,11 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   return {setMode,pick,returnBook,act,reset,applyQuality,pointerLock,state,release,
     mark(id){markedBook=volumes.get(id)||null;},
     setTouch(v){touch=v;},openDoor(){doorGoal=1;setAim(null);},
-    advance(ms){for(let n=0;n<Math.round(ms/16.667);n++)update(1/60);render();}};
+    advance(ms){
+      // QA can capture an exact animation frame; null restores real-time play.
+      manualClock=Number.isFinite(ms);
+      if(!manualClock)return;
+      for(let n=0;n<Math.round(ms/16.667);n++)update(1/60);
+      render();
+    }};
 }

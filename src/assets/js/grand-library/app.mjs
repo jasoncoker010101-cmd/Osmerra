@@ -144,13 +144,19 @@ function sourcePath(href){
   }
   return href;
 }
+function lockHallMenus(locked){
+  // A second dialog must not replace the active book while it is in flight.
+  $("catalogue-button").disabled=locked;
+  $("settings-button").disabled=locked;
+  $("crosshair").hidden=locked;
+}
 function showReader(){
   const b=reading.book;
   $("book-section").textContent=`${b.sectionTitle} / ${b.location}`;
   $("book-title").textContent=b.title;
   $("reader").style.setProperty("--cover",b.coverColor);
   renderSpread(false);
-  show("reader");$("close-book").focus({preventScroll:true});
+  show("reader");lockHallMenus(false);$("close-book").focus({preventScroll:true});
 }
 function beginReading(book,physical,fromCatalogue=false){
   const all=[{contents:true}];
@@ -160,7 +166,7 @@ function beginReading(book,physical,fromCatalogue=false){
     return {chapter,index};
   });
   reading={book,physical,fromCatalogue,all,chapters,index:0};
-  if(physical)world.pick(book.id,showReader);else showReader();
+  if(physical){lockHallMenus(true);world.pick(book.id,showReader);}else showReader();
   sound("pick");
 }
 function leaf(node,item,index){
@@ -203,7 +209,7 @@ function leaf(node,item,index){
   }
 }
 function pagesPerView(){return wide.matches?2:1;}
-function renderSpread(animate=true){
+function renderSpread(direction=0){
   if(!reading)return;
   const {all,index}=reading, step=pagesPerView();
   $("spread").classList.toggle("single",step===1);
@@ -212,9 +218,18 @@ function renderSpread(animate=true){
   $("prev").disabled=index===0;$("next").disabled=index+step>=all.length;
   $("pagination").textContent=`${index+1}${step===2&&index+1<all.length?"–"+(index+2):""} / ${all.length}`;
   requestAnimationFrame(checkPageOverflow);
-  if(animate&&!prefs.reduce){
-    $("spread").animate([{transform:"perspective(1200px) rotateY(-2.5deg)",opacity:.72},{transform:"none",opacity:1}],
-      {duration:250,easing:"cubic-bezier(.2,.7,.2,1)"});
+  const turning=$("turning-leaf");
+  for(const animation of turning.getAnimations())animation.cancel();
+  turning.hidden=!direction||prefs.reduce;
+  if(!turning.hidden){
+    turning.classList.toggle("reverse",direction<0);
+    const sign=direction>0?-1:1, single=step===1;
+    const animation=turning.animate([
+      {transform:"rotateY(0deg)",opacity:.83},
+      {transform:`rotateY(${sign*(single?42:77)}deg)`,opacity:.68,offset:.46},
+      {transform:`rotateY(${sign*(single?82:166)}deg)`,opacity:0}
+    ],{duration:single?270:390,easing:"cubic-bezier(.32,.13,.23,1)",fill:"forwards"});
+    animation.onfinish=()=>{turning.hidden=true;animation.cancel();};
   }
 }
 function checkPageOverflow(){
@@ -229,8 +244,9 @@ function checkPageOverflow(){
 function go(index){
   const active=document.activeElement;
   const fromPage=$("spread").contains(active);
+  const previous=reading.index;
   reading.index=Math.max(0,Math.min(index,reading.all.length-1));
-  renderSpread();
+  renderSpread(Math.sign(reading.index-previous));
   if(fromPage||active?.disabled)$("left-page").focus({preventScroll:true});
   sound("paper");
 }
@@ -238,8 +254,10 @@ function turn(n){if(!reading)return;const page=reading.index+pagesPerView()*n;if
 function finishReading(){
   if(!reading)return;
   const {physical,fromCatalogue}=reading;reading=null;
+  if(physical)lockHallMenus(true);
   closeDialog($("reader"),{resume:false});
   const done=()=>{
+    lockHallMenus(false);
     if(fromCatalogue){renderCatalogue();show("catalogue");$("query").focus();}
     else {returnToWalk();$("catalogue-button").focus({preventScroll:true});}
   };

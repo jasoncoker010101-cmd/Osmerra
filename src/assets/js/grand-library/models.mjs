@@ -294,6 +294,18 @@ export function shelves(W,M,library,colliders){
       // Shift the binding so it faces aisle +Z.
       const hinge=group(-width/2,0,t/2,0,spine);
       const front=box(cover,width/2,0,0,width,bh,.018,0,0,0,hinge);
+      box(M.paper,width/2+.005,0,-.010,width*.84,bh*.87,.004,0,0,0,hinge);
+      const leaves=[];
+      for(let i=0;i<3;i++){
+        const leaf=group(-width/2+.016,0,t*.41-i*.002,0,spine);
+        const paper=new T.PlaneGeometry(width*.835,bh*.885,12,1);
+        paper.translate(width*.419,0,0);
+        const verts=paper.getAttribute("position");
+        for(let j=0;j<verts.count;j++)verts.setZ(j,.002+Math.sin(verts.getX(j)/width*Math.PI)*(.002+i*.0014));
+        paper.computeVertexNormals();
+        const surface=M.paper.clone();surface.side=T.DoubleSide;
+        leaf.add(new T.Mesh(paper,surface));leaves.push(leaf);
+      }
       for(const y of [-bh*.39,bh*.39]){
         box(M.brass,width/2,y,.010,width*.79,.008,.005,0,0,0,hinge);
         box(M.brass,-width/2-.017,y,0,.007,.023,t*1.18,0,0,0,spine);
@@ -310,7 +322,7 @@ export function shelves(W,M,library,colliders){
       b.add(target);
       const glow=new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(.136,bh+.024,.267)),new T.LineBasicMaterial({color:"#f4cc84",transparent:true,opacity:.96}));
       glow.position.z=-.022;glow.visible=false;b.add(glow);
-      volumes.set(featured.id,{group:b,hinge,spine,target,glow,home:b.position.clone(),turn:b.quaternion.clone(),front,back,pages});
+      volumes.set(featured.id,{group:b,hinge,spine,target,glow,home:b.position.clone(),turn:b.quaternion.clone(),front,back,pages,leaves});
     }
     if(!quiet && inventory.length){
       const p={x:pos.x+.295*Math.sin(pos.angle),y:pos.y+h+.145,z:pos.z+.295*Math.cos(pos.angle),angle:pos.angle};

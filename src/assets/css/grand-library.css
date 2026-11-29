@@ -117,13 +117,27 @@ input[type=search],select{display:block;min-width:0;min-height:44px;padding:.36r
 #reader[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:9px}
 #reader::backdrop{background:#120e0a94}
 #reader h2{margin:.11em 0 .13em;font-size:clamp(1.65rem,1.3rem + 2vw,3rem)}
-.book-spread{display:grid;grid-template-columns:1fr 1fr;gap:3px;min-height:0;perspective:1200px;padding:0 0 3px;border-bottom:4px solid #9b774e}
+.book-spread{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3px;min-height:0;perspective:1200px;padding:0 0 3px;border-bottom:4px solid #9b774e;overflow:hidden}
 .book-spread.single{grid-template-columns:1fr}
 .book-spread>section{
   overflow:auto;min-height:0;color:#35291d;padding:clamp(15px,3vw,36px);border:1px solid #ac8b62;overscroll-behavior:contain;scrollbar-color:#9b774e #e6cca2;
   background:radial-gradient(ellipse at 42% 32%,#fff1d6,transparent 82%),linear-gradient(90deg,#e9d2aa 1%,#f5e4c4 10%,#eeddbb 92%,#d1af80);
 }
-.book-spread>section:nth-child(2){background:radial-gradient(ellipse at 65% 27%,#fff1d6,transparent 82%),linear-gradient(90deg,#d5b389,#f1dfbc 8%,#eeddbb 88%,#e4c99e)}
+.book-spread>section:nth-child(2),
+.book-spread:not(.single):has(#right-page[hidden])::before{
+  background:radial-gradient(ellipse at 65% 27%,#fff1d6,transparent 82%),linear-gradient(90deg,#d5b389,#f1dfbc 8%,#eeddbb 88%,#e4c99e)
+}
+.book-spread:not(.single):has(#right-page[hidden])::before{
+  content:"";position:absolute;inset:0 0 3px calc(50% + 1.5px);border:1px solid #ac8b62;pointer-events:none
+}
+#turning-leaf{
+  position:absolute;z-index:2;inset:0 0 3px 50%;transform-origin:left center;
+  pointer-events:none;border:1px solid #ad885d;
+  background:linear-gradient(90deg,#ad845c 0%,#e7c99b 5%,#f9e8c6 52%,#cba97b 100%);
+  box-shadow:0 1px 18px #4033255c,inset 0 0 35px #98714e38;
+}
+#turning-leaf.reverse{inset:0 50% 3px 0;transform-origin:right center;background:linear-gradient(270deg,#ad845c,#e7c99b 5%,#f9e8c6 52%,#cba97b)}
+.book-spread.single #turning-leaf{inset:0 0 3px}
 .book-spread h3{font-size:clamp(1.5rem,1.15rem + 1vw,2.16rem);margin:.35em 0 .6em}
 #reader .book-spread p,#reader .book-spread .folio{color:#4e3a28}
 .book-spread .folio{margin:0 0 14px;border-bottom:1px solid #a789648c;padding-bottom:7px}

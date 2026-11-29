@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createRequire} from "node:module";
 import {canStep, landing, stairCenters, stairFoot, upperY, shelfPosition, spawn} from "../src/assets/js/grand-library/plan.mjs";
+import {bookPose,damp} from "../src/assets/js/grand-library/animation.mjs";
 
 const require=createRequire(import.meta.url);
 const {entries}=require("../src/_data/records.js");
@@ -64,5 +65,27 @@ assert.equal(canStep(0,0,0,[[0,0,2.7,2.7,0,1.06]],true),null);
 assert.equal(canStep(0,-12.4,upperY,[],true),null);
 assert.equal(canStep(16,0,upperY,[],true),upperY);
 assert.equal(canStep(15.6,0,upperY,[],true),null);
+const phases=["extract","travel","turn","cover","leaves"];
+for(const returning of [false,true]){
+  const start=returning?1:0,end=returning?0:1;
+  for(const phase of phases){
+    assert.equal(bookPose(0,returning)[phase],start);
+    assert.equal(bookPose(1,returning)[phase],end);
+    let previous=start;
+    for(let i=1;i<101;i++){
+      const value=bookPose(i/100,returning)[phase];
+      assert(value>=0&&value<=1);
+      assert(returning?value<=previous:value>=previous);
+      previous=value;
+    }
+  }
+}
+assert.equal(bookPose(.22).turn,0);
+assert.equal(bookPose(.28).extract,1);
+assert.equal(bookPose(.55).cover,0);
+assert.equal(bookPose(.5,true).cover,0);
+assert.equal(bookPose(.5,true).extract,1);
+assert(damp(0,3.05,15,1/60)<1&&damp(3.05,0,23,.25)<.012);
 console.log(`PASS: ${library.books.length} unique shelf volumes in ${library.sections.length} sections; all chapter bodies, statuses, provenance, and generated record links match the current Master Bible.`);
 console.log("PASS: entrance, walls, furniture, both stairs in both directions, and balcony edges enforce the expected movement constraints.");
+console.log("PASS: pickup and return stages are continuous, finish at exact shelf/camera limits, and open or close at the intended phase.");
