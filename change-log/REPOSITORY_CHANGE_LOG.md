@@ -245,7 +245,7 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Current Master status counts remain 92: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED.
 
 
-## 2026-11-29 — Inner Sea tidal dependency audit
+## 2026-11-28 — Inner Sea tidal dependency audit
 
 - Reassessed the Inner Sea tidal-range hypothesis against the current basin-dimension proposal, Gate exchange entry, and unresolved external-connection geography.
 - Confirmed that the former 0.2–0.4 m estimate is not a validated current result: it used superseded 1,100–1,300 km east–west dimensions, and the retained record does not adequately document whether the number represents a high-to-low range or a one-sided amplitude. It remains HYPOTHESIS only; no replacement number was assigned.
