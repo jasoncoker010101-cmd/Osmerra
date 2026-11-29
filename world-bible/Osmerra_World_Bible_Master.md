@@ -162,7 +162,7 @@ The Gate's two-layer exchange and the Inner Sea's evaporation-dominated water ba
 
 The physical relationship between the Gate and Narrows, the exact route through the wider ocean system, and the identity of the Outer Ocean remain unresolved. This conflict entry therefore remains OPEN.
 
-**Provenance:** Restored from earlier notes — source not checked; recovered conversation summaries dated 28 November 2026; current delegated design decision dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current adoption of 5b and non-adoption of 5a are design decisions, not claims of historical transcript verification.
+**Provenance:** Restored from earlier notes — source not checked; recovered conversation summaries dated 28 November 2026; current delegated design decision dated 28 November 2026. The historical Eastern Ocean wording and earlier hydrology approval reports remain unverified as original transcript evidence. The current use of 5b as a non-decisional description and non-adoption of 5a are Lead design decisions, not claims of historical transcript verification.
 
 ### Inner Sea dimensions
 
