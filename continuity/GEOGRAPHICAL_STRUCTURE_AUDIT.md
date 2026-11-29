@@ -61,7 +61,7 @@ The gulf-head river must not rise in, cross into, or drain through the Eastern R
 
 Other recorded river constraints:
 
-- The Northern River has a WORKING seasonal flood sequence: low flow in the colder/drier stage; possible snowmelt rise during the warming transition only if sufficiently elevated, snow-bearing tributaries exist; a larger rainfall-driven peak during the moist stage; recession during the cooling transition.
+- The Northern River has a WORKING seasonal flood sequence: generally low flow in the colder/drier stage, with a possible late-stage snowmelt contribution if sufficiently elevated, snow-bearing tributaries exist; possible continuation or further rise during the warming transition; a larger rainfall-driven peak during the moist stage; recession during the cooling transition. The snowmelt condition remains HYPOTHESIS-dependent on final topography.
 - Northern Ridge elevation and the Northern River's headwater placement are not established sufficiently to confirm snowmelt.
 - The Northern River estuary is described as river-dominated, with a principal maintained channel, smaller secondary channels, a shifting shallow bar, and lower-estuary wetlands. Local tidal range remains open.
 - The small Deepwater Harbor stream is not a major navigable river.
