@@ -203,3 +203,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Master Bible commit: a5f2008c08e09adbe46adf338a1f721a81fd5875 (blob cdff548896ef48caa91e5f831b0b72e4c5d5c597).
 - Project State commit: 9137d6894e7f4341253b3849812a2c82272fe1c7 (blob f6d7e117856a1fb28349506c9feb454afbb64548).
 - CI and Pages deployment for the current branch head are pending.
+
+
+## 2026-11-28 — Sign-neutral combined water-budget correction
+
+- Perplexity identified an important wording issue in the previous combined-budget explanation: the Eastern Gulf's annual net-balance sign remains OPEN, so describing a Gulf deficit as though it were established was too definite.
+- Reworded the Eastern Gulf entry to state sign-neutrally that a Gulf deficit would add to the combined system's net water requirement, while a Gulf surplus would reduce it. Narrows exchange remains an internal transfer and does not itself change the combined external replacement requirement.
+- Reworded the Inner Sea entry to make the combined-system accounting conditional on the total net balance across both basins. The Gate is only the sole external source if that geographical relationship is eventually established; any other external connection must also be counted.
+- No annual Gulf sign, numerical water-balance term, salinity, flow rate, or new geography was established. No status was changed.
+- Master Bible: commit 9035c1a09a023feee09f32a2c02e9cad40bf5c10; blob c082b0cf22827d2a47c667f7184733c6d93e2d10.
+- Project State: commit e880eda63ddcdb5aeec1b37587c92f61a55cee93; blob c7cddbd62181af1bb2e491bd54bb8afaa989ac91.
+- The previous technical-review section's phrase that a Gulf deficit transfer increases the combined replacement requirement is superseded by this clarification. Historical text is retained as a record of the earlier review, not as current guidance.
