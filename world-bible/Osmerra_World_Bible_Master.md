@@ -1262,9 +1262,9 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Headwater placement, Northern Ridges elevation, snow-bearing tributaries and seasonal rainfall.
 
-**Reasoning:** Colder/drier season: low flow. Warming transition: a possible snowmelt-driven rise if tributaries occupy sufficiently elevated, snow-bearing Northern Ridge slopes. Moist season: larger rainfall-driven flood peak. Cooling transition: recession. The snowmelt contribution remains conditional on final topography; do not present it as established until suitable headwaters are mapped. Do not confuse a possible snowmelt rise with the larger moist-season rainfall peak.
+**Reasoning:** Colder/drier season: generally low flow, with a possible late-stage snowmelt contribution to river rise only if tributaries occupy sufficiently elevated, snow-bearing Northern Ridge slopes. Warming transition: a possible continuation or further rise from snowmelt under the same topographic condition. Moist season: larger rainfall-driven flood peak. Cooling transition: recession. The snowmelt contribution remains conditional on final topography; do not present it as established until suitable headwaters are mapped. Do not confuse a possible late-colder-season/warming-transition snowmelt rise with the larger moist-season rainfall peak.
 
-**Provenance:** Confirmed in current session.
+**Provenance:** Confirmed in current session; timing wording clarified by Lead under delegated authority, 28 Nov 2026.
 
 ## Northern Shore bay shelter by season
 
@@ -1569,3 +1569,6 @@ Current reconciliation record — 28 November 2026:
 
 - The Owner's decision that magic may potentially be borne by persons, creatures, objects, places, or other entities applies to **magic alone**. It does not extend this possibility to martial arts/murim or cultivation.
 - This does not establish that any particular non-person entity is an actual bearer. Specific examples, roles, effects, and mechanisms remain open.
+
+
+58. Northern River seasonal timing clarification: reconciled the detailed four-stage flood-cycle wording with the broader annual seasonal-cycle entry. Colder/drier conditions remain generally low-flow, while a snowmelt contribution may occur late in that stage and/or continue into the warming transition if sufficiently elevated, snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven flood peak remains in the moist season, followed by cooling-transition recession. This is a wording/continuity clarification only: the snowmelt condition remains conditional, the Snowmelt dependency remains HYPOTHESIS, and no topography, elevation, river course, or status changed.
