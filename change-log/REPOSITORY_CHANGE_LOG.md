@@ -757,3 +757,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 
 - Follow-up source-alignment and climate pre-screen added to `CANDIDATE_RELATIVE_RELIEF_PROFILE.md`: checked the candidate against the written Eastern Shore orientation, Gulf East Margin and divide proposals, separated southern-range constraint, four-stage rainfall cycle, southern humid-season southerlies, northern westerlies, Northern Shore storm exposure, and conditional Northern River snowmelt.
 - Result: no contradiction identified at the current qualitative level. No rain shadow, orographic rainfall pattern, snowline, biome boundary, or windward side can yet be inferred. The northern and southern wind statements remain regionally distinct; the Northern Shore is not assigned to the northern wind area. No Master Bible status changed.
+
+
+## 2026-11-29 — Eastern and Gulf drainage corridor test
+
+- Added `continuity/EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md` and linked it from the relevant continuity assessments.
+- Reviewed the Inner Sea westward drainage, independent Eastern River route across the eastern land belt, and independent gulf-head catchment as separate downhill corridors.
+- Found no conceptual conflict with the three WORKING drainage destinations or the Eastern Gulf's lack of a direct Eastern Ocean outlet. Exact courses and divides remain OPEN.
+- Marked southern-range corridor fit as undetermined because exact range positions are still PROPOSAL; retained the broad separated arrangement as WORKING.
+- Preserved the OPEN/unassigned River Mouth Port river classification and the conditional Northern River snowmelt dependency. No Master Bible status or accepted geography changed.
