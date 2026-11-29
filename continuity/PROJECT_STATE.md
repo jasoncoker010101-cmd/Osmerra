@@ -185,3 +185,16 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Owner-established possibility remains CANON: magic may potentially be borne by persons, creatures, objects, places, or other entities. No particular non-person bearer, magical object, power site, creature ability, effect, mechanism, or institution has been established.
 - Sources include Johnston on ancient religious objects and amulets; the Oxford Handbook of Religious Space; Wasilewska on ancient Near Eastern sacred space; Gilhus and the Oxford Handbook chapter on animal magic; Pearson on animal agency; Woolf on curse tablets; and archaeological work on material evidence at Sagalassos. Source scope and interpretive limits are recorded in the dossier.
 - No status-bearing entry was promoted or demoted. Overall completion remains approximately 30%; comparative research alone does not complete an Osmerra magic tradition.
+
+
+
+## 2026-11-28 — Second Worldbuilder review reconciled: non-person bearers
+
+- Accepted Perplexity's added distinctions among bearer, instrument/medium, locus/host, index/sign, referent/prototype, recipient/target, maker/preparer, offering/deposit, and commodity/heirloom. These are analytical roles, not mechanisms.
+- Added object biography and changing social classification, production/procurement/economic organization, depositional history/taphonomy, contested interpretations, ecological/material consequences, and an explicit objective-cause field separate from in-world explanations.
+- Qualified the Egyptian animal-mummy comparison: distinguish living cult animals associated with deities from votive animal mummies; archaeological evidence documents specific contexts, production, and depositional practices, not universal beliefs or objectively real magical effects.
+- Added Basso as a bounded case study of place-names, memory, and social instruction; noted that phenomenological landscape archaeology is debated and past experience must not be reconstructed without evidence.
+- Added Russell's social zooarchaeology and cautions about preservation, recovery, sampling, and depositional bias. Nonhuman agency and anthropological ontologies remain debated research areas; no human-like society is inferred for nonhuman creatures.
+- Verified key bibliographic records: Kopytoff's Cambridge chapter record gives pp. 64–92 (some secondary records give 64–91); Gell's *Art and Agency* (1998); Johnston's *Amulets in Magical Practice* (2024); Russell's *Social Zooarchaeology* (2012); and selected Egyptology/archaeology sources. Full source details and limitations are recorded in the magic dossier.
+- Clarified scope: Owner's non-person-bearer decision applies to magic alone, not martial arts/murim or cultivation.
+- No new bearer, effect, mechanism, tradition, or status promotion was established. Older system remains deliberately unknowable. Overall completion remains approximately 30%.
