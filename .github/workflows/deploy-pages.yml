@@ -38,8 +38,9 @@ jobs:
       - name: Install Blender for the 3D atlas build
         run: |
           sudo apt-get update
-          sudo apt-get install --yes blender
+          sudo apt-get install --yes blender python3-numpy
           blender --version
+          blender --background --python-expr "import numpy; print('Blender NumPy:', numpy.__version__)"
       - name: Validate master data
         run: npm run validate
       - name: Verify geographic constraints
