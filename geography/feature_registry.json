@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Osmerra",
+  "purpose": "Mapping index; not an independent source of geographical authority.",
+  "authority": {
+    "master_bible": "world-bible/Osmerra_World_Bible_Master.md",
+    "version": "Draft 2.4",
+    "rule": "The Master Bible controls all statuses and decisions. Registry geometry fields describe visualization readiness only."
+  },
+  "geometry_policy": {
+    "coordinates": "None assigned.",
+    "scale": "Not established.",
+    "elevation": "No canonical elevation values established.",
+    "map_prototype": "Any current spatial arrangement or terrain shape in the public prototype is explicitly schematic and exploratory, not a verified map.",
+    "status": "Never promote a feature from PROPOSAL or OPEN based on its appearance in a visualization."
+  },
+  "status_vocabulary": [
+    "CANON",
+    "WORKING",
+    "PROPOSAL",
+    "HYPOTHESIS",
+    "OPEN",
+    "REJECTED"
+  ],
+  "entries": [
+    {
+      "id": "great_continent",
+      "name": "Great Continent",
+      "category": "landmass",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Present-day connected landmass; complete coastline and dimensions unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "eastern_ocean",
+      "name": "Eastern Ocean",
+      "category": "water_body",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Open ocean beyond the eastern coastline; full extent unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "inner_sea",
+      "name": "Inner Sea",
+      "category": "water_body",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Evaporation-dominated; exact outline and dimensions unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "eastern_gulf",
+      "name": "Eastern Gulf",
+      "category": "water_body",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Connected to Inner Sea only through Narrows; no direct open-ocean outlet established.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "narrows",
+      "name": "Narrows",
+      "category": "passage",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Connects Inner Sea and Eastern Gulf; distinct from Gate.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "category": "passage",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Separate passage with two large islands and a working two-layer exchange; receiving water unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "eastern_shore",
+      "name": "Eastern Shore",
+      "category": "coastline",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Inner Sea coast; turns southeast relatively soon after Eastern Anchorage.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "northern_shore",
+      "name": "Northern Shore",
+      "category": "coastline",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Coastal order established; exact coastline and bay geometry unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "southern_coast",
+      "name": "Southern Coast",
+      "category": "coastline",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Eastern extension wraps along western side of Narrows and meets Gulf West Margin.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "fringe",
+      "name": "Fringe",
+      "category": "region",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Mountain neck, maritime Narrows approach, and difficult southern land connection.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "fringe_subregions",
+      "name": "Fringe subregions",
+      "category": "regional_subdivision",
+      "status": "PROPOSAL",
+      "geometry_status": "OPEN",
+      "summary": "Seven proposed subregions; boundaries and positions unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "lowland_marsh",
+      "name": "Lowland Marsh",
+      "category": "wetland_region",
+      "status": "PROPOSAL",
+      "geometry_status": "OPEN",
+      "summary": "Proposed Fringe subregion and obstacle in southern connection; not a continuous marsh across the route.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "northern_ridges",
+      "name": "Northern Ridges",
+      "category": "mountain_system",
+      "status": "OPEN",
+      "geometry_status": "OPEN",
+      "summary": "Exact position, extent, and elevation undefined.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "high_country",
+      "name": "High Country",
+      "category": "upland_region",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Broad watershed role; exact geometry and elevation unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "southern_mountain_ranges",
+      "name": "Southern mountain ranges",
+      "category": "mountain_system",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Broad separated arrangement; do not join into one continuous chain.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_east_uplands",
+      "name": "Gulf East uplands",
+      "category": "upland_region",
+      "status": "PROPOSAL",
+      "geometry_status": "OPEN",
+      "summary": "Proposed divide-bearing terrain; exact relief and watershed route unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "eastern_river",
+      "name": "Eastern River",
+      "category": "river_system",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Independently drains to open Eastern Ocean; source, route, tributaries, estuary unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_head_river",
+      "name": "Gulf-head river (unnamed)",
+      "category": "river_system",
+      "status": "OPEN",
+      "geometry_status": "OPEN",
+      "summary": "Independent catchment draining into Eastern Gulf; must not enter Eastern River basin.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "northern_river",
+      "name": "Northern River",
+      "category": "river_system",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Northern Shore river and estuary; catchment and headwaters unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "river_mouth_port_river",
+      "name": "River Mouth Port river (unnamed)",
+      "category": "river",
+      "status": "OPEN",
+      "geometry_status": "OPEN",
+      "summary": "Distinct river; classification among three major systems remains unassigned.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "deepwater_harbor_stream",
+      "name": "Deepwater Harbor stream",
+      "category": "local_stream",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Small local stream from southeastern Great Forest uplands into inner harbor head.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "shore_rivers_abc",
+      "name": "Eastern Shore Rivers A, B and C",
+      "category": "river_placeholders",
+      "status": "PROPOSAL",
+      "geometry_status": "OPEN",
+      "summary": "Placeholders for westward rivers to Inner Sea; courses and catchments unresolved.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "great_forest",
+      "name": "Great Forest",
+      "category": "ecological_region",
+      "status": "OPEN",
+      "geometry_status": "OPEN",
+      "summary": "Referenced as source region for Deepwater Harbor stream; complete extent not established.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_head_terrain",
+      "name": "Eastern Gulf head terrain",
+      "category": "terrain_region",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Mixed terrain with a lowland section and more rugged stretches.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_head_wetland",
+      "name": "Eastern Gulf head wetland",
+      "category": "wetland",
+      "status": "PROPOSAL",
+      "geometry_status": "OPEN",
+      "summary": "Possible wetland on some or all of gulf-head lowland; separate from Lowland Marsh.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_west_margin",
+      "name": "Gulf West Margin",
+      "category": "coastline_region",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Name is working terminology; detailed coastal placement and character remain proposed.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_east_margin",
+      "name": "Gulf East Margin",
+      "category": "coastline_region",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Name is working terminology; uplands, valleys, length and exact divide remain proposed/open.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "gulf_south_margin",
+      "name": "Gulf South Margin",
+      "category": "coastline_region",
+      "status": "WORKING",
+      "geometry_status": "PROPOSAL",
+      "summary": "Name is working terminology; southern arc and length remain proposed.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    },
+    {
+      "id": "three_system_watershed_separation",
+      "name": "Three-system watershed separation",
+      "category": "drainage_constraint",
+      "status": "WORKING",
+      "geometry_status": "OPEN",
+      "summary": "Inner Sea, Eastern Ocean and Eastern Gulf drainage destinations remain independent; not a claim that these are the only continental basins.",
+      "source": "Master Bible Draft 2.4; see linked source sections in the Master Bible."
+    }
+  ]
+}
