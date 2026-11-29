@@ -65,9 +65,9 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Updated `continuity/PROJECT_STATE.md` to reflect the 99-entry master, the three new proposals, and the current winds-and-currents and Gate harbor exposure priorities.
 - Added `index.html`, a concise responsive project dashboard with the overall planning estimate, per-area progress estimates, and world-bible status counts.
 
-## 2026-11-28 — Approved seasonal wind and Gate harbor proposals
+## 2026-11-28 — Seasonal wind and Gate harbor proposals added
 
-- Updated `world-bible/Osmerra_World_Bible_Master.md` with two reviewer-approved PROPOSAL entries: Seasonal wind behavior by annual stage and Gate harbor seasonal exposure assessment.
+- Updated `world-bible/Osmerra_World_Bible_Master.md` with two PROPOSAL entries: Seasonal wind behavior by annual stage and Gate harbor seasonal exposure assessment. Reviewer feedback was considered, but reviewers do not approve or promote statuses.
 - Recorded worldbuilding change-log item 51. The seasonal wind entry ties its snowmelt reference to the existing WORKING Annual seasonal cycle entry and explicitly labels cooling-transition wind variability as a proposed treatment. The Gate harbor entry defines an assessment method only; it assigns no harbor shelter ratings and introduces no harbor geometry.
 - Preserved the existing WORKING, HYPOTHESIS, and OPEN decisions. No compass directions, season lengths, channel rankings, or new geography were added.
 - Verified the master contains 101 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
@@ -123,3 +123,9 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Project State baseline commit: f2424f14a6b016cd44492849c57abe1e8626383c (blob d5cf81e90d1e196ad54aa53a951585afee4247ef).
 - Validator expected counts commit: 30ee162f10f92a813ad62c1d009f59420ca30294 (blob 87fd96a912e74d4f88ae8aa82199a1a7a54dc947).
 - CI and Pages deployment verification for the consolidated 94-entry baseline is pending; results will be added after checking the workflows.
+
+- Master Bible status-bearing pointers were consolidated and mixed-status claims separated. Current total: 94 entries (41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED).
+- Master Bible latest commit: aa0bd3a1cef612f868a282c06d65874f0947c972 (blob e27102bda8b9b4b22fce8c8d0c96ea9743770e40).
+- Project State baseline update: 920b3fe82995593f86fb93a27b669eef031b8518 (blob 45696eeb1515e047453fb2f95438d5d90c3d3c3b).
+- Provenance labels were normalized and the unverified 5a history is now described as non-adoption rather than an Owner rejection.
+- The validator/build workflow is being rerun against the latest branch head; deployment status will be recorded after verification.
