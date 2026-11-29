@@ -418,3 +418,14 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 - Completed the first-pass compatibility matrix for the candidate watershed topology. The three drainage destinations pass at abstract topology level; the westward/eastward divide remains untraced, while the Gulf East and westward–southward divides remain PROPOSAL. The separated southern ranges are compatible in principle if watershed continuity is carried by saddles or lower connecting uplands, but actual relief remains untested. No setting status changed.
 - Verified topology commit `caac7661e579d34ba28a58dc1465257fb5d57af7`: the GitHub Pages build, Master Bible validation, generated-site checks, artifact upload, and deployment all succeeded; the parallel site-build/Pagefind/preview workflow also passed every step.
+
+
+## 2026-11-28 — Candidate relative relief profile
+
+- Created `continuity/CANDIDATE_RELATIVE_RELIEF_PROFILE.md` as a detailed text-first test of the eastern highland watershed complex.
+- Refined the candidate from an abstract connected divide network into a stepped, discontinuous relief complex: eastern highland spine; broad High Country transition; Gulf East upland segments with gulf-facing valleys; and a lower Narrows-side divide corridor.
+- Explicitly distinguished hydrological continuity from a continuous mountain chain. The WORKING separated southern mountain ranges remain a hard constraint; lower connecting uplands or saddles are only candidate mechanisms, not established terrain.
+- Tested the three drainage faces, eastern river corridor, gulf-head catchment, Narrows-side divide, and separate status of the Northern River, River Mouth Port river, and Deepwater Harbor stream.
+- Current assessment: conceptually coherent, but conditional. The southern range positions and eastern land-belt river corridor remain the two major relief feasibility checks. Gulf East valleys must not breach the east/south divide. Seasonal wind and rainfall effects are deferred until the terrain relationships are better constrained.
+- Added the profile and its assessment to `DRAINAGE_TOPOLOGY_ASSESSMENT.md`. No Master Bible status, accepted geography, coast position, elevation, river course, or map geometry changed. No new canon was established.
+- Next: compare the candidate against all remaining written relief/range records; test the Eastern River and gulf-head routes independently; then perform the regional climate compatibility pass.
