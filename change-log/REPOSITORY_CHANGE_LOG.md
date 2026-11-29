@@ -508,3 +508,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Updated `continuity/PROJECT_STATE.md` to record the new research and correct its stale 93-entry count. The Master Bible's latest reconciliation reports 102 entries, but later CANON addenda are not reflected in that tally; exact totals remain pending a fresh full audit.
 - No magic effects, actual bearers, agents, objects, places, creatures, institutions, mechanisms, costs, limits, or regional practices were established. No status-bearing entry was promoted or demoted. The two magic-specific Owner-established CANON decisions, the separate bestiary CANON decision, and the unknowability of the older system remain unchanged.
 - Overall project completion remains approximately 30%; research prototypes do not yet constitute a completed magic tradition.
+
+
+2026-11-28 — Detailed ordinary-life magic prototypes A and B
+
+- Expanded the conditional household-upkeep prototype into a daily-life model covering observation, ordinary care, handover, responsibility, absence, unequal labour, learning, relocation, practical damage, resource pressure, and disagreement over interpretation.
+- Expanded the conditional craft/preparation/repair prototype into a work-and-service model covering requests, specifications, sourcing, production, inspection, handover, repair, payment, material substitution, training, liability, reputation, and trade.
+- Added explicit separation between ordinary craft competence and any claimed magical action or effect. A maker's skill, an object's material properties, a client's interpretation, and an actual supernatural outcome are distinct evidentiary questions.
+- Added role-distribution models while clarifying that analytical roles do not establish professions, family ranks, institutions, or universal arrangements.
+- Both prototypes remain proposals and conditional design exercises, not actual Osmerran customs or canon. No magic mechanics, actual bearers, objects, materials, effects, costs, limitations, or institutions were established.
+- No Owner decision or Master Bible status change was required. The next development sequence is to test Prototype A in a grounded ordinary-life scene, then Prototype B against the same social/economic standards. Overall completion remains approximately 30%.
