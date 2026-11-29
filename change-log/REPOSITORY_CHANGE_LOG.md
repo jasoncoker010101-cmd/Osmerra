@@ -336,3 +336,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - No worldbuilding status, hydrological assumption, or numerical parameter changed.
 - Master Bible commit: dc1a5f2110a04dbe07f649c365b26f17ef3b69ce (blob c35df10ad5e8f63dfc0cd318bb790489028489c5).
 - Project State commit: 7da909f5e855b6312cd90f88d26ab7e608c4fb0b (blob 5cc55dcef218d35fb3ef785273f30a2d473f9c50).
+
+
+## 2026-11-29 — Independent review corrections: water-budget units and seasonal scope
+
+- Reviewed the Second Worldbuilder's latest independent report against the actual Master Bible, Project State, and Git history. Confirmed the equation-formatting commits changed Markdown delimiters only; the algebra and signs were not changed.
+- Added explicit dimensional definitions: E, P, R, D, X, and T are basin-integrated volume rates; V is stored volume. Clarified that precipitation/evaporation depths must be integrated over basin area, combined steady storage does not require each basin to be individually steady, and X_G is a bookkeeping placeholder rather than evidence of a separate Gulf connection. Preserved the WORKING no-direct-outlet-to-open-Eastern-Ocean constraint.
+- Corrected an overlooked mapping ambiguity in the seasonal surface-current PROPOSAL: the southern WORKING humid-season southerlies are no longer described as occurring during the annual cycle's moist season. Their relationship remains OPEN. Clarified that Northern Shore storm exposure does not establish the shore's membership in the northern atmospheric influence area, and that inherited “northern basin”/“southern basin” wind labels do not settle oceanographic geography.
+- Made the seasonal dashboard instruction evidence-led: record and assess only what is established, preserve unresolved mappings, and identify missing inputs before considering directional currents.
+- Explicitly listed rotation sense, period, axial orientation, and relevant latitude as unresolved dependencies; no Earth-like planetary properties, wind directions, current directions, speeds, or seasonal mappings were invented.
+- No status-bearing entry changed status. Master Bible commit: `50bca87481ae7d945fa148c93cf436385065f8ec` (blob `22f1626bfdcfdddc0c052c1c14483348a86537c5`). Project State commit: pending. Dashboard commit: `16786d0fab04edd14a7605d30b5148505e6ca5f4` (blob `074b971899a0a6f26b999f8a781c68a7130177dd`). Earlier dimensional/volume-rate clarification Master commit: `9ed3e409ef6f3c32c859a88303b7cfee4d6da329` (blob `8b1924a3f9bf6f36b7a3327bcb833f695c98bb1f`).
