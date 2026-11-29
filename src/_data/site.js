@@ -17,7 +17,7 @@ module.exports = {
     { title: "World Overview", url: "/overview/" },
     { title: "Atlas", url: "/lore/atlas/" },
     { title: "Lore Library", url: "/lore/" },
-    { title: "Maps", url: "/maps/" },
+    { title: "Map Room", url: "/maps/" },
     { title: "Development", url: "/records/" }
   ],
   loreSections, additionalArchives, archiveSections: loreSections.concat(additionalArchives),
