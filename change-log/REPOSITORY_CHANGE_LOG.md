@@ -447,3 +447,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added anti-conflation safeguards: innate does not automatically mean biologically inherited; family inheritance of status/knowledge is distinct from biological inheritance; learning does not require a formal academy or master; social recognition is not proof of capability.
 - Added Barth (2002), Lightner et al. (2021), Lancy (2012), Schniter et al. (2018), and Singh (2018) as comparative sources, with caveats about evidence and scope.
 - No Osmerran magic mechanism or new status-bearing world fact was invented. Owner's broad decision that magic can be both innate and learned remains the sole established access premise.
+
+
+2026-11-28 — Second Worldbuilder review reconciled
+
+- Expanded the magic research framework after independent review: clarified the multiple meanings of "innate"; treated innate and learned as non-exclusive; specified mixed cases as analytical possibilities; separated individual development from social transmission.
+- Split access into capacity, opportunity, permission, recognition, and attribution. Added event/effect/causal attribution/in-world explanation/authorial assessment layers.
+- Added locus/bearer, agent, medium, target, context, plurality/classification, regulation, and legitimacy as open research dimensions.
+- Added qualified comparative references to Mameli & Bateson, Griffiths et al., Lave & Wenger, Evans-Pritchard, and Novellino. Recorded limitations to prevent direct transplantation into Osmerra.
+- No mechanics or new canon facts were added. The Owner's broad decision that magic can be both innate and learned remains unchanged; its precise meaning and non-person bearers remain OPEN.
