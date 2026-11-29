@@ -413,3 +413,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added a narrative continuity guard: narration must not use the English gloss as a resolved identification of the older system or imply a known referent through unqualified plural agreement. Character speech may demonstrate the form while leaving its referent blank.
 - The feature is recorded as one Owner-established CANON entry. No existing entry changed status; total status-bearing entries now 93 (39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, 0 REJECTED).
 - No ontology, referent, supernatural cause, mechanism, or link to other Osmerra systems was introduced. Perplexity's linguistic examples are not adopted as rules for Osmerra without separate evidence.
+
+
+## 2026-11-28 — Magic and creature research foundations
+
+- Added `world-bible/MAGIC_FOUNDATIONS_RESEARCH.md`, an evidence-led dossier based on anthropology and historical scholarship. It records why “magic” should not be treated as a universal neutral category, why practitioner terminology and local historical context matter, and how to investigate effects, access, operation, learning/transmission, limitations, social setting, regional variation, and evidence. No Osmerran mechanics, sources, spells, costs, schools, or institutions were added.
+- Added `world-bible/CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md`, based on evolutionary ecology, niche theory, species interactions, and animal social-learning research. It provides a creature-development method and a naturalist bestiary entry standard, including anatomy, physiology, life history, habitat, behaviour, ecology, provenance, reference-image labelling, disputed sightings, and uncertainty. No species or universal evolution rules were invented.
+- Recorded the Owner's Pokédex-style website vision: a searchable naturalist encyclopedia with reference images, detailed descriptions, incomplete records, disputed sightings, and mysteries. Creature design precedes catalogue population; reference artwork is not evidence of a trait or sighting.
+- Linked both companion documents from the Master Bible's magic/creature section and recorded them in Project State. No status-bearing entry changed status. Overall completion remains approximately 30%; research documentation alone does not justify counting the project as 35% complete.
+- Companion commits: magic dossier `037a01a8c4ece61129d8f12bfdcff1bdd06c917b`; creature/bestiary framework `dcf3d92437d5dfbb00623d4fe68ca0d3545e71ca`. Project State commit: `d28711501754dea6673443be585b4df38d36ce42`.
