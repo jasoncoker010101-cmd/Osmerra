@@ -598,3 +598,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Connected household continuity to the repair case through questions of who reports a fault, communicates the prior agreement, authorizes further work, and coordinates with the worker.
 - Kept the latch's actual cause unresolved and introduced no magical attribution, effect, or mechanism.
 - All material remains PROPOSAL/non-canon. No Master Bible status changed, no Owner decision was required, and overall project completion remains approximately 30%.
+
+
+2026-11-28 — Everyday food-provisioning prototype F1
+
+- Added F1 as a non-canon ordinary-life prototype covering meal planning, provisioning, checking available supplies, adapting or delaying a meal, preparation, allocation, and after-meal work.
+- Developed three alternative responses to a mismatch between expected and available supplies without establishing a universal custom or provisioning institution.
+- Added the illustrative narrative test The meal that changed, keeping foods, recipes, equipment, fuel, storage, suppliers, and the cause of the mismatch unspecified.
+- Carried forward the household-maintenance findings about distributed labour, invisible work, competing responsibilities, and children's observations without assigning them adult responsibility.
+- Recorded open research questions on food sources, seasonality, preservation, dietary needs, food safety, allocation, access, provisioning routes, and the wider ecology/economy/culture needed to ground them.
+- Introduced no magical food effect, preservation method, detection, or mechanism. No canon or Master Bible status changed. Project completion remains approximately 30%.
