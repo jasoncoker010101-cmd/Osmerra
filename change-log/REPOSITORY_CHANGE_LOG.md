@@ -518,3 +518,17 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added role-distribution models while clarifying that analytical roles do not establish professions, family ranks, institutions, or universal arrangements.
 - Both prototypes remain proposals and conditional design exercises, not actual Osmerran customs or canon. No magic mechanics, actual bearers, objects, materials, effects, costs, limitations, or institutions were established.
 - No Owner decision or Master Bible status change was required. The next development sequence is to test Prototype A in a grounded ordinary-life scene, then Prototype B against the same social/economic standards. Overall completion remains approximately 30%.
+
+
+2026-11-28 — Second Worldbuilder review reconciled: ordinary-life magic prototypes
+
+- Reorganised the research framework so "collective" is participant scale rather than a relational type. Kept the three core analytical questions while separating participant scale, roles, time/rhythm, setting/material conditions, access/participation, and epistemic record as cross-cutting context.
+- Added an evidence protocol separating observation, ordinary explanations, medical/specialist assessment, divinatory interpretation, attributed magical detection/explanation, and actual cause. Actual cause may remain unknown; observed effect and causal explanation are not interchangeable.
+- Refined the four prototypes: household upkeep (A) centres recurring responsibility and care labour; craft/repair (B) centres material expertise, service, and accountability; diagnosis (C) is an epistemic scaffold rather than an assumed magical profession or power; place/route (D) centres spatial access, movement, memory, jurisdiction, and shared use.
+- Clarified that A and D can overlap but are not merely different scales; their organising questions differ. Recurrence does not imply that neglect causes a magical penalty.
+- Added research prompts involving children, elders, neighbours, travellers, transport workers, household life events, resource inequality, and environmental disruption. No associated custom or magical effect was invented.
+- Added social analysis prompts for labour, wealth, education, authority, law, care, trade, access, reputation, conflict, refusal, payment, and accountability; no guild, secret society, licensing system, or religious office was presumed.
+- Reaffirmed the broad innate-and-learned magic premise while requiring access requirements to be assessed separately by person and role; no universal access pattern is implied.
+- Audited citations and limitations: Graham & Thrift (2007), Russell & Vinsel (2018), Steve Hindle on early modern English parish perambulations, Kleinman et al. (1978), Kleinman (1978), and Lynch & Medin (2006). Corrected Russell & Vinsel's publication status/venue details and qualified the historical and medical-anthropological analogies.
+- The prevalence of ordinary people's contact with magic remains an open future world-level question. No Owner decision is needed before the household case is developed; the Lead will not infer prevalence from design prototypes.
+- No new canon or status-bearing Master Bible changes. Existing magic scope decisions, bestiary transformation-chain decision, and unknowability of the older system remain unchanged. Overall completion remains approximately 30%.
