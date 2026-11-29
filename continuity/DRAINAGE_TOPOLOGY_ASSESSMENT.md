@@ -89,3 +89,40 @@ A relief proposal is not ready to be adopted until it can answer:
 The three-system drainage framework is topologically usable as a design constraint, but the relief model is not yet complete. The most important missing element is not a finished map image: it is a fully reconciled watershed network that explicitly accounts for the three catchment separations and the separately recorded Northern River and River Mouth Port waterways.
 
 The next work product should be a candidate relief/watershed arrangement expressed in words first, with every unapproved line labelled PROPOSAL. A map can then be drafted from that model when the major relationships are stable enough to draw.
+
+
+## 8. Lead's first test model for relief design
+
+**Model status:** Non-canon working hypothesis for testing only. This is not a Master Bible HYPOTHESIS entry and does not change any setting status.
+
+The most economical first model to test is **one connected eastern highland watershed complex with three distinct drainage faces**, rather than three unrelated mountain systems:
+
+- The Inner-Sea-facing side supplies the westward drainage system.
+- The ocean-facing side beyond its divide supplies the eastward Eastern River basin.
+- A southern or southeastern-facing catchment, separated from both neighbouring basins by the connected watershed network, supplies the Eastern Gulf.
+
+In this model, the principal divide between the westward and eastward basins forms part of the eastern highland spine. A connected southern branch or adjoining upland divide separates the gulf-head catchment from the Eastern River basin, while the westward–southward divide closes the third boundary. The three divide traces may meet at a watershed junction or form a more extended connected crest network. The exact topology of that junction is not selected.
+
+This is the preferred first test because it uses existing broad references to eastern slopes, High Country, and Gulf East uplands while satisfying the three independent drainage destinations with a single coherent relief framework. It avoids inventing separate mountain chains solely to explain each river.
+
+### What this test model does not decide
+
+- It does not establish that all three catchments share one mountain range or one triple-point junction.
+- It does not locate the watershed junction, crest lines, headwaters, valleys, or river mouths.
+- It does not set mountain height, snowline, elevation, or relief scale.
+- It does not determine the Northern River's catchment.
+- It does not classify River Mouth Port's river.
+- It does not assign a precise course or feeding regime to the gulf-head river.
+- It does not resolve the Gate–Narrows relationship, ocean identity, or paired-map history.
+- It does not promote the Gulf East uplands or westward–southward divide proposals.
+
+### Tests before any adoption
+
+1. Confirm that all three drainage destinations can be reached without crossing a divide.
+2. Check that the proposed southern-facing catchment can plausibly reach the Eastern Gulf's eastern/southeastern head without requiring an unrecorded outlet.
+3. Check that the westward basin remains on the Inner-Sea-facing slopes and the Eastern River remains independently connected to the open Eastern Ocean.
+4. Check whether the existing High Country and Gulf East uplands descriptions can accommodate the divide network without reversing any WORKING geography.
+5. Check whether the Northern River and River Mouth Port river can be placed consistently without silently assigning either to a major basin.
+6. Keep the conditional Northern River snowmelt hypothesis unconfirmed until its tributaries and elevation are demonstrated.
+
+If this model fails one of the tests, revise or discard the model rather than bending an accepted drainage constraint to save it.
