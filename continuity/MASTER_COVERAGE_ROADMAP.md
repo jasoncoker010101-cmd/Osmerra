@@ -427,5 +427,5 @@ Minor details may remain OPEN. Deliberate mysteries are not failures of completi
 - No Master Bible status was changed by this audit.
 - No proposal was promoted to canon.
 - The existing 30% overall progress estimate is retained as an approximate planning estimate; this audit does not itself justify a percentage increase.
-- The stale validator expectation has been corrected. A metadata audit also found one missing Provenance field in `Magic, creatures, and evolution system`; that field has been added without changing the entry's OPEN status. The follow-up audit must confirm all status-bearing entries now satisfy the required metadata fields.
+- The stale validator expectation has been corrected. A metadata audit found one missing Provenance field in `Magic, creatures, and evolution system`; that field was added without changing the entry's OPEN status. A follow-up audit confirmed all 93 status-bearing entries now contain Status, Depends on, Reasoning, and Provenance; generated anchors are unique, and the single permitted statusless source note remains correctly identified.
 - The next work should follow Phase 1 and the parallel strands described above, not invent kingdoms or cultures ahead of their geographic, ecological, demographic, and historical foundations.
