@@ -570,3 +570,18 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added an illustrative scene and analysis of dignity, unpaid labour, refusal, access to skill, children's participation, and the fact that material needs persist when paid service is inaccessible.
 - Explicitly left currency, credit, mutual aid, tenancy, public maintenance, legal remedies, and other institutions open for grounded economic and social development.
 - No new magic claim or canon. No Master Bible status changed. Project completion remains approximately 30%.
+
+
+
+
+2026-11-28 — Second Worldbuilder review reconciled: household maintenance and craft/repair
+
+- Reconciled the independent Second Worldbuilder review of A1, A1-B1, S1, and S2. Adopted the critique that the current case is a useful ordinary-craft baseline but does not yet constitute a reliable, complete ordinary-life model.
+- Added revised scene S1-R1, **The latch that would not stay set**, restoring the household evening check and handover, using Neri's observation, retaining Lio's contribution without assigning adult responsibility, and clarifying the scope/test agreement before work.
+- Superseded implied money-priced service assumptions with compensation-form-unspecified language. Time, material, effort, access, and agreed terms can be compared without establishing currency, prices, or an on-demand service market.
+- Added worker fallibility and distinct character pressures without presuming fraud or idealized conduct; referral, trust, and reputation remain possible mechanisms rather than established institutions or exclusive remedies.
+- Expanded S2's optional alternatives to include competent self-repair, temporary measures, borrowing/sharing tools, delayed or partial compensation, and exchange of goods or labour. None is an established custom or guaranteed option.
+- Rejected recording the actual cause as ordinary. The evidence remains intermittent failure observed, ordinary explanations available, no magical cause/effect established, and actual cause unresolved.
+- Clarified that household decision-making is not assumed to be unitary and that unpaid assistance does not necessarily create reciprocal obligation.
+- Recorded open questions on tenure, maintenance responsibility, authority to commission work, inspection compensation, success criteria, worker referral/evaluation, remedies, material/technology grounding, and context-specific stakes.
+- All material remains PROPOSAL/non-canon. No Master Bible status changed, no Owner-established decision changed, and no new canon was added. Overall project completion remains approximately 30%.
