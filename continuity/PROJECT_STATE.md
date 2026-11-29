@@ -37,9 +37,9 @@
 
 ## Immediate priority
 
-Provide Perplexity with the current commit-pinned Master Bible permalink for its independent technical review. The combined-budget wording has been made sign-neutral because the Eastern Gulf's annual balance sign remains OPEN. Do not infer restricted exchange from Narrows length alone, assign ungrounded width/depth values, or invent river discharges and climate rates.
+The independent Perplexity technical review of the sign-neutral Inner Sea–Eastern Gulf water budget is complete and its justified corrections are incorporated. Preserve the general combined-storage equation and the conditional steady-state special case. Keep the Eastern Gulf's annual balance sign, numerical hydrology, and external-connection topology unresolved; do not infer restricted exchange from Narrows length alone or assign unsupported width, depth, discharge, or climate values.
 
-Continue the seasonal wind assessment without forcing a summer/moist-season mapping. Keep the Gate harbor exposure assessment as a method proposal only; do not assign final shelter ratings or invent harbor geometry.
+The next active dependency is the Inner Sea tidal hypothesis: reassess it only when the dimensional and Gate-cross-section dependencies are sufficiently defined. Continue the seasonal wind assessment without forcing a summer/moist-season mapping. Keep Gate harbor exposure as a method assessment; do not assign final shelter ratings or invent harbor geometry.
 
 ## Other outstanding work
 
@@ -59,7 +59,7 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 ## Next-step order
 
-1. Continue the water-budget consistency sweep after the completed Perplexity technical audit; keep all numerical hydrology and unresolved circulation questions OPEN.
+1. The sign-neutral water-budget consistency audit is complete; preserve its general combined-storage equation and conditional steady-state special case. Keep numerical hydrology and unresolved circulation questions OPEN.
 2. Reassess the Inner Sea tidal hypothesis only when its dimensional and Gate-cross-section dependencies are sufficiently defined.
 3. Continue the seasonal wind assessment while preserving the unresolved summer/moist-season relationship.
 4. Assess Gate harbor exposure without inventing harbor geometry or assigning shelter ratings.
