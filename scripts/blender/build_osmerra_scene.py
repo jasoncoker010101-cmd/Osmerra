@@ -211,14 +211,7 @@ def build_scene(output):
     for block in bpy.data.materials:
         bpy.data.materials.remove(block)
     scene = bpy.context.scene
-    scene.render.engine = "BLENDER_EEVEE_NEXT"
-    scene.render.resolution_x = 1600
-    scene.render.resolution_y = 1000
-    scene.render.resolution_percentage = 100
     scene.world.color = (.035, .055, .075)
-    scene.render.image_settings.file_format = "PNG"
-    scene.view_settings.view_transform = "AgX"
-    scene.view_settings.look = "AgX - Medium High Contrast"
 
     make_ocean()
     terrain = make_terrain()
