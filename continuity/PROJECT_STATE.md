@@ -198,3 +198,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Verified key bibliographic records: Kopytoff's Cambridge chapter record gives pp. 64–92 (some secondary records give 64–91); Gell's *Art and Agency* (1998); Johnston's *Amulets in Magical Practice* (2024); Russell's *Social Zooarchaeology* (2012); and selected Egyptology/archaeology sources. Full source details and limitations are recorded in the magic dossier.
 - Clarified scope: Owner's non-person-bearer decision applies to magic alone, not martial arts/murim or cultivation.
 - No new bearer, effect, mechanism, tradition, or status promotion was established. Older system remains deliberately unknowable. Overall completion remains approximately 30%.
+
+
+
+## 2026-11-28 — First story-oriented magic proposal set
+
+- Added four research-led PROPOSAL directions to the Magic Foundations Research Dossier: custodial relationships; addressing/mediated relationships; co-practice/nonhuman participation; and craft/preparation/procedural knowledge.
+- These are research directions only, not canon, confirmed schools, branches, or mechanisms. They are not assigned to magic, murim, or cultivation as subdivisions.
+- Added historical foundations for everyday and domestic practice: Stanmore's bounded study of premodern English service magic; Stevens on ancient Egyptian domestic religious practice; Cambridge research on medieval material magic; and Spielmann on ritual craft specialists. Each source's scope and limitations are recorded.
+- Added a cross-cutting story-use test: ordinary recurring needs, labour, time, access, compensation, maintenance, failure, alternatives, family/community relationships, authority, geography, ecology, and conflict.
+- Explicitly aligned worldbuilding with its narrative purpose: build enough social, ecological, historical, and causal context to support consistent future storytelling, including ordinary-life scenes rather than only spectacular magic.
+- No new Owner decision is required. No magic mechanic, actual bearer, institution, effect, cost, or limitation is established. Older system remains deliberately unknowable.
+- Overall project completion remains approximately 30%; these proposals require independent review and development before counting as completed world content.
