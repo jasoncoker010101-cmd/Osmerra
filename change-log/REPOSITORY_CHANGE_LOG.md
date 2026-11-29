@@ -139,3 +139,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Validator commit: 86dcaecfa622a57ef0c0cea7a94e4727a2d329df (blob 2fbc124284a76fbf394858fa91b87776ec3abfe2).
 - Project State commit: 07b02fb94dd233a55a96fd6cab1e4683b6425e3f (blob b6599ab27bfb26616488e3465db1bb7fec6e9d4b).
 - The latest build and deployment workflows are being checked against the 93-entry baseline.
+
+## 2026-11-28 — World overview, glossary, and final ocean wording
+
+- Added world-bible/OSMERRA_WORLD_OVERVIEW.md as a concise reader's guide to WORKING geographical arrangements only. It explicitly defers to the Master Bible, separates unresolved questions, and includes a geographic glossary without promoting proposals or hypotheses.
+- Added the overview link to README.md. The tracked repository still contains no map file; the overview states that map-based coastline verification is therefore unavailable.
+- Clarified the 5b provenance wording: it is now a non-decisional description of already connected water bodies, not a separately adopted ocean-route decision.
+- Master Bible final wording commit: 1f56f6bceefc89c99517599eee30d1ef8efc9bd1 (blob f241d05ae511855d3154026766ae39f02f4466d6).
+- Project State baseline commit: 93ee6b9bbc6c1151c38950a15c3234b54e641e0b (blob d36344ae121ed8ed71a7117e6a94b010aa628d97).
+- Overview creation commit: b35b34f7931a7a018774bcf4b65e876b3bd74c54.
+- README overview-link commit: 51f1effb28690d3f23dffe191ce5aa27db40ed75 (blob e7eff00320f14e56347dedf314144e15f0107dc7).
+- Build and Pages deployment verification for the final branch head is pending.
