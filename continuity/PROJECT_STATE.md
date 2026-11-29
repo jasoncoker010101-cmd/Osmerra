@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `1f56f6bceefc89c99517599eee30d1ef8efc9bd1`, blob SHA `f241d05ae511855d3154026766ae39f02f4466d6`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `b1ce6a255a7dde4ae54413f91c0777d1599e4d20`, blob SHA `567f195633a7fb7ecd108e206a4116feb42fa93a`.
 
 ## Current working position
 
@@ -45,6 +45,8 @@ Continue the seasonal wind assessment without forcing a summer/moist-season mapp
 
 - Continue the seasonal surface-current and tidal assessment without inventing speeds, routes, exchange rates, or basin-wide circulation.
 - Continue restoring missing world material: cosmology, fuller Gate and Narrows geography, full Southern and Eastern basin records, politics, cultures, history, magic, creatures, and the evolution system.
+- Before finalizing geography, climate, ecology, routes, or trade assumptions that could depend on magic, portals, creatures, dungeons, or spiritual energy, restore or establish the minimum relevant system rules. Do not assume such effects exist or do not exist without evidence.
+- Legacy WORKING entries with unrecorded origin remain inherited working arrangements, not retroactively verified Owner statements. Their status may be revised by the Lead when a contradiction or new constraint justifies it; no mass Owner reconfirmation is required.
 - Continue detailed geography and watershed mapping without changing the Great Continent's overall outline or reversing accepted WORKING decisions.
 - Keep unresolved river divides, catchments, exact coastline geometry, and the Gate–Narrows physical relationship explicitly open until their dependencies are mapped.
 - Do not assume a planetary shift occurred. Continue reconstructing the paired-map history; only develop a second map or dependent documents once the relevant geographical differences and their evidence or decisions are established.
