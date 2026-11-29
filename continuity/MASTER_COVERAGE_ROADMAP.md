@@ -352,7 +352,20 @@ Apply these to every domain:
 **Audit completed in this document.** Synchronize the validator with the verified 93-entry Master Bible count, link this roadmap from the repository README, and record the audit in Project State and Change Log. Preserve all existing Master Bible statuses.
 
 ### Phase 1 — Physical-world constraint model
-Consolidate the existing geography and water/climate constraints; identify the minimum planetary parameters required; resolve map evidence and watershed dependencies where source material permits; develop geology and a coherent climate/season model. Do not invent a planetary shift or force an Earth-like model.
+
+**Technical register created:** [`PHYSICAL_WORLD_CONSTRAINT_REGISTER.md`](PHYSICAL_WORLD_CONSTRAINT_REGISTER.md). It consolidates the current textual geography, drainage, climate, water-budget, wind, current, tide, and relief constraints; separates established decisions from proposals/hypotheses/open questions; records derived consistency tests; and provides an 18-item evidence/dependency queue. It does not amend the Master Bible or promote any status.
+
+Work sequence:
+1. Recover and register the earlier and present-day source maps, including provenance, date/context, scale, and orientation.
+2. Reconcile textual geography against source evidence; do not infer missing features from absent map images.
+3. Develop relief and watershed topology while preserving the three independent drainage systems.
+4. Investigate the unresolved Gate–Narrows–ocean relationship and basin geometry.
+5. Test the four-stage annual cycle and regional climate constraints against relief and water bodies.
+6. Research compatible planetary parameter ranges only after geography and climate dependencies are explicit; do not force Earth-like values.
+7. Reassess winds, currents, tides, river regimes, evaporation, and precipitation with adequate boundary conditions.
+8. Develop geology, soils, biomes, and ecology from the resulting physical model.
+
+The first immediate evidence priority is PW-01: locate and register the original paired map images. The Map Register currently reports no tracked map image, so visual coastline and terrain verification is unavailable. Any consequential geographical conflict will be brought to the Owner before changing accepted geography.
 
 ### Phase 2 — Ecology and biological foundations
 Develop biome distribution, plant/ecosystem foundations, food webs, disease ecology, and the first creature lineage. Use the existing bestiary framework. Keep actual species design tied to regional habitat and climate.
