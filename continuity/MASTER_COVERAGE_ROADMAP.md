@@ -483,3 +483,12 @@ The first detailed text-based relief profile is recorded in [CANDIDATE_RELATIVE_
 ### Eastern and Gulf drainage corridor test — 2026-11-29
 
 The first focused corridor test is complete. The three WORKING drainage destinations are conceptually compatible: westward to the Inner Sea, eastward across the eastern land belt to the open Eastern Ocean, and southward into the Eastern Gulf. The eastern river and gulf-head river can remain separate without an unrecorded gulf outlet. Exact routes and divides remain OPEN, and the fit among separated southern ranges is undetermined until their positions are established. See [EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md](EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md). Next: reconcile any remaining written range/High Country placement records, then continue physical-world climate testing without inventing numerical relief or rainfall.
+
+
+### Blender atlas pipeline and geographic verification — 2026-11-29
+
+The Map Room now has a Blender source generator and a build-time GLB export for the interactive 3D viewer. This improves the visual terrain workflow but does not establish geographic accuracy: the current local-space coastline and ridge positions remain illustrative candidate geometry.
+
+A new [Geographic Verification Register](../geography/GEOGRAPHIC_VERIFICATION_REGISTER.md) distinguishes text-supported relationships from spatial representation, physical validation, and Owner review. The public site runs `npm run check:geography` to protect the recorded drainage destinations and status boundaries. These checks do not substitute for a registered source map, spatial hydrology, or elevation calibration.
+
+The public 3D viewer now loads the Blender GLB and provides terrain, elevation-tint, and wireframe modes. Placeholder river paths are hidden by default. The map remains explicitly marked as not geographically verified until the source-map and spatial-validation sequence is complete.

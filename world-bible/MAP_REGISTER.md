@@ -2,9 +2,9 @@
 
 ## Current repository status
 
-No map image or map source file is currently tracked in this GitHub repository. As a result, references in the Master World Bible to an “existing map,” “earlier map,” “present-day map,” or “final coastline” cannot yet be tied to a versioned repository asset.
+No Owner-supplied or otherwise authoritative map image/source file is currently tracked in this GitHub repository. References in the Master World Bible to an “existing map,” “earlier map,” “present-day map,” or “final coastline” therefore cannot yet be tied to a versioned source asset. The repository now includes a Blender scene generator (`scripts/blender/build_osmerra_scene.py`) that produces a detailed candidate relief GLB during the Pages build. This generated terrain is not an authoritative source map and its local-space coastline/ridge placements are illustrative, not verified geography.
 
-This is a documentation and source-traceability gap. It does not mean the maps do not exist elsewhere, and it does not establish or change any geographical fact. The repository does contain decorative site illustrations, including `src/assets/images/contour-study.svg`; the Map Room labels this plate “Decorative illustration · No map data.” It is not an Osmerra map, source sketch, or evidence of coastline or terrain.
+This is a documentation and source-traceability gap. It does not mean the maps do not exist elsewhere, and it does not establish or change any geographical fact. The repository also contains decorative site illustrations, including `src/assets/images/contour-study.svg`; these are not evidence of coastline or terrain. The Map Room labels the Blender model as a candidate and not geographically verified. See `geography/GEOGRAPHIC_VERIFICATION_REGISTER.md` for the evidence ladder, source gap, and verification sequence.
 
 ## Registration standard
 
