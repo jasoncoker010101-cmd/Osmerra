@@ -145,3 +145,16 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Added safeguards against conflating innate capacity with biological heredity, family inheritance of knowledge/status, social recognition, or demonstrated competence.
 - Added research on distributed and restricted expertise, apprenticeship, oral transmission, and specialist institutions, with explicit limitations. No new magic mechanism, cost, limit, school, practitioner class, or regional pattern was established.
 - Owner's broad decision remains CANON: magic can be both innate and learned. Detailed relationships remain open.
+
+
+## 2026-11-28 — Second Worldbuilder review reconciled
+
+- Accepted and integrated the critique that "innate" is not one unambiguous property and must not be equated with biological inheritance. Added precise sub-questions and kept the Owner's operational meaning OPEN.
+- Reframed innate and learned as non-exclusive axes; "mixed" requires a description of the relationship.
+- Kept individual development distinct from cross-person transmission; recognized non-instructional learning.
+- Split access into capacity, opportunity, permission, recognition, and attribution.
+- Added separate epistemic layers for event records, effects, causal attribution, in-world explanations, and authorial assessment so objectively real magic is not collapsed into belief.
+- Added neutral questions for locus/bearer, agent, medium, target, and context; non-person bearers remain OPEN.
+- Added plurality/classification and social regulation/legitimacy dimensions.
+- Added carefully qualified Azande, situated-learning, and material/sensory-practice comparisons. These are methodological analogies, not transplanted lore.
+- No new magic mechanics, bearers, traditions, or Owner-level decisions were established.
