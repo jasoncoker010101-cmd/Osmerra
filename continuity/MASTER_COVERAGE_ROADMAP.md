@@ -473,3 +473,8 @@ The first relief-design test model is now documented in the drainage assessment:
 ### Cross-document verification update — 2026-11-28
 
 The Phase 1 sequence above supersedes the earlier map-first ordering in this document. The 65-path repository inventory contains no authoritative Osmerra map asset; the decorative `src/assets/images/contour-study.svg` is explicitly labelled “No map data.” This limits visual verification but does not block textual geography and watershed design. The latest `main` commit `da49b37bea6830a312a8955b52c44015751f0ed2` passed both the GitHub Pages deployment workflow and the parallel site-build/preview workflow. See [PHASE1_CROSS_DOCUMENT_AUDIT.md](PHASE1_CROSS_DOCUMENT_AUDIT.md) for the bounded cross-document and website verification record.
+
+
+### Candidate relative relief profile — 2026-11-28
+
+The first detailed text-based relief profile is recorded in [CANDIDATE_RELATIVE_RELIEF_PROFILE.md](CANDIDATE_RELATIVE_RELIEF_PROFILE.md), with the assessment appended to [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md). The preferred candidate is a stepped, discontinuous divide complex, not a continuous mountain chain. It preserves the WORKING separated southern ranges and all three drainage destinations, but feasibility remains conditional on the actual range spacing and an independent Eastern River corridor to the open Eastern Ocean. No Master Bible status or accepted geography has changed. Continue with written relief reconciliation and separate river-route tests before the climate compatibility pass.
