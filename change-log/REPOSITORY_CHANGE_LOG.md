@@ -381,3 +381,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified that the shared descent applies to the recorded learned tradition categories—magic, martial arts/murim, and cultivation. Dungeon/hunter practices and RPG-like structures remain related but distinct categories; creature evolution remains separately documented.
 - The present-day mechanisms, compatibility, boundaries, regional distribution, and exact divergence of the descendant traditions remain unresolved. The older system's relationship to the shattered ancient civilization remains unresolved.
 - No status-bearing entry changed status. This records an Owner clarification and does not create a new power-system mechanic.
+
+
+## 2026-11-28 — Second Worldbuilder reassessment: investigate descendants, not the unknowable antecedent
+
+- Reviewed Perplexity's reassessment against the Owner's clarification that the older system is known to have existed but its exact original nature is deliberately unknowable.
+- Accepted the black-box boundary: do not investigate its original ontology, function, mechanism, access conditions, users, limits, or internal plurality as recoverable questions. Do not invent an in-world cause for the unknowability or turn it into a supernatural mechanic.
+- Clarified that the Owner's knowledge that the older system existed does not establish what inhabitants of Osmerra know, believe, or can document. Their knowledge remains unestablished.
+- Established a working evidence distinction for future records: Owner-established setting facts; observed/documented in-world evidence with provenance; attributed in-world interpretations (myths, religious explanations, folk accounts, scholarly theories); and Lead inference/proposal.
+- Redirected investigation toward the three descendant traditions—magic, martial arts/murim, and cultivation—and their histories, practices, transmission, and present-day differences. Shared descent does not establish a simple family tree, equal proximity to the antecedent, or a shared current mechanism.
+- Similarities between traditions may be recorded descriptively; their cause (descent, borrowing, convergence, or another process) remains qualified unless supported. Do not assume each tradition already has a distinct established origin story.
+- Perplexity's cited linguistic reconstruction time range was not adopted as a universal limit; no numerical historical-reconstruction threshold is assigned to Osmerra.
+- No status-bearing entries changed status, and no new mechanics or canon were introduced.
