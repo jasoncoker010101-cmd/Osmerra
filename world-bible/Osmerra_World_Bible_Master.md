@@ -497,9 +497,11 @@ Seasonal rainfall, prevailing wind direction, and local coastal exposure must be
 
 **Depends on:** Seasonal wind model, approved basin dimensions, coastline geometry, Gate cross-section, tidal forcing, and eventual Narrows bathymetry.
 
-**Reasoning:** Surface currents are provisionally treated as the combined result of seasonal wind forcing, basin geometry, coastal deflection, and tidal exchange. Local currents may accelerate around headlands, islands, and constrained passages. Tidal currents and local eddies may be important to navigation through the Gate, but their locations and strengths have not been established.
+**Reasoning:** Surface currents are provisionally treated as the combined result of seasonal wind forcing, basin geometry, coastal deflection, and tidal exchange. These drivers must be distinguished in the eventual model: wind-driven circulation, astronomical tidal oscillation, and the Gate's existing gross two-layer exchange are related but are not interchangeable. Local currents may accelerate around headlands, islands, and constrained passages. Tidal currents and local eddies may be important to navigation through the Gate, but their locations and strengths have not been established.
 
-The existing WORKING two-layer Gate exchange remains unchanged: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. This proposal does not establish the wider basin circulation direction, a permanent current loop, numerical current speeds, tidal range, or the Gate's precise receiving-water geography. Narrows tidal range, mean net surface-flow direction, and exchange strength remain OPEN.
+A defensible tidal assessment requires the amplitude and phase of the incoming tide at the actual external boundary, the basin planform and depth profile, the Gate and any other passage cross-sections, and friction/topographic effects. Resonance or attenuation cannot be inferred from basin size alone. Tidal range and phase may vary across the Inner Sea; a single basin-wide value must not be assumed without evidence.
+
+The existing WORKING two-layer Gate exchange remains unchanged: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. These are gross layer directions, not the astronomical tide and not proof of a permanent basin-wide current loop. This proposal does not establish the wider basin circulation direction, numerical current speeds, tidal range, or the Gate's precise receiving-water geography. Narrows tidal range, mean net surface-flow direction, and exchange strength remain OPEN.
 
 **Provenance:** Assistant-derived in current session; unapproved.
 
@@ -1360,9 +1362,13 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Status:** HYPOTHESIS
 
-**Depends on:** Approved Inner Sea dimensions, basin area, Gate cross-section and tidal exchange.
+**Depends on:** Approved Inner Sea dimensions and bathymetry; the tidal forcing at the actual external connection or connections; the Gate's cross-section and depth profile; any other external passage; and the basin's local geometry and bottom-friction characteristics.
 
-**Reasoning:** The 0.2–0.4 m estimate is an unconfirmed hypothesis. Its rough calculation used the superseded 1,100–1,300 km east–west dimensions, so it depends on superseded dimensions and must be recalculated if the Inner Sea dimensions are later approved. Do not treat the estimate as a settled result.
+**Reasoning:** The 0.2–0.4 m estimate is an unconfirmed hypothesis. Its rough calculation used the superseded 1,100–1,300 km east–west dimensions and is not a validated result. The retained record does not establish enough about its calculation method to confirm the value or whether it represents a high-to-low tidal range or a one-sided amplitude. Do not use it as a current numerical estimate, a basin-wide value, or a settled result. Reassess only after the basin dimensions and bathymetry, external tidal forcing, and Gate/other-connection geometry are sufficiently defined.
+
+Tidal range is not determined by basin area alone. The response depends on the amplitude and phase of the incoming tide, basin planform and depth profile, reflection and possible resonance, bottom friction, constrictions and converging or diverging channels, and local topography. These processes can amplify or attenuate the tide and can produce different ranges and phases in different parts of the same basin. The Inner Sea therefore must not be assigned one uniform tidal range without a spatial model or measurements.
+
+The Gate's WORKING two-layer exchange describes gross opposing water transports; it does not establish the astronomical tidal boundary forcing, tidal range, or a permanent basin-wide current loop. The Gate's receiving-water geography and any additional external connection remain unresolved, so the external tidal boundary condition is not yet known. No replacement numerical range is established.
 
 **Provenance:** Restored from earlier notes — source not checked.
 
