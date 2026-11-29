@@ -31,6 +31,8 @@ Material marked 'source not checked' may be used provisionally in calculations o
 
 Missing from the current record does not mean never established. Do not invent missing facts or silently promote proposals/hypotheses.
 
+Legacy WORKING entries whose original approval or source is not recorded remain inherited working arrangements, not retroactively verified Owner statements. Preserve their recorded status unless a contradiction or new constraint justifies revision. The Lead may retain, clarify, revise, or reject them under delegated authority; never invent an approval history or require a mass Owner reconfirmation merely because provenance is incomplete.
+
 The Owner has delegated broad decision authority to the Lead Worldbuilder. The Lead may adopt, revise, or reject proposals and hypotheses, and may move OPEN, PROPOSAL, or HYPOTHESIS material to WORKING or CANON when the evidence, dependencies, and world logic justify it. Record the reasoning and provenance. Reviewer agreement is evidence to evaluate, not approval. Do not promote an idea merely because it is plausible. CANON requires a fully settled, internally consistent decision with a clear evidentiary basis. The Owner retains the right to veto or reverse any delegated decision.
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
@@ -117,7 +119,7 @@ The surrounding explanations in this entry are paraphrases. The earlier assistan
 
 **Depends on:** Earlier magic, creature, and evolution-system notes.
 
-**Reasoning:** The broad existence of these systems is established in prior continuity, but their mechanics and boundaries are not sufficiently reproduced here.
+**Reasoning:** The broad existence of magic, martial arts, cultivation, creatures, and monster-evolution systems is established in prior continuity, but their mechanics and boundaries are not sufficiently reproduced here. Before finalizing geography, climate, ecology, settlement routes, or trade assumptions that could depend on these systems, restore the minimum rules that determine whether portals, dungeons, creatures, or spiritual energy affect physical geography, climate, travel, resource distribution, or regional hazards. Do not assume that any such effect exists, and do not assume that none exists, until the relevant rules are recovered or deliberately established.
 
 **Provenance:** Legacy entry; origin not recorded.
 
