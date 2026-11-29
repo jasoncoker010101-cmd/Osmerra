@@ -208,3 +208,14 @@ These are geometric and drainage tests, not adopted elevation facts. No height, 
 ### Overall result
 
 The candidate passes the first abstract drainage-destination test and has no identified contradiction with the WORKING constraints at the level of relative relationships. It is **not ready for adoption**: the westward/eastward divide is not traced, the other two divides remain PROPOSAL, and the real relief, river courses, separated-range saddles, and headwaters have not been tested. The next task is a text-based relative relief profile for the eastern highland, High Country junction, Gulf East uplands, and Narrows-side divide—not a finished map or numerical planetary model.
+
+
+## 11. Candidate relative relief profile — 2026-11-28
+
+A more detailed text-only relief profile has been created in [CANDIDATE_RELATIVE_RELIEF_PROFILE.md](CANDIDATE_RELATIVE_RELIEF_PROFILE.md). It tests a **stepped, discontinuous eastern highland divide complex** consisting of a principal eastern highland spine, a broad High Country transition, Gulf East upland segments with gulf-facing valleys, and a lower Narrows-side divide corridor.
+
+The profile distinguishes hydrological continuity from physical mountain-chain continuity. It preserves the WORKING separated southern mountain ranges by allowing (as a candidate only) watershed divides to cross lower connecting uplands or saddles, without asserting that such terrain exists at any particular location. It also checks the three catchment faces, the independent Eastern River route, the gulf-head catchment, the Narrows-side endpoint, and the separately recorded waterways.
+
+**Assessment:** the candidate is coherent at conceptual level and does not currently require a change to a WORKING decision. Feasibility is still conditional. The most important unresolved checks are whether the restored southern range positions permit the necessary lower divide corridors, and whether the eastern land belt provides an independent route for the Eastern River to the open Eastern Ocean. Gulf East valleys must not breach the east/south divide. The Northern River and River Mouth Port river remain unassigned; Deepwater Harbor stream remains local.
+
+This is a technical candidate, not a Master Bible status entry. No proposal is promoted, no exact terrain or river course is adopted, and no map is drawn. Next: compare the candidate against all remaining written relief/range records, then test the eastern river and gulf-head routes independently before the climate pass.
