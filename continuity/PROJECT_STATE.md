@@ -130,3 +130,10 @@ The overall project has previously been estimated at roughly 30% complete. This 
 3. Continue creature-evolution research and design the first species or lineage only after checking its ecological and geographical dependencies; keep biological evolution separate from supernatural/system-driven evolution.
 4. Use the bestiary framework to prepare entries only after creature designs and evidence statuses exist.
 5. Return to seasonal currents, watershed, regional geography, history, politics, and cultures as the power-system dependencies become clear.
+
+
+## 2026-11-28 — Owner decisions recorded
+
+- Owner confirmed magic can be both learned and innate. This resolves the broad access-category question only; prevalence, overlap, manifestations, mechanism, costs, limits, and institutions remain open.
+- Owner confirmed individual transformation chains are optional bestiary content, included only for creatures that genuinely undergo them. Biological phylogeny remains separate.
+- These are Owner-established decisions. No specific magic system or transforming species has been invented or established.
