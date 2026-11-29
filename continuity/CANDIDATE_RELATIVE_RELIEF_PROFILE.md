@@ -157,3 +157,32 @@ Next steps:
 5. Keep planetary parameter research downstream of the geography/climate constraints.
 
 **No Master Bible status is changed. No new canon, exact ridge line, mountain height, river course, coast position, or map geometry is established.**
+
+
+## 9. Source-alignment and climate pre-screen
+
+### Written relief records
+
+The candidate aligns with the current written geography at the level the records support:
+
+- The Eastern Shore's WORKING Option 2 orientation turns southeast relatively soon after Eastern Anchorage. Its 700–900 km coast allocation and five-section breakdown—including a proposed High Country headwaters/watershed section—remain PROPOSALS, not measurements used to position this relief model.
+- The Gulf East Margin proposal begins near the eastern side of the Narrows and trends generally southward to southeastern along uplands broken by separated valleys. It explicitly lowers toward the southeastern gulf head, where the gulf-head river mouth is proposed near the transition to lower terrain.
+- The Gulf East watershed-divide proposal places west- and southwest-facing slopes in the Eastern Gulf catchment and east- and northeast-facing slopes in the Eastern River basin. The westward/southward divide proposal runs from the candidate junction toward the Narrows' eastern shore near the northern entrance.
+- The southern mountain record establishes a broad separated arrangement as WORKING while leaving precise alignment and spacing PROPOSAL. The candidate does not revise this; its lower divide corridors remain hypothetical.
+
+No written record located in this pass requires a continuous southern mountain chain. Equally, the written records do not yet prove that the proposed divide corridors fit the actual range spacing. That remains the central unresolved relief test.
+
+### Climate compatibility pre-screen
+
+| Existing climate constraint | Candidate interaction | Assessment |
+|---|---|---|
+| Four-stage annual cycle; larger rainfall-driven river flood peak in the moist season | The Gulf-facing valleys and low southeastern head could convey seasonal runoff, but no rainfall or discharge values are assigned | Compatible in principle; runoff timing and magnitude remain unmodelled |
+| Southern humid-season southerlies draw moisture across the Eastern Gulf and Southern Coast | Gulf East uplands could modify airflow and precipitation, but exact southern wind directions, relief heights, and rainfall distribution are not known | No contradiction identified; do not infer a rain shadow or windward side yet |
+| Southern basin has opposing seasonal wind directions; exact compass directions OPEN | The candidate does not depend on a specific seasonal reversal direction | Preserved; no directional assumption added |
+| Northern basin westerlies are year-round and stronger/steadier in the colder/drier season; summer weakening is a separate unresolved statement | No northern wind boundary or latitude is assigned to this eastern relief profile | Not tested by this candidate; do not project the northern pattern across the continent |
+| Northern Shore has separate moist-season southerly/southeasterly storm exposure | The candidate does not relocate or reclassify the Northern Shore | Preserved as a separate local exposure constraint; it does not prove the Northern Shore shares the Southern Coast's broader humid-season climate |
+| Northern River snowmelt contribution is conditional on snow-bearing Northern Ridge tributaries | Southern highlands in this profile are not used as evidence for Northern Ridge snow or Northern River flow | Dependency remains entirely OPEN/HYPOTHESIS |
+
+**Climate conclusion:** The candidate relief does not presently contradict the established regional wind and seasonal-rainfall statements. This is only a compatibility pre-screen. Because the wind-influence areas, exact seasonal directions, latitude framework, mountain heights, and rainfall distribution remain unresolved, the profile cannot yet support or reject specific rain shadows, orographic rainfall patterns, snowlines, or biome boundaries.
+
+The next climate pass should follow—not precede—reconciliation of the southern range spacing and independent river corridors. It should test local effects without treating the three atmospheric influence areas as three oceanographic basins or assigning the Northern Shore to the northern wind area without evidence.
