@@ -42,9 +42,19 @@ module.exports = {
   entryCount: records.entryCount,
   currentPriorities: [
     {
-      title: "Seasonal winds & currents",
+      title: "Physical-world constraint model",
       label: "Current priority",
-      description: "Record and assess only what is established about seasonal winds and currents. Keep the summer/moist-season and humid-season/moist-season mappings unresolved, and identify missing geography and forcing inputs before any directional currents are considered. Do not invent current directions, speeds, circulation loops, or seasonal reversals."
+      description: "Consolidate established map, geography, geology, hydrology, planetary, and seasonal-climate constraints. Resolve dependencies only where evidence permits. Do not assume Earth-like planetary parameters, invent map geometry, or establish a geographical transformation."
+    },
+    {
+      title: "Ecology and first creature lineage",
+      label: "Parallel development",
+      description: "Use the existing creature ecology framework to develop biome and food-web foundations, then design the first lineage in a geographically and ecologically grounded way. Keep biological ancestry, individual transformation, and system-driven evolution separate."
+    },
+    {
+      title: "Descendant traditions and special systems",
+      label: "Parallel research",
+      description: "Develop magic, murim, and cultivation independently while preserving their established shared historical descent. Keep dungeon/hunter practices, RPG-like structures, creature evolution, portals, Earth contact, and the game connection distinct. Do not reconstruct the older system or assume a shared present-day mechanism."
     }
   ],
   // The five entries highlighted in the Project State. Resolve current titles and
