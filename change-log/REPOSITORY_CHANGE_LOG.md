@@ -112,3 +112,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - README clarification commit: 72be6d6870ac82f23144840c13b02865e65c11a6 (blob 481d5cf6067ef895063bab3785ee34a839a2c858).
 - The tracked repository tree contains no map file. Map-based coastline verification therefore remains outstanding; this is a source-availability limitation, not evidence that the maps do not exist elsewhere.
 - CI/build/deployment verification for this update is pending and will be recorded only after the workflow result is checked.
+
+## 2026-11-28 — Master Bible structure consolidation
+
+- Converted nine duplicated or superseded status-bearing entries into statusless navigation pointers to authoritative consolidated entries. This removed duplicate status signals while retaining the full accepted content in its authoritative location.
+- Split cooling-transition saltwater intrusion into its own HYPOTHESIS entry rather than embedding a weaker-status claim inside the WORKING annual seasonal cycle.
+- Converted the legacy Eastern Shore summary to a pointer so its WORKING orientation, PROPOSAL allocation, and separate port proposals are not presented under one mixed status.
+- The current Master Bible now contains 94 status-bearing entries: 41 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. No established decision was reversed; the reduction reflects removal of duplicate/superseded status-bearing pointers and the separate recording of an existing hypothesis.
+- Master Bible consolidation commit: 3bed51798454ac93ab2ba8fbb0fbfeca581ecf37 (blob 1822092387b36337602dabcd7e8e9b0a2716c50b).
+- Project State baseline commit: f2424f14a6b016cd44492849c57abe1e8626383c (blob d5cf81e90d1e196ad54aa53a951585afee4247ef).
+- Validator expected counts commit: 30ee162f10f92a813ad62c1d009f59420ca30294 (blob 87fd96a912e74d4f88ae8aa82199a1a7a54dc947).
+- CI and Pages deployment verification for the consolidated 94-entry baseline is pending; results will be added after checking the workflows.
