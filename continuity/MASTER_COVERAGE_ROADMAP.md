@@ -24,7 +24,7 @@ The current Master Bible contains **93 status-bearing entries**:
 | REJECTED | 0 |
 | **Total** | **93** |
 
-The single CANON entry is **Instinctive reference-form phenomenon**. The Master Bible and derived archive parser contain 93 entries, but the repository validator still expects 92 entries and zero CANON. This is a stale validator expectation, not a reason to alter the Master Bible. The validator must be synchronized to the verified current count.
+The single CANON entry is **Instinctive reference-form phenomenon**. The repository validator initially expected 92 entries and zero CANON. That stale expectation has now been corrected to 93 entries and one CANON; the archive parser and dashboard derive their counts from the Master Bible.
 
 ### Coverage labels used below
 
@@ -427,5 +427,5 @@ Minor details may remain OPEN. Deliberate mysteries are not failures of completi
 - No Master Bible status was changed by this audit.
 - No proposal was promoted to canon.
 - The existing 30% overall progress estimate is retained as an approximate planning estimate; this audit does not itself justify a percentage increase.
-- The one known technical integrity issue is the stale validator expectation (92 entries, 0 CANON) versus the current Master Bible (93 entries, 1 CANON). Synchronize the validator to the actual master record.
+- The stale validator expectation has been corrected. A metadata audit also found one missing Provenance field in `Magic, creatures, and evolution system`; that field has been added without changing the entry's OPEN status. The follow-up audit must confirm all status-bearing entries now satisfy the required metadata fields.
 - The next work should follow Phase 1 and the parallel strands described above, not invent kingdoms or cultures ahead of their geographic, ecological, demographic, and historical foundations.
