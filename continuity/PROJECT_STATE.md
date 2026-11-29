@@ -321,3 +321,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Linked the stress test back to A1-B1 by identifying open questions about who can report a fault, authorize further work, communicate the earlier agreement, and coordinate with a worker.
 - Lead assessment: the test exposes a weakness in the original household routine and improves its usefulness as a conditional design model. It does not establish a typical household division of labour, replacement custom, neighbourly obligation, or service arrangement.
 - All materials remain PROPOSAL/non-canon. No Master Bible entry or status changed; no Owner decision was required. Overall project completion remains approximately 30%.
+
+
+## 2026-11-28 — Everyday food-provisioning prototype F1
+
+- Added F1 as a low-assumption, non-canon ordinary-life prototype concerning planning, provisioning, checking available supplies, adapting a meal, preparation, allocation, and after-meal work.
+- Tested three alternative responses to a mismatch between expected and available supplies: adapt the meal, delay or seek additional supplies, or reduce/redistribute what is available. These are scenario branches, not established customs.
+- Added the illustrative narrative test The meal that changed. It keeps foodstuffs, recipes, tools, fuel, storage methods, suppliers, and the reason for the mismatch unspecified.
+- Carried forward A1/A2 findings: provisioning and preparation labour may be distributed across different people and times; apparent shared work can conceal unequal burdens; children's observations can matter without transferring adult responsibility.
+- Explicitly left food sources, seasonality, cuisine, preservation, dietary restrictions, food safety, allocation norms, markets, prices, and provisioning institutions open for later geographic, ecological, economic, and cultural grounding.
+- No magical preservation, enchanted food, magical spoilage detection, or supernatural cause was introduced. Ordinary food knowledge remains distinct from magical knowledge and capacity.
+- Lead assessment: F1 is a useful low-assumption prototype, not a reliable model of Osmerran food culture or economy. It requires place- and season-specific grounding before any wider claims.
+- All material remains PROPOSAL/non-canon. No Master Bible entry or status changed; no Owner decision was required. Overall completion remains approximately 30%.
