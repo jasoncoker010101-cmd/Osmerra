@@ -7,17 +7,17 @@ Purpose: Preserve established worldbuilding decisions, accepted working arrangem
 
 # Status key
 
-CANON — Established canon.
+CANON — A settled world fact or rule, supported by clear evidence and an explicit Lead determination under delegated authority; do not use for merely plausible details.
 
-WORKING — Accepted working arrangement; usable for continuity, but details may remain open.
+WORKING — An adopted continuity arrangement, usable for worldbuilding while its listed dependencies and unresolved details remain open.
 
-PROPOSAL — Awaiting the user's explicit approval.
+PROPOSAL — A suggested arrangement awaiting Lead evaluation; it is not an accepted continuity constraint until adopted as WORKING or CANON. Owner approval is not a routine prerequisite under the current delegation.
 
-HYPOTHESIS — Plausible explanation or model, not confirmed.
+HYPOTHESIS — A tentative explanatory model that has not yet been adopted as a continuity arrangement.
 
-OPEN — Unresolved question or detail.
+OPEN — An unresolved question or detail.
 
-REJECTED — Explicitly rejected; do not reintroduce without a reason to revisit.
+REJECTED — Explicitly rejected by the Owner or Lead; do not reintroduce without a reason to revisit.
 
 # Record-keeping rules
 
@@ -25,13 +25,13 @@ Allowed statuses are exactly: CANON, WORKING, PROPOSAL, HYPOTHESIS, OPEN, REJECT
 
 Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance. Provenance is separate from approval status.
 
-Provenance labels: Legacy entry; origin not recorded; Restored from earlier notes — source not checked; Confirmed in current session; Confirmed in an earlier session (per summary), source not checked; New proposal; Assistant-derived in current session; Reviewer observation; and Inferred from port labels and entrance wording; and delegated design decision, reviewer, 28 Nov 2026 12:02 EST.
+Controlled provenance labels: Legacy entry; origin not recorded; Restored from earlier notes — source not checked; Confirmed in current session; Confirmed in an earlier session (per summary), source not checked; New proposal; Assistant-derived in current session; Reviewer observation; Inferred from port labels and entrance wording; Lead decision under delegated authority; Second Worldbuilder review; Advanced reviewer observation. Provenance labels identify source or decision authority, not approval status. Dates, commit references, and explanatory details belong after the label, not inside the label.
 
 Material marked 'source not checked' may be used provisionally in calculations only when the dependency and uncertainty are explicitly named. It must not be represented as independently verified.
 
 Missing from the current record does not mean never established. Do not invent missing facts or silently promote proposals/hypotheses.
 
-Do not promote a PROPOSAL or HYPOTHESIS to CANON or WORKING without explicit approval.
+The Owner has delegated broad decision authority to the Lead Worldbuilder. The Lead may adopt, revise, or reject proposals and hypotheses, and may move OPEN, PROPOSAL, or HYPOTHESIS material to WORKING or CANON when the evidence, dependencies, and world logic justify it. Record the reasoning and provenance. Reviewer agreement is evidence to evaluate, not approval. Do not promote an idea merely because it is plausible. CANON requires a fully settled, internally consistent decision with a clear evidentiary basis. The Owner retains the right to veto or reverse any delegated decision.
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
@@ -39,7 +39,7 @@ As of the current reconciled Draft 2.4 record, all 102 status-bearing entries ha
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
-When a reviewer proposes a change, record the suggestion separately until the user accepts it.
+When a reviewer proposes a change, the Lead independently checks it. Reviewer suggestions do not change status by themselves. The Lead may implement a justified correction under delegated authority and must record the basis; unsupported or incorrect suggestions are rejected in the review record.
 
 Exact geometry may remain OPEN even when the broader arrangement is WORKING.
 
@@ -668,7 +668,7 @@ The Northern Shore bay shelter record demonstrates that exposure can vary consid
 
 No harbor receives a Reliable, Seasonal, or Emergency classification through this entry. Those categories remain a proposed assessment system, not established ratings.
 
-**Provenance:** Assistant-derived proposal based on Gate harbor shelter ratings (OPEN), Gate islands and channel roles (WORKING), Gate peninsula, coastline, and harbor restoration (PROPOSAL), and the established seasonal wind and Northern Shore shelter entries. Exact Gate harbor geometry and original source material for some legacy descriptions remain unavailable or unverified. Reviewer-approved for inclusion; remains a PROPOSAL.
+**Provenance:** Assistant-derived proposal based on Gate harbor shelter ratings (OPEN), Gate islands and channel roles (WORKING), Gate peninsula, coastline, and harbor restoration (PROPOSAL), and the established seasonal wind and Northern Shore shelter entries. Exact Gate harbor geometry and original source material for some legacy descriptions remain unavailable or unverified. Reviewed by the Second Worldbuilder; remains a PROPOSAL.
 
 ### Narrows ports
 
@@ -1418,7 +1418,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Reasoning:** The Inner Sea is evaporation-dominated: evaporation generally exceeds freshwater replacement. This is a qualitative water-balance decision. No numerical annual deficit, salinity value, evaporation rate, or detailed circulation pattern is established. An evaporation deficit is not inherently inconsistent with the WORKING two-layer Gate exchange: inward surface flow is a potential compensating water input, while deeper outward flow is a separate exchange layer. The magnitude of that input, river discharge, direct precipitation, and net evaporation remain unquantified, so no numerical balance or salinity conclusion follows. This decision does not independently establish the Gate's receiving water or its geographical relationship with the Narrows.
 
-**Provenance:** delegated design decision, reviewer, 28 Nov 2026 12:02 EST. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
+**Provenance:** Lead decision under delegated authority; 28 Nov 2026. Recovered background: earlier conversation context dated 28 November 2026, approximately 06:30 UTC. The original message and draft number remain unverified; the recovered wording is not treated as proof of prior approval.
 
 ## Gate two-layer exchange
 
