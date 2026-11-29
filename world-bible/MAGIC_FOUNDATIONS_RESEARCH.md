@@ -765,3 +765,130 @@ The prototypes can overlap. For example, a household may commission a craftspers
 Develop A and B first because they expose ordinary labour, care, learning, materials, and economic relationships without requiring an assumed supernatural agent. Develop C alongside them as an epistemic discipline: it prevents characters and the world bible from confusing observations with explanations. Develop D after checking Osmerra's geography and settlement records so place-based examples do not accidentally invent locations, routes, or regional customs. Defer detailed co-practice until relevant creature biology and behaviour have been developed.
 
 No Owner decision is required at this stage. All four prototypes remain proposals for research and comparison. The Owner-established decisions relevant to this dossier remain unchanged: the two magic-specific CANON decisions are that magic can be innate and learned, and that possible non-person bearers apply to magic alone (not murim or cultivation). The separate bestiary CANON decision makes individual transformation chains optional and distinct from biological phylogeny. The older system remains deliberately unknowable.
+
+
+---
+
+## Detailed ordinary-life prototypes A and B — conditional design models (2026-11-28)
+
+**Status and scope:** These are Lead-developed PROPOSAL models for testing narrative usefulness. They are not reports of existing Osmerran customs, professions, objects, materials, magical effects, or institutions. They deliberately leave the candidate bearer and the actual causal status unresolved. They are more concrete than the initial sketches so that later development can test whether they produce believable daily life without accidentally hardening into canon.
+
+### Prototype A — Household upkeep and shared responsibility
+
+#### A1. The basic situation
+
+A household has a recurring task associated with a particular candidate focus: this could be an object, a part of the dwelling, a location used by the household, or another entity. The task may be understood by some household members as relevant to magic, while others may describe it as ordinary care, inherited routine, practical maintenance, or simply “the way this is done.”
+
+Nothing in this model establishes that the focus is actually a bearer, that the task produces a supernatural effect, or that the household owns or controls the focus.
+
+#### A2. A plausible daily rhythm for testing
+
+1. **Notice:** Someone notices a change, a scheduled interval, visible wear, a practical need, or a household member's concern. The trigger need not be supernatural.
+2. **Check:** The person examines the focus and its surroundings. Record what was actually observed separately from what they think it means.
+3. **Ordinary upkeep:** The household performs whatever non-magical cleaning, repair, protection from weather, safe storage, or routine care is independently appropriate. The exact task depends on the eventual focus and cannot yet be specified.
+4. **Practice, if any:** A separately described action may accompany the upkeep. Its words, tools, timing, efficacy, and magical status remain unspecified until evidence supports them.
+5. **Handover:** If another person is responsible later, the first person explains what was done, what changed, and what remains uncertain. This creates a natural place for disagreement and imperfect transmission.
+6. **Review:** The household decides whether further ordinary repair, outside help, observation, or no action is warranted. A lack of visible change is not automatically proof of failure or proof that the practice is meaningless.
+
+This sequence is a story-design scaffold, not a universal rite or required order.
+
+#### A3. Roles that may be distributed
+
+- **Noticer:** first identifies a need or change.
+- **Caretaker:** performs recurring practical work.
+- **Learner:** watches, assists, asks questions, or gradually takes responsibility.
+- **Substitute:** covers the task during illness, travel, absence, or overload.
+- **Decision-maker:** decides whether time or household resources should be spent.
+- **Doubter or alternative interpreter:** considers the practice unnecessary, misdirected, or misunderstood.
+- **Outside helper:** provides ordinary repair, specialist knowledge, or a second opinion if needed.
+
+These are analytical roles, not fixed family ranks or established occupations. One person may hold several roles; a household may distribute them among relatives, residents, neighbours, or paid workers. Do not presume that age, gender, birth order, wealth, or magical capacity determines who performs the work.
+
+#### A4. Continuity pressures and believable complications
+
+- **Absence:** The usual caretaker travels, works elsewhere, becomes ill, or is temporarily unavailable. The household must decide whether another person can take over, whether the task can wait, or whether outside help is needed.
+- **Unequal labour:** One member performs the repetitive work while others receive its practical or claimed benefits. The disagreement may concern fairness even if nobody disputes the practice's meaning.
+- **Learning without full agreement:** A child or younger relative learns the motions but not the explanation; another member knows the explanation but cannot perform the task competently. This tests the distinction between knowledge, capacity, permission, and competence.
+- **Change of residence:** A household moves, divides, merges, or rents its home. Responsibility for the candidate focus may become unclear. Do not assume the focus can be moved, transferred, inherited, or abandoned without consequence.
+- **Ordinary damage:** Wear, damp, pests, breakage, or poor workmanship may explain a change. Magical attribution must not prevent practical inspection or needed repair.
+- **Dispute over meaning:** Household members may agree on what they do but disagree on why. A practice can remain socially important without every participant sharing one explanation.
+- **Resource pressure:** A household may postpone upkeep because of time, money, labour, disability, competing duties, or lack of materials. Do not invent a magical penalty for delay.
+
+#### A5. Questions the eventual Osmerran version must answer
+
+Before treating any example as a setting practice, establish: what the focus is; whether it is actually a bearer or merely associated with a practice; what observable task is performed; who does it and why; whether the task is magical, ordinary, or mixed; how knowledge is acquired; what evidence supports any claimed effect; what happens when the task is interrupted; and whether the practice is local, widespread, contested, or unknown.
+
+#### A6. Story-use tests
+
+A successful version should support quiet scenes as well as conflict: someone doing a task before work; a child learning by watching; a tired household member asking for help; a returning traveller discovering that responsibilities shifted; a neighbour offering a practical repair; or two relatives arguing about whether a task is worth the time. The scene should remain meaningful even if the supernatural interpretation is uncertain.
+
+### Prototype B — Craft, preparation, and repair
+
+#### B1. The basic situation
+
+A worker produces, selects, prepares, assesses, or repairs a material thing that someone intends to use in a practice. The item may be mundane, may be claimed to have a magical role, or may have an uncertain status. Making or repairing it does not itself prove that it is a bearer or that it will produce an effect.
+
+The worker's craft competence must be describable independently of any magical claim: material selection, measurement, joining, shaping, finishing, testing, preservation, repair, and recognition of defects are ordinary forms of expertise that can be adapted to the eventual craft.
+
+#### B2. A plausible work sequence for testing
+
+1. **Request:** A client describes a need. The description may be practical, symbolic, personal, or framed in magical terms. The craft worker should not automatically accept the client's explanation as fact.
+2. **Specification:** Worker and client clarify what is being requested, what the object must physically do, what materials are available, what deadline and price are acceptable, and what claims are not guaranteed.
+3. **Sourcing:** Materials are acquired through ordinary supply relationships. Provenance, quality, cost, scarcity, transport, and substitution may matter. No rare or supernatural material is assumed.
+4. **Making or preparation:** The worker performs the relevant craft operations. If a separate magical action is proposed, record it independently from ordinary workmanship.
+5. **Inspection:** The item is checked against observable standards: fit, durability, finish, safety, dimensions, or other task-specific requirements. A successful craft inspection does not prove a supernatural claim.
+6. **Handover:** The worker explains use, care, known limitations, repairability, and what was or was not verified. The client may understand the item differently.
+7. **After-service:** A defect, breakage, or disputed result may bring the item back. The worker must distinguish poor workmanship, unsuitable use, ordinary wear, material failure, and an alleged magical failure without presuming which occurred.
+
+This sequence is a flexible design scaffold, not an established Osmerran trade process.
+
+#### B3. Roles that may be distinct
+
+- **Commissioner:** requests or pays for the work.
+- **Maker:** performs the main production.
+- **Material supplier:** provides raw or prepared inputs.
+- **Specialist preparer:** performs a particular operation, if the craft requires one.
+- **Operator/user:** uses the finished item.
+- **Candidate bearer:** the item itself only if evidence eventually establishes that role.
+- **Recipient/target:** whoever or whatever the practice is intended to affect, if applicable.
+- **Inspector:** assesses workmanship or a claimed outcome.
+- **Repairer:** restores the item or determines that repair is not viable.
+
+These are analytical roles only. They need not correspond to separate people, and the list does not establish a magical chain of command. In a small workshop one person may source, make, inspect, and repair; in a larger production network those functions may be distributed.
+
+#### B4. Economic and social pressures
+
+- **Payment:** Is the worker paid for time, materials, expertise, successful delivery, or ongoing service? Do not assume one model.
+- **Quality dispute:** A client may claim the item failed, while the worker argues that the object was misused, the request was unclear, or the claimed effect was never guaranteed.
+- **Material substitution:** A shortage or price increase forces a choice between delay, a different material, or declining the commission. Whether substitution affects a claimed magical role remains unknown.
+- **Apprenticeship and access:** A learner may be trusted with ordinary tasks before being taught sensitive or difficult operations; alternatively, knowledge may be openly shared or collaborative. Do not assume secrecy, guild control, or a formal academy.
+- **Repair versus replacement:** The worker may recommend repair for cost or material reasons even when a client expects a complete replacement. Repairability and alleged magical continuity are separate questions.
+- **Liability and reputation:** A poor outcome may damage the worker's reputation even when the cause is uncertain. Accusations should be represented as social claims, not automatically as proof of fraud or magical sabotage.
+- **Migration and trade:** Workers, techniques, and materials may move between settlements, but movement does not automatically establish a unified professional culture or shared magical mechanism.
+
+#### B5. Ordinary skill versus magical knowledge
+
+For every proposed craft practice, maintain two parallel records:
+
+**Ordinary craft record:** materials, tools, production steps, safety, durability, quality criteria, repair methods, training, labour time, supply chain, and known defects.
+
+**Claimed magical-practice record:** who claims a magical action is involved; what action is described; whether it is performed by maker, user, or another participant; what effect is claimed; what has actually been observed; whether the claim is disputed; and what remains unknown.
+
+Do not allow a magical claim to obscure ordinary craft expertise. Conversely, do not assume that a practice is non-magical merely because much of its work resembles familiar craft.
+
+#### B6. Story-use tests
+
+A successful version should support scenes involving a rushed commission, a learner's first supervised task, a supplier delivering inferior material, a client who cannot afford a repair, a worker refusing to promise an outcome, or a dispute after an item breaks. The craft worker should have practical expertise and economic pressures even when the supernatural claim remains unsettled.
+
+### Comparison: why A and B should remain distinct
+
+- Prototype A is organised around **recurring responsibility and care**. Its central questions are who maintains, who notices, who takes over, and how the task fits into shared life.
+- Prototype B is organised around **production, assessment, and service**. Its central questions are who makes, who pays, what counts as good work, and who bears responsibility when something goes wrong.
+- They can intersect: a household may maintain an item made by a craft worker, commission a repair, or disagree with the worker's explanation. The overlap should be modelled through roles and context rather than forcing both into one category.
+- Neither prototype requires a confirmed magical effect. Both remain useful for building ordinary social and economic life even while the supernatural question is unresolved.
+
+### Lead's current assessment
+
+Prototype A is the best first narrative test because it starts with recurring obligations and can be shown in an ordinary domestic scene without requiring a defined magic system. Prototype B should follow closely because it exposes the wider material economy and the relationship between skill, claims, payment, and accountability. Neither should be canonised until an actual Osmerran instance is developed against established geography, culture, economy, and evidence.
+
+No Owner decision is required by these prototypes. They do not create a household custom, craft profession, magical object, actual bearer, magical effect, material rule, or institution. They remain research-led PROPOSALS. The established magic scope and the boundary around the unknowable older system are unchanged.
