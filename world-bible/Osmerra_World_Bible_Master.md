@@ -139,13 +139,7 @@ See Section B — Eastern Gulf arrangement and dimensions for the authoritative 
 
 ### Narrows global ocean-system connection
 
-**Status:** WORKING
-
-**Depends on:** Final Narrows route, ocean identity, and the physical relationship between the Narrows, Inner Sea, and Gate.
-
-**Reasoning:** The Narrows opens from the Eastern Gulf into the Inner Sea, so the Gulf and Inner Sea are part of one connected water system through the Narrows. This is a restatement of the existing connection, not an independent resolution of the wider ocean route. It does not establish a direct connection to the open Eastern Ocean, equate the Outer Ocean with the Eastern Ocean, specify the Gate's receiving water, or resolve the physical relationship between the Gate and Narrows. The Eastern Gulf's existing no-direct-outlet-to-the-open-Eastern-Ocean constraint remains unchanged.
-
-**Provenance:** Lead decision under delegated authority; 28 Nov 2026.
+This phrase was removed as a separate status-bearing decision because it merely restated the already established Narrows–Eastern Gulf–Inner Sea connection. It does not resolve the wider ocean route. See “Eastern Gulf arrangement and dimensions” and “Earlier Southern Ocean and Eastern Ocean connection conflict.”
 
 ### Earlier Southern Ocean and Eastern Ocean connection conflict
 
