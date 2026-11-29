@@ -43,6 +43,7 @@ check(page.includes("not yet approved"), "Public Map Room must disclose candidat
 check(page.includes("osmerra-terrain.glb"), "Public Map Room must load the Blender-generated GLB.");
 check(workflow.includes("scripts/blender/build_osmerra_scene.py"), "Pages workflow must generate the Blender GLB.");
 check(workflow.includes("test -s _site/assets/models/osmerra-terrain.glb"), "Pages workflow must verify the generated GLB exists.");
+check(workflow.includes("test -s _site/assets/models/osmerra-terrain.blend"), "Pages workflow must verify the editable Blender project exists.");
 
 if (failures.length) {
   console.error("GEOGRAPHIC CONSTRAINT VALIDATION FAILED");

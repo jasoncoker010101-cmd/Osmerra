@@ -19,6 +19,7 @@ def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", default="_site/assets/models/osmerra-terrain.glb")
+    parser.add_argument("--blend-output", default="_site/assets/models/osmerra-terrain.blend")
     return parser.parse_args(argv)
 
 
@@ -205,7 +206,35 @@ def make_ocean():
     return obj
 
 
-def build_scene(output):
+def add_blender_studio_rig(scene):
+    scene.render.resolution_x = 1800
+    scene.render.resolution_y = 1200
+    scene.render.resolution_percentage = 100
+    bpy.ops.object.camera_add(location=(15.5, -18.5, 17.0))
+    camera = bpy.context.object
+    camera.name = "Atlas preview camera"
+    target = Vector((0.0, 0.0, 0.45))
+    camera.rotation_euler = (target - camera.location).to_track_quat("-Z", "Y").to_euler()
+    camera.data.lens = 52
+    scene.camera = camera
+
+    def area_light(name, location, energy, color, size):
+        bpy.ops.object.light_add(type="AREA", location=location)
+        light = bpy.context.object
+        light.name = name
+        light.data.energy = energy
+        light.data.color = color
+        light.data.shape = "DISK"
+        light.data.size = size
+        light.rotation_euler = (target - light.location).to_track_quat("-Z", "Y").to_euler()
+        return light
+
+    area_light("Warm key · sunset", (-9, -8, 16), 3200, (1.0, .78, .54), 11)
+    area_light("Cool fill · ocean bounce", (10, 8, 12), 2100, (.48, .72, 1.0), 13)
+    area_light("Rim · highland edge", (-2, 14, 10), 2400, (1.0, .86, .68), 9)
+
+
+def build_scene(output, blend_output):
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete(use_global=False)
     for block in bpy.data.materials:
@@ -222,26 +251,39 @@ def build_scene(output):
         make_coastline(name + " · shore edge", poly, .015, coast, .018)
     make_coastline("GREAT CONTINENT · schematic coast edge", OUTLINE, .018, coast, .032)
 
-    # Camera and lights are intentionally omitted from the GLB; the web viewer
-    # supplies responsive camera controls and a tablet-friendly lighting rig.
+    # The editable .blend includes a studio camera and lighting rig. The web GLB
+    # omits them because the browser supplies responsive camera controls.
+    add_blender_studio_rig(scene)
     os.makedirs(os.path.dirname(os.path.abspath(output)), exist_ok=True)
+    os.makedirs(os.path.dirname(os.path.abspath(blend_output)), exist_ok=True)
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(blend_output))
+
     bpy.ops.object.select_all(action="SELECT")
     bpy.context.view_layer.objects.active = terrain
-    bpy.ops.export_scene.gltf(
-        filepath=os.path.abspath(output),
-        export_format="GLB",
-        export_apply=True,
-        export_texcoords=True,
-        export_normals=True,
-        export_colors=True,
-        export_materials="EXPORT",
-        export_cameras=False,
-        export_lights=False,
-    )
+    operator = bpy.ops.export_scene.gltf
+    available = {prop.identifier for prop in operator.get_rna_type().properties}
+    options = {
+        "filepath": os.path.abspath(output),
+        "export_format": "GLB",
+        "export_apply": True,
+        "export_texcoords": True,
+        "export_normals": True,
+        "export_materials": "EXPORT",
+        "export_cameras": False,
+        "export_lights": False,
+    }
+    if "export_colors" in available:
+        options["export_colors"] = True
+    elif "export_vertex_color" in available:
+        options["export_vertex_color"] = True
+    # Blender changes exporter options between releases. Only pass properties
+    # supported by the installed Blender/glTF exporter version.
+    operator(**{key: value for key, value in options.items() if key in available})
+    print("OSMERRA_BLEND_OUTPUT=" + os.path.abspath(blend_output))
     print("OSMERRA_GLB_OUTPUT=" + os.path.abspath(output))
     print("OSMERRA_GEOGRAPHY_STATUS=PROPOSAL_UNVERIFIED")
 
 
 if __name__ == "__main__":
     args = parse_args()
-    build_scene(args.output)
+    build_scene(args.output, args.blend_output)
