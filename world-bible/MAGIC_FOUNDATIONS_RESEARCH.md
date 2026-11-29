@@ -892,3 +892,110 @@ A successful version should support scenes involving a rushed commission, a lear
 Prototype A is the best first narrative test because it starts with recurring obligations and can be shown in an ordinary domestic scene without requiring a defined magic system. Prototype B should follow closely because it exposes the wider material economy and the relationship between skill, claims, payment, and accountability. Neither should be canonised until an actual Osmerran instance is developed against established geography, culture, economy, and evidence.
 
 No Owner decision is required by these prototypes. They do not create a household custom, craft profession, magical object, actual bearer, magical effect, material rule, or institution. They remain research-led PROPOSALS. The established magic scope and the boundary around the unknowable older system are unchanged.
+
+
+---
+
+## Second Worldbuilder review reconciliation — ordinary-life prototypes (2026-11-28)
+
+### Lead assessment
+
+The review is accepted in its central methodological corrections. It does not establish any new Osmerran custom, magical effect, bearer, medical system, institution, or prevalence rate. The following refinements improve the research model without turning the analytical framework into in-world ontology.
+
+### 1. Revised analytical framework
+
+Retain the three core analytical questions, but do not treat every useful field as a fourth or fifth equivalent dimension.
+
+**Core analytical dimensions (non-exclusive):**
+
+1. **Locus / bearer question:** person, creature, object, place, other entity, unknown, or not applicable. A candidate focus is not automatically a bearer.
+2. **Relational configuration:** custodial, addressive, cooperative, direct, or another evidenced relationship. These are provisional descriptors, not schools or universal types.
+3. **Activity / operation:** describe the action in plain language. Activities may overlap and should not be forced into a mutually exclusive taxonomy. Crafting, preparing, maintaining, repairing, identifying, diagnosing, protecting, and teaching are useful search terms, but they do not all describe the same logical kind of action. Observing may be an evidence-gathering method rather than a magical operation.
+
+**Cross-cutting context fields:**
+
+- **Participant scale:** individual, pair, household, work group, neighbourhood, wider community, network, or other. Collective belongs here, not beside custodial/addressive/cooperative as a relationship type.
+- **Participant and task roles:** for example maker, caretaker, learner, assistant, operator, commissioner, inspector, recipient/target, and candidate bearer. Roles may be combined or distributed; labels do not establish professions or ranks.
+- **Time and rhythm:** one-off, repeated, periodic, seasonal, life-stage, emergency, continuous, interrupted, or unknown. These are descriptive possibilities, not established Osmerran calendars or requirements.
+- **Setting and material conditions:** household, workshop, route, public space, landscape, transport, available labour, materials, weather, cost, access, and other relevant circumstances.
+- **Access and participation:** assess separately for each person and role: capacity, training/knowledge, opportunity/resources, permission/authorization, competence/reliability, recognition, and attribution. Use values such as required, helpful, irrelevant, contested, or unknown only when evidence supports them. Do not assume the same access pattern for every practice.
+- **Epistemic record:** preserve the distinctions below.
+
+### 2. Epistemic record for all prototypes
+
+For any event or claimed practice, record separately:
+
+1. **Observation:** what a witness or record actually reports, including time, place, conditions, and uncertainty.
+2. **Ordinary explanations:** relevant material, environmental, social, physiological, and other non-magical possibilities. Do not assume they are exhaustive or automatically correct.
+3. **Medical or other specialist assessment:** only where the case calls for it; record who made the assessment, what evidence and methods they used, and its limits.
+4. **Divinatory or interpretive practice:** a method by which participants seek meaning or guidance. Its existence does not prove that it reveals a cause.
+5. **Attributed magical detection or explanation:** who claims that magic was detected or involved, by what stated method, and whether others dispute it.
+6. **Actual cause:** the authorial/worldbuilding answer, if established at all. It may remain unknown. Do not let a character's confidence, a ritual's social authority, or an apparent correlation silently fill this field.
+
+Keep a further distinction between an observed effect and its cause: a change may be real while its explanation remains uncertain. Conversely, a sincere attribution does not establish that the reported effect occurred.
+
+### 3. Prototype relationships and revisions
+
+**A — Household upkeep and shared responsibility:** retain as the first development target. Its distinctive organising unit is recurring household responsibility and the distribution of care labour, not a particular magic operation. Recurrence does not imply that neglect causes a supernatural penalty. A household may maintain something for practical, social, inherited, aesthetic, or disputed reasons even when no magical effect is established.
+
+**B — Craft, preparation, and repair:** retain as the second target, closely linked to A. It is organised around production, material expertise, service, inspection, and accountability rather than around an occupation that must exist in every society. A craft worker may be a maker, repairer, or adviser without being a magical practitioner. Keep ordinary workmanship and any claimed magical operation in parallel records.
+
+**C — Diagnosis, identification, and response:** retain as an epistemic and decision-making scaffold, not as a presumed magical profession or universal power. It is the most assumption-sensitive prototype because it can accidentally imply that magic is detectable, that a reliable diagnostic method exists, or that a single medical system has been established. No such assumptions are authorised. Medical knowledge, ordinary observation, divination, attributed magical detection, and actual causal knowledge remain distinct. No Osmerran medical system is settled by this research.
+
+**D — Place, route, and community practice:** retain, but clarify that it is organised around spatial access, movement, memory, jurisdiction, and shared use—not merely a larger version of A. It can overlap with household and craft practices. Begin with ordinary, non-magical possibilities such as routes, boundary knowledge, work access, meeting places, and local memory. A place's importance or repeated use does not make it a bearer or sacred site.
+
+The prototypes are not four mutually exclusive branches. They are four lenses for designing situations. A single story situation may involve all four.
+
+### 4. Additional ordinary-life research questions
+
+Add these as prompts for future research and story testing, not as claims that these situations occur in Osmerra:
+
+- **Children and learning:** who teaches, who is allowed to participate, how mistakes are interpreted, and whether a child can learn a task without sharing an adult's explanation. Do not invent magical tests or assume children manifest capacity in a special way.
+- **Older people and continuity:** what happens when an experienced person can no longer perform or remember a task; how testimony, records, demonstration, and substitutes are weighed. Do not make age a proxy for magical power or authority.
+- **Neighbours and mutual aid:** borrowing, lending, shared labour, informal help, disputes, and unequal ability to pay. Do not presume all communities are cooperative or that all help is free.
+- **Travellers and transport workers:** portable responsibilities, cargo care, route knowledge, temporary lodging, delays, and the limits of maintaining a practice away from home. Porters, boat crews, traders, and other occupations are candidate research subjects, not established magical roles.
+- **Household life events:** birth, illness, death, inheritance, separation, relocation, food storage, and changes in household membership. These are social contexts to investigate; no rites or magical effects are implied.
+- **Resource inequality:** what happens when people lack time, money, materials, mobility, access to a specialist, or the ability to take time away from work.
+- **Environmental disruption:** floods, storms, seasonal work, damaged routes, and material shortages. Use established Osmerran geography and climate only; do not invent a regional practice to illustrate them.
+
+### 5. Social consequences to test
+
+For each developed example, ask who performs and benefits from the labour; who pays; who can refuse; who controls materials and access; how knowledge is transmitted; whose explanation is treated as authoritative; who bears the cost of failure; whether obligations are inherited, negotiated, or voluntary; and whether reputation or legal claims follow from disputed outcomes.
+
+Investigate labour, wealth, education, authority, law, care, trade, access, reputation, and conflict as separate social questions. No particular answer is yet established. Do not presume guilds, secret societies, state licensing, religious offices, or universal regulation.
+
+### 6. Innate and learned access — safeguard
+
+The Owner-established premise remains that magic can be innate and learned. It does not determine how any individual practice works.
+
+For every future case, assess person-by-person and role-by-role whether capacity, training, opportunity, permission, competence, recognition, or attribution is required, helpful, irrelevant, contested, or unknown. Keep a person who may have capacity but does not practise distinct from a person who performs supporting work without any established capacity. Do not assume that every participant needs capacity, that every learner has it, or that recognition proves it. These are open possibilities for case analysis, not established access rules.
+
+### 7. Source audit and bounded additions
+
+- **Stephen Graham and Nigel Thrift, “Out of Order: Understanding Repair and Maintenance,” *Theory, Culture & Society* 24(3) (2007): 1–25, DOI 10.1177/0263276407075954.** Bibliographic details confirmed against the publisher and university repository records. The article examines repair and maintenance in modern urban/infrastructural systems, particularly communications/electricity and automobility. It supports attention to breakdown, often-invisible maintenance labour, and the politics of repair; it is not a study of household magic or a universal model of repair.
+- **Andrew L. Russell and Lee Vinsel, “After Innovation, Turn to Maintenance,” *Technology and Culture* 59(1) (2018): 1–25, DOI 10.1353/tech.2018.0004.** Bibliographic details confirmed against PubMed and university research records. It is a peer-reviewed journal article, not merely a hosted essay. It supports the historiographical and social importance of maintenance; it does not establish a particular craft economy for Osmerra.
+- **Steve Hindle, “Beating the Bounds of the Parish: Order, Memory, and Identity in the English Local Community, c. 1500–1700,” chapter 11 in *Defining Community in Early Modern Europe*.** The Huntington-hosted chapter is a bounded case study of English parish perambulations. It supports examining boundary knowledge, intergenerational memory, local identity, disputes, participation, and the relationship between oral custom and written records. The chapter itself describes Rogationtide processions as religious as well as customary; it must not be simplified into a purely secular walking exercise. Its discussion of the phrase “beating the bounds” notes a later-sixteenth-century attestation, while the history of Rogationtide perambulations is older. Do not repeat unsourced popular claims about Anglo-Saxon origins or pain as a universal memory technique. The chapter is one historical setting, not a template for Osmerran routes or community practice.
+- **Arthur Kleinman, Leon Eisenberg, and Byron Good, “Culture, Illness, and Care: Clinical Lessons from Anthropologic and Cross-Cultural Research,” *Annals of Internal Medicine* 88(2) (1978): 251–258, DOI 10.7326/0003-4819-88-2-251; and Arthur Kleinman, “Concepts and a Model for the Comparison of Medical Systems as Cultural Systems,” *Social Science & Medicine* 12 (1978): 85–93, DOI 10.1016/0160-7987(78)90014-5.** These are medical-anthropological frameworks for understanding illness experience, explanatory models, and healthcare systems. The familiar eight questions are a clinical elicitation tool, not a universal taxonomy of belief or a method for discovering objective causes. They can help prompt attention to differences among patient, family, and practitioner accounts, but should not be mechanically applied to every magical or non-medical event.
+- **Elizabeth Lynch and Douglas Medin, “Explanatory Models of Illness: A Study of Within-Culture Variation,” *Cognitive Psychology* 53(4) (2006): 285–309, DOI 10.1016/j.cogpsych.2006.02.001.** Bibliographic details confirmed against PubMed. The study compares causal models elicited from specific American participant groups about heart attack and depression. It supports caution against assuming one explanatory model per culture; its sample and subject matter are bounded and do not justify generalising to all cultures or to Osmerra.
+
+The review's source list is useful but uneven in evidentiary level: publisher and indexed bibliographic records are stronger for citation verification than secondary summaries; the Huntington chapter is a scholarly historical case study; the popular-history pages and Wikipedia are not needed to substantiate the main argument. No source demonstrates supernatural efficacy. The earlier dossier bibliography remains in place; this audit adds bounded qualifications rather than replacing the prior source base.
+
+### 8. Continuity safeguards
+
+- The non-person-bearer possibility applies to magic alone, not murim or cultivation. A body-centred medical or diagnostic example must not silently become a murim/cultivation practice.
+- A creature potentially bearing magic is not thereby a product of magical evolution. Biological phylogeny, individual transformation, and magical interaction remain separate.
+- A maintained or repaired object is not thereby an artefact of the older system. Do not infer an ancient origin, maker, mechanism, or continuity.
+- No real-world analogy establishes an Osmerran bearer, effect, custom, route practice, profession, medical institution, or social rule.
+
+### 9. Lead decision and next sequence
+
+No Owner decision is required to continue this research. The question of how common ordinary people's contact with magic is genuinely important, but it is not necessary to answer before developing a single household case. The Lead will first create a clearly labelled prevalence hypothesis only when enough concrete examples exist to compare; any eventual world-level distribution proposal will be presented with its evidence and consequences for Owner veto, rather than smuggled in through a prototype.
+
+Development order:
+1. Build one household case as a non-canon design study, with an unspecified candidate focus and no assumed neglect penalty.
+2. Connect a repairer or craft worker to that household case, without presuming the worker is a magical practitioner.
+3. Use the case to test ordinary observation, medical assessment where relevant, attribution, and unresolved cause; do not settle Osmerra's medicine.
+4. Develop a separate place/route case only after grounding it in established geography, land use, and settlement records.
+5. Return to nonhuman co-practice only when creature behaviour and ecology provide a sound basis.
+
+No status-bearing Master Bible entry is changed by this review. The existing magic CANON decisions, separate bestiary decision on optional individual transformation chains, and unknowability of the older system remain unchanged. All prototypes remain PROPOSALS or research scaffolds.
