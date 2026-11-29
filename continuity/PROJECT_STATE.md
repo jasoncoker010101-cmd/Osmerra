@@ -1,11 +1,11 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `9035c1a09a023feee09f32a2c02e9cad40bf5c10`, blob SHA `c082b0cf22827d2a47c667f7184733c6d93e2d10`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `d51f06aae000dc59d6ebb462eaff0244d78143ac`, blob SHA `61863e931bf6c2a99ccad6977c936c56c2e204da`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The current Master Bible reconciliation records 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. Historical counts elsewhere in the document are retained as dated audit records, not current totals.
+- The current Master Bible reconciliation records 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED. Historical counts elsewhere in the document are retained as dated audit records, not current totals.
 - All 102 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
@@ -13,8 +13,8 @@
 - The Gulf East watershed divide and the westward–southward watershed divide remain unapproved PROPOSAL entries.
 - River Mouth Port river classification remains OPEN. A possible southward-system placement is explicitly conditional and unapproved; it does not establish a fourth drainage system.
 - The Inner Sea dimensions remain PROPOSAL, not approved measurements.
-- The Inner Sea water balance is WORKING: evaporation generally exceeds freshwater replacement. This is qualitative only; no numerical deficit, salinity value, evaporation rate, or detailed circulation pattern has been established. The Eastern Gulf annual net-balance sign remains OPEN. In the combined Inner Sea–Eastern Gulf budget, Narrows exchange cancels as an internal transfer; a Gulf deficit would add to the combined requirement, while a Gulf surplus would offset part of the Inner Sea's qualitative deficit.
-- The Gate's two-layer exchange is WORKING: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. Speeds, exchange rates, channel distribution, and detailed circulation remain unspecified.
+- The Inner Sea water balance is WORKING: evaporation generally exceeds freshwater input (direct precipitation plus river inflow). This is qualitative only; no numerical deficit, salinity value, evaporation rate, or detailed circulation pattern has been established. The Eastern Gulf annual net-balance sign and the combined system's annual sign remain OPEN. Narrows exchange cancels as an internal transfer in the combined budget. The combined volume equation includes storage change; the steady-storage balance is conditional. A Gulf deficit would add to the combined net external requirement, while a Gulf surplus would reduce it and may outweigh the Inner Sea's local deficit.
+- The Gate's two-layer exchange is WORKING: surface water flows inward toward the Inner Sea, while deeper water returns outward through the Gate. These are gross layer directions, not proof of net inward Gate exchange. Speeds, exchange rates, channel distribution, net exchange, and detailed circulation remain unspecified.
 - The Narrows opens from the Eastern Gulf into the Inner Sea. The former 5b phrase describing a shared global ocean system was removed as a redundant status-bearing decision; it did not independently resolve an ocean route.
 - The Southern Ocean/Eastern Ocean connection conflict remains OPEN. Direct connection statement 5a is not established; statement 5b does not resolve the open-ocean route. The Gate's receiving water, Outer Ocean identity, and physical Gate–Narrows relationship remain unresolved.
 - The Eastern Gulf remains connected to the Inner Sea only through the Narrows and has no direct outlet to the open Eastern Ocean.
