@@ -35,10 +35,19 @@ jobs:
           npm --version
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
+      - name: Install Blender for the 3D atlas build
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes blender
+          blender --version
       - name: Validate master data
         run: npm run validate
       - name: Build static site and search index
         run: npm run build
+      - name: Generate the candidate terrain GLB with Blender
+        run: |
+          blender --background --factory-startup --python scripts/blender/build_osmerra_scene.py -- --output _site/assets/models/osmerra-terrain.glb
+          test -s _site/assets/models/osmerra-terrain.glb
       - name: Verify generated site
         run: |
           npm run check:links
@@ -47,6 +56,7 @@ jobs:
           test -f _site/pagefind/pagefind.js
           test -f _site/search/index.html
           test -f _site/index.html
+          test -s _site/assets/models/osmerra-terrain.glb
           grep -q 'href="/Osmerra/assets/css/site.css"' _site/index.html
           grep -q 'href="/Osmerra/lore/"' _site/index.html
       - name: Upload GitHub Pages artifact
