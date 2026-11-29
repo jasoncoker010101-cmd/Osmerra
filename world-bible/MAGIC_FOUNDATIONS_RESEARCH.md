@@ -173,3 +173,145 @@ These are research dimensions, not a proposed universal magic system. A single p
 - Singh, Manvir. 2018. “The Cultural Evolution of Shamanism.” *Behavioral and Brain Sciences* 41, e66. https://doi.org/10.1017/S0140525X17001893
 
 These sources inform questions about expertise, knowledge, learning, and social organization. None verifies supernatural abilities in the real world or determines how magic functions in Osmerra.
+
+
+## Second Worldbuilder review reconciliation — expanded analytical framework (2026-11-28)
+
+### Review disposition
+
+The Second Worldbuilder's critique is accepted with refinements. These are research-method changes only. The Owner's established decision remains that magic can be both innate and learned. No specific meaning of "innate," access mechanism, bearer, locus, magic tradition, or supernatural effect is newly established.
+
+### 1. Do not treat "innate" as one scientific property
+
+Comparative biology and philosophy of biology show that "innate" has been used for several different properties. Mameli and Bateson identify multiple proposed definitions and argue that the term can conflate distinct constructs, including developmental robustness, evolutionary history, genetic contribution, and development without particular forms of learning. Griffiths, Machery, and Linquist also examine the vernacular concept and its association with ideas of inner nature and heredity.
+
+For Osmerra research, do not use "innate" as shorthand for "genetically inherited." Record the exact proposed meaning, if known:
+- present at birth;
+- develops without a specified form of learning;
+- biologically inherited;
+- developmentally robust under varying conditions;
+- widespread within a population or species;
+- another clearly specified meaning;
+- unknown.
+
+These are not a universal checklist and need not occur together. Some may not apply to a supernatural phenomenon at all. The Owner's word "innate" remains CANON at the broad level, while its operational meaning remains OPEN.
+
+### 2. Treat innate and learned as non-exclusive analytical axes
+
+Do not put innate and learned at opposite ends of a single scale. "Both" may describe several different relationships, which remain possibilities rather than established Osmerra mechanics:
+- an inherent capacity that requires learned control or technique;
+- a learned practice that depends on an inherent susceptibility or capacity;
+- a capacity acquired during life that still requires further learning;
+- distinct innate and learned routes that produce similar observable outcomes;
+- combinations not captured by these examples.
+
+Use "mixed" only with a description of the relationship. Do not infer that every practitioner combines both routes or that all magic follows one pattern.
+
+### 3. Separate individual development from cross-person transmission
+
+- **Development:** changes within one individual over their lifetime, including practice, maturation, experience, injury, recognition, or other relevant events where evidence supports them.
+- **Transmission:** movement of knowledge, techniques, claims, practices, or capacities between people or generations.
+
+Learning need not be intentional instruction. Lave and Wenger's account of legitimate peripheral participation treats learning as participation in social practice, not simply a teacher delivering lessons. Their work is a theoretical account informed by particular apprenticeship cases; it is not a universal model of all learning. Also consider observation, imitation, participation, experimentation, oral transmission, texts, material practice, and independent discovery as research questions, not assumed Osmerra methods.
+
+### 4. Split capacity, opportunity, permission, recognition, and attribution
+
+Do not use "access" as a single field. Ask separately:
+- **Capacity:** can the person or relevant entity produce the effect?
+- **Opportunity:** do they have the conditions, knowledge, tools, time, or circumstances required to attempt it?
+- **Permission/authorization:** are they allowed to practise under a relevant social or institutional rule?
+- **Recognition:** do others identify them as capable or as a practitioner?
+- **Attribution:** when an effect occurs, who or what is believed to have caused it, and what evidence supports that attribution?
+
+Recognition and attribution are epistemic/social matters, not proof of objective capacity or causation. A community may correctly identify a capability, misidentify it, or lack the means to know.
+
+### 5. Add epistemic layers for real effects in a fantasy setting
+
+Real-world anthropology often studies what people believe and do without affirming the supernatural causal claims in those accounts. Osmerra has an author-established premise that magic is real, so the method must not accidentally reduce every magical effect to belief or symbolism.
+
+For each reported event, distinguish:
+1. **Event record:** what was observed, by whom, when, where, and under what conditions?
+2. **Effect assessment:** what changed, and how securely can that change be established in-world?
+3. **Causal attribution:** who or what is said to have caused it?
+4. **In-world explanation:** what do practitioners, witnesses, institutions, or scholars think happened?
+5. **Lead assessment:** what can the authorial worldbuilding record actually establish, and what remains unknown?
+
+An objectively real effect does not make every witness's attribution or explanation correct. Conversely, a mistaken explanation does not mean the event itself did not occur. Keep attributed interpretations distinct from established setting facts.
+
+### 6. Add locus, agent, medium, target, and context as separate questions
+
+The original framework risked assuming an individual practitioner. Add a neutral causal-structure inquiry:
+- **Locus/bearer:** where or in what is the relevant capacity or property located, if it has a location?
+- **Agent:** is there an acting person or entity, or is agency unclear?
+- **Medium/instrument:** are objects, substances, words, gestures, places, bodies, or other things involved?
+- **Target/recipient:** what or whom does an effect act upon?
+- **Context/conditions:** what surrounding circumstances are relevant?
+
+These categories must not be collapsed. An object involved in an effect is not automatically its bearer or cause; a place where an effect occurs is not automatically its source. Non-person bearers remain OPEN, not established.
+
+### 7. Add plurality and classification
+
+Do not assume that "magic" is one unified natural category in Osmerra. It may be an umbrella term, a family of related practices, an outsider classification, a scholarly convenience, or a category with different meanings across cultures. The Owner has established magic as one of the three named descendant traditions, but that does not prove all phenomena called magic share one mechanism, access rule, or internal taxonomy.
+
+Record who uses a category, in what context, and whether practitioners recognize it. Distinguish an in-world classification from the Lead's analytical grouping.
+
+### 8. Add social regulation and legitimacy
+
+Keep these separate from objective capacity:
+- formal rules and informal norms;
+- recognized authority to teach or practise;
+- sanctions and enforcement;
+- disputes over legitimate practice;
+- public, private, restricted, or contested knowledge;
+- differences between law, custom, institutional policy, and practitioner ethics.
+
+Do not assume regulation exists, or that it is uniform across regions or traditions.
+
+### 9. Historical comparison: use with explicit limits
+
+- **Azande ethnography:** Evans-Pritchard's 1937 account describes Azande witchcraft as an inherited bodily substance, distinguished from learned sorcery and other practices. This is useful as an example of an emic model that distinguishes an allegedly inherited capacity from learned technique. It is a historically situated colonial-era ethnography and reports Azande understandings; it does not establish the biological or supernatural truth of those claims, nor a universal African model. Do not transplant its categories or social rules into Osmerra.
+- **Situated learning:** Lave and Wenger's 1991 work examines learning through participation in communities of practice, including apprenticeship cases. It helps prevent the assumption that learning always means formal classroom-style instruction. Its model is influential but not a universal explanation of every kind of learning.
+- **Material and sensory practice:** Novellino's 2009 study of Batak ritual practice examines how objects, words, sounds, gestures, and environmental relations are understood by participants. It cautions against imposing a single outsider explanation of how ritual objects work. It does not establish supernatural efficacy in the real world or a rule for Osmerra.
+
+### 10. Revised working structure
+
+Use four linked layers, with cross-cutting fields:
+
+**Individual and developmental**
+- capacity and its precisely stated meaning;
+- development and life-course variation;
+- competence, reliability, and limits;
+- individual differences.
+
+**Social and institutional**
+- learning and transmission;
+- recognition and attribution by communities;
+- opportunity and permission;
+- distribution, regulation, legitimacy, and disputes.
+
+**Epistemic and causal**
+- event and effect records;
+- evidence quality and uncertainty;
+- in-world explanations and competing interpretations;
+- authorial status of each claim;
+- locus, agent, medium, target, and context.
+
+**Classification and historical change**
+- plurality of practices grouped as "magic";
+- practitioner and outsider terminology;
+- regional and historical variation;
+- continuity, adaptation, loss, and rediscovery.
+
+Every field may be unknown, disputed, context-specific, or not applicable. This framework is a diagnostic tool, not a required checklist that every magic practice must fill.
+
+### Additional references
+
+- Mameli, Matteo, and Patrick Bateson. 2011. "An Evaluation of the Concept of Innateness." *Philosophical Transactions of the Royal Society B* 366(1563): 436–443. https://doi.org/10.1098/rstb.2010.0174
+- Griffiths, Paul, Edouard Machery, and Stefan Linquist. 2009. "The Vernacular Concept of Innateness." *Mind & Language* 24: 605–630. https://doi.org/10.1111/j.1468-0017.2009.01376.x
+- Lave, Jean, and Etienne Wenger. 1991. *Situated Learning: Legitimate Peripheral Participation*. Cambridge University Press. https://doi.org/10.1017/CBO9780511815355
+- Evans-Pritchard, E. E. 1937. *Witchcraft, Oracles and Magic among the Azande*. Clarendon Press. Smithsonian Libraries catalogue: https://www.si.edu/object/witchcraft-oracles-and-magic-among-azande-e-e-evans-pritchard-foreword-professor-c-g-seligman%3Asiris_sil_24382
+- Novellino, Dario. 2009. "From 'Impregnation' to 'Attunement': A Sensory View of How Magic Works." *Journal of the Royal Anthropological Institute* 15: 755–776. https://doi.org/10.1111/j.1467-9655.2009.01583.x
+
+### Owner decisions
+
+No additional Owner decision is required at this stage. The meaning of "innate" and whether anything other than persons can bear a magical capacity remain OPEN. Defer these questions until a concrete, evidence-informed proposal makes a decision useful. The broad Owner-established premise that magic can be both innate and learned remains unchanged.
