@@ -422,3 +422,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Recorded the Owner's Pokédex-style website vision: a searchable naturalist encyclopedia with reference images, detailed descriptions, incomplete records, disputed sightings, and mysteries. Creature design precedes catalogue population; reference artwork is not evidence of a trait or sighting.
 - Linked both companion documents from the Master Bible's magic/creature section and recorded them in Project State. No status-bearing entry changed status. Overall completion remains approximately 30%; research documentation alone does not justify counting the project as 35% complete.
 - Companion commits: magic dossier `037a01a8c4ece61129d8f12bfdcff1bdd06c917b`; creature/bestiary framework `dcf3d92437d5dfbb00623d4fe68ca0d3545e71ca`. Project State commit: `d28711501754dea6673443be585b4df38d36ce42`.
+
+
+2026-11-28 — Independent Second Worldbuilder review and reconciliation
+
+- Reviewed Perplexity's independent critique of the magic foundations, creature-evolution framework, and naturalist bestiary.
+- Corrected unsupported wording that called all three traditions “learned”; the Master Bible establishes named traditions and shared descent, not their learning/access model. Learning and transmission remain open questions.
+- Added separate bestiary documentation for biological phylogeny across generations and individual development/transformation. A Pokédex-style transformation chain must never be mistaken for a species ancestry tree.
+- Added adaptationism safeguards and identified historical case studies for practical magic, curse tablets, and magical manuscripts as future comparative research. These do not establish Osmerra-specific rules.
+- Clarified that evidence of social learning, experimental imitation, and claims of culture require different evidentiary standards. No species, mechanics, or status-bearing worldbuilding facts were added.
+- No Owner-level decision was necessary; a transformation-chain display remains optional rather than assumed. Overall completion remains approximately 30%.
