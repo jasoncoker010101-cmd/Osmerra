@@ -371,3 +371,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added a documentation rule distinguishing objective in-world rules, in-world beliefs, game depictions, and Lead inference/proposals; also record discipline/phenomenon/practice/interface type and leave unsupported source, cost, limits, compatibility, and regional distribution unresolved.
 - No status changes; no Owner decision requested because existing records support these clarifications. Provenance remains identified as recovered from prior-session summaries, with original source not independently checked.
 - Master Bible commit: `20bd4c05e99b0f1f3adaf5b776a785e2b1d3b226` (blob `b6c494e85bd15121cff95eba5cf3d686823af3c1`). Project State sync: `101825611fe2d4b984b8f887323ab9dc30a28388` (blob `a2e0472ebd447f0dbf2e0837699141f17ce69a51`).
+
+
+## 2026-11-28 — Owner clarification: the older system's exact nature is unknowable
+
+- The Owner clarified that the older system is like the Big Bang in one specific respect: its existence is known, but its exact original nature cannot realistically be known.
+- Recorded this as a deliberate epistemic boundary rather than a missing source that research or document recovery is expected to solve. Partial evidence, surviving effects, and descendant traditions may support limited inferences, but the whole original system cannot be reconstructed with certainty.
+- Explicitly prevented the analogy from implying a cosmic creation event, explosion, origin of Osmerra, or any particular ontology such as a power source, unified energy, natural law, technology, discipline, institution, or imposed mechanism.
+- Clarified that the shared descent applies to the recorded learned tradition categories—magic, martial arts/murim, and cultivation. Dungeon/hunter practices and RPG-like structures remain related but distinct categories; creature evolution remains separately documented.
+- The present-day mechanisms, compatibility, boundaries, regional distribution, and exact divergence of the descendant traditions remain unresolved. The older system's relationship to the shattered ancient civilization remains unresolved.
+- No status-bearing entry changed status. This records an Owner clarification and does not create a new power-system mechanic.
