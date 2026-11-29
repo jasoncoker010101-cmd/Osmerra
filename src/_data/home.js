@@ -42,14 +42,14 @@ module.exports = {
   entryCount: records.entryCount,
   currentPriorities: [
     {
-      title: "Seasonal winds & currents",
+      title: "Inner Sea tidal dependency",
       label: "Current priority",
-      description: "Review regional wind behavior, seasonal patterns, surface currents, and tidal influences. New conclusions remain proposals until reviewed."
+      description: "Reassess the existing tidal hypothesis only when the basin-dimension and Gate-cross-section dependencies are sufficiently defined. Do not substitute an unsupported tidal range."
     },
     {
-      title: "Gate harbor exposure",
+      title: "Seasonal winds & currents",
       label: "Following priority",
-      description: "Assess harbor entrances, seasonal exposure, island shelter, and coastline geometry without assigning unsupported shelter ratings."
+      description: "Continue regional wind assessment while keeping the summer/moist-season relationship unresolved. Assess currents and tidal implications without inventing speeds or basin-wide circulation."
     }
   ],
   // The five entries highlighted in the Project State. Resolve current titles and
