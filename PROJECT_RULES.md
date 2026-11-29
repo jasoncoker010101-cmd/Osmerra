@@ -50,6 +50,8 @@ Provenance describes where information came from or who made a delegated decisio
 ## Continuity safeguards
 
 - Missing from the current record does not mean never established. Do not invent missing facts.
+- Legacy WORKING entries whose original approval or source is not recorded remain inherited working arrangements, not retroactively verified Owner statements. Preserve their status unless a contradiction or new constraint justifies revision; never invent an approval history or require mass Owner reconfirmation merely because provenance is incomplete.
+- Before finalizing geography, climate, ecology, routes, or trade assumptions that could depend on magic, portals, creatures, dungeons, or spiritual energy, restore or establish the relevant minimum system rules. Do not assume those systems affect physical conditions, and do not assume they do not.
 - Exact geometry may remain **OPEN** even when the broader arrangement is **WORKING**.
 - Distinguish physical possibility from practical, commercial, or political importance.
 - Reviewer suggestions do not change status by themselves; the Lead independently checks every finding.
