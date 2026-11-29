@@ -59,7 +59,7 @@ The overall project has previously been estimated at roughly 30% complete. This 
 
 ## Next-step order
 
-1. Complete the Perplexity technical review of Narrows geometry and Inner Sea water balance; independently evaluate its calculations.
+1. Continue the water-budget consistency sweep after the completed Perplexity technical audit; keep all numerical hydrology and unresolved circulation questions OPEN.
 2. Reassess the Inner Sea tidal hypothesis only when its dimensional and Gate-cross-section dependencies are sufficiently defined.
 3. Continue the seasonal wind assessment while preserving the unresolved summer/moist-season relationship.
 4. Assess Gate harbor exposure without inventing harbor geometry or assigning shelter ratings.
@@ -94,3 +94,12 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Consolidated the duplicate legacy Estuary dredging and authority entry into a statusless pointer to the fuller Section G responsibility record. The current Master Bible now contains 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 
 - Added explicit combined Inner Sea–Eastern Gulf water-budget accounting: Narrows exchange is an internal transfer that cancels in the combined budget; gross two-layer Gate transports are distinguished from their net difference; the Gate's status as sole external connection remains conditional on unresolved geography. No numerical rates or new circulation directions were assigned, and no status changed.
+
+
+## Water-budget audit follow-up — 28 November 2026
+
+- Completed the Second Worldbuilder's independent technical audit of the sign-neutral Inner Sea–Eastern Gulf water-budget correction.
+- Clarified the general combined volume equation, including storage change: X_I + X_G = D_I + D_G + d(V_I + V_G)/dt, where D_i = E_i − P_i − R_i and external net inflow is positive inward. The steady-storage equation is a conditional special case.
+- Distinguished freshwater input (direct precipitation plus river inflow) from external net inflow. Clarified that the WORKING Gate two-layer directions describe gross opposing layer transports and do not establish net Gate inflow.
+- Clarified the Inner Sea local balance: its qualitative evaporation-dominated status does not alone determine net Gate exchange because Narrows transfer and any other external exchanges also affect its local budget.
+- The Eastern Gulf annual sign, combined-system annual sign, steady-storage condition, external connection graph, net Gate exchange, and detailed salinity/circulation remain unresolved as specified in the Master Bible. No status was promoted or demoted.
