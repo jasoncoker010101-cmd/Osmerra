@@ -65,7 +65,11 @@ This does not prove that the map does not exist elsewhere. It means no source wa
 
 When the source is recovered, register the exact file and version, date/source if known, scope, visible orientation and scale only if shown, Bible dependencies, legible features, ambiguities, and conflicts. Keep the original image immutable and separate from traced or derived geometry.
 
-## 4. Recommended next sequence
+## 4. Interim work completed
+
+Because the Owner's source map was not available to register, a coordinate-free relationship graph has been created at [`geography/COORDINATE_FREE_RELATIONSHIP_GRAPH.md`](../geography/COORDINATE_FREE_RELATIONSHIP_GRAPH.md). It organizes the Master Bible's land, water, coast, relief, and drainage relationships without assigning coordinates or drawing proposed geometry as fact. It is a preparation tool for source-map comparison, not a substitute for the missing map.
+
+## 5. Recommended next sequence
 
 1. Recover and register the Owner's present-day map source. Do not replace it with Candidate 02 or Candidate 03.
 2. Compare visible map features against every relevant WORKING Master entry. Record conflicts; do not silently redraw accepted geography.
