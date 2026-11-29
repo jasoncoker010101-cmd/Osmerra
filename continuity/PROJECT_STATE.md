@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `6ab5aec2c91ee47d9e2d60cecbb9e10bd4e81275`, blob SHA `92b8c7d9afad90c2711be2085737f0823a152f41`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `a5f2008c08e09adbe46adf338a1f721a81fd5875`, blob SHA `cdff548896ef48caa91e5f831b0b72e4c5d5c597`.
 
 ## Current working position
 
@@ -92,3 +92,5 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Removed the redundant 5b WORKING entry because it merely restated the already established Narrows–Gulf–Inner Sea connection. The current ocean-route conflict remains OPEN. The Master Bible now has 93 status-bearing entries: 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED.
 
 - Consolidated the duplicate legacy Estuary dredging and authority entry into a statusless pointer to the fuller Section G responsibility record. The current Master Bible now contains 92 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+
+- Added explicit combined Inner Sea–Eastern Gulf water-budget accounting: Narrows exchange is an internal transfer that cancels in the combined budget; gross two-layer Gate transports are distinguished from their net difference; the Gate's status as sole external connection remains conditional on unresolved geography. No numerical rates or new circulation directions were assigned, and no status changed.
