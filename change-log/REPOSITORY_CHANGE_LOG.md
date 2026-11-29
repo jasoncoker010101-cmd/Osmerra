@@ -473,3 +473,16 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified that historical evidence documents human practices, interpretations, and representations; it does not prove objective supernatural efficacy. No real-world analogy was transplanted as an Osmerra rule.
 - This research follows the Owner-established CANON that non-person bearers are possible, but does not establish any specific magical object, place, creature, bearer, effect, mechanism, or institution.
 - No status-bearing entry changed status. The older system's exact nature remains deliberately unknowable. Overall completion remains approximately 30%.
+
+
+
+## 2026-11-28 — Second Worldbuilder review: non-person bearer research reconciliation
+
+- Audited the independent review's source claims and expanded the magic dossier with bounded bibliographic notes and limitations.
+- Corrected the Kopytoff chapter pagination using Cambridge University Press's publisher record (pp. 64–92; secondary records vary). Clarified the scope of Gell's agency theory and the limits of object/amulet scholarship.
+- Added distinctions for bearer, instrument/medium, locus/host, index/sign, referent/prototype, recipient/target, maker/preparer, offering/deposit, commodity/heirloom, and social biography. These are analytical roles only.
+- Added material sourcing, production networks, labour, political economy, taphonomy, depositional history, contested ontologies, ecological consequences, and actual-cause status as research fields.
+- Qualified animal-mummy examples by distinguishing living cult animals from votive animal mummies; added archaeological research on production and deposition. Added Basso's bounded place-memory example and cautions about contested phenomenological landscape methods.
+- Clarified that cultural accounts and archaeological remains document practices, attributions, and interpretations; they do not prove objective supernatural efficacy.
+- Confirmed the Owner's non-person-bearer decision applies to magic alone, not murim or cultivation. No new setting mechanics, bearers, effects, or traditions were established.
+- No status-bearing entry changed status. The older system remains deliberately unknowable. Overall completion remains approximately 30%.
