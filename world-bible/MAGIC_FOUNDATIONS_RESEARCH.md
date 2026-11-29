@@ -6,7 +6,7 @@
 ## 1. Existing setting constraints
 
 The Master Bible currently establishes only that:
-- Magic is one of three learned descendant-tradition categories, alongside martial arts/murim and cultivation.
+- Magic is one of three descendant-tradition categories, alongside martial arts/murim and cultivation. The Bible does not establish whether these traditions are learned disciplines, innate capabilities, or mixed forms; learning, access, and transmission remain questions for research.
 - These traditions share historical descent from one older system.
 - The older system's exact original nature is deliberately unknowable. Do not attempt to reconstruct its ontology, function, mechanism, users, access conditions, or limits.
 - Shared ancestry does not establish a shared present-day source, mechanism, compatibility, or equal historical proximity.
