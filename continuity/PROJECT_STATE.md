@@ -374,3 +374,13 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Linked the register from the README and expanded Phase 1 in the master coverage roadmap.
 - No Master Bible content or status changed; no proposal was promoted to WORKING or CANON; no Owner-level geographical decision was made. The register is a technical synthesis, not new setting canon.
 - Overall project completion remains approximately 30%; creating the register improves control of Phase 1 but does not complete the physical model.
+
+
+## 2026-11-28 — Phase 1 text-first geography work
+
+- Created `continuity/GEOGRAPHICAL_STRUCTURE_AUDIT.md`, a first-pass spatial relationship ledger derived from the current WORKING geographical overview and physical-world constraints.
+- The audit records the continental frame, seas and passages, coasts, Old Lands, Fringe, three independent drainage systems, relief dependencies, water-budget boundaries, climate compatibility tests, and twelve unresolved topology questions.
+- Clarified that finished maps are a downstream output, not a prerequisite for geographical development. The lack of a tracked map image limits visual verification but does not block text-based topology, watershed, or dependency work.
+- Reordered the Physical-World Constraint Register and Master Coverage Roadmap accordingly. Source-map recovery is now opportunistic evidence gathering, not a critical-path gate.
+- No Master World Bible status, accepted geographical decision, or Owner-level decision was changed. No map geometry, coordinate, elevation, or planetary parameter was invented.
+- Current next task: contradiction and dependency reconciliation across the Master Bible's geographical entries, followed by a text-first drainage-topology design exercise.
