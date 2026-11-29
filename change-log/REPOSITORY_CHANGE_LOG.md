@@ -129,3 +129,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Project State baseline update: 920b3fe82995593f86fb93a27b669eef031b8518 (blob 45696eeb1515e047453fb2f95438d5d90c3d3c3b).
 - Provenance labels were normalized and the unverified 5a history is now described as non-adoption rather than an Owner rejection.
 - The validator/build workflow is being rerun against the latest branch head; deployment status will be recorded after verification.
+
+## 2026-11-28 — Narrows 5b redundancy correction
+
+- Removed the separate WORKING “Narrows global ocean-system connection” entry because it restated the already established Narrows–Eastern Gulf–Inner Sea connection without resolving an open-ocean route. A statusless navigation note now points to the authoritative geography and OPEN conflict record.
+- The direct Eastern Ocean connection remains unestablished; the reported historical approval remains unverified. No Owner rejection was invented.
+- Current Master Bible total: 93 status-bearing entries — 40 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, 0 REJECTED.
+- Master Bible commit: 594e5936d41a1f1bdeb65b18c34de8ee71fff5e4 (blob df7db5803640d5a4fa750f972de54e96605f53ec).
+- Validator commit: 86dcaecfa622a57ef0c0cea7a94e4727a2d329df (blob 2fbc124284a76fbf394858fa91b87776ec3abfe2).
+- Project State commit: 07b02fb94dd233a55a96fd6cab1e4683b6425e3f (blob b6599ab27bfb26616488e3465db1bb7fec6e9d4b).
+- The latest build and deployment workflows are being checked against the 93-entry baseline.
