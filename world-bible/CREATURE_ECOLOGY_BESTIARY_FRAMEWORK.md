@@ -160,3 +160,10 @@ It does not establish any new Osmerran species, anatomy, diet, range, intelligen
 - “Animal culture: conservation in a changing world.” 2025. *Philosophical Transactions of the Royal Society B*. https://doi.org/10.1098/rstb.2024.0127
 
 These are scientific syntheses and reviews, not direct evidence about fantasy organisms. Adaptive radiation, niche theory, and animal culture are useful analytical tools; none should be treated as a mandatory template for every Osmerran species.
+
+
+## Owner-established clarification — individual transformation chains (2026-11-28)
+
+- **CANON / Owner decision:** Individual transformation chains are optional bestiary content and should appear only for creatures that genuinely undergo such transformations in the setting.
+- Keep individual transformation separate from biological phylogeny across generations. Do not infer transformation from species relatedness, or relatedness from a transformation chain.
+- This decision does not establish that any particular creature transforms, that transformations are universal, or that all transformations are biological or supernatural. Populate this field only when a creature's process is independently established.
