@@ -166,3 +166,11 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Clarified that this is a possibility, not a claim that every category or any particular example is an actual bearer.
 - Preserved separate analytical roles for bearer, agent/operator, instrument/medium, target/recipient, and context. Their relationship is not universally established.
 - Specific examples, prevalence, identification, capabilities, mechanisms, sources, costs, and limits remain open. No new magic mechanic or connection to the unknowable older system was inferred.
+
+
+## Owner decision — potential non-person magic bearers (2026-11-28)
+
+- **CANON / Owner decision:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities; it is not restricted to persons.
+- This is a statement of possible scope, not a claim that every member of any category or any specific example actually bears magic.
+- Keep bearer, agent/operator, instrument/medium, target/recipient, and context distinct in analysis. They may coincide or differ; no universal arrangement is established.
+- Actual examples, prevalence, identification, capabilities, mechanisms, sources, costs, and limitations remain OPEN. No new mechanic or link to the unknowable older system is inferred.
