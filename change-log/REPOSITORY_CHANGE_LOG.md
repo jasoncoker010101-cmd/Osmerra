@@ -255,3 +255,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Scientific basis consulted: Roos & Schuttelaars (2011), “Influence of topography on tide propagation and amplification in semi-enclosed basins,” https://doi.org/10.1007/s10236-010-0340-0; Talke & Jay (2020), review of tidal change mechanisms, https://doi.org/10.1029/2018RG000636; and Roos et al. (2020), “Influence of Back-Barrier Basin Geometry on Multiple Tidal Inlet Systems,” https://doi.org/10.1029/2019JF005261. These sources support the process framework, not numerical predictions for Osmerra.
 - Master Bible commit: 732e145d243cd7f94fb694b723acb90f905d8e17 (blob 35a74987542688976d564c1b70c93af4924dcb15).
 - Project State commit: d228f6f5893a857cec6bfd1b4a921a5393fd4330 (blob 753aea07d3d7169d2cdb1c9c64daaac85f1e38e6).
+
+
+## 2026-11-28 — Seasonal surface-current framework expanded
+
+- Expanded the existing PROPOSAL entry “Seasonal surface-current and tidal framework” without changing its status or promoting any current pattern to WORKING.
+- Distinguished wind-driven circulation, astronomical tidal oscillation and residual effects, density-driven exchange, river-discharge effects, and the Gate's WORKING gross two-layer exchange.
+- Added a cautious four-stage qualitative assessment framework: stronger northern westerlies in the colder/drier season; possible reorganization during the warming transition; southern humid-season southerlies influencing the Eastern Gulf and Southern Coast without establishing current directions; and possible reorganization during the cooling transition. No current direction, timing, speed, or reversal was assigned.
+- Clarified that current responses may differ by coast and sub-basin, may lag wind transitions, and should not be represented as one uniform basin-wide gyre. Local river and tidal effects remain conditional and unquantified.
+- Preserved all unresolved dependencies: basin orientation and bathymetry, coastline geometry, external boundary exchange, Gate/Narrows cross-sections, tidal forcing, and local topography. The Gate's receiving-water geography remains OPEN.
+- Scientific analogues consulted: Anutaliya (2023), “Surface circulation in the Gulf of Thailand from remotely sensed observations: seasonal and interannual timescales,” Ocean Science 19, 335–350, https://doi.org/10.5194/os-19-335-2023; Zavala-Garay et al. (2022), “An Integral View of the Gulf of Tonkin Seasonal Dynamics,” Journal of Geophysical Research: Oceans, https://doi.org/10.1029/2021JC018125; and Beal et al. (2013), “The Response of the Surface Circulation of the Arabian Sea to Monsoonal Forcing,” Journal of Physical Oceanography 43, 2008–2022, https://doi.org/10.1175/JPO-D-13-033.1. These are process analogues only and do not supply Osmerra's geography or current directions.
+- Master Bible commit: 55f25c838b1d85ceca340fd3e130164f1348b61e (blob 71de100b3a2f79ae7e66be7dbeac207e52b16155).
+- No status-bearing entry count changed.
