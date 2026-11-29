@@ -85,8 +85,11 @@ if (atlas) {
     return b?{x:(a.x+b.x)/2,y:(a.y+b.y)/2,len:Math.hypot(a.x-b.x,a.y-b.y)}:a;
   }
   chart.addEventListener("pointerdown",e=>{
-    if(e.button!==0||e.target.closest("button"))return;
-    chart.setPointerCapture(e.pointerId);
+    const marker=e.target.closest("button");
+    if(e.button!==0||(marker&&e.pointerType!=="touch"))return;
+    // Touch pointers already capture to their initial target. Keep marker taps
+    // clickable while still letting two fingers start a pinch on their labels.
+    if(!marker)chart.setPointerCapture(e.pointerId);
     if(!pointers.size)dragged=false;
     pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});gesture=metrics();
   });
@@ -94,6 +97,7 @@ if (atlas) {
     if(!pointers.has(e.pointerId))return;
     pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
     const next=metrics(),box=chart.getBoundingClientRect();
+    if(!dragged&&!next.len&&Math.hypot(next.x-gesture.x,next.y-gesture.y)<4)return;
     if(next.len&&gesture.len)zoom(scale*next.len/gesture.len,gesture.x-box.left,gesture.y-box.top,next.x-gesture.x,next.y-gesture.y);
     else{x+=next.x-gesture.x;y+=next.y-gesture.y;render();}
     dragged=true;gesture=next;
