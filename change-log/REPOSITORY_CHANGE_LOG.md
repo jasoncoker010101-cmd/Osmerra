@@ -664,3 +664,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Distinguished established WORKING decisions from PROPOSAL, HYPOTHESIS, OPEN, evidence-unavailable, and derived-implication material. Added an 18-item evidence queue and dependency-aware research sequence.
 - Linked the register from README and expanded Phase 1 in the master coverage roadmap, with original map recovery/registration identified as the first evidence priority.
 - No Master Bible content or status changed; no proposal was promoted; no new canon or Owner-level geographical decision was introduced. Overall progress remains approximately 30%.
+
+
+## 2026-11-28 — Phase 1 text-first geographical structure audit
+
+- Added `continuity/GEOGRAPHICAL_STRUCTURE_AUDIT.md` as a non-canon text-first relationship ledger based on the current WORKING geographical overview and physical-world constraint register.
+- Recorded continental, coastal, sea/passage, regional, drainage, relief, water-budget, and climate relationships with explicit unresolved boundaries.
+- Clarified that missing map images are a visual source-traceability limitation, not a blocker. Finished maps and atlas plates are downstream outputs after textual geography, drainage, and climate dependencies are sufficiently stable.
+- Reordered the Physical-World Constraint Register and Master Coverage Roadmap so source-map recovery is opportunistic rather than the first critical-path task.
+- Added the audit to the README index and Project State.
+- No Master World Bible entries, statuses, accepted geographical decisions, or map geometry were changed.
