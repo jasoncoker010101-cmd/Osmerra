@@ -295,3 +295,17 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Recorded future research targets for economy, repair access, payment, relationships, building responsibility, property interests, and seasonal/resource pressures. These must be grounded in Osmerra's actual setting development.
 - All material remains PROPOSAL/non-canon. No Owner decision or Master Bible status change was required. Existing magic and bestiary CANON decisions and the unknowability of the older system remain unchanged.
 - Overall completion remains approximately 30%; these are research and narrative prototypes, not integrated setting content.
+
+
+## 2026-11-28 — Second Worldbuilder review reconciled: household maintenance and craft/repair
+
+- Reviewed the Second Worldbuilder's independent critique of A1, A1-B1, S1, and S2. Accepted the central finding: the linked case is a sound baseline for separating ordinary craft from magic, but is not yet a complete ordinary-life model.
+- Corrected the earlier narrative title for the next revision to **The latch that would not stay set**; the earlier title remains part of the draft history.
+- Added revised narrative stress test S1-R1, restoring A1's evening check and handover, giving Neri a consequential observation, showing Lio's contribution without assigning adult responsibility, and making the work scope and test agreement visible.
+- Replaced any implied default money-priced service model with neutral language: compensation form unspecified; compare options through time, material, effort, access, and the terms actually agreed. Earlier price/money details in S2 are draft-specific illustrative wording, not an established currency or market.
+- Added worker and household pressures without presuming fraud, ideal conduct, a unified household decision process, a referral institution, or a universal remedy.
+- Expanded possible S2 paths to include competent self-repair, temporary measures, borrowing/sharing tools, delayed or partial compensation, and exchange of goods or labour. All are optional scenario alternatives, not established customs or guaranteed access.
+- Rejected the reviewer's suggestion to label the actual cause ordinary. The cause remains unresolved: intermittent failure is observed; ordinary explanations remain available; no magical cause or effect is established.
+- Clarified that unpaid assistance may or may not involve reciprocity or obligation, and that trust/reputation are possible safeguards rather than the only constraints on poor work.
+- Remaining research questions include tenure/maintenance responsibility, authority to commission work, inspection compensation, success criteria, worker referral and evaluation, available remedies, material/technology grounding, and household-specific stakes.
+- All case materials remain PROPOSAL/non-canon. No Master Bible entry or status changed; no Owner decision was required. Overall project completion remains approximately 30%.
