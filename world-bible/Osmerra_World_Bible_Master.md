@@ -1203,6 +1203,8 @@ The second map and documents that depend on a defined geographical change remain
 
 54. Partial repository and continuity reconciliation: corrected the chronology of the paired-map references; clarified provenance for recovered Owner wording and the present-day map confirmation; kept the relationship between whether any geographical change occurred and the legacy civilization's shattering OPEN; clarified the snapshot-versus-whole-period dependency; and corrected the current entry and provenance counts. This item records the reconciliation itself and intentionally does not include its own commit hash. The original Second Worldbuilder five-point entry-by-entry correction list has not been recovered, so no reconstructed list is attributed to that reviewer and the corresponding audit remains outstanding.
 
+55. Second Worldbuilder Task 1 follow-up: clarified that the selected ancient land option specifies "some islands or smaller separate lands," not merely their possibility; distinguished the earlier map's broad before-kingdoms setting from the unresolved question of whether the ancient civilization existed at its exact snapshot; recorded that the civilization's location and fate remain unestablished; labelled the Pangaea-only-as-visual-comparator treatment as a Lead safeguard; clarified that "planetary shift" is an earlier assistant-generated project label rather than recovered verbatim Owner wording; and changed the Great Continent legacy wording from "remains" to a present-day statement to avoid implying undocumented continuity. No status was changed or promoted.
+
 
 # F. Draft 2.4 completeness and verification note
 
