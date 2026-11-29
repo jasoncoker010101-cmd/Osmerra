@@ -1550,3 +1550,119 @@ The case should not choose between deferral, altered routine, and network assist
 ### S2.7 Disposition
 
 Retain S2 as a non-canon contrast study. It establishes no poverty category, class system, credit practice, currency, mutual-aid custom, tenancy rule, public maintenance duty, or legal institution. It adds no magical bearer, operation, effect, or consequence. No Owner decision or Master Bible status change is required.
+
+
+## Second Worldbuilder review reconciliation — A1-B1 (2026-11-28)
+
+**Disposition:** The independent review is accepted as a useful critique. This reconciliation supersedes any earlier wording in A1-B1/S1/S2 that accidentally implies a settled money-priced service market, a fixed payment form, a known actual cause, or a universal household decision process. All case materials remain **PROPOSAL / non-canon**.
+
+### Findings adopted and bounded
+
+1. **Scene title:** Retain the original scene as an earlier draft record, but use the revised title **“The latch that would not stay set”** for the next narrative version. The title describes the recurring fault without implying a particular number of successful catches.
+2. **Restore A1 to the scene:** The revised scene must show the evening check, a missed or shared handover, and the way the household notices and responds to the problem. A1-B1 is not only a service encounter.
+3. **Make the agreement visible:** Before work begins, the household and worker should establish what will be attempted, what is excluded, what result they will test, what uncertainty remains, and what form of compensation (if any) has been agreed. The form of compensation remains unspecified.
+4. **Do not presume a priced market:** Earlier references to “prices,” “cheaper,” or counting money are retained only as features of the earlier illustrative draft, not as setting assumptions. Compare options by demands on time, materials, effort, access, and whatever compensation arrangement a later grounded setting may establish. No currency, price system, or on-demand market is inferred.
+5. **Decision-making is not automatically unitary:** Rena, Olan, and other household members may have different interests, knowledge, authority, and constraints. A particular scene must show who is consulted and who makes or shares the decision; no universal household governance model is implied.
+6. **Trust and reputation are possibilities, not institutions:** A referral, previous experience, observed workmanship, a worker's own account, and the willingness to return can all affect trust. None is the only available safeguard, and no formal reputation system is established.
+7. **Worker fallibility without automatic cynicism:** Tavin should have a practical pressure or concern of his own, and the household may reasonably question his judgment. Neither fraud nor perfect candour is presumed.
+8. **Material substitution:** The worker may explain that a suitable alternative is available or that a preferred material is unavailable, but the scene must not name or establish a material, standard, supply chain, or technology level without separate grounding.
+9. **Children's contribution:** Neri's noticing can matter as evidence, while Lio's practical familiarity can help demonstrate the fault. Neither child thereby becomes responsible for repair or acquires a formal learner/apprentice status.
+10. **Ordinary stakes:** The unreliable entrance may consume attention, interrupt routines, create inconvenience, or raise a household-specific concern. Security, weather exposure, animals, or other stakes may be used only if the particular dwelling and circumstances support them; none is universal.
+11. **Actual cause remains unresolved:** The review's proposal to record the actual cause as ordinary is not adopted. The case has no established actual cause. The record is: *observed intermittent failure; ordinary explanations remain available; no magical cause or effect is established; actual cause unresolved.*
+12. **No presumption of reciprocal obligation:** Assistance through a relationship may be freely offered, reciprocated, calculated, refused, or left without an expected return. The earlier statement that unpaid help may create obligations remains a possibility, not a general rule.
+13. **Broaden S2 alternatives:** In addition to deferral, routine changes, and asking someone in an existing network, possible story paths may include competent self-repair, a temporary measure, borrowing or sharing a tool, deferred or partial compensation, or exchange of goods/labour. These are alternatives for later context-specific testing, not an established menu or institution.
+14. **Remedies remain open:** Relationship, reputation, a return visit, renegotiation, another opinion, refusal, or formal remedies may matter in different settings. No one mechanism is declared the sole constraint on poor work.
+
+### Revised narrative stress test A1-B1-S1-R1 — The latch that would not stay set
+
+**Status:** PROPOSAL — non-canon scene revision. This is an illustrative test, not an attested Osmerran event.
+
+The evening check had become uneven.
+
+Some nights Olan tested the entrance before settling. On others, Rena remembered only after the room had gone quiet. Lio had begun noticing the sound the latch made when it caught properly, and Neri had started pointing out when the door sat differently in its frame. None of them had agreed that the task belonged to one person. That had not stopped it from falling most often to whoever noticed last.
+
+That evening, Neri paused beside the entrance.
+
+“It did it again.”
+
+Olan looked up. “What did?”
+
+“The little jump. Before it catches.”
+
+Lio went to the door, but Rena stopped him before he put his hand to the fitting. “Show us what you saw. Don't start changing it.”
+
+Lio pulled the door as he usually did. The latch caught. He eased the pressure away. It slipped.
+
+“That,” he said.
+
+Rena tested it herself. The result was the same. Olan checked once more, then looked at the fitting without touching it.
+
+“We've been making it catch,” he said. “That isn't the same as knowing why it won't.”
+
+Tavin had been recommended by someone the household knew, though Rena had not treated the recommendation as proof. She had asked what sort of small repairs he had handled before and listened to his answer. Now, with the door open, he asked each of them when they had first noticed the fault. Their answers did not line up exactly.
+
+Neri said it happened more often when the door had been used several times. Lio said it had slipped even when nobody had used it much. Olan thought the trouble had become more frequent. Rena was less certain; she had only begun keeping track after the first missed evening check.
+
+Tavin listened, then examined the fitting.
+
+“I can try an adjustment,” he said. “That is one job. If it doesn't hold, a more extensive repair may be needed. I can't tell you from this inspection how long either result will last.”
+
+“What would you need for the other one?” Olan asked.
+
+“More time, and material I don't have with me. There may be an alternative, but I would want to check whether it suits this fitting before I recommend it.”
+
+Rena asked what the first attempt would include. Tavin described the adjustment he intended to make and what he would leave untouched. They agreed that he would do only that work for now. They also agreed that he would demonstrate the result, that the household would test it, and that they would discuss any further work separately. The form and timing of compensation were stated between them but are deliberately left unspecified in this design record.
+
+Lio watched from where Tavin had permitted him to stand. Neri stayed with Rena, still watching the door rather than the worker's hands.
+
+When Tavin finished, he tested the latch, then asked Rena and Olan to try it themselves. It caught several times. That showed that it worked during the test; it did not prove how long it would continue to do so.
+
+For a few days, the evening check became easier. Then, one night, Neri heard the familiar jump.
+
+“It slipped,” she said.
+
+Olan tested it. Lio tried the same careful pull as before. Rena asked whether anything had changed around the entrance. Nobody could answer.
+
+When Tavin returned, he did not begin by defending the work. He asked them to show him exactly what happened. Rena asked whether the agreed work had failed, and whether another visit would require further compensation.
+
+“I can't answer either question until I see what it is doing now,” he said. His voice sounded cautious to Rena, almost evasive. Tavin, watching the latch, seemed more concerned that they might mistake a new symptom for the old one.
+
+They had not yet agreed what the first result had been worth, or what should happen next.
+
+That evening, Olan asked who would take the next check. Rena said she could do it tomorrow, but not every night. Lio offered to keep listening. Neri said she would tell them if she noticed the jump again.
+
+“You can tell us,” Rena said. “You don't have to carry it.”
+
+The latch slipped once more before they settled. They recorded what they had seen, not what they thought had caused it.
+
+### S1-R1 evaluation
+
+This revision restores A1's recurring household labour and handover to the service narrative, gives Neri a consequential observation, and lets Lio contribute without transferring adult responsibility. It gives the household and worker distinct concerns without making either dishonest or ideal. It makes scope and testing explicit while leaving compensation form and after-service responsibility unresolved.
+
+The scene does **not** establish the actual cause as ordinary. It establishes only an observed intermittent failure. No magical attribution is introduced in this baseline; a paired attribution variant remains deferred.
+
+### S2 extension — additional alternatives, not a universal menu
+
+For future contrast scenes, add these possible paths alongside the original three:
+
+- A household member attempts a limited repair if they have the competence and consider it safe.
+- The household uses a temporary measure while waiting; its suitability and risk depend on the actual door and circumstances.
+- Someone borrows, shares, or is lent a tool, if a suitable tool and willing person are available.
+- The parties discuss delayed or partial compensation, or exchange of goods or labour, if both consider that arrangement acceptable.
+- A second opinion is sought, if another knowledgeable person is accessible and willing.
+
+These options are not inherently available, fair, safe, or customary. Their plausibility must be established case by case.
+
+### Remaining open questions
+
+- Who owns, occupies, rents, maintains, or is otherwise responsible for the dwelling?
+- Who can authorize work affecting the entrance, and who bears its consequences?
+- Is inspection separately compensated, included in a later commission, or handled another way?
+- What does each party count as a successful repair: immediate function, reliability over a period, or some other agreed result?
+- What forms of compensation, exchange, credit, or deferred obligation exist in the specific settlement and period?
+- How are workers found, evaluated, referred, and challenged?
+- What remedies exist, formal or informal, when work is disputed?
+- What ordinary adjustments are competent and safe for this particular fitting?
+- Which stakes follow from this household's actual dwelling, location, and circumstances?
+
+**Disposition:** A1-B1 is retained as a useful baseline research model, but its earlier “preliminary pass” is narrowed: the craft-and-repair encounter works as a baseline, while the linked household-labour and economic-access model needs further context-specific testing. No canon, Master Bible status, or Owner-established decision changes.
