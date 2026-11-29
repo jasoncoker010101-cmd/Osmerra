@@ -1560,3 +1560,10 @@ Current reconciliation record — 28 November 2026:
 - Keep the following roles distinct in future analysis: bearer (if any), agent or operator (if any), instrument or medium (if any), target or recipient (if any), and surrounding context. These roles may coincide or differ; no arrangement is established universally.
 - Whether non-person bearers actually occur, how they are identified, what they can do, and whether different bearer types operate differently remain OPEN. No mechanism, source, cost, limitation, or prevalence is established.
 - This decision does not alter the older system's deliberately unknowable nature or establish any connection to other descendant traditions.
+
+
+
+## Scope clarification — non-person bearers (2026-11-28)
+
+- The Owner's decision that magic may potentially be borne by persons, creatures, objects, places, or other entities applies to **magic alone**. It does not extend this possibility to martial arts/murim or cultivation.
+- This does not establish that any particular non-person entity is an actual bearer. Specific examples, roles, effects, and mechanisms remain open.
