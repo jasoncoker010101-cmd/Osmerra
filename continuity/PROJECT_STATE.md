@@ -309,3 +309,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Clarified that unpaid assistance may or may not involve reciprocity or obligation, and that trust/reputation are possible safeguards rather than the only constraints on poor work.
 - Remaining research questions include tenure/maintenance responsibility, authority to commission work, inspection compensation, success criteria, worker referral and evaluation, available remedies, material/technology grounding, and household-specific stakes.
 - All case materials remain PROPOSAL/non-canon. No Master Bible entry or status changed; no Owner decision was required. Overall project completion remains approximately 30%.
+
+
+## 2026-11-28 — Household stress test A1-A2: absence and maintenance handover
+
+- Added **A1-A2 — Absence, competing duties, and maintenance handover** to the magic research dossier as a non-canon stress test linked to A1, A1-B1, S1-R1, and S2.
+- Tested three distinct outcomes when Olan is temporarily absent and Rena has competing responsibilities: explicit handover, quiet transfer of the burden to the person remaining, and a missed check with an ordinary practical consequence. These are alternative constructed outcomes, not universal customs.
+- Added the illustrative scene **The nights Olan was away**, showing that an apparently shared informal task may depend on one person's attention and become unequal when circumstances change.
+- Distinguished a child's useful observation or reminder from adult responsibility, authorization, or a default maintenance role.
+- Clarified that absence affects the distribution of household labour but does not explain the latch's intermittent fault. Actual cause remains unresolved; no magical cause or effect is established.
+- Linked the stress test back to A1-B1 by identifying open questions about who can report a fault, authorize further work, communicate the earlier agreement, and coordinate with a worker.
+- Lead assessment: the test exposes a weakness in the original household routine and improves its usefulness as a conditional design model. It does not establish a typical household division of labour, replacement custom, neighbourly obligation, or service arrangement.
+- All materials remain PROPOSAL/non-canon. No Master Bible entry or status changed; no Owner decision was required. Overall project completion remains approximately 30%.
