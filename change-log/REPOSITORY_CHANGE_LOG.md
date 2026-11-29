@@ -303,3 +303,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - No wind direction, storm frequency, season mapping, wind speed, or status was changed. The clarification distinguishes two existing kinds of statement rather than adding a new climate condition.
 - Master Bible commit: `4877deaad0288b15a9effc0e58209caafe8805fe` (blob `e7ee8a6a53929b532f01343664e3cfc1ebff75a3`).
 - Project State commit: `3e4d64ca3271da75573261dc88ce967008028143` (blob `cbe0740479e76579ab5a0d0abe89c15bcb4878ed`).
+
+
+## 2026-11-28 — Planetary-rotation dependency correction
+
+- Re-read the current framework's physical dependencies and found that its wording referred specifically to “Earth's rotation,” which assumes an Earth-like planetary configuration not established in the Osmerra record.
+- Replaced that phrase with the unresolved planetary-rotation dependency, explicitly including rotation sense and relevant latitude. The framework now prohibits applying a specific Coriolis/Ekman direction or assuming Earth-like rotation until those properties are established.
+- This changes no wind or current direction and does not add a planetary parameter. It makes the existing uncertainty explicit.
+- Master Bible commit: `fdb40f65fb1e924e5c94ead753b4085d0e24a0d0` (blob `ce3dcaa267079d70e1a2615830ab083d82440a97`).
+- Project State commit: `32133ad8e1d561f9d04c19d65504b413fa0736d6` (blob `d2fbf5a9a60f7b8fb35b83d1e8648664d871cc13`).
