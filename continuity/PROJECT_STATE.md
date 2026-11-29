@@ -1,12 +1,12 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `0d687675d114277a5588ab5abe646f99ebdba191`, blob SHA `f305487821e3da23d17a89a5a1c31dc1087fb86c`.
+**Reference baseline:** Draft 2.4 master world bible on GitHub `main`, commit `c9f64c9c2a556a1ed2ec31c3fbfdf398b98ab371`, blob SHA `630bf9ffa4b5b48fa62b992dda6c5111526bd77f`.
 
 ## Current working position
 
 - Draft 2.4 is the active consolidated working record.
-- The master contains 101 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 19 OPEN, 0 CANON, and 0 REJECTED.
-- All 101 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
+- The master contains 102 status-bearing entries: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
+- All 102 status-bearing entries have a Provenance field. New substantive entries include Status, Depends on, Reasoning, and Provenance.
 - Gulf West Margin, Gulf East Margin, and Gulf South Margin are WORKING names only. Their coastline geometry, endpoints, positions, relative order, and lengths remain unapproved.
 - The Gulf Margin planning lengths remain PROPOSAL.
 - The gulf-head river feeding regime remains OPEN pending watershed, catchment, elevation, and climate work.
@@ -30,10 +30,10 @@
 - The seasonal current and tidal proposal preserves the existing WORKING two-layer Gate exchange. Basin-wide circulation, numerical current speeds, tidal range, and Narrows exchange remain unresolved.
 - The Gate restoration proposal separates existing WORKING island and channel decisions from new coastline, harbor, and port-role suggestions. The Reliable, Seasonal, and Emergency anchorage categories are a new proposal; no Gate harbor has been assigned a shelter rating.
 - The Gate harbor seasonal exposure proposal establishes an assessment method only. Island Port's entrance direction and seasonal shelter remain unknown. No harbor receives a Reliable, Seasonal, or Emergency rating, and Northern Shore shelter ratings are not transferred to Gate harbors.
-- The planetary-shift and paired-map project goal is OPEN. The goal is to maintain maps representing Osmerra before and after a planetary shift, alongside in-world government and town documents. The shift remains undefined; the current map is not assigned to either state, and the second map and shift-dependent documents are deferred.
+- The paired-map project goal and possible geographical change remain OPEN. The maps represent the same world at different historical points: the earlier map is associated with the before-kingdoms era by the recovered Pangaea comparison, and the existing map is present-day Osmerra. The earlier map's exact snapshot and whether the ancient civilization existed at that moment are unresolved. The selected ancient land option is "Mostly joined, with some islands or smaller separate lands." No geographical transformation is established as having occurred. "Planetary shift" is a historical assistant-generated label, not recovered as verbatim Owner wording or an independently verified Owner decision. The second map and documents dependent on a defined geographical change remain deferred.
 - Gate/Narrows relative geography beyond the adopted broad ocean-system relationship, Outer Ocean identity, and river-source details remain unresolved or recorded only as unverified source notes.
-- The Great Continent remains one connected landmass (WORKING).
-- Both AI collaborators are the project's lead worldbuilders. They may make routine worldbuilding, continuity, and wording decisions between them and record delegated design decisions with the appropriate provenance. The user's final veto remains in force. Major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision.
+- The Great Continent is one connected landmass in the present-day map (WORKING).
+- ChatGPT is the Lead Worldbuilder; Perplexity is the Second Worldbuilder and independent reviewer. ChatGPT maintains the repository and Master Bible. Perplexity reviews only the evidence and excerpts supplied to it and does not have direct access to the repository or Bible. The user's final veto remains in force. Routine continuity and wording decisions may be handled by the Lead; major geographical changes, reversals of accepted WORKING decisions, and major changes to a region's tone or character remain reserved for the user's decision.
 
 ## Immediate priority
 
@@ -47,7 +47,7 @@ Next, assess Gate harbor exposure as a method proposal only. Do not assign final
 - Continue restoring missing world material: cosmology, fuller Gate and Narrows geography, full Southern and Eastern basin records, politics, cultures, history, magic, creatures, and the evolution system.
 - Continue detailed geography and watershed mapping without changing the Great Continent's overall outline or reversing accepted WORKING decisions.
 - Keep unresolved river divides, catchments, exact coastline geometry, and the Gate–Narrows physical relationship explicitly open until their dependencies are mapped.
-- Define the planetary shift before assigning the current map to a before-or-after state or producing the second map and shift-dependent documents.
+- Do not assume a planetary shift occurred. Continue reconstructing the paired-map history; only develop a second map or dependent documents once the relevant geographical differences and their evidence or decisions are established.
 - Government and town documents may be developed before the shift is defined only when they are independent of the shift and grounded in established worldbuilding.
 - Review regional coastal and relief details as the relevant dependency work becomes available.
 
@@ -63,5 +63,5 @@ The overall project has previously been estimated at roughly 30% complete. This 
 4. Use the reviewed seasonal model to evaluate shipping-route options later.
 5. Continue dependent watershed and regional geography work.
 6. Restore missing lore and world-system records from earlier source material.
-7. Define the planetary shift when its place in the wider worldbuilding sequence is reached.
+7. Continue the paired-map evidence review without presupposing a planetary shift or geographical transformation.
 8. Update this file and the master change log after each completed task.
