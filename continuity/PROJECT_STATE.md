@@ -249,3 +249,14 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Lead sequence remains household case first, craft/repair connection second, epistemic/diagnostic testing third, place/route case after geography and settlement grounding, and nonhuman co-practice after creature ecology/behaviour work.
 - The prevalence of ordinary people's contact with magic is a genuine future world-level question, but no Owner decision is needed before developing one case. The Lead will not infer prevalence from prototypes; any later distribution proposal will be explicit and evidence-based.
 - No new setting fact, magical mechanism, bearer, effect, custom, profession, medical system, institution, or status-bearing Master Bible entry was established or changed. Existing magic CANON decisions, separate bestiary transformation-chain decision, and unknowability of the older system remain unchanged. Overall completion remains approximately 30%.
+
+
+## 2026-11-28 — Household case study A1 drafted
+
+- Added **Prototype A1 — The household door and the evening check** to the magic research dossier as a detailed non-canon design study.
+- Built a temporary four-person household around an unreliable entrance latch and an informal evening check. The case tests observation, ordinary maintenance, handover, role distribution, learning, absence, unequal labour, material limits, disagreement, and possible narrative consequences.
+- Kept the latch as a candidate focus only. No magic is observed or claimed; the latch, door, entrance, people, and repeated action are not established as magical bearers or operations.
+- Explicitly separated observed behaviour, ordinary explanation, personal interpretation, and unknown actual cause. A missed check has only ordinary practical consequences; no supernatural neglect penalty is implied.
+- The household, names, relationships, work patterns, and task are temporary design choices, not established Osmerran demographics, customs, regional details, or social rules.
+- No Owner decision was needed. No Master Bible status changed and no canon was added. The existing magic decisions, separate bestiary transformation-chain decision, and unknowability of the older system remain unchanged.
+- Overall project completion remains approximately 30%; this case is a research prototype, not integrated setting content.
