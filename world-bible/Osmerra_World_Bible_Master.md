@@ -410,13 +410,7 @@ See Section G — Northern River four-stage flood cycle for the authoritative wo
 
 ### Estuary dredging and authority
 
-**Status:** WORKING
-
-**Depends on:** Port governance, navigation requirements, and funding arrangements.
-
-**Reasoning:** A river-navigation office surveys the principal channel, issues navigation notices, and arranges dredging of the maintained channel. Pilots manage the shifting mouth bar and guide vessels through the maintained route. The Northern River Port authority maintains its natural side basin, quays, landing stages, and local harbor works. Navigation dues fund principal-channel maintenance. Secondary channels are maintained only where justified by navigation needs. “Office” and “authority” identify functional responsibilities, not a defined sovereign government or political relationship; institutional identity, jurisdiction, legal basis, and funding authority remain OPEN.
-
-**Provenance:** Legacy entry; origin not recorded.
+See Section G — Northern Shore harbor and dredging responsibilities for the authoritative WORKING allocation of Deepwater Harbor, Northern River Port, navigation-office, pilotage, and channel-maintenance responsibilities. Functional offices do not establish a sovereign government or political relationship.
 
 # 4. Climate, winds, and currents
 
