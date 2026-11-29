@@ -82,3 +82,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Dashboard redesign commit `190797692b439b36f51434a267820951ac2fa201` changed only `index.html`; its area figures are rough planning estimates.
 - The subsequent dashboard labeling update adds a clear planning-estimate disclaimer, labels each of the 11 area percentages “Rough estimate,” and updates the progress-bar accessible labels. It preserves the existing area values and bars, the overall 30% figure, and its disclaimer.
 - The dashboard labeling change is isolated to `index.html`; no other project content is changed in that update.
+
+
+## 2026-11-28/29 — Paired-map evidence reconciliation and validation recovery
+
+- Reconciled the Master Bible with the recovered multiple-choice context. The selected earlier-land option is recorded as "Mostly joined, with some islands or smaller separate lands"; the option wording is Lead-authored and the Owner's selection is reported from recovered conversation context. The ancient-civilization option is recorded as a Lead-reported summary, not an invented verbatim quotation.
+- Clarified that the earlier map's broad setting is before kingdoms, while the civilization's presence at the map's exact snapshot remains unresolved. Its location and fate remain unestablished. "Still" in the Pangaea sentence remains ambiguous. Pangaea-as-visual-comparator-only is labelled as a Lead safeguard.
+- Reframed "planetary shift" as a historical assistant-generated label, not recovered verbatim Owner wording or an independently verified Owner decision. The current record does not presuppose that a geographical transformation occurred.
+- Changed the Great Continent legacy wording from "remains one connected landmass" to a present-day statement, avoiding an unsupported implication of historical continuity.
+- Master reconciliation commit: `c9f64c9c2a556a1ed2ec31c3fbfdf398b98ab371` (blob `630bf9ffa4b5b48fa62b992dda6c5111526bd77f`). Follow-up change-log item 55 and provenance refinements: `25911aa52d8fa7e3e2341e658b9555d1e072647e` (blob `100d389e409fe36f3ca831fd7034493cfb2c4b5f`).
+- Updated `scripts/verify.js` expected counts from 101/19 OPEN to 102/20 OPEN in commit `8fd6832b0894ea69f3381d70b437447699794dfb` (blob `0e2631fee68c078e6379e365c932f2e2d85d6600`). Updated `continuity/PROJECT_STATE.md` roles, paired-map evidence, counts, and baseline in commit `6930a1ca8a4bc2f6e159efb266db0a02b023ae1b` (blob `60ea7e32b92d7f02e1a46b17649aaea9a6e9bd37`).
+- The earlier commit `8500e76f398f83928af2595f90e944c04659ee6c` triggered GitHub Actions run `46209564209`; its master-validation step failed because the validator still expected 101 entries and 19 OPEN entries. Build, generated-site checks, and deployment were skipped. This was corrected by the validator update above; the failed run did not publish a new site.
+- Approval record: the Lead proceeded under the Owner's broader instruction to "commit stuff that's done and edit the Bible"; a separate line-by-line approval of the exact changed lines was not obtained for these reconciliation edits. No status-bearing entry was promoted or demoted.
