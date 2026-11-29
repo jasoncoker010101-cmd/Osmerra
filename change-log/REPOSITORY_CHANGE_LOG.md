@@ -674,3 +674,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Reordered the Physical-World Constraint Register and Master Coverage Roadmap so source-map recovery is opportunistic rather than the first critical-path task.
 - Added the audit to the README index and Project State.
 - No Master World Bible entries, statuses, accepted geographical decisions, or map geometry were changed.
+
+
+## 2026-11-28 — Drainage topology assessment
+
+- Added `continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md` as a non-canon topology test for the three independent drainage systems recorded in the eastern-slope / Eastern Gulf framework.
+- Clarified that the three named systems are not proof that the entire Great Continent has only three drainage basins.
+- Preserved the Northern River and Deepwater Harbor stream as separately recorded waterways. Preserved the River Mouth Port river as distinct from the Eastern River and gulf-head river, with its classification among the three systems unassigned—not a fourth system.
+- Identified the three pairwise watershed separations that a complete relief model must account for; exact divide traces and junction geometry remain unresolved.
+- Updated the geographical audit, physical-world register, README, roadmap, and Project State with these clarifications.
+- No Master Bible entry, status, accepted geography, or canon decision changed.
