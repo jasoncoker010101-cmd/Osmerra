@@ -222,3 +222,15 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - No new magical effect, bearer, agent, object, place, creature, institution, mechanism, cost, limit, or regional practice was established. No status-bearing entry was promoted or demoted. The two magic-specific Owner-established CANON decisions remain unchanged; the separate bestiary CANON decision on optional individual transformation chains also remains unchanged. The older system remains deliberately unknowable.
 - Overall project completion remains approximately 30%; the research framework and prototypes are not yet a completed magic tradition.
 - Count integrity note: the Project State's former 93-entry figure was stale. The Master Bible's latest reconciliation says 102 status-bearing entries, but its later CANON addenda are not included in that tally. Exact current totals are left pending a fresh full audit rather than guessed.
+
+
+## 2026-11-28 — Detailed ordinary-life magic prototypes A and B
+
+- Expanded the household-upkeep and craft/repair prototypes from short sketches into conditional design models in `world-bible/MAGIC_FOUNDATIONS_RESEARCH.md`.
+- Prototype A now tests a plausible recurring household sequence (notice, check, ordinary upkeep, any separately described practice, handover, review), distributed responsibilities, absence, unequal labour, learning, moving, ordinary damage, resource pressure, and disagreement over meaning.
+- Prototype B now tests a plausible craft/service sequence (request, specification, sourcing, making/preparation, inspection, handover, after-service), distinct production and use roles, payment, material substitution, apprenticeship/access, repair, liability, reputation, and migration/trade.
+- Added parallel records for ordinary craft competence and claimed magical practice so material workmanship, magical attribution, and observed outcomes cannot be conflated.
+- Both models remain explicitly Lead-developed PROPOSALS and conditional story-design scaffolds. They do not establish actual Osmerran households, customs, professions, materials, objects, bearers, effects, institutions, or mechanisms.
+- Lead assessment: prototype A is the first narrative test because it exposes recurring care and responsibility without requiring a defined magical mechanism; prototype B follows to develop the material economy and skilled labour. No Owner decision was required.
+- No status-bearing Master Bible entry was changed. The two magic-specific Owner-established CANON decisions, the separate bestiary decision on optional individual transformation chains, and the unknowability of the older system remain unchanged.
+- Overall project completion remains approximately 30%; detailed prototypes are not yet integrated world content.
