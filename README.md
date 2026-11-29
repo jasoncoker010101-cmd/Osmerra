@@ -7,6 +7,7 @@ This repository is the shared, directly editable home for the project's world bi
 ## Start here
 
 - [Master World Bible](world-bible/Osmerra_World_Bible_Master.md) — Draft 2.4 consolidated working record. This is the primary reference for established decisions, working arrangements, proposals, hypotheses, open questions, and rejected ideas.
+- [World Overview and Geographic Glossary](world-bible/OSMERRA_WORLD_OVERVIEW.md) — concise guide to the current WORKING geographical skeleton; it does not replace the Master Bible.
 - [Project rules and decision protocol](PROJECT_RULES.md) — how the record is maintained and how decisions are handled.
 - [Current project state](continuity/PROJECT_STATE.md) — active priorities, dependencies, and unresolved work.
 - [Repository change log](change-log/REPOSITORY_CHANGE_LOG.md) — changes made to this GitHub repository after its creation.
