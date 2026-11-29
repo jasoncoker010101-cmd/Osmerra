@@ -12,7 +12,7 @@ This is a coverage audit of the setting records, not a line-by-line audit of eve
 
 ### Current Master Bible status count
 
-The current Master Bible contains **93 status-bearing entries**:
+The current Master Bible at the 29 November 2026 audit baseline contains **95 status-bearing entries**:
 
 | Status | Entries |
 |---|---:|
@@ -20,11 +20,11 @@ The current Master Bible contains **93 status-bearing entries**:
 | PROPOSAL | 27 |
 | HYPOTHESIS | 6 |
 | OPEN | 20 |
-| CANON | 1 |
+| CANON | 3 |
 | REJECTED | 0 |
-| **Total** | **93** |
+| **Total** | **95** |
 
-The single CANON entry is **Instinctive reference-form phenomenon**. The repository validator initially expected 92 entries and zero CANON. That stale expectation has now been corrected to 93 entries and one CANON; the archive parser and dashboard derive their counts from the Master Bible.
+The three CANON entries are **Instinctive reference-form phenomenon**, **Magic: innate and learned forms**, and **Potential non-person magic bearers**. The repository validator is synchronized to the 95-entry baseline. The archive parser and dashboard derive their counts from the Master Bible.
 
 ### Coverage labels used below
 
@@ -349,7 +349,7 @@ Apply these to every domain:
 ## 4. Dependency-aware roadmap
 
 ### Phase 0 — Coverage and record integrity
-**Audit completed in this document.** Synchronize the validator with the verified 93-entry Master Bible count, link this roadmap from the repository README, and record the audit in Project State and Change Log. Preserve all existing Master Bible statuses.
+**Core coverage audit completed; maintenance remains active.** The validator and website are synchronized to the 95-entry Master Bible baseline. The repository README, Project State, and Change Log record this coverage framework; continue to update these records as major domains change. Preserve the six-status distinctions and the Owner's final veto.
 
 ### Phase 1 — Physical-world constraint model
 
@@ -492,3 +492,12 @@ The Map Room now has a Blender source generator and a build-time GLB export for 
 A new [Geographic Verification Register](../geography/GEOGRAPHIC_VERIFICATION_REGISTER.md) distinguishes text-supported relationships from spatial representation, physical validation, and Owner review. The public site runs `npm run check:geography` to protect the recorded drainage destinations and status boundaries. These checks do not substitute for a registered source map, spatial hydrology, or elevation calibration.
 
 The public 3D viewer now loads the Blender GLB and provides terrain, elevation-tint, and wireframe modes. Placeholder river paths are hidden by default. The map remains explicitly marked as not geographically verified until the source-map and spatial-validation sequence is complete.
+
+
+## Whole-project verification update — 29 November 2026
+
+The current `main` baseline was checked at commit `2bc14beca346d68cd5a1d23331c48e052078cc45`. It contains 95 Master Bible status-bearing entries (39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, 0 REJECTED). The current repository snapshot contains 94 tracked files across 20 directories. The 2D Map Room, 3D Candidate 03 terrain, searchable Lore Library, Source Records page, and Western Ledgers Living Atlas scenario are implemented and deployed. The full CI and GitHub Pages deployment passed on that baseline.
+
+The broad domain coverage labels above remain the correct description of content maturity: the atlas/site infrastructure is further developed than the actual geography, ecology, species, society, and historical content. Candidate 03 is synthetic engineering geometry, not approved map geography. No Owner-supplied authoritative source map image is registered. The Western Ledgers civilization, culture, population, migration, neighboring-community, and naming package remains on open PR #17 and is not included in the current `main` Bible or atlas. The PR is 10 commits ahead and 22 behind the current main baseline, and its settlement/jurisdiction audit references an older Living Atlas blob; refresh and reconcile that branch before merging.
+
+Project completion is estimated at approximately **33%**, checklist-based and deliberately conservative. The project has not yet reached the 35% milestone. The next substantive gains should come from verified physical geography/climate work, actual ecological and creature development, and integration of well-supported societies rather than documentation alone.

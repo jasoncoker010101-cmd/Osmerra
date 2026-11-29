@@ -8,7 +8,7 @@ This repository is the shared, directly editable home for the project's world bi
 
 - [Master World Bible](world-bible/Osmerra_World_Bible_Master.md) — Draft 2.4 consolidated working record. This is the primary reference for established decisions, working arrangements, proposals, hypotheses, open questions, and rejected ideas.
 - [World Overview and Geographic Glossary](world-bible/OSMERRA_WORLD_OVERVIEW.md) — concise guide to the current WORKING geographical skeleton; it does not replace the Master Bible.
-- [Map Register](world-bible/MAP_REGISTER.md) — tracks map filenames, versions, sources, and verification notes; currently records that no map asset is tracked in the repository.
+- [Map Register](world-bible/MAP_REGISTER.md) — tracks map filenames, versions, sources, and verification notes. No Owner-supplied authoritative map source image is currently registered; Candidate 02/03 are generated proposals, not source evidence.
 - [Project rules and decision protocol](PROJECT_RULES.md) — how the record is maintained and how decisions are handled.
 - [Current project state](continuity/PROJECT_STATE.md) — active priorities, dependencies, and unresolved work.
 - [Master coverage audit and roadmap](continuity/MASTER_COVERAGE_ROADMAP.md) — complete project coverage, current gaps, dependencies, and phased development plan.
@@ -16,6 +16,10 @@ This repository is the shared, directly editable home for the project's world bi
 - [Geographical structure audit](continuity/GEOGRAPHICAL_STRUCTURE_AUDIT.md) — text-first spatial relationships, drainage topology, unresolved connections, and the corrected map-later workflow.
 - [Drainage topology assessment](continuity/DRAINAGE_TOPOLOGY_ASSESSMENT.md) — three-catchment separation tests and the unresolved classification of other recorded waterways.
 - [Phase 1 cross-document audit](continuity/PHASE1_CROSS_DOCUMENT_AUDIT.md) — verified continuity checks, remaining dependencies, map-source limits, and latest site-build/deployment results.
+- [Coordinate-free geographic relationship graph](geography/COORDINATE_FREE_RELATIONSHIP_GRAPH.md) — map-checkable relationships without coordinates or invented geometry.
+- [Candidate 03 engineering review](geography/CANDIDATE_03_ENGINEERING_REVIEW.md) — what the current metric terrain and water tests establish, and what they do not.
+- [Draft 2.4 / Candidate 02 review](world-bible/DRAFT_2_4_AND_CANDIDATE_02_REVIEW.md) — reconciliation of the earlier Word snapshot, current Master, and historical map candidate.
+- [Whole-project audit — 29 November 2026](continuity/WHOLE_PROJECT_AUDIT_2026-11-29.md) — current project inventory, full coverage summary, open PR status, and verified deployment.
 - [Repository change log](change-log/REPOSITORY_CHANGE_LOG.md) — changes made to this GitHub repository after its creation.
 
 ## Important status rule
