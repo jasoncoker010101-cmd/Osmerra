@@ -478,3 +478,8 @@ The Phase 1 sequence above supersedes the earlier map-first ordering in this doc
 ### Candidate relative relief profile — 2026-11-28
 
 The first detailed text-based relief profile is recorded in [CANDIDATE_RELATIVE_RELIEF_PROFILE.md](CANDIDATE_RELATIVE_RELIEF_PROFILE.md), with the assessment appended to [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md). The preferred candidate is a stepped, discontinuous divide complex, not a continuous mountain chain. It preserves the WORKING separated southern ranges and all three drainage destinations, but feasibility remains conditional on the actual range spacing and an independent Eastern River corridor to the open Eastern Ocean. No Master Bible status or accepted geography has changed. Continue with written relief reconciliation and separate river-route tests before the climate compatibility pass.
+
+
+### Eastern and Gulf drainage corridor test — 2026-11-29
+
+The first focused corridor test is complete. The three WORKING drainage destinations are conceptually compatible: westward to the Inner Sea, eastward across the eastern land belt to the open Eastern Ocean, and southward into the Eastern Gulf. The eastern river and gulf-head river can remain separate without an unrecorded gulf outlet. Exact routes and divides remain OPEN, and the fit among separated southern ranges is undetermined until their positions are established. See [EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md](EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md). Next: reconcile any remaining written range/High Country placement records, then continue physical-world climate testing without inventing numerical relief or rainfall.
