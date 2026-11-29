@@ -144,7 +144,7 @@ These forms are designed as local political names in the proposed continuum. The
 | Current editor label | Candidate local form | Pronunciation | Proposed analysis | Intended sense and fit |
 |---|---|---|---|---|
 | Sable March | **Varkela** | var-KEH-la | `var` shared pledge + `kel` council + collective `-a` | “The compact council / pledge-bound association.” Fits a polity whose authority rests on a compact of communities and a council of wardens. It does not imply a monarchy or fixed frontier. |
-| Amber Crown | **Merethal** | meh-REH-thal | `mer` exchange + `eth` established place + older linking `-al` | “The established exchange-land / market realm.” Fits a chartered polity whose public identity is strongly associated with market standards and granary exchange. It does not encode a crown, dynasty, crop, or color. |
+| Amber Crown | **Meretha** | meh-REH-tha | `mer` exchange + `eth` established place + collective `-a` | “The market association.” Fits a chartered polity whose public identity is strongly associated with market standards and granary exchange. It does not encode a crown, dynasty, crop, or color. |
 | Stillwater League | **Selvara** | sel-VAH-ra | `sel` shore-edge + `var` shared pledge + collective `-a` | “The shore compact.” Fits a federation whose harbor and market communities bind themselves by mutual agreements. It does not assert that the water is still or name a particular body of water. |
 
 **Naming caution:** These three names deliberately do not reproduce the English labels literally. “Sable,” “Amber,” and “Stillwater” are not treated as verified local concepts. The candidate forms are more closely tied to the proposed institutions and geography already described.
@@ -168,13 +168,11 @@ The stable IDs below must remain unchanged. Candidate names are proposals only. 
 | `sedge-watch` — Sedge Watch | **Veseth** | VEH-seth | `ves` maintained way + `eth` service site | An outpost storing provisions and passing messages between roads. Does not assume sedges or a watchtower. |
 | `bent-quay` — Bent Quay | **Selmer** | sel-MEHR | `sel` shore-edge + `mer` exchange | A coastal market and port capital. Does not encode a particular harbor geometry or a bent quay. |
 | `pitch-haven` — Pitch Haven | **Selren** | SEL-ren | `sel` shore-edge + `ren` settlement | A fishing settlement and candidate outer-coast landing. Does not assume pitch production or a sheltered haven. |
-| `copper-slip` — Copper Slip | **Selet h** | seh-LETH | `sel` shore-edge + `eth` site, with coastal shortening | A port with coastal trade and wood storage. Avoids asserting copper deposits or a specific slip structure. Normalized spelling should be **Seleth**; the spaced form above is not a separate variant. |
+| `copper-slip` — Copper Slip | **Seleth** | seh-LETH | `sel` shore-edge + `eth` site, with coastal shortening | A port with coastal trade and wood storage. Avoids asserting copper deposits or a specific slip structure. |
 | `marl-end` — Marl End | **Mereth** | MEH-reth | `mer` exchange + `eth` site | A town whose wagon yards connect shore markets to inland routes. Does not assume marl geology or a terminal boundary. |
 | `sawyers-rest` — Sawyers' Rest | **Doren** | DOH-ren | `dor` timber/woodcraft + `ren` settlement | A work camp that became a small permanent settlement. Does not imply a specific sawmill, rest house, or forest species. |
 | `free-furrow` — Free Furrow | **Talan** | TAH-lan | `tal` worked ground + `an` common/open holding | A dispersed grain-growing community that keeps seasonal common ground outside the charter scenario. The name does not decide its legal independence. |
 | `white-post` — White Post | **Vesis** | VEH-sis | `ves` maintained way + `is` marker | A sheltered stopping point on a northward market trail. Does not assume the marker is white or made of a particular material. |
-
-**Correction to the table:** The Copper Slip candidate is **Seleth** (one word). The split spelling “Selet h” is a typographic artifact and is not a valid form.
 
 ### 7.1 Non-settlement atlas labels
 
@@ -190,7 +188,7 @@ The same restraint applies to the 17 road labels in the audit. Route names shoul
 
 This proposal does not name an ethnic group. A shared speech continuum can include multiple local identities, and a polity can contain speakers of more than one variety. Some residents may be multilingual because of trade, migration, administration, apprenticeship, or family ties. Others may use a local variety in daily life and a standardized form in formal records.
 
-The three political names should not be treated as the names of three peoples. “Varkela,” “Merethal,” and “Selvara” refer to proposed political associations, not ethnicities. Their inhabitants may use other self-identifications.
+The three political names should not be treated as the names of three peoples. “Varkela,” “Meretha,” and “Selvara” refer to proposed political associations, not ethnicities. Their inhabitants may use other self-identifications.
 
 The model also does not establish literacy rates, scripts, schooling, or a written standard. The atlas can store a normalized spelling while future linguistic work decides how it relates to local scripts and pronunciations.
 
