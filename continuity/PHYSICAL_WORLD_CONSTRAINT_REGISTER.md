@@ -176,14 +176,16 @@ This is a list of model inputs, not a recommendation to adopt Earth-like values.
 
 ## 8. Dependency order
 
-1. Recover/register source maps and establish their dates, scale, orientation and status.
-2. Reconcile textual geography against available source evidence without inventing missing features.
-3. Build a relief and watershed topology that preserves the three drainage systems.
-4. Establish provisional basin geometry and the unresolved Gate–Narrows–ocean relationship.
-5. Test the four-stage seasonal cycle and regional climate statements against relief and water bodies.
-6. Research compatible planetary parameter ranges; do not lock values merely to simplify the model.
-7. Reassess winds, currents, tides, river regimes, evaporation and precipitation with the necessary boundary conditions.
-8. Develop geology, soils, biomes and ecology from the resulting physical model.
+1. Audit and reconcile the text-established geographical relationships.
+2. Build a relief and watershed topology that preserves all three independent drainage systems.
+3. Establish provisional basin geometry while keeping the Gate–Narrows–ocean relationship explicitly unresolved.
+4. Test the four-stage seasonal cycle and regional climate statements against relief and water bodies.
+5. Research compatible planetary parameter ranges; do not lock values merely to simplify the model.
+6. Reassess winds, currents, tides, river regimes, evaporation and precipitation with the necessary boundary conditions.
+7. Develop geology, soils, biomes and ecology from the resulting physical model.
+8. Draft provisional maps from the developed text model, then verify and register them before producing polished atlas maps.
+
+Source-map recovery is useful supporting evidence but is not a prerequisite for steps 1–7. No finished map is required to begin or complete the textual audit and dependency work.
 
 Parallel research may proceed, but downstream setting claims must retain their dependencies and provisional status.
 
