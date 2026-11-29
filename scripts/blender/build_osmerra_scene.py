@@ -261,24 +261,10 @@ def build_scene(output, blend_output):
     bpy.ops.object.select_all(action="SELECT")
     bpy.context.view_layer.objects.active = terrain
     operator = bpy.ops.export_scene.gltf
-    available = {prop.identifier for prop in operator.get_rna_type().properties}
-    options = {
-        "filepath": os.path.abspath(output),
-        "export_format": "GLB",
-        "export_apply": True,
-        "export_texcoords": True,
-        "export_normals": True,
-        "export_materials": "EXPORT",
-        "export_cameras": False,
-        "export_lights": False,
-    }
-    if "export_colors" in available:
-        options["export_colors"] = True
-    elif "export_vertex_color" in available:
-        options["export_vertex_color"] = True
-    # Blender changes exporter options between releases. Only pass properties
-    # supported by the installed Blender/glTF exporter version.
-    operator(**{key: value for key, value in options.items() if key in available})
+    # Keep the export call to stable cross-version essentials. The material
+    # explicitly references the mesh color attribute, so the exporter includes
+    # vertex colors without relying on version-specific color toggles.
+    operator(filepath=os.path.abspath(output), export_format="GLB")
     print("OSMERRA_BLEND_OUTPUT=" + os.path.abspath(blend_output))
     print("OSMERRA_GLB_OUTPUT=" + os.path.abspath(output))
     print("OSMERRA_GEOGRAPHY_STATUS=PROPOSAL_UNVERIFIED")
