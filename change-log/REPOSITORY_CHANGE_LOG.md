@@ -463,3 +463,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified that this is a scope possibility, not a claim that every category or any specific example is an actual bearer.
 - Kept bearer, agent/operator, instrument/medium, target/recipient, and context distinct; their relationships are not universally established.
 - Specific bearers, prevalence, identification, capabilities, mechanisms, sources, costs, and limits remain OPEN. No mechanism or relationship to the unknowable older system was added.
+
+
+
+## 2026-11-28 — Comparative research: non-person magic bearers
+
+- Expanded `world-bible/MAGIC_FOUNDATIONS_RESEARCH.md` with comparative research on objects, places, and creatures in historical magical/religious practice, material culture, archaeology, animal studies, and folklore.
+- Added an evidence protocol separating candidate bearer, agent/agency, instrument/medium, target, observed event, repeatability, attribution, causal explanation, ordinary properties, provenance, and uncertainty.
+- Clarified that historical evidence documents human practices, interpretations, and representations; it does not prove objective supernatural efficacy. No real-world analogy was transplanted as an Osmerra rule.
+- This research follows the Owner-established CANON that non-person bearers are possible, but does not establish any specific magical object, place, creature, bearer, effect, mechanism, or institution.
+- No status-bearing entry changed status. The older system's exact nature remains deliberately unknowable. Overall completion remains approximately 30%.
