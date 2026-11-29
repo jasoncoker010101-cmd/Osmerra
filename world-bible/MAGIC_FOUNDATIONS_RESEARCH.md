@@ -324,3 +324,97 @@ No additional Owner decision is required at this stage. The meaning of "innate" 
 - Keep bearer, agent/operator, instrument/medium, target/recipient, and context as distinct analytical roles. They may coincide or differ; no universal arrangement is established.
 - Actual bearer examples, identification, capabilities, prevalence, mechanisms, and differences between bearer types remain OPEN. No source, cost, limitation, or operational rule is added.
 - The older system remains deliberately unknowable.
+
+
+
+## Comparative research — objects, places, creatures, and non-person bearers (2026-11-28)
+
+### Owner-established scope
+
+- **CANON / Owner decision:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities. This is a possibility of scope, not evidence that any particular example exists.
+- This section investigates historical ways people have attributed ritual, sacred, protective, or magical roles to non-person entities. Real-world historical scholarship cannot establish that supernatural efficacy is objectively real in those cases. It can help us ask better questions about material practice, agency, interpretation, and evidence.
+- In Osmerra, objectively real magical effects may exist. Therefore, keep the observed effect, its causal bearer or agent, the material or spatial means involved, and inhabitants' explanations as separate records.
+
+### 1. Objects: material presence, use, and attributed efficacy
+
+Jay Johnston's research on objects in ancient religions describes artifacts used in personal, communal, and institutional practice. Objects could mark identity, serve as a focus or locus for a metaphysical agent in the users' understanding, be treated as talismans, or acquire a specific ritual role through use. Examples range from portable amulets and inscribed gems to funerary goods, temple furnishings, musical instruments, and votive offerings. This shows why “magical object” should not be reduced to a manufactured tool with a fixed power: an object's role can depend on material, production, inscription, handling, placement, exchange, and social context.
+
+Jay Johnston's 2024 study of amulets deliberately examines objects with little or no text, including stones, gems, and animal-derived materials. It asks how material features and cultural associations contribute to the attribution of power or agency. This is useful because not every object-centered practice depends on a written spell or a literate specialist.
+
+Annie Thwaite's study of museum amulets emphasizes that modern collection categories can distort how objects are understood. Museum labels and historical collectors' classifications are evidence about later interpretation, not necessarily the original user's own category or purpose.
+
+**What this supports for Osmerra:** investigate material, manufacture, inscription, provenance, handling, wear, deposition, exchange, location, and user interpretation separately. A carried object, buried object, installed object, inherited object, and repurposed household object need not have the same role.
+
+**What it does not establish:** that any Osmerran object is a bearer, that material itself causes an effect, that inscriptions are required, or that an object's ritual significance proves objective magical efficacy.
+
+Sources:
+- Jay Johnston, “Objects and Ancient Religions,” *Oxford Research Encyclopedia of Religion* (2016), https://doi.org/10.1093/acrefore/9780199340378.013.22
+- Jay Johnston, *Amulets in Magical Practice* (Cambridge University Press, 2024), https://doi.org/10.1017/9781108953412
+- Annie Thwaite, “A History of Amulets in Ten Objects,” *Science Museum Group Journal* (2019), https://doi.org/10.15180/191103
+
+### 2. Places: sacred space, ritual landscape, and spatial claims
+
+*The Oxford Handbook of Religious Space* (2022) gathers interdisciplinary studies of religious spaces, including shrines, cemeteries, pilgrimage locations, and built environments across different regions and traditions. Ewa Wasilewska's study of sacred space in the ancient Near East asks how places were selected, differentiated, used, and adapted amid social and political change. These approaches demonstrate that a place's significance may be made and maintained through repeated practice, memory, architecture, routes, deposits, boundaries, and social claims.
+
+Archaeological and ethnographic interpretations of special places require caution. A site may be sacred to a community without being understood as a literal source or bearer of supernatural power. A location where a rite occurs is not automatically the cause of its effects. A place associated with a being is not automatically identical to that being or its dwelling.
+
+**What this supports for Osmerra:** distinguish a place used for magical work, a place believed to be powerful, a place where effects are repeatedly observed, a place that is itself objectively a bearer, and a place that merely forms the setting or target of an event. These are different hypotheses and should not be collapsed.
+
+**What it does not establish:** that Osmerra has sacred geography, pilgrimage, power sites, ley lines, shrines, or place-bound magic. None is adopted as setting fact.
+
+Sources:
+- *The Oxford Handbook of Religious Space*, ed. Kimberly Rae Connor et al. (Oxford University Press, 2022), https://doi.org/10.1093/oxfordhb/9780190874988.001.0001
+- Ewa Wasilewska, “Sacred Space in the Ancient Near East,” *Religion Compass* 3(3) (2009): 395–416, https://doi.org/10.1111/j.1749-8171.2009.00138.x
+
+### 3. Creatures and animals: agency, symbolism, ritual use, and attributed powers
+
+Research on animals in ancient Greek and Roman contexts documents their presence in practices and representations involving divination, healing cults, sacrifice, magic, diet, myth, and relations with gods or other superhuman beings. The Oxford Handbook chapter “Animal Magic” surveys ancient accounts in which animals are represented as acting magically, being acted upon by magic, or participating in human transformation narratives. These are historical accounts and cultural representations; they are not proof that the described animal powers existed outside those traditions.
+
+Animal-studies scholarship also asks when and how nonhuman animals should be understood as agents in historical processes. Chris Pearson stresses that claims about animal agency require careful methods and should not simply project human intentions onto animals. Folklore studies, meanwhile, show that animals can be represented as powerful, autonomous, knowledgeable, or significant without those narrative roles proving biological capacities or objective supernatural powers.
+
+**What this supports for Osmerra:** do not reduce creatures to ingredients, pets, symbols, or targets. A creature might be represented as an agent by inhabitants, might objectively produce an effect, might bear a capacity without intentionally using it, or might simply be involved in an event. Those possibilities require different evidence. Keep a creature's ordinary biology and behaviour distinct from any supernatural property attributed to it.
+
+**What it does not establish:** that animals in Osmerra possess human-like intentions, language, culture, magical agency, or supernatural abilities. Nor does it establish that folklore categories correspond to biological species or actual creature lineages.
+
+Sources:
+- Ingvild Sælid Gilhus, “Nonhuman Animals in the Greco-Roman World,” *The Oxford Handbook of the Bible and Animals* (2025), https://doi.org/10.1093/9780191986376.003.0032
+- “Animal Magic,” *The Oxford Handbook of Witchcraft in Early Modern Europe and Colonial America* (2014), https://doi.org/10.1093/oxfordhb/9780199589425.013.018
+- Chris Pearson, “History and Animal Agencies,” *The Oxford Handbook of Animal Studies* (2016), https://doi.org/10.1093/oxfordhb/9780199927142.013.35
+- Boria Sax, “Animals in Folklore,” *The Oxford Handbook of Animal Studies* (2014), https://doi.org/10.1093/oxfordhb/9780199927142.013.005
+
+### 4. Material evidence, ritual context, and the danger of over-reading
+
+Greg Woolf's study of curse tablets argues for treating them as a technology with histories of innovation and appropriation, rather than assuming a simple one-way diffusion of a fixed magical practice. Archaeological work on a Roman-period burial at Sagalassos likewise demonstrates the value of studying artefacts in their depositional context while acknowledging that spoken or performed actions may leave little direct trace. The authors distinguish material evidence from the more complete ritual reconstruction that researchers might wish to make.
+
+This is a particularly important safeguard for Osmerra's future records:
+- An object found in a grave does not by itself prove its original function.
+- An inscription does not automatically reveal the user's interpretation.
+- A place with repeated ritual deposits does not automatically prove that the place caused an effect.
+- An animal depicted with supernatural attributes does not prove the animal possessed them.
+- A repeated, independently documented effect would be stronger evidence for an objective setting property than an isolated claim, but its cause and bearer would still require separate investigation.
+
+Sources:
+- Greg Woolf, “Curse Tablets: The History of a Technology,” *Greece & Rome* 69(1) (2022): 120–134, https://doi.org/10.1017/S0017383521000267
+- “Magical Practices? A Nonnormative Roman Imperial Cremation at Sagalassos,” *Antiquity* 97(391) (2023): 158–175, https://doi.org/10.15184/aqy.2022.171
+
+### 5. Revised non-person bearer evidence protocol
+
+For any proposed non-person bearer, record these as separate fields:
+1. **Candidate entity:** person, creature, object, place, collective, or other; describe precisely.
+2. **Bearer claim:** what evidence suggests the capacity belongs to this entity rather than merely involving it?
+3. **Agent/agency:** is the entity acting, being acted upon, or is agency unknown?
+4. **Instrument or medium:** what, if anything, carries, focuses, transmits, records, or modifies the event?
+5. **Target/recipient:** what is affected?
+6. **Observed event and repeatability:** what happened, who observed it, under what conditions, and whether independent records exist.
+7. **Attribution and explanations:** who attributes the effect to the entity, and what competing explanations exist?
+8. **Ordinary properties:** which biological, material, geographic, or physical properties are independently documented?
+9. **Context and history:** provenance, use, custody, location, period, and changes over time.
+10. **Confidence and unknowns:** keep confidence in the event, bearer attribution, causal explanation, and classification separate.
+
+The protocol is diagnostic, not a requirement that every entry answer every question. “Unknown,” “disputed,” and “not applicable” are valid results.
+
+### 6. Research conclusion
+
+Historical scholarship provides rich examples of how people use, classify, interpret, and attribute significance or efficacy to objects, places, and animals. It does not establish objective supernatural bearers in the real world. For Osmerra, the Owner has established that non-person bearers are possible; actual examples must be developed from setting evidence and clearly labelled proposals. No magical object, place, creature, power, effect, mechanism, or social institution is established by this research section.
+
+The older system remains deliberately unknowable. Nothing in this comparative research is used to reconstruct it.
