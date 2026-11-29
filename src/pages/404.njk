@@ -1,11 +1,15 @@
 ---
 layout: layouts/base.njk
 title: Page not found
+kicker: "404 / Uncharted territory"
+intro: This address is outside the current Osmerra archive.
 permalink: /404.html
 ---
-<section class="page-intro">
-  <p class="eyebrow">404 / Uncharted territory</p>
-  <h1>Page not found</h1>
-  <p class="hero-intro">This page is not part of the current Osmerra archive.</p>
-  <a class="primary-link" href="{{ '/' | url }}">Return home →</a>
-</section>
+{% from "components/icons.njk" import icon %}
+{% include "components/page-intro.njk" %}
+<div class="shell body-shell">
+  <div class="page-block hero-actions">
+    <a class="button button-dark" href="{{ '/' | url }}">Return home {{ icon("arrow", 19) }}</a>
+    <a class="text-link" href="{{ '/search/' | url }}">Search the archive {{ icon("search", 19) }}</a>
+  </div>
+</div>

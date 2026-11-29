@@ -6,50 +6,70 @@ pagination:
   alias: section
 permalink: "{{ section.url }}index.html"
 eleventyComputed:
-  title: "{{ section.title }}"
-  description: "{{ section.title }} section of the Osmerra worldbuilding archive."
+  title: "{{ section.title | safe }}"
+  description: "{{ section.description | safe }}"
 ---
-{% if section.key == "open-questions" %}
-{% set sectionEntries = records.openQuestions %}
-{% else %}
+{% from "components/icons.njk" import icon %}
 {% set sectionEntries = records.categories[section.key] %}
-{% endif %}
-<div class="lore-layout">
-  <div class="lore-content">
-    <section class="page-intro" id="section-overview">
-      <p class="eyebrow">Lore Library / {{ section.title }}</p>
-      <span class="section-number">ARCHIVE 0{{ pagination.pageNumber + 1 }}</span>
-      <h1>{{ section.title }}</h1>
-      <p class="section-intro">Source entries are reproduced from the master world bible without assistant-written summaries. Status indicates each entry's current approval state; subject placement is an archive aid, not a change to its meaning or status.</p>
-      <a class="text-link" href="{{ '/lore/' | url }}">← Back to the Lore Library</a>
-    </section>
+{% set kicker = "Subject archive" %}
+{% set intro = section.description %}
+{% include "components/page-intro.njk" %}
+<div class="shell body-shell">
+  {% if section.key == "atlas" %}
+  <section class="page-block" aria-labelledby="atlas-start">
+    <div class="section-heading"><div><p class="eyebrow">Start here</p><h2 id="atlas-start">Places in the atlas</h2></div>
+    <a class="text-link" href="{{ '/maps/' | url }}">Visit the Map Room {{ icon("arrow", 19) }}</a></div>
+    {% include "components/feature-list.njk" %}
+  </section>
+  {% endif %}
+  <div class="page-block reading-layout">
+    {% if sectionEntries | length %}
+    <aside class="contents-panel">
+      <details>
+        <summary>Jump to an entry</summary>
+        <nav aria-label="Entry index">
+          {% for entry in sectionEntries %}<a href="#{{ entry.slug }}">{{ entry.title }}</a>{% endfor %}
+        </nav>
+      </details>
+      <a class="text-link" href="{{ '/records/' | url }}#status-key">How to read statuses {{ icon("arrow", 17) }}</a>
+    </aside>
+    {% endif %}
     <section class="entry-browser" data-entry-browser aria-labelledby="entries-heading">
-      <div class="section-heading"><div><p class="eyebrow">Master world bible</p><h2 id="entries-heading">{{ section.title }} entries</h2><p class="section-intro">{{ sectionEntries | length }} source entries in this archive.</p></div></div>
+      <p class="eyebrow">Master World Bible</p>
+      <h2 id="entries-heading">Source entries</h2>
       {% if sectionEntries | length %}
-      <div class="entry-filters">
-        <div class="entry-filter-field"><label for="entry-search-{{ section.key }}">Search these entries</label><input id="entry-search-{{ section.key }}" type="search" data-entry-search placeholder="Search titles and details"></div>
-        <div class="entry-filter-field"><label for="entry-status-{{ section.key }}">Filter by status</label><select id="entry-status-{{ section.key }}" data-entry-status>
-          <option value="">All statuses</option><option value="WORKING">WORKING</option><option value="PROPOSAL">PROPOSAL</option><option value="HYPOTHESIS">HYPOTHESIS</option><option value="OPEN">OPEN</option><option value="CANON">CANON</option><option value="REJECTED">REJECTED</option>
+      <div class="entry-filters" data-entry-filters hidden>
+        <div class="entry-filter-field"><label for="entry-search">Search this section</label><input id="entry-search" type="search" data-entry-search placeholder="Try a name or keyword"></div>
+        <div class="entry-filter-field"><label for="entry-status">Filter by status</label><select id="entry-status" data-entry-status>
+          <option value="">All statuses</option>
+          {% for item in records.statusCounts %}<option value="{{ item.title }}">{{ item.title }}</option>{% endfor %}
         </select></div>
       </div>
-      <p class="entry-count" data-entry-count aria-live="polite">Showing {{ sectionEntries | length }} of {{ sectionEntries | length }} entries</p>
-      <div class="entry-list" {% if section.key == "open-questions" %}data-pagefind-ignore{% endif %}>
+      <p class="entry-count" data-entry-count role="status">{{ sectionEntries | length }} {% if sectionEntries | length == 1 %}entry{% else %}entries{% endif %}</p>
+      <div class="entry-list" {% if section.key != "open-questions" %}data-pagefind-body{% endif %}>
+        <span data-pagefind-meta="title" hidden>{{ title }}</span>
         {% for entry in sectionEntries %}
         <article id="{{ entry.slug }}" class="entry-card entry-status-{{ entry.status | lower }}" data-entry-card data-status="{{ entry.status }}">
-          <header class="entry-card-heading"><h3>{{ entry.title }}</h3><span class="status status-{{ entry.status | lower }}" data-pagefind-filter="status">{{ entry.status }}</span></header>
-          <details class="entry-details"><summary>Read entry details</summary><div class="entry-body">{{ entry.bodyMarkdown | renderEntryMarkdown(entry) | safe }}</div></details>
+          <div class="entry-card-heading">
+            <h3 id="{{ entry.slug }}--title" data-pagefind-weight="4">{{ entry.title }}</h3>
+            <span class="status status-{{ entry.status | lower }}">{{ entry.status }}</span>
+          </div>
+          <details class="entry-details">
+            <summary data-pagefind-ignore><span class="entry-open-label">Read entry</span><span class="entry-close-label">Close entry</span></summary>
+            <div class="entry-body">{{ entry.bodyMarkdown | renderEntryMarkdown(entry) | safe }}</div>
+          </details>
+          <a class="entry-permalink" href="#{{ entry.slug }}" data-pagefind-ignore aria-label="Link to {{ entry.title }}">#</a>
         </article>
         {% endfor %}
       </div>
-      <p class="entry-empty" data-entry-empty hidden>No entries match the current search and status filters.</p>
+      <p class="entry-empty" data-entry-empty hidden>No entries match. Try another term or select all statuses.</p>
       {% else %}
-      <section class="empty-archive" aria-label="Archive status">
-        <span class="empty-archive-mark" aria-hidden="true">✧</span><h2>Nothing filed here yet</h2>
-        <p>{{ section.emptyMessage or "There are no entries assigned to this archive at present. Unresolved entries remain in Open Questions until they can be classified or resolved." }}</p>
-        {% if section.key != "open-questions" %}<a class="text-link" href="{{ '/lore/open-questions/' | url }}">Browse Open Questions →</a>{% endif %}
-      </section>
+      <p class="entry-empty">There are no entries assigned to this archive.</p>
       {% endif %}
     </section>
   </div>
-  <aside class="contents-panel"><details class="contents-details" open><summary>On this page</summary><nav aria-label="Page contents"><a href="#section-overview">Section overview</a><a href="#entries-heading">Entries</a><a href="{{ '/lore/' | url }}">All subject areas</a></nav></details></aside>
+  <nav class="page-block archive-nav" aria-label="More archives">
+    {% for item in site.archiveSections %}{% if item.key != section.key %}<a href="{{ item.url | url }}">{{ item.title }} {{ icon("arrow", 17) }}</a>{% endif %}{% endfor %}
+  </nav>
 </div>
+<script src="{{ '/assets/js/entry-filters.js' | url }}" defer></script>

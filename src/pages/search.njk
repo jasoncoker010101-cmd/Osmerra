@@ -1,10 +1,22 @@
 ---
 layout: layouts/base.njk
 title: Search the Archive
-description: Search the Osmerra worldbuilding archive.
+kicker: Find a record
+intro: Search the titles and text of documented places, world systems, and decisions.
 permalink: /search/index.html
 ---
-<section class="page-intro search-intro"><p class="eyebrow">Find your way</p><h1>Search the Archive</h1><p class="hero-intro">Search the published Osmerra archive for places, people, systems, and recorded decisions.</p></section>
-<section class="search-panel" aria-label="Archive search"><div id="pagefind-search"></div><noscript><p>Search requires JavaScript. You can still browse the Lore Library and Project Records using the navigation.</p></noscript></section>
-<script src="{{ '/pagefind/pagefind-ui.js' | url }}"></script>
-<script>window.addEventListener("DOMContentLoaded", function () { if (window.PagefindUI) new PagefindUI({ element: "#pagefind-search", showSubResults: true, showImages: false, baseUrl: "/Osmerra/" }); });</script>
+{% include "components/page-intro.njk" %}
+<div class="shell body-shell">
+  <section class="page-block search-panel" aria-label="Archive search">
+    <p>Start typing a name or keyword, or try one of these searches:</p>
+    <div class="search-suggestions" role="group" aria-label="Suggested searches">
+      <a href="?q=Narrows">Narrows</a><a href="?q=Eastern+Gulf">Eastern Gulf</a><a href="?q=ancient+history">Ancient history</a><a href="?q=magic">Magic</a>
+    </div>
+    <div id="pagefind-search"
+      data-bundle-path="{{ '/pagefind/' | url }}"
+      data-base-url="{{ '/' | url }}"></div>
+    <p id="search-unavailable">Search needs JavaScript and the search index. You can also <a href="{{ '/lore/' | url }}">browse the Lore Library</a>.</p>
+  </section>
+</div>
+<script src="{{ '/pagefind/pagefind-ui.js' | url }}" defer></script>
+<script src="{{ '/assets/js/search.js' | url }}" defer></script>

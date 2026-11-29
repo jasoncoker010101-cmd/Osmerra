@@ -1,0 +1,23 @@
+{% macro icon(name, size=24) -%}
+<svg width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+{%- if name == "compass" -%}
+<circle cx="12" cy="12" r="8.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M16 8l-2.5 5.5L8 16l2.5-5.5L16 8Z"/>
+{%- elif name == "waves" -%}
+<path d="M2 6c3.3-4 6.7 4 10 0s6.7 4 10 0M2 12c3.3-4 6.7 4 10 0s6.7 4 10 0M2 18c3.3-4 6.7 4 10 0s6.7 4 10 0"/>
+{%- elif name == "mountains" -%}
+<path d="M1 20 9 5l5 9 3-5 6 11H1ZM6.5 9.7 9 12l2.5-2.3M15.8 11 17 13l1.3-2"/>
+{%- elif name == "anchor" -%}
+<circle cx="12" cy="5" r="2.5"/><path d="M12 7.5v14m-5-11h10M4 14v3a8 4.5 0 0 0 16 0v-3m-16 0-2 2m2-2 2 2m14-2-2 2m2-2 2 2"/>
+{%- elif name == "book" -%}
+<path d="M12 6c-3-2-6-3-10-2v14c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2Zm0 0v14M5 8c1.5 0 3 .3 4 1m-4 3c1.5 0 3 .3 4 1m6-4c1-.7 2.5-1 4-1m-4 5c1-.7 2.5-1 4-1"/>
+{%- elif name == "people" -%}
+<circle cx="9" cy="7.5" r="3.5"/><path d="M2 20v-1a7 7 0 0 1 14 0v1m0-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v1"/>
+{%- elif name == "search" -%}
+<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>
+{%- elif name == "arrow" -%}
+<path d="M4 12h15m-6-6 6 6-6 6"/>
+{%- elif name == "menu" -%}
+<path d="M4 7h16M4 12h16M4 17h16"/>
+{%- endif -%}
+</svg>
+{%- endmacro %}

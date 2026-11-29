@@ -1,0 +1,11 @@
+{% from "components/icons.njk" import icon %}
+<ul class="feature-list">
+{% for item in atlas.landmarks %}
+  <li><a class="feature" href="{{ item.url | url }}">
+    <span class="feature-icon">{{ icon(item.icon, 32) }}</span>
+    <span class="eyebrow">{{ item.type }}</span>
+    <strong>{{ item.title }}</strong>
+    <span class="feature-meta"><span class="status status-{{ item.status | lower }}">{{ item.status }}</span>{{ icon("arrow", 20) }}</span>
+  </a></li>
+{% endfor %}
+</ul>

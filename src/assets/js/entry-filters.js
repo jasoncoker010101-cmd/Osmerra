@@ -1,27 +1,48 @@
-document.addEventListener("DOMContentLoaded", function () {
-  document.querySelectorAll("[data-entry-browser]").forEach(function (browser) {
-    const search = browser.querySelector("[data-entry-search]");
-    const status = browser.querySelector("[data-entry-status]");
-    const count = browser.querySelector("[data-entry-count]");
-    const empty = browser.querySelector("[data-entry-empty]");
-    const cards = Array.from(browser.querySelectorAll("[data-entry-card]"));
-    const total = cards.length;
-    function applyFilters() {
-      const query = (search ? search.value : "").trim().toLocaleLowerCase();
-      const selectedStatus = status ? status.value : "";
-      let visible = 0;
-      cards.forEach(function (card) {
-        const matchesText = !query || card.textContent.toLocaleLowerCase().includes(query);
-        const matchesStatus = !selectedStatus || card.dataset.status === selectedStatus;
-        const show = matchesText && matchesStatus;
-        card.hidden = !show;
-        if (show) visible += 1;
-      });
-      if (count) count.textContent = "Showing " + visible + " of " + total + " entries";
-      if (empty) empty.hidden = visible !== 0;
+const browser = document.querySelector("[data-entry-browser]");
+const filters = browser?.querySelector("[data-entry-filters]");
+
+if (filters) {
+  const search = filters.querySelector("[data-entry-search]");
+  const status = filters.querySelector("[data-entry-status]");
+  const count = browser.querySelector("[data-entry-count]");
+  const empty = browser.querySelector("[data-entry-empty]");
+  const entries = Array.from(browser.querySelectorAll("[data-entry-card]"), (card) => ({
+    card,
+    text: (card.querySelector("h3").textContent + " " + card.querySelector(".entry-body").textContent).toLowerCase()
+  }));
+
+  function applyFilters() {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+    for (const { card, text } of entries) {
+      const show = text.includes(query) && (!status.value || card.dataset.status === status.value);
+      card.hidden = !show;
+      if (show) visible++;
     }
-    if (search) search.addEventListener("input", applyFilters);
-    if (status) status.addEventListener("change", applyFilters);
-    applyFilters();
-  });
-});
+    const noun = entries.length === 1 ? "entry" : "entries";
+    count.textContent = "Showing " + visible + " of " + entries.length + " " + noun;
+    empty.hidden = visible !== 0;
+  }
+
+  function revealEntry() {
+    let fragment;
+    try { fragment = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(fragment);
+    const card = target?.closest("[data-entry-card]");
+    if (!card) return;
+    if (card.hidden) {
+      search.value = "";
+      status.value = "";
+      applyFilters();
+    }
+    card.querySelector("details").open = true;
+    target.scrollIntoView({ block: "start" });
+  }
+
+  filters.hidden = false;
+  search.addEventListener("input", applyFilters);
+  status.addEventListener("change", applyFilters);
+  window.addEventListener("hashchange", revealEntry);
+  applyFilters();
+  revealEntry();
+}

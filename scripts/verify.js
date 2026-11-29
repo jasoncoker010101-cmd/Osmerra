@@ -148,36 +148,50 @@ function checkGeneratedLinks() {
     return found;
   }
 
+  const htmlFiles = collectHtml(siteDir);
+  const pages = new Map(htmlFiles.map((file) => [file, fs.readFileSync(file, "utf8")]));
+  const anchors = new Map([...pages].map(([file, html]) => [
+    file, new Set([...html.matchAll(/\s(?:id|name)\s*=\s*(["'])(.*?)\1/gi)].map((match) => match[2]))
+  ]));
+
   function resolveTarget(raw, htmlFile) {
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(raw)) return null;
+    const hash = raw.indexOf("#");
     let target = raw.split(/[?#]/, 1)[0];
-    if (!target || target.startsWith("#")) return null;
-    try { target = decodeURIComponent(target); } catch { return { error: "invalid URL encoding" }; }
-    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(target)) return null;
+    let fragment = hash < 0 ? "" : raw.slice(hash + 1);
+    try {
+      target = decodeURIComponent(target);
+      fragment = decodeURIComponent(fragment);
+    } catch { return { error: "invalid URL encoding" }; }
 
     let targetPath;
     if (target.startsWith("/")) {
       if (!target.startsWith(basePath)) return { error: "missing base path " + basePath };
       targetPath = path.join(siteDir, target.slice(basePath.length));
-    } else {
+    } else if (target) {
       targetPath = path.resolve(path.dirname(htmlFile), target);
+    } else {
+      targetPath = htmlFile;
     }
 
     const candidates = [targetPath];
     if (!path.extname(targetPath)) {
       candidates.push(targetPath + ".html", path.join(targetPath, "index.html"));
     }
-    const exists = candidates.some((candidate) => {
+    const file = candidates.find((candidate) => {
       try { return fs.statSync(candidate).isFile(); } catch { return false; }
     });
-    return exists ? { ok: true } : { error: "target file does not exist" };
+    if (!file) return { error: "target file does not exist" };
+    if (fragment && anchors.has(file) && !anchors.get(file).has(fragment)) {
+      return { error: "target anchor does not exist" };
+    }
+    return { ok: true };
   }
 
-  const htmlFiles = collectHtml(siteDir);
   const failures = [];
   let checked = 0;
   const attributes = /\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi;
-  for (const htmlFile of htmlFiles) {
-    const html = fs.readFileSync(htmlFile, "utf8");
+  for (const [htmlFile, html] of pages) {
     let match;
     while ((match = attributes.exec(html)) !== null) {
       const target = match[2].trim();

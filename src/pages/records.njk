@@ -1,20 +1,60 @@
 ---
 layout: layouts/base.njk
 title: Project Records
-description: Public working records and continuity documents for Osmerra.
+kicker: Development
+intro: Follow Osmerra’s progress, read the source documents, and see where decisions stand.
 permalink: /records/index.html
 ---
-<section class="page-intro">
-  <p class="eyebrow">Project documentation</p>
-  <h1>Project Records</h1>
-  <p class="hero-intro">These are public working records that document decisions, proposals, dependencies, and project maintenance. They are not finished in-world lore.</p>
-</section>
-<section class="section" aria-labelledby="record-files-title">
-  <h2 id="record-files-title">Source documents</h2>
-  <div class="record-links">
-    <a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/Osmerra_World_Bible_Master.md">Master World Bible</a>
-    <a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/continuity/PROJECT_STATE.md">Current Project State</a>
-    <a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/change-log/REPOSITORY_CHANGE_LOG.md">Repository Change Log</a>
-    <a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/PROJECT_RULES.md">Project Rules and Decision Protocol</a>
-  </div>
-</section>
+{% from "components/icons.njk" import icon %}
+{% include "components/page-intro.njk" %}
+<div class="shell body-shell">
+  <nav class="archive-nav page-block" aria-label="On this page">
+    <a href="#sources">Source documents</a><a href="#status-key">Status key</a><a href="#priorities">Priorities</a><a href="#progress-title">Planning estimates</a>
+  </nav>
+  <section class="page-block split-section" aria-labelledby="sources">
+    <div><p class="eyebrow">01 / Sources</p><h2 id="sources">Source documents</h2><p class="section-intro">The Master World Bible is the authority for Osmerra’s lore and decision statuses.</p></div>
+    <ul class="record-list">
+      <li><a href="{{ site.sourceBase }}world-bible/Osmerra_World_Bible_Master.md">Master World Bible {{ icon("arrow", 19) }}</a></li>
+      <li><a href="{{ site.sourceBase }}continuity/PROJECT_STATE.md">Current Project State {{ icon("arrow", 19) }}</a></li>
+      <li><a href="{{ site.sourceBase }}world-bible/OSMERRA_WORLD_OVERVIEW.md">World Overview &amp; Geographic Glossary {{ icon("arrow", 19) }}</a></li>
+      <li><a href="{{ site.sourceBase }}world-bible/MAP_REGISTER.md">Map Register {{ icon("arrow", 19) }}</a></li>
+      <li><a href="{{ site.sourceBase }}change-log/REPOSITORY_CHANGE_LOG.md">Repository Change Log {{ icon("arrow", 19) }}</a></li>
+      <li><a href="{{ site.sourceBase }}PROJECT_RULES.md">Project Rules and Decision Protocol {{ icon("arrow", 19) }}</a></li>
+    </ul>
+  </section>
+  <section class="page-block split-section" aria-labelledby="status-key">
+    <div><p class="eyebrow">02 / Status</p><h2 id="status-key">Reading the archive</h2><p class="section-intro">{{ records.entryCount }} entries in the Master World Bible, counted at build time.</p><a class="text-link" href="{{ '/lore/open-questions/' | url }}">Browse Open Questions {{ icon("arrow", 19) }}</a></div>
+    <dl class="status-key">
+      {% for item in records.statusCounts %}
+      <div><dt><span class="status status-{{ item.title | lower }}">{{ item.title }}</span><strong>{{ item.value }}</strong></dt>
+        <dd>{% switch item.title %}
+          {% case "WORKING" %}An adopted arrangement that can guide worldbuilding while details remain open.
+          {% case "PROPOSAL" %}A suggestion awaiting evaluation.
+          {% case "HYPOTHESIS" %}A possible explanation that has yet to be adopted.
+          {% case "OPEN" %}An unresolved question or detail.
+          {% case "CANON" %}A settled world fact or rule.
+          {% case "REJECTED" %}A decision explicitly set aside.
+        {% endswitch %}</dd></div>
+      {% endfor %}
+    </dl>
+  </section>
+  <section class="page-block split-section" aria-labelledby="priorities">
+    <div><p class="eyebrow">03 / Priorities</p><h2 id="priorities">Areas of active work</h2><p class="section-intro">Selected from the <a href="{{ site.sourceBase }}continuity/PROJECT_STATE.md">Current Project State</a>.</p></div>
+    <div class="priorities">
+      {% for item in home.currentPriorities %}<div><h3>{{ item.title }}</h3><p>{{ item.description }}</p></div>{% endfor %}
+    </div>
+  </section>
+  <section class="page-block" aria-labelledby="progress-title">
+    <div class="section-heading"><div><p class="eyebrow">04 / Planning</p><h2 id="progress-title">Development progress</h2><p class="section-intro">{{ home.progressDisclaimer }}</p></div></div>
+    <p class="overall"><strong>~{{ home.overallProgress }}%</strong> overall planning estimate</p>
+    <div class="progress-groups">
+    {% for group in home.progressGroups %}
+      <section class="progress-group"><h3>{{ group.title }}</h3>
+        {% for area in group.areas %}
+        <div class="progress-item"><h4>{{ area.title }}</h4><span>{{ area.value }}%</span><progress aria-label="{{ area.title }} rough planning estimate" max="100" value="{{ area.value }}">{{ area.value }}%</progress><p>{{ area.description }}</p></div>
+        {% endfor %}
+      </section>
+    {% endfor %}
+    </div>
+  </section>
+</div>
