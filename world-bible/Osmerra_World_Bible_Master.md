@@ -470,6 +470,8 @@ The northern area retains its WORKING year-round westerlies, which are stronger 
 
 The southern area retains its WORKING opposing seasonal wind directions and humid-season southerlies. This proposal describes that pattern as a seasonal reversal, without assigning exact compass directions to the opposing season or introducing a monsoon classification. The relationship between the southern area's "humid season" and the annual cycle's "moist season" remains unresolved.
 
+The northern basin's WORKING westerlies describe the predominant background wind, not every individual weather event. The separate WORKING Northern Shore shelter entry describes moist-season southerly/southeasterly storm exposure; this does not overturn the year-round prevailing-westerly arrangement or establish that the Northern Shore shares the Southern Coast's broader humid-season regime.
+
 Local relief, headlands, mountain gaps, and land–sea temperature differences may modify regional winds. These are proposed influences, not a claim that specific local wind corridors have already been mapped. Exact southern seasonal directions, season lengths, and the relationship between summer and the moist season remain unresolved.
 
 **Provenance:** Assistant-derived in current session; builds on existing WORKING entries; unapproved.
