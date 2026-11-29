@@ -158,3 +158,11 @@ The overall project has previously been estimated at roughly 30% complete. This 
 - Added plurality/classification and social regulation/legitimacy dimensions.
 - Added carefully qualified Azande, situated-learning, and material/sensory-practice comparisons. These are methodological analogies, not transplanted lore.
 - No new magic mechanics, bearers, traditions, or Owner-level decisions were established.
+
+
+## 2026-11-28 — Owner decision: magic may have non-person bearers
+
+- Recorded Owner-established scope: magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities; it is not restricted to persons.
+- Clarified that this is a possibility, not a claim that every category or any particular example is an actual bearer.
+- Preserved separate analytical roles for bearer, agent/operator, instrument/medium, target/recipient, and context. Their relationship is not universally established.
+- Specific examples, prevalence, identification, capabilities, mechanisms, sources, costs, and limits remain open. No new magic mechanic or connection to the unknowable older system was inferred.
