@@ -13,10 +13,10 @@ function validateMaster() {
     WORKING: 47,
     PROPOSAL: 29,
     HYPOTHESIS: 6,
-    OPEN: 19,
+    OPEN: 20,
     CANON: 0,
     REJECTED: 0,
-    total: 101
+    total: 102
   };
 
   const allowed = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
