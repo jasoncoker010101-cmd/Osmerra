@@ -486,3 +486,13 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Clarified that cultural accounts and archaeological remains document practices, attributions, and interpretations; they do not prove objective supernatural efficacy.
 - Confirmed the Owner's non-person-bearer decision applies to magic alone, not murim or cultivation. No new setting mechanics, bearers, effects, or traditions were established.
 - No status-bearing entry changed status. The older system remains deliberately unknowable. Overall completion remains approximately 30%.
+
+
+
+## 2026-11-28 — First story-oriented magic proposal set
+
+- Added four provisional research directions to `world-bible/MAGIC_FOUNDATIONS_RESEARCH.md`: custodial relationships; addressing/mediated relationships; co-practice/nonhuman participation; and craft/preparation/procedural knowledge.
+- Added bounded historical research on premodern English service magic, ancient Egyptian domestic religious practices, medieval material magic, and ritual craft specialists.
+- Added a story-use framework so magic development accounts for ordinary life, work, care, family, trade, access, maintenance, failure, social status, ecological context, and conflict—not just spectacular effects.
+- All four directions remain PROPOSALS for independent review. They are not canon, established schools, universal mechanisms, or subdivisions assigned to magic/murim/cultivation.
+- No Owner decision requested; no statuses promoted. The older system remains deliberately unknowable. Project completion remains approximately 30%.
