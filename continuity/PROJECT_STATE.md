@@ -1,6 +1,6 @@
 # Osmerra — Current Project State
 
-**Reference baseline:** current Master World Bible on GitHub `main`, commit `6d700d440b50f9b3e876b342fb4b7ce8ba7931b3`, blob SHA `a0ea9aed514cd29bc8ef3cb6e5eecea0b51d9725`.
+**Reference baseline:** current Master World Bible on GitHub `main`, commit `fdefa68508c08cd470d1e8a43056dc11c602cda4`, blob SHA `735d13048340206bf8db7a37cf6801c527fce686`.
 
 ## Current working position
 
