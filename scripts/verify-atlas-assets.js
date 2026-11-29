@@ -19,17 +19,24 @@ assert.equal(position.type,"VEC3");
 assert.equal(position.componentType,5126);
 const offset = jsonEnd + 8 + (view.byteOffset||0) + (position.byteOffset||0);
 const [xmin,ymin,xmax,ymax]=field.bounds;
-let positive=0;
+let positive=0,negative=0;
+const seen=new Set();
 for(let i=0;i<position.count;i++){
   const k=offset+i*(view.byteStride||12);
   const x=glb.readFloatLE(k), h=glb.readFloatLE(k+4), y=-glb.readFloatLE(k+8);
   const col=Math.round((x-xmin)/(xmax-xmin)*field.nx),row=Math.round((y-ymin)/(ymax-ymin)*field.ny);
   assert(col>=0&&col<=field.nx&&row>=0&&row<=field.ny,"GLB vertex outside shared plate");
+  assert(Math.abs(x-(xmin+(xmax-xmin)*col/field.nx))<.0001 && Math.abs(y-(ymin+(ymax-ymin)*row/field.ny))<.0001);
+  assert.equal(col%field.overviewStride+row%field.overviewStride,0,"GLB positions are not nested in the fine DEM");
+  seen.add(row*(field.nx+1)+col);
   assert(Math.abs(h-field.values[row*(field.nx+1)+col])<.0001,"GLB height differs from plate");
   if(h>0)positive++;
+  if(h<0)negative++;
 }
-assert(positive>50000,"Terrain unexpectedly sparse");
-for(const name of ["candidate-relief","candidate-plan"]){
+assert.equal(seen.size,(field.nx/field.overviewStride+1)*(field.ny/field.overviewStride+1));
+assert(positive>20000&&negative>20000,"Terrain or bathymetry unexpectedly sparse");
+assert(json.nodes.some(n=>n.name==="Water Datum"),"Reference water surface missing");
+for(const name of ["candidate-relief","candidate-plan","candidate-bathymetry","candidate-drainage"]){
   const p=PNG.sync.read(fs.readFileSync(`_site/assets/maps/${name}.png`));
   assert.equal(p.width,1380);assert.equal(p.height,903);
 }

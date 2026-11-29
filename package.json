@@ -13,7 +13,9 @@
     "clean": "node -e \"require('node:fs').rmSync('_site', { recursive: true, force: true })\"",
     "check:entries": "node scripts/verify.js generated",
     "check:geography": "node scripts/verify-geography.js",
-    "check:atlas-assets": "node scripts/verify-atlas-assets.js"
+    "check:atlas-assets": "node scripts/verify-atlas-assets.js",
+    "check:foundation": "node scripts/verify-foundation.js",
+    "scenario:runoff": "node scripts/runoff-scenario.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.8",

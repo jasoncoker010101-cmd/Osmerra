@@ -1,4 +1,5 @@
 const plate = require("../../geography/candidate-plate.json");
+const physical = require("../../geography/physical-profile.json");
 const registry = require("../../geography/feature_registry.json");
 const drainage = require("../../geography/DRAINAGE_TOPOLOGY_MODEL.json");
 const records = require("./records.js");
@@ -26,12 +27,16 @@ const connections={
 const places = new Map(plate.places.map(p=>[p.id,p]));
 const list=[...registry.entries,
   {id:"eastern_land_belt",name:"Eastern land belt",category:"region",status:"WORKING",geometry_status:"OPEN",summary:"Substantial and varied land east of the Eastern Gulf. Proposed widths are not approved measurements."},
+  {id:"old_lands",name:"Old Lands",category:"region",status:"WORKING",geometry_status:"OPEN",record:"old-lands-and-the-gate-division",summary:"A broad designation spanning both sides of the Gate. The placement and complete route network are unresolved."},
+  {id:"inner_sea_isles",name:"Inner Sea Isles",category:"islands",status:"OPEN",geometry_status:"OPEN",record:"inner-sea-isles",summary:"An island grouping is proposed; no location or outline has been established."},
+  {id:"frostlands",name:"Frostlands",category:"region",status:"OPEN",geometry_status:"OPEN",record:"frostlands",summary:"The regional record and relief remain incomplete. Northern candidate relief does not establish its boundaries."},
+  {id:"southern_delta",name:"Southern Delta",category:"region",status:"OPEN",geometry_status:"OPEN",record:"southern-delta",summary:"Its river and delta geometry remain unresolved; no shoreline on the candidate is assigned to this record."},
   {id:"shoma_ruin",name:"Shoma’s ruin",category:"landmark",status:"PROPOSAL",geometry_status:"OPEN",summary:"Recorded in the Interior Uplands within the Fringe subregions proposal. No exact location is established."}
 ].map(f=>{
   const p=places.get(f.id);
-  const entry=records.entries.find(e=>e.slug===(p?.record || references[f.id] || "fringe-subregions"));
+  const entry=records.entries.find(e=>e.slug===(p?.record || f.record || references[f.id] || "fringe-subregions"));
   if(!entry)throw new Error(`Missing Bible entry for ${f.id}`);
   return {...f, ...p, type:p?.type || f.category.replaceAll("_"," "), url:`/lore/${entry.category}/#${entry.slug}`, related:connections[f.id] || []};
 });
 for(const f of list)if(f.related.some(id=>!list.some(v=>v.id===id)))throw new Error(`Missing related feature for ${f.id}`);
-module.exports={plate,list,systems:drainage.major_drainage_systems};
+module.exports={plate,list,extentM:(plate.bounds[2]-plate.bounds[0])*physical.frame.horizontalMetersPerUnit,systems:drainage.major_drainage_systems};

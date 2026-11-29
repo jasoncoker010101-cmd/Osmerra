@@ -24,11 +24,11 @@
 
 ## Source gap
 
-The repository's Map Register records no Owner-supplied or otherwise authoritative map image/source file. The existing public 2D map is a schematic. The Blender generator builds a visually detailed candidate from illustrative local-space outlines and candidate ridge masses. Those coordinates and heights are not measured or verified geographic data.
+The repository's Map Register records no Owner-supplied or otherwise authoritative map image/source file. The public plan and the Blender scene now use a common, provisional metric candidate with a continuous land and seabed grid. Those coordinates and heights are computed model values, not measured or verified geographic data.
 
 ## Current map status
 
-**Constraint-audited visual candidate — not geographically verified.** See [Candidate 02 verification](ATLAS_CANDIDATE_VERIFICATION.md) for the shared 2D/3D heightfield, tested conditions, and deliberately unplaced features.
+**Metric and topology-tested candidate, not geographically verified.** See the [Candidate 03 foundation](CONTINENTAL_FOUNDATION.md) for the shared 2D/3D elevation and drainage grids, tested conditions, and deliberately unplaced features. See [Candidate 02 verification](ATLAS_CANDIDATE_VERIFICATION.md) for the previous visualization baseline.
 
 The Blender scene is suitable for visual review and iterative terrain design. It must not be used as evidence for exact coastline shape, mountain placement, river route, elevation, basin boundary, scale, or distance. The website and generated GLB must continue to display this limitation.
 
@@ -53,4 +53,4 @@ The Blender scene is suitable for visual review and iterative terrain design. It
 - No traceable source-map image is currently registered.
 - No approved scale, coordinate system, or elevation datum exists.
 - Exact coastlines, mountain positions, river courses, and watershed boundaries remain unresolved.
-- The current relief candidate has no numerical elevation calibration or verified drainage simulation.
+- The current relief candidate has numerical development elevations and drainage on a conditioned grid, but no physical calibration, verified named catchments or world-water simulation.

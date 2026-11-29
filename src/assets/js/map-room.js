@@ -6,7 +6,10 @@ if (atlas) {
   const search=atlas.querySelector("input"), choices=[...atlas.querySelectorAll(".map-results li")];
   const templates=document.querySelector("#feature-records").content;
   const detail=atlas.querySelector(".feature-detail");
+  const notice=atlas.querySelector("[data-chart-note]"), modeButton=atlas.querySelector("[data-point-mode]");
+  const catchmentKey=atlas.querySelector("[data-catchment-key]");
   let scale=1,x=0,y=0,dragged=false, gesture;
+  let measure=false,extra="";
   const pointers=new Map();
   const pos=at=>{const [a,b]=at.split(",").map(Number);return [(a-xmin)/(xmax-xmin),(ymax-b)/(ymax-ymin)];};
   for (const m of marks) {
@@ -49,10 +52,43 @@ if (atlas) {
       x=(.5-a)*paper.clientWidth;y=(.5-b)*paper.clientHeight;render();
     }
   }
+  function sample(px,py){
+    const r=paper.getBoundingClientRect(),u=(px-r.left)/r.width,v=(py-r.top)/r.height;
+    if(u<0||u>1||v<0||v>1)return;
+    const meters=+chart.dataset.extent/(xmax-xmin);
+    document.dispatchEvent(new CustomEvent("foundation-point",{detail:[(xmin+u*(xmax-xmin))*meters,(ymax-v*(ymax-ymin))*meters]}));
+    notice.hidden=false;notice.textContent="Point recorded. Pick a second point for a profile, or view measurements below the map.";
+  }
+  function layer(mode){
+    extra=mode===extra?"":mode;
+    for(const button of atlas.querySelectorAll("[data-extra-layer]"))button.setAttribute("aria-pressed",String(extra===button.dataset.extraLayer));
+    for(const image of chart.querySelectorAll("[data-model-layer]")){
+      const active=extra===image.dataset.modelLayer;
+      if(active&&!image.src)image.src=image.dataset.src;
+      image.hidden=!active;
+    }
+    catchmentKey.hidden=extra!=="drainage";
+    note();
+  }
+  function note(){
+    notice.hidden=!measure&&!extra;
+    notice.textContent=measure?"Pick a point on the map. Use Enter to sample the center with a keyboard."
+      :extra==="drainage"?"Colors show anonymous drainage destinations, not named watersheds or surveyed divides."
+      :extra==="bathymetry"?"Paler water is shallower. Depth shading and 250 m depth bands are provisional; use Measure for a value.":"";
+  }
+  chart.addEventListener("click",e=>{
+    if(!measure||dragged)return;
+    e.stopPropagation();sample(e.clientX,e.clientY);
+  });
   atlas.addEventListener("click",e=>{
     const b=e.target.closest("button");
     if(!b)return;
     if(b.dataset.zoom==="reset"){scale=1;x=0;y=0;render();}
+    if(b===modeButton){
+      measure=!measure;b.setAttribute("aria-pressed",String(measure));
+      chart.classList.toggle("point-mode",measure);note();
+    }
+    if(b.dataset.extraLayer)layer(b.dataset.extraLayer);
     if(b.dataset.zoom==="in")zoom(scale*1.38);
     if(b.dataset.zoom==="out")zoom(scale/1.38);
     if(b.dataset.layer){
@@ -64,6 +100,7 @@ if (atlas) {
         flat.hidden=false;
       }
       chart.classList.toggle(`no-${b.dataset.layer}`,visible);
+      if(b.dataset.layer==="relief"&&extra)layer(extra);
     }
     if(b.dataset.mapTarget&&!dragged)select(b.dataset.mapTarget,false);
     if(b.dataset.feature)select(b.dataset.feature,true);
@@ -79,6 +116,9 @@ if (atlas) {
     if(["+","=","-"].includes(e.key)){e.preventDefault();zoom(scale*(e.key==="-"?1/1.38:1.38));}
     const d={ArrowLeft:[32,0],ArrowRight:[-32,0],ArrowUp:[0,32],ArrowDown:[0,-32]}[e.key];
     if(d){e.preventDefault();x+=d[0];y+=d[1];render();}
+    if(e.key==="Enter"&&measure){
+      e.preventDefault();const r=chart.getBoundingClientRect();sample(r.left+r.width/2,r.top+r.height/2);
+    }
   });
   function metrics(){
     const [a,b]=pointers.values();

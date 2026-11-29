@@ -59,6 +59,7 @@ jobs:
         run: |
           npm run check:links
           npm run check:entries
+          npm run check:foundation
           npm run check:atlas-assets
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js
@@ -73,7 +74,6 @@ jobs:
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: _site/
-          include-hidden-files: true
 
   deploy:
     if: github.ref == 'refs/heads/main'

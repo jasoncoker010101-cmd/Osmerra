@@ -1,0 +1,38 @@
+<section class="atlas-foundation page-block" data-foundation data-bed="{{ '/assets/maps/heightfield.json' | url }}" aria-labelledby="foundation-heading">
+  <div class="foundation-intro">
+    <p class="eyebrow">Engineering grid / Candidate 03</p>
+    <h2 id="foundation-heading">Terrain measurements</h2>
+    <p>All kilometres and elevations are provisional model values. Easting and northing are local coordinates, not latitude and longitude. Depths are measured below the candidate water datum.</p>
+  </div>
+  <div class="foundation-instrument">
+    <form class="foundation-coordinates" data-probe-form>
+      <label>Easting (km)<input name="east" type="number" inputmode="decimal" step="any" required></label>
+      <label>Northing (km)<input name="north" type="number" inputmode="decimal" step="any" required></label>
+      <button type="submit">Sample point</button>
+      <button type="button" data-profile-clear>Clear profile</button>
+    </form>
+    <p data-probe-summary role="status">Use the point tool on the map or enter coordinates. Two samples create a terrain profile.</p>
+    <div class="foundation-profile" data-profile-details hidden>
+      <p data-profile-summary></p>
+      <svg viewBox="0 0 340 112" class="foundation-profile-chart" role="img" aria-label="Elevation profile from the first point to the second">
+        <line data-profile-zero x1="0" x2="340"></line><polyline data-profile-line></polyline>
+      </svg>
+    </div>
+    <button type="button" data-drainage-sample hidden>Inspect drainage at this point</button>
+    <p data-drainage-output role="status" hidden></p>
+    <p><a data-other-map hidden href="{{ ( '/maps/' if mapMode == 'relief' else '/maps/3d/' ) | url }}">Open this point on the other map →</a></p>
+  </div>
+  <details class="foundation-data">
+    <summary>Model dimensions and downloads</summary>
+    <p data-metrics>Loading the candidate model summary…</p>
+    <ul>
+      <li><a href="{{ '/assets/maps/candidate-metrics.json' | url }}">Candidate measurements and runoff scenario (JSON)</a></li>
+      <li><a href="{{ '/assets/maps/heightfield.json' | url }}">Signed elevation grid (JSON)</a></li>
+      <li><a href="{{ '/assets/maps/candidate-drainage.bin' | url }}" download>Anonymous computational drainage grid</a></li>
+      <li><a href="{{ '/assets/maps/candidate-divides.json' | url }}" download>Anonymous modeled divide edges (JSON)</a></li>
+      <li><a href="{{ '/assets/maps/physical-profile.json' | url }}">Metric frame and unresolved physical parameters (JSON)</a></li>
+      <li><a href="{{ site.sourceBase }}geography/CONTINENTAL_FOUNDATION.md">Methods, evidence and Owner decisions</a></li>
+    </ul>
+  </details>
+</section>
+<script type="module" src="{{ '/assets/js/foundation-tools.mjs' | url }}"></script>
