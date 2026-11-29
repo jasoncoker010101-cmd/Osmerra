@@ -228,3 +228,5 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Site build and publication verification for this change are pending.
 
 - Follow-up Project State correction: refreshed its reference baseline to Master commit d51f06aae000dc59d6ebb462eaff0244d78143ac and current 92-entry status counts; clarified freshwater input and that the WORKING Gate layer directions do not establish net inward exchange. Project State commit: 77d742dcbea96993e64c2fe0767e50a9d2f4abba (blob 894afa12d259a03816238be53e50bc5f6c4e504d).
+
+- Final Project State consistency pass: corrected the remaining legacy statement that 102 entries have provenance; the current 92 status-bearing entries all have provenance. Project State commit: 633d00ee43779fb4fb777e4dc58967308d1aa190 (blob 245d492fb55776139edcc8dec1e9c8f0cc84da97).
