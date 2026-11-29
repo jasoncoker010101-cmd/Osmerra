@@ -42,6 +42,7 @@ jobs:
       - name: Verify generated site
         run: |
           npm run check:links
+          npm run check:entries
           test -f _site/.nojekyll
           test -f _site/pagefind/pagefind.js
           test -f _site/search/index.html
