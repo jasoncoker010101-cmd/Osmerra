@@ -194,3 +194,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Final branch head f8f1957527e86d1a3e47ad61d0d205b24b28a571 passed Osmerra Site Build and Verify, run 46211891157 (SUCCESS). The 92-entry Master Bible validation, site build, search index, generated links/assets/base path, and phone-preview artifact checks all passed.
 - GitHub Pages deployment run 46211891109 also concluded SUCCESS. Both the public-site build/verification job and the Publish public website job succeeded.
 - This final run includes the authority-history clarification: items 48–49 are historical and are superseded by the broad delegated authority recorded in item 57 and the current Project Rules.
+
+## 2026-11-28 — Independent technical review: combined water-budget accounting
+
+- Reviewed Perplexity's independent C-4/C-5 assessment against the current Master Bible. Retained the conclusion that Narrows length alone does not establish restricted exchange; its width, depth profile, sill, cross-section, roughness, density contrast, and forcing remain necessary inputs. No illustrative width/depth scenario was promoted into the geography.
+- Clarified the Eastern Gulf local budget and combined Inner Sea–Eastern Gulf accounting. Narrows exchange is an internal transfer that cancels in the combined-system budget; a Gulf deficit may be supplied from the Inner Sea but does not create an external water source. Distinguished gross two-layer Gate transports from their net difference. The Gate's status as the sole external connection remains conditional on unresolved geography.
+- No numerical evaporation, precipitation, river discharge, exchange rate, salinity, or new circulation direction was invented. No status-bearing entry was added, promoted, or demoted.
+- Master Bible commit: a5f2008c08e09adbe46adf338a1f721a81fd5875 (blob cdff548896ef48caa91e5f831b0b72e4c5d5c597).
+- Project State commit: 9137d6894e7f4341253b3849812a2c82272fe1c7 (blob f6d7e117856a1fb28349506c9feb454afbb64548).
+- CI and Pages deployment for the current branch head are pending.
