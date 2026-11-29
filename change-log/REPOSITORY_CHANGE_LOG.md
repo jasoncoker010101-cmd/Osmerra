@@ -496,3 +496,15 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Added a story-use framework so magic development accounts for ordinary life, work, care, family, trade, access, maintenance, failure, social status, ecological context, and conflict—not just spectacular effects.
 - All four directions remain PROPOSALS for independent review. They are not canon, established schools, universal mechanisms, or subdivisions assigned to magic/murim/cultivation.
 - No Owner decision requested; no statuses promoted. The older system remains deliberately unknowable. Project completion remains approximately 30%.
+
+
+2026-11-28 — Magic framework and ordinary-life research expansion
+
+- Reconciled the Second Worldbuilder's review of the first four magic proposals. Corrected the category mismatch: custodial, addressive, and cooperative proposals describe possible relationships; craft/preparation describes activity and can intersect with any relationship.
+- Added a three-dimensional analytical framework to `world-bible/MAGIC_FOUNDATIONS_RESEARCH.md`: (1) locus/bearer question, (2) relational configuration, and (3) activity/operation. Added setting, social, economic, ecological, and epistemic context as cross-cutting fields.
+- Added household/lay practice, diagnosis and identification, social reputation/accusation, place-centred practice, and communal/seasonal/avoidance/taboo practice as research directions only.
+- Added four contrasting ordinary-life prototypes: household upkeep and shared responsibility; craft, preparation, and repair; diagnosis, identification, and response; and place, route, and community practice. All remain explicitly PROPOSALS, not canon or confirmed magical traditions.
+- Added bounded academic references and source limitations on domestic ritual and household labour, apprenticeship, repair and maintenance, diagnostic/divinatory distinctions, and social memory/place.
+- Updated `continuity/PROJECT_STATE.md` to record the new research and correct its stale 93-entry count. The Master Bible's latest reconciliation reports 102 entries, but later CANON addenda are not reflected in that tally; exact totals remain pending a fresh full audit.
+- No magic effects, actual bearers, agents, objects, places, creatures, institutions, mechanisms, costs, limits, or regional practices were established. No status-bearing entry was promoted or demoted. The three Owner-established magic CANON decisions and the unknowability of the older system remain unchanged.
+- Overall project completion remains approximately 30%; research prototypes do not yet constitute a completed magic tradition.
