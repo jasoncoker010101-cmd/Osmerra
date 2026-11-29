@@ -464,3 +464,6 @@ Recovering older sketches remains useful opportunistic evidence, particularly fo
 The first drainage-topology assessment is now recorded in [DRAINAGE_TOPOLOGY_ASSESSMENT.md](DRAINAGE_TOPOLOGY_ASSESSMENT.md). It clarifies that the three recorded systems are the specifically described eastern-slope / Eastern Gulf catchments, not proof that the whole continent has only three drainage basins. It also preserves the Northern River and Deepwater Harbor stream as separately recorded waterways and the River Mouth Port river as distinct but unassigned among the three systems—not a fourth system.
 
 The assessment identifies the three pairwise catchment separations that a complete relief model must account for: westward/eastward, eastward/southward, and westward/southward. Their exact traces and junction geometry remain unresolved. This is a text-first design constraint; it does not require a map image.
+
+
+The first relief-design test model is now documented in the drainage assessment: one connected eastern highland watershed complex with three distinct drainage faces. It is a non-canon test model only; no mountain arrangement or divide geometry has been adopted. Test it against the three independent drainage destinations and the separately recorded Northern River, River Mouth Port river, and Deepwater Harbor stream before considering any Master Bible change.
