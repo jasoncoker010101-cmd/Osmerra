@@ -43,10 +43,10 @@ export function buildFountain(root,B,M,{add,solid,movers,sources,sun}){
     const a=i*TAU/34,ra=1.48;
     B.box(i%4?M.rock:M.trim,x+ra*Math.cos(a),y+.205,z+ra*Math.sin(a),.238,.024,.43,-a-Math.PI/2,0,0,{shadow:false});
   }
-  const uniforms={clock:{value:0},sun:{value:sun},impact:{value:impactRadius},upper:{value:0}};
+  const uniforms={clock:{value:0},sun:{value:sun},impact:{value:impactRadius},upper:{value:0},rain:{value:0},day:{value:1}};
   const vertex=`varying vec3 pos;varying vec2 basinPoint;void main(){vec4 w=modelMatrix*vec4(position,1.);pos=w.xyz;basinPoint=position.xy;gl_Position=projectionMatrix*viewMatrix*w;}`;
   const surface=new T.ShaderMaterial({uniforms,vertexShader:vertex,transparent:true,depthWrite:false,fragmentShader:`
-    varying vec3 pos;varying vec2 basinPoint;uniform float clock,impact,upper;uniform vec3 sun;
+    varying vec3 pos;varying vec2 basinPoint;uniform float clock,impact,upper,rain,day;uniform vec3 sun;
     ${waves}
     void main(){
       vec2 p=basinPoint*.999;float t=clock;
@@ -57,19 +57,23 @@ export function buildFountain(root,B,M,{add,solid,movers,sources,sun}){
         float envelope=exp(-d*8.5)*(1.-upper);
         rip+=sin(d*43.-t*10.+float(i)*.27)*envelope; spark+=exp(-d*d*520.)*(.55+.45*sin(t*13.+a));
       }
+      vec2 dropCell=p*8.;float seed=fract(sin(dot(floor(dropCell),vec2(41.9,13.07)))*4732.4);
+      float age=fract(clock*1.72+seed);
+      float ring=1.-smoothstep(.03,.073,abs(length(fract(dropCell)-vec2(.36+.28*seed,.63-.21*seed))-age*.37));
+      rip+=ring*(1.-age)*rain*.65;
       vec3 norm=normalize(vec3(-dx*13.+rip*.09,1.,dz*13.));
       vec3 view=normalize(cameraPosition-pos),refl=reflect(-view,norm);
       float fres=.035+.71*pow(1.-max(0.,dot(norm,view)),4.1);
       vec3 sky=mix(vec3(.60,.68,.61),vec3(.33,.57,.73),clamp(refl.y,0.,1.));
       vec3 shade=mix(vec3(.15,.33,.29),vec3(.29,.46,.42),.5+.5*sin(hm*21.+p.x*3.));
       float sunlit=pow(max(0.,dot(refl,sun)),45.)*.9+pow(max(0.,dot(refl,sun)),12.)*.15;
-      vec3 colour=mix(shade,sky,fres)+vec3(1.,.88,.63)*sunlit+vec3(.59,.72,.66)*(abs(rip)*.14+spark*.22);
+      vec3 colour=mix(shade,sky,fres)*(.26+.74*day)+vec3(1.,.88,.63)*sunlit*day+vec3(.59,.72,.66)*(abs(rip)*.14+spark*.22)*(.25+.75*day);
       gl_FragColor=vec4(colour,clamp(.48+fres*.51+sunlit*.4,.48,.94));
       #include <colorspace_fragment>
     }`});
   function water(r,height,high=false){
     const mat=high?surface.clone():surface;
-    if(high){mat.uniforms.clock=uniforms.clock;mat.uniforms.sun=uniforms.sun;mat.uniforms.upper.value=1;}
+    if(high){for(const id of ["clock","sun","rain","day"])mat.uniforms[id]=uniforms[id];mat.uniforms.upper.value=1;}
     const o=new T.Mesh(new T.CircleGeometry(r,64),mat);o.position.y=height;o.rotation.x=-Math.PI/2;G.add(o);return o;
   }
   water(1.77,level);water(.602,1.515,true);
@@ -97,10 +101,11 @@ export function buildFountain(root,B,M,{add,solid,movers,sources,sun}){
   const drops=new T.InstancedMesh(new T.SphereGeometry(.018,6,4),new T.MeshBasicMaterial({color:"#c8e5dd",transparent:true,opacity:.69,depthWrite:false}),72);
   drops.boundingSphere=new T.Sphere(new T.Vector3(0,1,0),2.4);G.add(drops);
   const dummy=new T.Object3D();
-  movers.push((dt,t,w,reduce,p,dir,quality)=>{
+  movers.push((dt,t,w,reduce,p,dir,quality,world)=>{
     const dist=Math.hypot(p.x-x,p.z-z);
     G.visible=dist<86;if(!G.visible)return;
     uniforms.clock.value=reduce?.85:t;
+    uniforms.rain.value=reduce?0:world.rain;uniforms.day.value=world.daylight*(1-world.cloud*.24);
     drops.visible=!reduce&&dist<23;drops.count=quality==="low"?24:72;
     if(!drops.visible)return;
     for(let i=0;i<drops.count;i++){

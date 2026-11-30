@@ -1,4 +1,5 @@
 import {outdoorKeepsakes} from "./grounds-stories.mjs";
+import {townWeatherReply} from "./town-routines.mjs";
 export const people={
   librarian:["Head Librarian","Reception","#584058","Welcome to the Grand Library of Osmerra. Its shelves contain records of the known world, from the shape of its lands to the creatures and peoples recorded within them. There is much to discover, though not every question has an answer.","Welcome back. What would you like to find?"],
   archivist:["Archivist","Unanswered Archive","#3b544c","An archive is not only a collection of answers. It is also a record of the questions that remain.","Back to the unfinished shelves? Leave yourself time to look."],
@@ -7,27 +8,34 @@ export const people={
   researcher:["Junior Researcher","East reading desks","#526240","I’m looking for the volume that sets the Northern River’s estuary beside its seasonal floods. Would you help me find it?","Have you had a chance to look through the index?"]
 };
 const key="osmerra-library-journal-v2";
-const fresh=()=>({books:{},read:{},finished:{},sections:{},people:{},discoveries:{},activities:{},outdoor:{},outdoorPeople:{},quest:false});
+const periods=["Morning","Midday","Afternoon","Evening","Night"];
+const fresh=()=>({books:{},read:{},finished:{},sections:{},people:{},discoveries:{},activities:{},outdoor:{},outdoorPeople:{},discoveryPeriods:{},quest:false});
 export function journalStore(storage){
   let data=fresh();
   try{
     const saved=JSON.parse(storage()?.getItem(key)||"null");
     if(saved&&typeof saved==="object")for(const k of Object.keys(data)){
       if(k==="quest")data[k]=saved[k]===true;
+      else if(k==="discoveryPeriods"&&saved[k]&&typeof saved[k]==="object"&&!Array.isArray(saved[k]))data[k]=Object.fromEntries(Object.entries(saved[k]).filter(([id,period])=>id.length<120&&periods.includes(period)));
       else if(saved[k]&&typeof saved[k]==="object"&&!Array.isArray(saved[k]))data[k]=Object.fromEntries(Object.entries(saved[k]).filter(([id,date])=>id.length<120&&typeof date==="string"&&/^\d{4}-\d\d-\d\dT/.test(date)));
     }
   }catch{}
   function save(){try{storage()?.setItem(key,JSON.stringify(data));}catch{}}
   return {get data(){return data;},has(group,id){return Object.hasOwn(data[group],id);},
     add(group,id){if(!id||this.has(group,id))return false;Object.defineProperty(data[group],id,{value:new Date().toISOString(),enumerable:true});save();return true;},
+    discover(group,id,period){
+      if(!id||this.has(group,id))return false;
+      if(periods.includes(period))Object.defineProperty(data.discoveryPeriods,id,{value:period,enumerable:true,configurable:true});
+      return this.add(group,id);
+    },
     start(){data.quest=true;if(this.has("books","waterways"))this.add("activities","river-index");save();},
     find(id){this.add("books",id);if(data.quest&&id==="waterways")this.add("activities","river-index");},
     reset(){data=fresh();save();}};
 }
 
-export function createVisitor({$,el,button,external,open,close,catalogue,guide,library,readBook,spin,stand,controllerActive=()=>false}){
+export function createVisitor({$,el,button,external,open,close,catalogue,guide,library,readBook,spin,stand,canGuide=()=>false,visitConditions=()=>null,controllerActive=()=>false}){
   const store=journalStore(()=>window.localStorage);
-  const day=value=>new Date(value).toLocaleDateString();
+  const day=value=>new Date(value).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"});
   const sourceLink=(title,url)=>external(title+" ↗",url);
   function panel(kicker,title,view="notes"){
     $("parlour").dataset.view=view;
@@ -44,16 +52,18 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
   const closeThen=fn=>()=>{close($("parlour"));fn();};
   function card(d,full=false){
     const a=el("article","journal-card"), marked=(d.outdoors?store.data.outdoor:store.data.discoveries)[d.id];
-    a.append(el("span","status-label",d.label),el("h3",null,d.title),el("p","fine-print",d.location+(marked?" · "+day(marked):"")),el("p",null,d.note));
+    const when=store.data.discoveryPeriods[d.id];
+    a.append(el("span","status-label",d.label),el("h3",null,d.title),el("p","fine-print",[d.location,when,marked?day(marked):null].filter(Boolean).join(" · ")),el("p",null,d.note));
     if(d.kind==="record"){
       a.append(el("p","fine-print","Documented question · source status: "+d.status),sourceLink("Read the source record",d.url));
       if(full&&d.book)a.append(action("Read the related edition",closeThen(()=>readBook(d.book))));
     }
+    if(d.point&&canGuide())a.append(action("Mark the location",closeThen(()=>guide(null,d.point,d.location))));
     return a;
   }
   function discover(id,{overlay=false}={}){
     const d=library()?.discoveries.find(x=>x.id===id);if(!d)return false;
-    store.add("discoveries",id);
+    store.discover("discoveries",id,visitConditions()?.period);
     if(!overlay){const p=panel(d.kind==="record"?"DOCUMENTED QUESTION":"LIBRARY-ONLY SECRET",d.title);p.append(card(d,true));}
     return true;
   }
@@ -83,6 +93,11 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
     list("Sections visited",Object.keys(d.sections));
     list("Conversations",[...Object.keys(d.people).map(id=>people[id]?.[0]).filter(Boolean),...Object.keys(d.outdoorPeople)]);
     if(d.quest)p.append(el("h3",null,"Research desk"),el("p",null,store.has("activities","river-index")?"Completed · Northern River index card.":"Find Rivers & Waterways. The catalogue or the physical shelf both count."));
+    if(store.has("activities","spoon-noticed")||store.has("outdoor","lost-spoon")){
+      const result=store.has("activities","spoon-returned")?"Completed · Shared the spoon’s whereabouts with the fruit seller.":
+        store.has("outdoor","lost-spoon")?"Found · Mention the spoon to the fruit seller.":"Open · Look around the market stalls for the missing spoon.";
+      p.append(el("h3",null,"One good spoon"),el("p",null,result));
+    }
     p.append(action("Reset journal progress",()=>{
       const body=panel("LOCAL PROGRESS","Reset visitor journal?");
       body.append(el("p",null,"This clears this browser’s discoveries, reading, visits and activities. Audio and movement settings are not affected."),
@@ -166,25 +181,46 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
     p.append(el("p",null,"Choose an edition to read at the desk. You can keep your seat after closing the volume."),
       action("Choose a volume",closeThen(()=>catalogue(""))),action("Stand up",closeThen(stand)));
   }
-  function outdoors(item){
+  function outdoors(item,conditions){
     if(item.type==="outdoorSecret"){
       const o=outdoorKeepsakes[item.id];if(!o)return;
-      store.add("outdoor",item.id);
+      store.discover("outdoor",item.id,conditions?.period??visitConditions()?.period);
       const p=panel("OUTDOOR KEEPSAKE · NOT A SOURCE RECORD",o.title);p.append(card({...o,id:item.id,note:o.text,kind:"experience",outdoors:true}));return;
     }
     if(item.type==="townNpc"){
       const seen=store.has("outdoorPeople",item.label);store.add("outdoorPeople",item.label);
-      const p=panel("A CONVERSATION",item.label,"talk"),line=el("p",null,seen?item.repeat:item.text);
-      p.append(line);
-      let replied=false;
-      const b=action("Tell me a little more",()=>{if(replied){close($("parlour"));return;}replied=true;line.textContent=item.reply;b.textContent="Finish conversation";});
-      b.dataset.option="1";p.append(b,action("Leave",()=>close($("parlour"))));return;
+      let reply=null;
+      function draw(){
+        const p=panel("LOCAL CONVERSATION · VISITOR EXPERIENCE",item.label,"talk");
+        if(item.routine)p.append(el("p","fine-print",item.routine.activity));
+        p.append(el("p",null,reply??(seen?item.repeat:item.text)));
+        const group=el("div","visitor-options");p.append(group);
+        const choose=(label,fn,n)=>{const b=action(label,()=>{reply=fn();draw();});if(n)b.dataset.option=String(n);group.append(b);};
+        if(reply!==null)choose("Back to topics",()=>null,1);
+        else{
+          choose("Ask about this place",()=>item.reply,1);
+          choose("Talk about the weather",()=>townWeatherReply(item.actor,conditions??{rain:0,mist:0})??"It’s a good day to take the long way.",2);
+          if(item.actor==="merchant"){
+            if(store.has("outdoor","lost-spoon"))choose(store.has("activities","spoon-returned")?"Ask about the spoon again":"Tell them where the spoon is",()=>{
+              const already=store.has("activities","spoon-returned");store.add("activities","spoon-returned");
+              return already?"I promised to bring the proper paperweights tomorrow. Let’s see if I remember.":"That’s mine. Let it weigh the seeds for today. The wind would do more damage than a missing spoon.";},3);
+            else if(store.has("activities","spoon-noticed"))choose("Ask about the lost spoon",()=> "Try where they sell the seeds. That’s the only place my name would be a pear instead of a word.",3);
+          }
+        }
+        group.append(action("Leave",()=>close($("parlour"))));
+      }
+      draw();return;
     }
     if(item.type==="gardenSeat"){
       const p=panel("A PLACE TO REST",item.label);
       p.append(el("p",null,"Stay a little while, or get back to the path."),action("Stay seated",()=>close($("parlour"))),action("Stand up",closeThen(stand)));return;
     }
-    const p=panel("CLOSE LOOK",item.label);p.append(el("p",null,item.text),action("Continue exploring",()=>close($("parlour"))));
+    const p=panel("CLOSE LOOK",item.label);p.append(el("p",null,item.text));
+    if(item.discovery)p.append(action("Look beneath the seed envelopes",()=>outdoors({type:"outdoorSecret",id:item.discovery},conditions)));
+    if(item.id==="spoon-notice"){
+      store.add("activities","spoon-noticed");p.append(el("p","fine-print","Optional errand recorded in the Visitor Journal."));
+    }
+    p.append(action("Continue exploring",()=>close($("parlour"))));
   }
   function fallback(){
     const l=library();if(!l)return;

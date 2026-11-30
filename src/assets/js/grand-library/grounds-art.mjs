@@ -150,23 +150,31 @@ export function land(root,M,B){
 }
 export function atmosphere(scene){
   const direction=new T.Vector3(-.47,.49,.73).normalize();
-  const uniforms={sun:{value:direction},time:{value:0},warm:{value:0}};
+  const uniforms={sun:{value:direction},time:{value:0},warm:{value:0},day:{value:1},cover:{value:.1},mist:{value:0}};
   const sky=new T.Mesh(new T.SphereGeometry(155,36,24),new T.ShaderMaterial({
     side:T.BackSide,depthWrite:false,fog:false,uniforms,
     vertexShader:"varying vec3 vDir; void main(){vDir=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
-    fragmentShader:`varying vec3 vDir; uniform vec3 sun; uniform float time,warm;
+    fragmentShader:`varying vec3 vDir; uniform vec3 sun; uniform float time,warm,day,cover,mist;
     float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
     float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
     float cloud(vec2 p){return n(p)*.53+n(p*2.03)*.26+n(p*4.01)*.135+n(p*8.07)*.075;}
     void main(){vec3 d=normalize(vDir);float h=clamp(d.y,0.,1.);float facing=max(0.,dot(d,sun));
       vec3 base=mix(vec3(.74,.83,.82),vec3(.26,.52,.74),pow(h,.46));
-      base=mix(base,mix(vec3(.88,.64,.42),vec3(.40,.53,.68),h),warm*.48);
+      base=mix(base,mix(vec3(.94,.53,.27),vec3(.38,.48,.66),h),warm*.67);
+      vec3 night=mix(vec3(.11,.16,.23),vec3(.022,.048,.102),pow(h,.42));
       vec2 p=d.xz/(.24+max(h,.02))*3.+vec2(time*.007,-time*.011);
       float c=cloud(p);float shade=cloud(p+vec2(-.09,.18));
       vec3 white=mix(vec3(.63,.70,.73),vec3(1.,.95,.84),smoothstep(.37,.72,c+(c-shade)*1.25));
-      base=mix(base,white,smoothstep(.51,.7,c)*smoothstep(.034,.19,d.y)*.95);
-      base+=vec3(1.,.72,.34)*pow(facing,25.)*.29+vec3(1.,.78,.39)*pow(facing,135.)*.28;
-      base=mix(base,vec3(1.0,.98,.86),smoothstep(.99922,.99960,facing));
+      vec2 starUV=vec2(atan(d.z,d.x),asin(d.y))*95.;
+      float star=step(.992,hash(floor(starUV)))*(1.-smoothstep(.07,.19,length(fract(starUV)-.5)))*smoothstep(.09,.27,h);
+      night+=star*(1.-cover)*.52;
+      base=mix(night,base,max(day,warm*.46));
+      white=mix(vec3(.077,.105,.16),mix(white,vec3(.43,.49,.54),cover),day);
+      base=mix(base,white,smoothstep(.57-cover*.22,.75-cover*.25,c)*mix(smoothstep(.034,.19,d.y),1.,cover*.75)*.94);
+      float sunWeight=(1.-cover*.92)*smoothstep(-.06,.05,sun.y);
+      base+=(vec3(1.,.72,.34)*pow(facing,25.)*.29+vec3(1.,.78,.39)*pow(facing,135.)*.28)*sunWeight;
+      base=mix(base,vec3(1.0,.98,.86),smoothstep(.99905,.99955,facing)*sunWeight);
+      base=mix(base,mix(vec3(.17,.23,.30),vec3(.60,.67,.70),day),mist*(1.-smoothstep(.03,.68,h))*.81);
       gl_FragColor=vec4(base,1.);
     }`}));
   sky.frustumCulled=false;sky.renderOrder=-10;scene.add(sky);

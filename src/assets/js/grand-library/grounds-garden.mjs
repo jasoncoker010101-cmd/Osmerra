@@ -6,10 +6,11 @@ import {gradeFeet} from "./ground-footprints.mjs";
 import {buildFountain} from "./grounds-fountain.mjs";
 const TAU=Math.PI*2;
 const color=new T.Color();
-export function garden(root,B,M,{add,solid,movers,sources,sun}){
+export function garden(root,B,M,{add,solid,movers,sources,sun,lanterns}){
   const {box,cyl,orb,put,link,group,sign,tip,tapered,ring}=B;
   const r=rng(1977), gates=[];
   function lantern(x,z,scale=1,y=ground(x,z)){
+    lanterns.push([x,y+2.69*scale,z]);
     cyl(M.rock,x,y+.15*scale,z,.49*scale,.31*scale,.49*scale);
     cyl(M.iron,x,y+1.37*scale,z,.092*scale,2.45*scale,.092*scale);
     for(const q of [.38,2.35,2.58])cyl(M.brass,x,y+q*scale,z,.21*scale,.083*scale,.21*scale);

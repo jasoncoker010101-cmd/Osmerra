@@ -97,7 +97,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
       for(let parent=hit.object.parent;parent;parent=parent.parent)if(!parent.visible){shown=false;break;}
       if(!shown||item.label&&hit.distance>(item.reach??3.05))continue;
       if(item.approach&&!item.approach(p))continue;
-      const tolerance=({book:.31,drawer:.45,seat:.32,discovery:.20,npc:.12,inspect:.54,gardenSeat:.42,gate:.13})[item.type]??.14;
+      const tolerance=({book:.31,drawer:.45,seat:.32,discovery:.20,npc:.12,inspect:.54,gardenSeat:.42,gate:.13,outdoorSecret:.23})[item.type]??.14;
       const blocked=outdoors?grounds.occluded(raycast.ray.origin,raycast.ray.direction,hit.distance-tolerance):
         boxes.some(b=>raycast.ray.intersectBox(b,test)&&test.distanceTo(camera.position)<hit.distance-tolerance);
       if(!blocked){setAim(item);return;}
@@ -337,6 +337,18 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   }
   applyQuality();update(0);render();frame=requestAnimationFrame(loop);
   return {setMode,pick,returnBook,act,reset,applyQuality,pointerLock,state,release,
+    setHour:grounds.setHour,conditions:grounds.conditions,
+    direction(){
+      const mark=markedBook?.home||landmark;if(!mark)return "";
+      const upper=mark.y>4.2;
+      const dx=mark.x-p.x,dz=mark.z-p.z,dist=Math.hypot(dx,dz);
+      if(markedBook&&upper&&p.y<3.9)return "Upper level · use either rear stair";
+      if(markedBook&&!upper&&p.y>3.9)return "Ground floor · use either rear stair";
+      if(dist<2.2)return "Nearby · look for the gold marker";
+      const course=Math.atan2(-dx,-dz)-viewYaw;
+      const side=Math.sin(course),front=Math.cos(course);
+      return `${Math.round(dist)} m direct · ${Math.abs(side)<.39?(front>0?"Ahead":"Behind"):side<0?"Right":"Left"}`;
+    },
     refreshController(){controller.refresh(0,mode!=="walk");},
     mark(id,point){markedBook=volumes.get(id)||null;landmark=point?new T.Vector3(...point):null;},
     sit(item){seat=item.pose;seatBlend=0;setMode("seated");if(item.type==="seat")life.desk(true);},

@@ -54,6 +54,7 @@ export function outdoorStep(x,z,previous,colliders){
   // Keep a continuous swept margin around the original library shell and its porch.
   if(Math.abs(x)<18.56&&z> -15.63&&z<15.68)return null;
   if(Math.abs(x)<2.33&&Math.abs(x)>1.25&&z>=15.1&&z<19.05)return null;
-  const y=ground(x,z);
+  // Match the timber wearing surface, while leaving the low exterior sill stepable.
+  const y=ground(x,z)+(insideBakehouse(x,z)?.094:0);
   return Math.abs(y-previous)>.23||overlaps(x,z,y,colliders)?null:y;
 }

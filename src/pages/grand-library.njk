@@ -39,7 +39,7 @@ permalink: /grand-library/index.html
   </section>
   <div id="hud" hidden inert>
     <header class="hall-bar">
-      <div class="hall-location"><img src="../assets/images/compass.svg" alt=""><div><small>THE GRAND LIBRARY</small><span id="location">South entrance</span></div></div>
+      <div class="hall-location"><img src="../assets/images/compass.svg" alt=""><div><small>THE GRAND LIBRARY</small><span id="location">South entrance</span><small id="world-conditions"></small></div></div>
       <nav aria-label="Library controls"><button id="catalogue-button" type="button">Catalogue</button><button id="journal-button" type="button">Journal</button><button id="settings-button" type="button">Settings</button><a href="../index.html">Exit <span aria-hidden="true">↗</span></a></nav>
     </header>
     <div id="crosshair" aria-hidden="true"></div>
@@ -80,6 +80,9 @@ permalink: /grand-library/index.html
       <label>Camera sway <input id="bob" type="range" min="0" max="1" step=".05"></label>
       <label>Graphics quality <select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
       <label>Reduce motion <input id="reduce" type="checkbox"></label>
+      <label>Day progression <select id="dayRate"><option value="hold">Hold time</option><option value="gentle">Gentle</option><option value="normal">Normal</option><option value="fast">Fast</option></select></label>
+      <label>Weather <select id="weather"><option value="auto">Changing weather</option><option value="clear">Clear</option><option value="clouds">Cloudy</option><option value="drizzle">Light rain</option><option value="rain">Heavy rain</option><option value="mist">Mist</option></select></label>
+      <label>Set time of day <select id="day-preset"><option value="">Choose a time</option><option value="morning">Morning</option><option value="midday">Midday</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option><option value="night">Night</option></select></label>
     </div>
     <section class="controller-panel" aria-labelledby="controller-heading">
       <p class="eyebrow">GAMEPAD SUPPORT</p><h3 id="controller-heading">Controller settings</h3>
@@ -105,7 +108,7 @@ permalink: /grand-library/index.html
       </div>
       <p id="controller-remap-status" role="status">Select an assignment, then press the controller button you want to use.</p>
       <div class="controller-tools"><button id="reset-controller-bindings" type="button">Restore default assignments</button><button id="controller-rescan" type="button">Rescan controller</button></div>
-      <p class="controller-help">Standard layout: left stick walks, right stick looks, A / Cross interacts, B / Circle backs out, Y / Triangle opens the catalogue, View opens the journal, X / Square opens archival notes while reading, LB / L1 and RB / R1 turn pages, Menu / Options opens settings, and L3 moves faster. Use the D-pad or left stick to navigate open menus.</p>
+      <p class="controller-help">Standard layout: left stick walks, right stick looks, A / Cross interacts, B / Circle backs out, Y / Triangle opens the catalogue, View opens the journal, X / Square opens archival notes while reading, LB / L1 and RB / R1 turn pages, Menu / Options opens settings, and L3 moves faster. In menus, use up/down to move focus and left/right to adjust a dropdown or slider.</p>
     </section>
     <p>Desktop: WASD to walk, mouse or drag to look, E to interact. On touchscreens, use the left stick to walk and drag on the right to look. Aim at a gilt volume to pick it up.</p>
     <button id="reset-position" type="button">Return to the entrance</button>
