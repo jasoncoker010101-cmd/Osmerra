@@ -246,6 +246,31 @@ export function architecture(W,M,colliders,effects){
 export function shelves(W,M,library,colliders){
   const {local,sign,group,box,place}=W, rand=rng(9125), volumes=new Map();
   const bookGeo = {};
+  function engraving(section){
+    if(bookGeo[section])return bookGeo[section];
+    return bookGeo[section]=painted(160,200,(c,w,h)=>{
+      c.translate(w/2,h/2);c.strokeStyle="#e1b875";c.lineWidth=3;
+      const ring=(x,y,r)=>{c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.stroke();};
+      const path=(points,close=false)=>{c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));if(close)c.closePath();c.stroke();};
+      if(section==="geography"){
+        ring(0,0,41);ring(0,0,56);path([[0,-77],[12,-12],[61,0],[12,12],[0,77],[-12,12],[-61,0],[-12,-12]],true);
+        path([[-38,-38],[38,38]]);path([[-38,38],[38,-38]]);
+      }else if(section==="bestiary"){
+        path([[-31,61],[-11,28],[1,-3],[15,-47],[30,-68]]);
+        for(const k of [0,1,2,3]){
+          c.beginPath();c.ellipse(-19+k*12,15-k*23,25,10,-.25+k*.12,0,Math.PI*2);c.stroke();
+        }
+      }else if(section==="history"){
+        path([[-47,-60],[47,-60],[20,-35],[8,0],[20,35],[47,60],[-47,60],[-20,35],[-8,0],[-20,-35]],true);ring(0,0,6);
+      }else if(section==="magic"){
+        for(const r of [61,44,25])path([[0,-r],[r*.78,0],[0,r],[-r*.78,0]],true);
+        ring(0,0,7);
+      }else{
+        for(const x of [-25,0,25]){path([[x-10,-52],[x+10,-52],[x+10,59],[x-10,59]],true);ring(x,33,4);}
+        path([[-55,-62],[55,-62]]);path([[-55,70],[55,70]]);
+      }
+    });
+  }
   function shelf(section,index,quiet=false){
     const pos=shelfPosition(section.id,index), upper=pos.y>0, h=upper?2.18:2.76, pitch=upper?.355:.464;
     const inventory=library.books.filter(b=>b.section===section.id&&b.caseIndex===index);
@@ -311,7 +336,8 @@ export function shelves(W,M,library,colliders){
         box(M.brass,-width/2-.017,y,0,.007,.023,t*1.18,0,0,0,spine);
       }
       for(const x of [width*.12,width*.88])box(M.brass,x,0,.010,.005,bh*.78,.005,0,0,0,hinge);
-      place("gem",M.brass,width/2,.015,.013,.07,.09,.016,0,0,0,hinge);
+      const seal=new T.Mesh(new T.PlaneGeometry(width*.60,bh*.66),new T.MeshBasicMaterial({map:engraving(section.id),transparent:true,depthWrite:false}));
+      seal.position.set(width/2,0,.0108);hinge.add(seal);
       const label=painted(512,120,(c,w,h)=>{
         c.fillStyle=section.color;c.fillRect(0,0,w,h);c.fillStyle="#f4d49b";c.textAlign="center";c.textBaseline="middle";c.font="600 42px Georgia";
         c.fillText(featured.title,w/2,h*.51,w-15);
@@ -336,6 +362,7 @@ export function shelves(W,M,library,colliders){
   }
   // Extra upper wall shelves, away from stair and railing travel lines.
   for(const s of [-1,1])for(const z of [-9.4,-4,1.4,6.8,12.2]){
+    if(s===1&&z===6.8)continue; // occupied by the moving east screen and its pocket
     const p={x:s*17.62,y:upperY,z,angle:-s*Math.PI/2};
     colliders.push([p.x,z,.41,1.8,p.y,p.y+1.9]);local(p,"box",M.dark,0,.93,-.13,1.8,1.86,.19);
     for(const x of [-.88,.88])local(p,"box",M.oak,x,.94,0,.10,1.88,.4);

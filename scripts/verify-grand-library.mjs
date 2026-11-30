@@ -3,6 +3,9 @@ import {readFileSync} from "node:fs";
 import {createRequire} from "node:module";
 import {canStep, landing, stairCenters, stairFoot, upperY, shelfPosition, spawn} from "../src/assets/js/grand-library/plan.mjs";
 import {bookPose,damp} from "../src/assets/js/grand-library/animation.mjs";
+import {archiveClearance,archiveZone,route as scholarRoute,cast,screenBarrier} from "../src/assets/js/grand-library/library-life.mjs";
+import {buildLeaves} from "../src/assets/js/grand-library/edition-reader.mjs";
+import {journalStore} from "../src/assets/js/grand-library/visitor.mjs";
 
 const require=createRequire(import.meta.url);
 const {entries}=require("../src/_data/records.js");
@@ -24,12 +27,17 @@ assert(landingPage.includes("/Osmerra/grand-library/"));
 assert(route.includes('href="../index.html"'));
 assert.equal(library.sections.length,6);
 const allIds=new Set(), slots=new Set();
+const administrative=/\b(?:provenance|owner(?:'s)? (?:decision|approval)|assistant|documentation update|continuity review|open question #\d|working status|master bible)\b/i;
 for(const book of library.books){
   assert(!allIds.has(book.id)&&!slots.has(book.shelfId));
   allIds.add(book.id);slots.add(book.shelfId);
   const pos=shelfPosition(book.section,book.caseIndex);
   assert(Math.abs(pos.x)<18&&Math.abs(pos.z)<15);
   assert(book.chapters.length>0);
+  const {all}=buildLeaves(book);
+  assert.deepEqual(all.map(i=>i.kind),["title","preface","contents",...book.chapters.map(()=>"chapter"),"ending","archive"]);
+  for(const k of ["subtitle","preface","ending"])assert(book.edition[k].length>12&&!administrative.test(book.edition[k]),`${book.id}/${k}`);
+  assert(library.books.some(b=>b.id===book.edition.relatedBook&&b!==book));
   assert.deepEqual(book.statuses,[...new Set(book.chapters.map(c=>c.status))]);
   for(const chapter of book.chapters){
     const source=entries.find(x=>x.slug===chapter.id);
@@ -41,8 +49,39 @@ for(const book of library.books){
     assert(read(`lore/${source.category}/index.html`).includes(`id="${source.slug}"`));
     assert(chapter.pages.length>0);
     assert(chapter.pages.some(page=>page.includes("<strong>Provenance:</strong>")));
+    assert(chapter.edition.current,`${chapter.id}: source changed; check this chapter and refresh its fingerprint before release.`);
+    assert(chapter.edition.heading&&!administrative.test(chapter.edition.heading));
+    assert((chapter.edition.narrative.match(/<p>/g)||[]).length>=2);
+    assert(!administrative.test(chapter.edition.narrative));
   }
 }
+assert.equal(new Set(library.discoveries.map(i=>i.id)).size,library.discoveries.length);
+for(const d of library.discoveries){
+  if(d.kind==="record"){
+    const source=entries.find(e=>e.slug===d.source);
+    assert(d.current&&source.status===d.status&&d.url.endsWith(`#${source.slug}`));
+    assert(library.books.find(b=>b.id===d.book).chapters.some(c=>c.id===d.source));
+  }else{assert.equal(d.kind,"experience");assert.match(d.label,/NON-CANON/);assert(!d.url&&!d.status&&!d.source);}
+}
+const map=require("../src/_data/cartography.js");
+assert.equal(library.exhibit.status,"PROPOSAL");
+assert.deepEqual(library.exhibit.places.map(p=>p.id),map.list.filter(p=>p.at).map(p=>p.id));
+assert(!library.exhibit.places.some(p=>p.id==="northern_river"));
+assert.equal(Object.keys(cast).length,5);
+assert(archiveZone(13,0,-2.2)&&!archiveZone(13,4.2,-2.2));
+assert.equal(canStep(13,-2.2,0,archiveClearance,true),0);
+assert.equal(canStep(16.7,-2.2,0,archiveClearance,true),null);
+assert.equal(canStep(16.75,6.86,4.2,[screenBarrier],true),null);
+assert.equal(canStep(16.75,6.86,4.2,[],true),4.2);
+const fixture=[[0,0,2.7,2.7,0,1.06],[6,5.8,2.91,1.27,0,.91],[6,-5,2.91,1.27,0,.91],...archiveClearance];
+for(const [i,[x,z]] of scholarRoute.entries()){
+  const [nx,nz]=scholarRoute[(i+1)%scholarRoute.length];
+  for(let j=0;j<=100;j++)assert.equal(canStep(x+(nx-x)*j/100,z+(nz-z)*j/100,0,fixture,true),0);
+}
+const storage=new Map(), memory=()=>({getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)});
+const progress=journalStore(memory);progress.start();progress.find("waterways");progress.add("discoveries","ridge-card");
+assert(journalStore(memory).has("activities","river-index")&&journalStore(memory).has("discoveries","ridge-card"));
+progress.reset();assert(!journalStore(memory).has("discoveries","ridge-card"));
 for(const section of library.sections)assert(library.books.some(b=>b.section===section.id),section.id);
 assert.equal(canStep(spawn.x,spawn.z,0,[],false),0);
 assert.equal(canStep(0,15,0,[],false),null);
@@ -89,3 +128,4 @@ assert(damp(0,3.05,15,1/60)<1&&damp(3.05,0,23,.25)<.012);
 console.log(`PASS: ${library.books.length} unique shelf volumes in ${library.sections.length} sections; all chapter bodies, statuses, provenance, and generated record links match the current Master Bible.`);
 console.log("PASS: entrance, walls, furniture, both stairs in both directions, and balcony edges enforce the expected movement constraints.");
 console.log("PASS: pickup and return stages are continuous, finish at exact shelf/camera limits, and open or close at the intended phase.");
+console.log("PASS: release fingerprints, edition narrative/notes separation, mystery authority, candidate-only map pins, journal reset and model clearance fixtures.");

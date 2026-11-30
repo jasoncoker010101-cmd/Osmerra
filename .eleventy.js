@@ -73,6 +73,10 @@ module.exports = function (eleventyConfig) {
     const books = catalogue.books.map(({ entries, ...book }) => ({
       ...book,
       chapters: entries.map(entry => {
+        const [key,heading,prose]=catalogue.chapters[entry.slug]||[];
+        if(!key)throw new Error(`Missing library edition: ${entry.slug}`);
+        const current=catalogue.sourceKey(entry)===key;
+        const narrative=current?markdown.render(prose):"";
         const env = { currentEntry: entry };
         const tokens = markdown.parse(entry.bodyMarkdown, env);
         const pages = [];
@@ -96,11 +100,11 @@ module.exports = function (eleventyConfig) {
         return {
           id: entry.slug, title: entry.title, status: entry.status,
           url: `../lore/${entry.category}/index.html#${entry.slug}`, sourceLine: entry.sourceLine,
-          text: entry.bodyMarkdown, pages, related: entry.mentionedIn
+          text: entry.bodyMarkdown, pages, related: entry.mentionedIn, edition:{heading,narrative,current}
         };
       })
     }));
-    return JSON.stringify({ sections: catalogue.sections, books });
+    return JSON.stringify({ sections: catalogue.sections, books, discoveries: catalogue.discoveries, exhibit:catalogue.exhibit });
   });
   return {
     pathPrefix: "/Osmerra/",

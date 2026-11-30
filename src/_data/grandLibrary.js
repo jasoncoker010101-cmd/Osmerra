@@ -1,4 +1,8 @@
 const { entries } = require("./records");
+const { createHash } = require("node:crypto");
+const editions = require("./libraryEditions");
+const discoveries = require("./libraryDiscoveries");
+const cartography = require("./cartography");
 const bySlug = new Map(entries.map(entry => [entry.slug, entry]));
 
 const sections = [
@@ -41,8 +45,23 @@ const books = manifest.map(([section,id,title,description,caseIndex,slot,slugs])
     if (!bySlug.has(slug)) throw new Error(`Grand Library ${id}: missing Bible entry ${slug}`);
     return bySlug.get(slug);
   });
-  return { id, section, title, description, caseIndex, slot, shelfId: `${section}-${caseIndex+1}`,
+  const [subtitle,preface,ending,relatedBook]=editions.books[id];
+  return { id, section, title, description, edition:{subtitle,preface,ending,relatedBook}, caseIndex, slot, shelfId: `${section}-${caseIndex+1}`,
     coverStyle: "gilt leather", coverColor: shelf.color, location: shelf.location, sectionTitle: shelf.title,
     statuses: [...new Set(sources.map(entry => entry.status))], entries: sources };
 });
-module.exports = { sections, books };
+const sourceKey=e=>createHash("sha256").update(e.status+"\n"+e.bodyMarkdown).digest("hex").slice(0,16);
+const [xmin,ymin,xmax,ymax]=cartography.plate.bounds;
+const exhibit={status:"PROPOSAL",places:cartography.list.filter(p=>p.at).map(p=>({
+  id:p.id,name:p.name,position:[(p.at[0]-xmin)/(xmax-xmin),(ymax-p.at[1])/(ymax-ymin)],
+  status:p.status,geometry:p.geometry_status??"PROPOSAL",url:`..${p.url.replace("/#","/index.html#")}`
+}))};
+module.exports = { sections, books, chapters:editions.chapters, sourceKey,exhibit,
+  discoveries: discoveries.map(d=>{
+    if(d.kind==="experience")return d;
+    const e=bySlug.get(d.source);
+    if(!e||!editions.chapters[e.slug])throw new Error(`Missing discovery source ${d.source}`);
+    const current=e.status===d.status&&sourceKey(e)===editions.chapters[e.slug][0];
+    return {...d,current,status:e.status,url:`../lore/${e.category}/index.html#${e.slug}`,
+      ...(!current?{label:"AWAITING EDITORIAL REVIEW",note:"The underlying record has changed. Consult the current record rather than this exhibit."}:{})};
+  }) };
