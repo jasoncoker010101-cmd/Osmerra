@@ -4,17 +4,17 @@
 
 ## Current working position
 
-The current Master World Bible contains **110 status-bearing entries** on main after PR #24 merged (merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`). The new main snapshot includes PR #17 and PR #24; PR #24 merged at `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
+The current Master World Bible contains **117 status-bearing entries** on main after PR #24 merged (merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`). The new main snapshot includes PR #17 and PR #24; PR #24 merged at `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
 
 | Status | Count |
 |---|---:|
 | WORKING | 39 |
-| PROPOSAL | 32 |
+| PROPOSAL | 39 |
 | HYPOTHESIS | 6 |
 | OPEN | 20 |
 | CANON | 13 |
 | REJECTED | 0 |
-| **Total** | **110** |
+| **Total** | **117** |
 
 The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. The validator and generated site archive are synchronized to this baseline in the merged change.
 
@@ -45,7 +45,7 @@ No Owner-supplied authoritative present-day map source image was located in the 
 
 PR #17 — Western Ledgers civilizations and societies — is MERGED into `main` at `ea3a2063e519608e8962d25b32e35f0da1d35ad3`. Its eight supporting dossiers are integrated as proposal/open material, not canon. The Master Bible's five Western Ledgers additions remain PROPOSAL, and the Living Atlas scenario remains a scenario rather than verified census or historical fact.
 
-PR #25 — Historical Kingdoms and Settlement Memory — is the current open development branch, `lore/historical-kingdoms-and-naming-foundations`. It adds connected political history, a relative chronology, a proposed dynastic succession, the Alenren Meeting and its consequences, the Treaty of Witnesses, the Charter of Measures, the First Berth Accord, the High Cairn Broken Charter, the reopening settlement, town-origin sketches, and an everyday-life dossier. These additions remain PROPOSAL and are not counted as Master Bible entries or CANON. The Grand Library and Source Records page are also being updated to present the existing three Western Ledgers polity records and link the supporting dossiers.
+PR #25 — Historical Kingdoms and Settlement Memory — is the current open development branch, `lore/historical-kingdoms-and-naming-foundations`. It adds connected political history, a relative chronology, a proposed dynastic succession, the Alenren Meeting and its consequences, the Treaty of Witnesses, the Charter of Measures, the First Berth Accord, the High Cairn Broken Charter, the reopening settlement, town-origin sketches, and an everyday-life dossier. These additions remain PROPOSAL. Seven bounded historical entries now appear in Section I of the Master Bible and are included in the formal archive count: the Alenren Meeting, Varkelan Crown and March Compact, Treaty of Witnesses, Charter of Measures, First Berth Accord, Broken Charter and High Cairn Reopening, and Merethan Succession of Sera I. The longer historical, dynastic, naming, and everyday-life dossiers remain linked supporting material. The Grand Library now includes a Western Ledgers Chronicle using the three polity entries and seven historical entries; Source Records links the supporting dossiers.
 
 ## Immediate priorities
 
