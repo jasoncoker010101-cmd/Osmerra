@@ -1721,6 +1721,90 @@ On the proposed pass ledger a load has separate columns for passage work, measur
 
 A repairer offers a scored ceramic copy of a notice. A treated mark seems to remain legible longer after washing than ordinary ink; cuts remain readable after the claimed effect fails. Untreated copies, with and without scoring, distinguish longer-lasting ink from persistent cuts. The clerk, not the repairer, issues the notice. The tile cannot authenticate a speaker, forecast a flood or replace a pilot. Repeatability, adoption and whether the bearer would be a person, object or neither all remain OPEN.
 
+## Western Ledgers Alenren Meeting and the Killing of Eren II
+
+**Status:** PROPOSAL
+
+**Depends on:** Western Ledgers historical kingdoms and settlement memory dossier; Western Ledgers dynasties and regional chronicle; Living Atlas `western-ledgers-v1`; candidate Western Ledgers language-history model.
+
+**Reasoning:** A diplomatic crime should change more than a ruler's biography. The event is proposed as a turning point in safe-conduct, route access, and the political legitimacy of Varkela's hereditary crown.
+
+**Provenance:** Lead-created regional history under the Owner's broad creative delegation, 30 November 2026. The event, rulers, relative date, and competing names are fictional proposals, not recovered Owner facts or a claim about real history.
+
+Approximately a century before the present Western Ledgers scenario, King Eren II of Meretha attended a negotiated meeting at Alenren with King Varek of Varkela. The talks concerned passage dues and merchant protection. After the formal session, Varek deliberately ordered Eren killed. Varek claimed Eren had plotted against him; surviving attendants disputed that account, and no public evidence substantiated it. The event is remembered variously as the Murder at Alenren, the Broken Safe-Conduct, and the Alenren Killing. The exact year, guest hall, signatories, and independent corroboration remain OPEN. Its proposed consequences include stricter witnessed safe-conducts, a crisis of legitimacy for Varek, and a lasting dispute over the obligations of the communities expected to support his response.
+
+## Western Ledgers Varkelan Crown and March Compact
+
+**Status:** PROPOSAL
+
+**Depends on:** Western Ledgers Sable March; Western Ledgers Alenren Meeting and the Killing of Eren II; Western Ledgers dynasties and regional chronicle; Living Atlas Broken Charter scenario.
+
+**Reasoning:** The present candidate March is a compact, so its history should explain why a hereditary crown was replaced and why the successor institution distrusts concentrated authority.
+
+**Provenance:** Lead-created regional history under the Owner's broad creative delegation, 30 November 2026. The former crown, Varek's succession, and constitutional settlement are fictional proposals.
+
+Before the present Varkela compact, the upland communities are proposed to have been governed by a hereditary crown whose authority depended on local pass communities, chartered service obligations, route wardens, and shared stores. After King Varek's role in the Alenren Killing, those communities refused to support new levies and route seizures. Varek was tried by a council of nobles and charter representatives and executed. His child heir was not crowned. The settlement replaced the hereditary crown's central authority with a compact of member communities, a council of pass-wardens, and a limited rotating First Warden. Former royal relatives could retain ordinary property where local law allowed, but no hereditary claim automatically restored the crown. The old royal seat, exact charter text, and later fate of the former royal household remain OPEN.
+
+## Western Ledgers Treaty of Witnesses
+
+**Status:** PROPOSAL
+
+**Depends on:** Western Ledgers Alenren Meeting and the Killing of Eren II; Western Ledgers Varkelan Crown and March Compact; Western Ledgers neighboring communities and contact dossier.
+
+**Reasoning:** The aftermath of a breached safe-conduct should produce a practical diplomatic convention, not an implausibly perfect international law.
+
+**Provenance:** Lead-created regional history under the Owner's broad creative delegation, 30 November 2026. The treaty and its clauses are fictional proposals.
+
+Following Varek's trial, Meretha and Varkela are proposed to have accepted a narrow Treaty of Witnesses. A ruler or envoy travelling under safe-conduct would be received under written terms, with witnesses named by the host community as well as the visitor's household. Disputes over those terms would be recorded separately from each party's account. A breach could suspend specified privileges and trigger a hearing, but the treaty did not create a universal court or prevent later conflict. Its wording, signatories, and adoption beyond participating towns remain OPEN.
+
+## Western Ledgers Charter of Measures
+
+**Status:** PROPOSAL
+
+**Depends on:** Western Ledgers Amber Crown; Western Ledgers settlement and population model; Western Ledgers dynasties and regional chronicle; candidate agricultural and market setting.
+
+**Reasoning:** The Amber Crown's public measures and granary institutions need a historical path, including costs and political trade-offs.
+
+**Provenance:** Lead-created regional history under the Owner's broad creative delegation, 30 November 2026. The charter, date, and institutional history are fictional proposals.
+
+After disputes over market measures, storage accounts, and agricultural assessments, Meretha is proposed to have renewed a Charter of Measures around eighty years before the present scenario. Participating markets kept reference measures in public custody, recorded inspections, and allowed defined appeals against assessments. Adoption was uneven; rural household exchange continued to use local measures in some places. The charter strengthened the Crown's administrative reach while limiting its ability to alter assessments without scrutiny from chartered markets. The exact standards, offices, and reach of the charter remain OPEN.
+
+## Western Ledgers First Berth Accord
+
+**Status:** PROPOSAL
+
+**Depends on:** Western Ledgers Stillwater League; Western Ledgers neighboring communities and contact; candidate harbor and settlement records.
+
+**Reasoning:** The League should emerge from accumulated practical agreements among separate communities rather than appear fully formed under one founder.
+
+**Provenance:** Lead-created regional history under the Owner's broad creative delegation, 30 November 2026. The accord and its relative date are fictional proposals.
+
+Several independent shore markets are proposed to have entered a First Berth Accord roughly sixty years before the present scenario. Its early provisions concerned access for visiting vessels, berth order when space was limited, shared storage obligations, and arbitration over cargo custody. The accord was renewed and amended by different communities; some joined only particular provisions, while others resisted common fees. The later Selvara League emerged from this network rather than from a single founding decree. The signatories, original harbor, and exact charter language remain OPEN.
+
+## Western Ledgers Broken Charter and High Cairn Reopening
+
+**Status:** PROPOSAL
+
+**Depends on:** Living Atlas `western-ledgers-v1` eras and site IDs; Western Ledgers Sable March; Western Ledgers historical kingdoms and settlement memory; Western Ledgers dynasties and regional chronicle.
+
+**Reasoning:** The existing Living Atlas describes High Cairn outside the March claim in the Broken Charter state. A political cause is needed, but it must not change the site's location or imply that the settlement vanished.
+
+**Provenance:** Lead-created historical interpretation under the Owner's broad creative delegation, 30 November 2026. The cause, relative dates, and reopening terms are fictional proposals aligned to existing scenario notes.
+
+Around forty-three years before the present scenario, a dispute over route maintenance, toll distribution, and representation is proposed to have ended with the March withdrawing its formal claim around High Cairn. The northern route lost continuous Compact maintenance, and traffic shifted unevenly toward the older eastward market corridor. High Cairn remained inhabited and retained local claims. Roughly two decades later, a narrower reopening settlement assigned specific route sections to the communities that used them, with the March contributing materials and technical support without restoring its former jurisdiction. This proposed sequence explains a mixed frontier in the present candidate state; it does not establish final borders, exact road geometry, or a battle.
+
+## Western Ledgers Merethan Succession of Sera I
+
+**Status:** PROPOSAL
+
+**Depends on:** Western Ledgers Alenren Meeting and the Killing of Eren II; Western Ledgers Charter of Measures; Western Ledgers dynasties and regional chronicle.
+
+**Reasoning:** A murdered monarch should create a plausible succession problem with political consequences rather than an automatic transfer to an unnamed heir.
+
+**Provenance:** Lead-created regional history under the Owner's broad creative delegation, 30 November 2026. Eren I, Eren II, Sera I, and Eren III are fictional proposed rulers; their genealogy is not recovered fact.
+
+The proposed Merethan line places Eren I before Eren II. Eren II left no acknowledged child in the succession record. His younger sister Sera I succeeded after a short dispute between supporters of collateral royal lines and chartered towns concerned about renewed war. Sera accepted a settlement with Varkela after securing recognition of Eren II's safe-conduct and a compensation process. Her child Eren III later strengthened the public role of grain assessors and the Court of Measures. The exact reign lengths, family tree, present monarch, and current succession law remain OPEN.
+
 # J. Recovered world foundations — canon separation
 
 These entries isolate settled premises from the larger OPEN cosmology and earlier-world records. Their CANON status applies only to the precise claims stated here; it does not settle adjacent questions.
