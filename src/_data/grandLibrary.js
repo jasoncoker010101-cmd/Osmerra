@@ -38,7 +38,10 @@ const manifest = [
   ["archives","coastal-proposals","Coastal Planning Papers","Working distances and proposals that remain open to revision.",0,0,
     ["provisional-coastal-distances","alternative-bay-spacing-reconciliation","eastern-shore-allocation-and-orientation"]],
   ["history","western-ledgers-chronicle","The Western Ledgers Chronicle","Three political systems, their historical turning points, and the communities that remember them.",1,0,
-    ["western-ledgers-sable-march","western-ledgers-amber-crown","western-ledgers-stillwater-league"]]
+    ["western-ledgers-sable-march","western-ledgers-amber-crown","western-ledgers-stillwater-league",
+     "western-ledgers-alenren-meeting-and-the-killing-of-eren-ii","western-ledgers-varkelan-crown-and-march-compact",
+     "western-ledgers-treaty-of-witnesses","western-ledgers-charter-of-measures","western-ledgers-first-berth-accord",
+     "western-ledgers-broken-charter-and-high-cairn-reopening","western-ledgers-merethan-succession-of-sera-i"]]
 ];
 
 const books = manifest.map(([section,id,title,description,caseIndex,slot,slugs]) => {
