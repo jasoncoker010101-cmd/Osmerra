@@ -43,15 +43,17 @@ No Owner-supplied authoritative present-day map source image was located in the 
 
 ## Open development branch
 
-PR #17 — Western Ledgers civilizations and societies — is MERGED into `main` at `ea3a2063e519608e8962d25b32e35f0da1d35ad3`. Its eight supporting dossiers are integrated as proposal/open material, not canon. The Master Bible's five Western Ledgers additions remain PROPOSAL, and the Living Atlas scenario remains a scenario rather than verified census or historical fact. No open lore PR was present when this canon-expansion branch was started.
+PR #17 — Western Ledgers civilizations and societies — is MERGED into `main` at `ea3a2063e519608e8962d25b32e35f0da1d35ad3`. Its eight supporting dossiers are integrated as proposal/open material, not canon. The Master Bible's five Western Ledgers additions remain PROPOSAL, and the Living Atlas scenario remains a scenario rather than verified census or historical fact.
+
+PR #25 — Historical Kingdoms and Settlement Memory — is the current open development branch, `lore/historical-kingdoms-and-naming-foundations`. It adds connected political history, a relative chronology, a proposed dynastic succession, the Alenren Meeting and its consequences, the Treaty of Witnesses, the Charter of Measures, the First Berth Accord, the High Cairn Broken Charter, the reopening settlement, town-origin sketches, and an everyday-life dossier. These additions remain PROPOSAL and are not counted as Master Bible entries or CANON. The Grand Library and Source Records page are also being updated to present the existing three Western Ledgers polity records and link the supporting dossiers.
 
 ## Immediate priorities
 
-1. Refresh and review PR #17 against current `main`; correct the stale Living Atlas dependency and check the naming/jurisdiction documents against the current site data.
+1. Complete PR #25 validation, check its chronology against the six Living Atlas scenario states, and review the proposed names against the candidate language model before merging.
 2. Continue the text-first geographic relationship and relief/watershed work, followed by climate compatibility. Preserve accepted relationships and keep generated terrain clearly marked PROPOSAL.
 3. Develop actual ecosystems and the first creature lineage from the bestiary framework.
 4. Restore the intelligent-species roster and population foundations from source material before inventing species or demographic totals.
-5. Continue grounded regional society development, then integrate it into the Bible and Living Atlas only after the evidence and dependencies are checked.
+5. Extend grounded historical, linguistic, and everyday-life work beyond the Western Ledgers without assuming that the three candidate polities cover the Great Continent.
 6. Continue bounded development of present-day magic, murim, cultivation, portals, dungeons, RPG-like structures, and creature evolution without inventing a common present-day mechanism.
 
 ## Progress estimate
