@@ -1,6 +1,7 @@
 import * as T from "three";
 import {damp} from "./animation.mjs";
 import {canStep} from "./plan.mjs";
+import {makeFace,costume} from "./character-detail.mjs";
 
 export const cast={
   librarian:{title:"Head Librarian",tone:"#584058",skin:"#c18a66",hair:"#b6aca3",location:"Reception",x:6,z:10.45,yaw:Math.PI,scale:1},
@@ -30,7 +31,7 @@ export function buildLife(scene,W,M,colliders,effects){
   function actor(id,d){
     const g=group(d.x,0,d.z,d.yaw);g.scale.setScalar(d.scale);
     const torso=group(0,1.03,0,0,g),head=group(0,.455,0,0,torso);
-    const coat=M.mat(d.tone),skin=M.mat(d.skin),hair=M.mat(d.hair), trim=M.brass;
+    const coat=M.mat(d.tone),skin=M.mat(d.skin),trim=M.brass,index=agents.size;
     const ell=(m,x,y,z,w,h,b,p)=>{
       const mesh=new T.Mesh(lowSphere,m);mesh.position.set(x,y,z);mesh.scale.set(w,h,b);p.add(mesh);return mesh;
     };
@@ -38,16 +39,8 @@ export function buildLife(scene,W,M,colliders,effects){
     box(M.dark,0,-.21,0,.443,.055,.345,0,0,0,torso);
     box(trim,0,-.21,.18,.07,.044,.015,0,0,0,torso);
     box(M.paper,0,.224,.088,.146,.095,.11,0,0,.28,torso);
-    ell(skin,0,.14,.012,.234,.294,.224,head);
-    ell(hair,0,.22,-.023,.237,.153,.224,head);
-    ell(hair,0,.142,-.094,.203,.184,.083,head);
-    ell(skin,0,.112,.118,.053,.062,.046,head);
-    for(const s of [-1,1]){
-      ell(skin,s*.115,.112,-.003,.04,.071,.049,head);
-      ell(M.dark,s*.05,.151,.111,.024,.012,.012,head);
-    }
-    if(id==="librarian")ell(hair,0,.045,.064,.154,.092,.125,head);
-    if(id==="archivist")ell(hair,0,.175,-.146,.103,.108,.097,head);
+    const face=makeFace(head,{...d,id,index,offset:.053,style:["beard","bun","crop","wrap","braid"][index]});
+    costume(torso,{tone:d.tone,variant:index,inside:true});
     const arms=[],legs=[];
     for(const s of [-1,1]){
       const a=group(s*.228,.158,0,0,torso);a.rotation.z=s*.13;
@@ -64,7 +57,7 @@ export function buildLife(scene,W,M,colliders,effects){
     box(id==="archivist"?M.paper:M.walnut,0,0,0,.25,.033,.174,0,0,0,book);
     box(id==="archivist"?M.trim:M.paper,0,.023,0,.228,.018,.16,0,0,0,book);
     const target=hit("npc",id,0,1.14,0,.70,1.27,.60,g);
-    agents.set(id,{g,torso,head,legs,arms,book,target,pathIndex:1,wait:id==="scholar"?2:0,distance:0,pace:0});
+    agents.set(id,{g,torso,head,face,legs,arms,book,target,pathIndex:1,wait:id==="scholar"?2:0,distance:0,pace:0,speech:0});
   }
   for(const [id,d] of Object.entries(cast))actor(id,d);
 
@@ -195,6 +188,9 @@ export function buildLife(scene,W,M,colliders,effects){
       a.torso.position.y=1.03+(reduce?0:Math.sin(time*2.25)*.008+Math.abs(Math.sin(phase))*.019*walking);
       a.head.rotation.y=damp(a.head.rotation.y,near<2.5?T.MathUtils.clamp(direction(g.rotation.y,visitor),-.68,.68):reduce?0:Math.sin(time*.56+d.x)*.18,6,dt);
       a.head.rotation.x=damp(a.head.rotation.x,walking||near<2?.01:.15,7,dt);
+      a.speech=Math.max(0,a.speech-dt);
+      if(g.visible)a.face.update(dt,time,{dist:near,engaged:near<2.6&&Math.abs(direction(g.rotation.y,visitor))<1.25,
+        talking:a.speech>0&&mode==="paused",reading:id!=="librarian"&&near>2.8&&!walking,glance:a.head.rotation.y*.7,reduce,quality});
       for(let i=0;i<2;i++){
         const swing=Math.sin(phase+i*Math.PI)*walking;
         a.legs[i].l.rotation.x=swing*.46;a.legs[i].shin.rotation.x=Math.max(0,-swing)*.70;
@@ -213,5 +209,6 @@ export function buildLife(scene,W,M,colliders,effects){
     }
     return y>3.95&&screen.position.y<5.99&&Math.abs(x-16.80)<1.38&&Math.abs(z-6.86)<.30;
   }
-  return {step,agents,blocked,screen,latch,light,desk(active){if(openDesk===active)return;openDesk=active;deskBook.visible=active;}};
+  return {step,agents,blocked,screen,latch,light,speak(id){const a=agents.get(id);if(a)a.speech=2.35;},
+    desk(active){if(openDesk===active)return;openDesk=active;deskBook.visible=active;}};
 }
