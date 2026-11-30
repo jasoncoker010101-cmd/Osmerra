@@ -10,13 +10,13 @@ function validateMaster() {
   // Update these expected values in the same commit as any master status-count change.
   // The build fails rather than allowing stale dashboard counts or incomplete entries.
   const expected = {
-    WORKING: 43,
+    WORKING: 39,
     PROPOSAL: 32,
     HYPOTHESIS: 6,
     OPEN: 20,
-    CANON: 3,
+    CANON: 13,
     REJECTED: 0,
-    total: 104
+    total: 110
   };
 
   const allowed = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
@@ -255,10 +255,10 @@ function checkGeneratedEntries() {
     if (primaryRendered.get(entry.slug) !== entry.status) throw new Error("Missing or status-mismatched subject entry: " + entry.title);
   }
   const publication = {
-    "northern-shore-storm-boards": ["settlements", "WORKING"],
-    "northern-shore-mutual-carry": ["peoples", "WORKING"],
-    "northern-river-two-marks-flood": ["history", "WORKING"],
-    "northern-river-reedstitchers": ["other-records", "WORKING", "lore/creatures"],
+    "northern-shore-storm-boards": ["settlements", "CANON"],
+    "northern-shore-mutual-carry": ["peoples", "CANON"],
+    "northern-river-two-marks-flood": ["history", "CANON"],
+    "northern-river-reedstitchers": ["other-records", "CANON", "lore/creatures"],
     "western-ledgers-sable-march": ["peoples", "PROPOSAL", "living"],
     "western-ledgers-amber-crown": ["peoples", "PROPOSAL", "living"],
     "western-ledgers-stillwater-league": ["peoples", "PROPOSAL", "living"],
