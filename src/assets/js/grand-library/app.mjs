@@ -112,7 +112,7 @@ function show(id){
   modalOrigin=document.activeElement;
   if(entered)world?.setMode("paused");d.showModal();
   if(controllerInfo?.connected){
-    const preferred=id==="catalogue"?"#query":id==="settings"?"#controllerEnabled":id==="tutorial"?"[data-dismiss]":id==="parlour"?"#parlour-body .visitor-choice":null;
+    const preferred=id==="catalogue"?"#open-controller-keyboard":id==="settings"?"#controllerEnabled":id==="tutorial"?"[data-dismiss]":id==="parlour"?"#parlour-body .visitor-choice":null;
     const target=preferred?d.querySelector(preferred):null;
     target?.focus({preventScroll:true});target?.scrollIntoView?.({block:"nearest"});
   }
