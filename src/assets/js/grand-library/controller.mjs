@@ -66,26 +66,21 @@ export function createControllerInput({
   }
 
   function poll(dt = 0, uiActive = false) {
-    if (preferences.controllerEnabled === false) {
-      activeIndex = null; previousDown.clear(); navDirection = ""; navElapsed = 0;
-      report(null, false);
-      return zeroInput();
-    }
-
+    const enabled = preferences.controllerEnabled !== false;
     let pads = [];
     try { pads = Array.from(getGamepads() || []).filter(pad => pad && pad.connected !== false); }
     catch { pads = []; }
     const pad = pads.find(candidate => candidate.index === activeIndex) || pads[0] || null;
     if (!pad) {
       activeIndex = null; previousDown.clear(); navDirection = ""; navElapsed = 0;
-      report(null, true);
+      report(null, enabled);
       return zeroInput();
     }
 
     const nextIndex = Number.isInteger(pad.index) ? pad.index : 0;
     if (activeIndex !== nextIndex) previousDown.clear();
     activeIndex = nextIndex;
-    report(pad, true);
+    report(pad, enabled);
 
     const buttons = pad.buttons || [], down = new Set();
     for (let i=0;i<buttons.length;i++) if (isDown(buttons[i])) down.add(i);
@@ -101,7 +96,7 @@ export function createControllerInput({
 
     const bindings = {...DEFAULT_CONTROLLER_BINDINGS, ...(preferences.controllerBindings || {})};
     for (const [action,index] of Object.entries(bindings)) {
-      if (Number.isInteger(index) && justPressed.includes(index)) onAction(action);
+      if (Number.isInteger(index) && justPressed.includes(index) && (enabled || uiActive || action === "settings")) onAction(action);
     }
 
     const axes = pad.axes || [];
@@ -130,6 +125,7 @@ export function createControllerInput({
     }
 
     navDirection = ""; navElapsed = 0;
+    if (!enabled) return zeroInput();
     const move = preferences.controllerSwapSticks ? physicalRight : physicalLeft;
     const look = preferences.controllerSwapSticks ? physicalLeft : physicalRight;
     const sprintIndex = bindings.sprint;

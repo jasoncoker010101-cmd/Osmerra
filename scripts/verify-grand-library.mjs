@@ -39,6 +39,12 @@ assert.equal(blocked.moveX,0,"controller axes must not move the visitor while a 
 assert.equal(blocked.lookX,0,"controller camera input must pause while a dialog is active");
 controllerPrefs.controllerEnabled=false;const disabled=controller.poll(1/60,false);
 assert.equal(disabled.moveX,0);assert.equal(controller.status().enabled,false,"controller can be disabled in settings");
+assert.equal(controller.status().connected,true,"the gamepad stays detected while movement input is disabled");
+fakePad.buttons[9]={pressed:true,value:1};controller.poll(1/60,false);
+assert(actions.some(a=>a[0]==="settings"),"the settings button remains available so controller support can be re-enabled");
+fakePad.buttons[9]={pressed:false,value:0};controller.poll(1/60,true);
+fakePad.buttons[12]={pressed:true,value:1};controller.poll(1/60,true);
+assert(actions.some(a=>a[0]==="navigate"&&a[1]==="up"),"controller navigation remains available while controller movement is disabled");
 controllerPrefs.controllerEnabled=true;
 pads=[];controller.poll(1/60,false);assert.equal(controller.status().connected,false,"disconnect clears controller state");
 assert(statuses.some(s=>s.connected)&&statuses.some(s=>!s.connected),"connection changes are reported");
