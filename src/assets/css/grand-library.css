@@ -182,3 +182,74 @@ input[type=search],select{display:block;min-width:0;min-height:44px;padding:.36r
   .entry-footer{padding-top:4px}
 }
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important}}
+
+/* Editorial leaves and the visitor's desk share the hall's materials, not its HUD layout. */
+.reader-actions{display:flex;gap:6px;align-items:start}
+.reader-actions button,#stand-up{min-height:44px}
+.title-leaf{min-height:100%;display:grid;align-content:center;justify-items:center;text-align:center;padding:14px 10px;border:double 4px color-mix(in srgb,var(--binding),#997448 56%);color:var(--binding)}
+.title-leaf .folio{font-size:var(--xs);margin:9px 0 0;border:0}
+.title-leaf h3{font-size:clamp(1.9rem,4vw,3.7rem);line-height:.97;margin:.35em 0}
+.book-device{color:var(--binding);font-size:clamp(1.3rem,6vw,3.3rem);line-height:1}
+.book-subtitle{font-family:Georgia,serif;font-size:var(--base);max-width:28ch}
+.book-rule{width:48%;height:5px;border-block:1px solid #b69362;margin:1.15em 0}
+.book-narrative{font:clamp(.96rem,1.45vw,1.18rem)/1.62 Georgia,serif;color:#463122}
+.book-narrative p+p{margin-top:1em}
+.drop-cap>p:first-child::first-letter,p.drop-cap::first-letter{float:left;font-size:2.65em;line-height:.84;padding:.10em .10em .04em 0;color:#774528}
+.book-figure{margin:1.35em 0 0}
+.book-figure img{display:block;max-width:100%;width:min(100%,360px);height:auto;border:1px solid #987951}
+.book-figure figcaption{margin-top:.4em;font-size:var(--xs);color:#64462c}
+.book-diagram,.edition-stages{display:flex;flex-wrap:wrap;gap:5px;margin:1.25em 0;padding:0;list-style:none;font-size:var(--xs)}
+.book-diagram span,.edition-stages li{border:1px solid #b89b75;background:#ebd5af;padding:.48em .62em;color:#3d3024}
+.margin-note{margin:1.05em 0 0;padding:.6em;border-left:2px dashed #94714d;background:#dec39745}
+.archive-references{padding-left:1.16em;margin:1.1em 0;font-size:var(--sm)}
+.archive-references li+li{margin-top:.82em}
+.archive-references li>*{display:block;margin:.15em 0}
+.archive-references li .status{display:inline-block}
+.catalogue-controls{grid-template-columns:1.5fr 1fr 1fr}
+.parlour[open]{width:min(570px,calc(100% - 20px));max-height:min(76dvh,750px);margin:auto 14px 14px auto;padding:clamp(12px,2vw,24px);border:1px solid #b18d55;overflow:auto}
+.parlour[data-view=talk][open]{margin:auto auto 14px 14px;width:min(430px,calc(100% - 20px))}
+.parlour[data-view=map][open]{width:min(440px,calc(100% - 20px));max-height:84dvh}
+.parlour::backdrop{background:#18120d46}
+.parlour h2{margin:.07em 0 .22em;font-size:clamp(1.45rem,3vw,2.35rem)}
+.parlour h3{margin:.75em 0 .26em;font-size:1.28rem}
+.parlour .drawer-head{align-items:flex-start}
+.speech{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:14px;margin:6px 0 14px}
+.speech p{margin:0;font:1.02rem/1.5 Georgia,serif}
+.portrait{position:relative;display:block;width:76px;height:86px;overflow:hidden;border:1px solid #bd9b63;background:radial-gradient(ellipse at 44% 30%,#bb9665,#443727 81%);--hair:#33241d;--skin:#be8d6c}
+.portrait-librarian{--hair:#cab8a1}.portrait-archivist{--skin:#9e7052}.portrait-scholar{--skin:#835937}.portrait-researcher{--hair:#632f27;--skin:#d2a17c}
+.portrait i{display:block;position:absolute;transform:translateX(-50%);left:50%}
+.portrait i:nth-child(1){width:58px;height:41px;bottom:-4px;border-radius:45% 45% 0 0;background:var(--coat);border:2px solid #ddbe86}
+.portrait i:nth-child(2){width:30px;height:42px;top:10px;border-radius:48%;background:var(--hair)}
+.portrait i:nth-child(3){width:25px;height:33px;top:17px;border-radius:42% 41% 49% 49%;background:var(--skin);box-shadow:inset -4px -1px #3123192e}
+.portrait i:nth-child(4){width:3px;height:3px;top:30px;left:43%;border-radius:50%;background:#39241f;box-shadow:10px 0 #39241f}
+.visitor-options{display:grid;gap:6px;margin-top:12px}
+.visitor-choice{min-height:44px;white-space:normal;text-align:start}
+.journal-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.journal-stats span{border:1px solid #a981526f;background:#60452e33;padding:.5em;text-align:center;font-size:var(--xs)}
+.journal-stats strong{display:block;font:1.45rem Georgia,serif;color:var(--gold)}
+.journal-card{margin:.65em 0;border:1px solid #a6794982;padding:.7em .82em;background:#60452e24}
+.journal-card>h3{margin-top:.4em}
+.journal-card p{margin:.45em 0}
+.journal-card .visitor-choice{display:block;margin-top:.6em}
+.status-label{display:inline-block;background:#644d37;padding:.19em .52em;border:1px solid #c59f5c;color:#ffe5b5;font-size:var(--xs);font-weight:700;letter-spacing:.06em}
+.fine-print{font-size:var(--xs)}
+.journal-list{columns:2;list-style-position:inside;padding-left:0;font-size:var(--sm)}
+.exhibit-controls{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}
+.exhibit-controls button{font-size:var(--xs)}
+.exhibit-window{position:relative;overflow:hidden;border:1px solid #ac8351;background:#423529;margin:.5em 0;display:grid;place-items:center}
+.exhibit-plate{position:relative;transition:transform .3s ease;transform-origin:center;width:min(100%,52dvh)}
+.exhibit-plate img{width:100%;height:auto;display:block}
+.exhibit-pin{position:absolute;min-width:0;min-height:0;width:clamp(18px,4vw,26px);height:clamp(18px,4vw,26px);font-size:1.6rem;line-height:.55;display:grid;place-content:center;border-radius:50%;transform:translate(-50%,-50%);padding:0;background:#332921;color:#ffe1a7;border:1px solid #f0cf84}
+.exhibit-pin[aria-pressed=true]{color:#261d14;background:#f4d586}
+.exhibit-detail{line-height:1.4;padding:.25em 0}
+.exhibit-detail p{font-size:var(--sm);margin:.15em 0}
+#parlour[data-view=map] select{min-height:44px;width:100%}
+.foot-hud #stand-up{pointer-events:auto;align-self:center}
+.reduced .exhibit-plate{transition:none}
+@media(max-width:560px){
+ .catalogue-controls{grid-template-columns:1fr 1fr}.catalogue-controls label:first-child{grid-column:1/-1}
+ .reader-actions{flex-direction:column}.reader-actions button{font-size:.73rem;padding-inline:7px}
+ .parlour[open],.parlour[data-view=talk][open]{margin:auto auto 8px;max-height:81dvh}.speech{grid-template-columns:60px 1fr;gap:8px}
+ .portrait{width:60px;height:75px}.journal-list{columns:1}.title-leaf{min-height:90%}
+ .hall-bar nav{gap:4px}.hall-bar nav>*{padding-inline:8px}
+}

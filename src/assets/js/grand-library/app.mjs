@@ -1,3 +1,5 @@
+import {createVisitor,people} from "./visitor.mjs";
+import {buildLeaves,renderLeaf} from "./edition-reader.mjs";
 const $ = id => document.getElementById(id);
 const touchQuery=matchMedia("(pointer: coarse)"), wide=matchMedia("(min-width: 760px)");
 const defaultSettings={sound:false,look:1,speed:1,quality:touchQuery.matches?"low":"medium",
@@ -9,7 +11,7 @@ for(const k of ["sound","reduce","tutorial"])prefs[k]=!!prefs[k];
 for(const k of ["look","speed"])if(!Number.isFinite(prefs[k])||prefs[k]<.4||prefs[k]>2)prefs[k]=1;
 if(!["low","medium","high"].includes(prefs.quality))prefs.quality=defaultSettings.quality;
 const save=()=>{try{localStorage.setItem("osmerra-grand-library-v1",JSON.stringify(prefs));}catch{/* defaults still work */}};
-let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,modalOrigin=null;
+let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,modalOrigin=null,seated=false;
 const fallbackRows=$("results").cloneNode(true), enter=$("enter"), browse=$("browse"), hud=$("hud");
 const state=()=>JSON.stringify({...world?.state(),entered,dialog:document.querySelector("dialog[open]")?.id??null,
   reader:reading?{id:reading.book.id,page:reading.index,physical:reading.physical}:null,guide,quality:prefs.quality,touch:isTouch});
@@ -46,6 +48,9 @@ function button(label,cb,cls){
 function externalRecord(label,href){
   const a=el("a",null,label);a.href=href;a.target="_blank";a.rel="noopener";return a;
 }
+const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,
+  guide:guideTo,catalogue:openCatalogue,readBook:id=>{const book=data?.books.find(b=>b.id===id);if(book)beginReading(book,false);},
+  spin:()=>world?.examine("globe"),stand:standUp});
 function device(touch){
   isTouch=touch;document.body.classList.toggle("touch",touch);world?.setTouch(touch);
   $("controls-hint").textContent=touch?"LEFT STICK TO WALK  ·  DRAG RIGHT TO LOOK":"WASD WALK  ·  MOUSE / DRAG LOOK  ·  E INTERACT  ·  ESC RELEASE";
@@ -59,10 +64,11 @@ function show(id){
   const d=$(id);
   if(d.open)return;
   modalOrigin=document.activeElement;
-  world?.setMode("paused");d.showModal();
+  if(entered)world?.setMode("paused");d.showModal();
 }
 function returnToWalk(lock=false){
   if(!entered || !world) return;
+  if(seated){world.setMode("seated");return;}
   world.setMode("walk");
   if(lock)world.pointerLock();
 }
@@ -86,10 +92,21 @@ enter.addEventListener("click",()=>{
   if(!prefs.tutorial)show("tutorial");else returnToWalk(true);
 });
 browse.addEventListener("click",()=>{renderCatalogue();show("catalogue");});
-$("catalogue-button").addEventListener("click",()=>{renderCatalogue();show("catalogue");});
+$("catalogue-button").addEventListener("click",()=>openCatalogue());
+$("journal-button").addEventListener("click",visitor.journal);
+$("entry-journal").addEventListener("click",visitor.journal);
+$("entry-librarian").addEventListener("click",()=>visitor.speak("librarian"));
+$("entry-map").addEventListener("click",()=>visitor.map("map"));
+$("entry-exhibits").addEventListener("click",visitor.fallback);
 $("settings-button").addEventListener("click",()=>show("settings"));
-$("reset-position").addEventListener("click",()=>{world?.reset();guide=null;updateGuide();closeDialog($("settings"));});
+$("reset-position").addEventListener("click",()=>{seated=false;$("stand-up").hidden=true;world?.reset();guide=null;updateGuide();closeDialog($("settings"));});
 $("interact").addEventListener("click",()=>world?.act());
+$("stand-up").addEventListener("click",standUp);
+document.addEventListener("keydown",e=>{
+  if($("parlour").open&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&/^[1-9]$/.test(e.key)&&!e.target.matches?.("input,select")){
+    const choice=$("parlour-body").querySelector(`[data-option="${e.key}"]`);if(choice){e.preventDefault();choice.click();}
+  }
+});
 
 for(const id of ["sound","look","speed","quality","reduce"]){
   const input=$(id), check=input.type==="checkbox";
@@ -106,22 +123,35 @@ document.body.classList.toggle("reduced",prefs.reduce);
 function updateGuide(){
   const box=$("guidance");box.hidden=!guide;
   box.replaceChildren();
-  world?.mark(guide);
+  world?.mark(typeof guide==="string"?guide:null,guide?.point);
   if(!guide)return;
   const b=data.books.find(item=>item.id===guide);
-  box.append(el("span",null,`${b.title} · ${b.location} · Case ${b.caseIndex+1}`),button("Clear",()=>{guide=null;updateGuide();}));
+  box.append(el("span",null,b?`${b.title} · ${b.location} · Case ${b.caseIndex+1}`:guide.label),button("Clear",()=>{guide=null;updateGuide();}));
+}
+function guideTo(id,point,label){
+  if(!entered){
+    if(id){openCatalogue("");$("query").value=data?.books.find(b=>b.id===id)?.title??"";renderCatalogue();}
+    else window.location.assign("../lore/open-questions/index.html");
+    return;
+  }
+  guide=id||{point,label};updateGuide();
+}
+function standUp(){seated=false;$("stand-up").hidden=true;world?.stand();}
+function openCatalogue(section){
+  if(section!==undefined){$("category").value=section;$("query").value="";$("source-status").value="";}
+  renderCatalogue();show("catalogue");
 }
 function renderCatalogue(){
-  const q=$("query").value.trim().toLowerCase().split(/\s+/).filter(Boolean), category=$("category").value;
+  const q=$("query").value.trim().toLowerCase().split(/\s+/).filter(Boolean), category=$("category").value, status=$("source-status").value;
   if(!data){
-    const matching=[...fallbackRows.children].filter(n=>q.every(term=>n.textContent.toLowerCase().includes(term))&&(!category||n.dataset.section===category));
+    const matching=[...fallbackRows.children].filter(n=>q.every(term=>n.textContent.toLowerCase().includes(term))&&(!category||n.dataset.section===category)&&(!status||n.dataset.statuses.split(" ").includes(status)));
     $("results").replaceChildren(...matching.map(n=>n.cloneNode(true)));
     $("result-count").textContent=`${matching.length} ${matching.length===1?"volume":"volumes"}`;
     return;
   }
   const matches=data.books.filter(b=>{
-    const haystack=[b.title,b.sectionTitle,b.location,b.description,...b.chapters.flatMap(c=>[c.title,c.text,c.status])].join(" ").toLowerCase();
-    return (!category||b.section===category)&&q.every(term=>haystack.includes(term));
+    const haystack=[b.title,b.edition.subtitle,b.sectionTitle,b.location,b.description,...b.chapters.flatMap(c=>[c.title,c.text,c.status,...c.related.map(r=>r.title)])].join(" ").toLowerCase();
+    return (!category||b.section===category)&&(!status||b.statuses.includes(status))&&q.every(term=>haystack.includes(term));
   });
   $("result-count").textContent=matches.length===0?"No volumes match. Try another term or section.":`${matches.length} ${matches.length===1?"volume":"volumes"}`;
   $("results").replaceChildren(...matches.map(b=>{
@@ -136,6 +166,7 @@ function renderCatalogue(){
 }
 $("query").addEventListener("input",renderCatalogue);
 $("category").addEventListener("change",renderCatalogue);
+$("source-status").addEventListener("change",renderCatalogue);
 
 function sourcePath(href){
   if(href.startsWith("/Osmerra/lore/")){
@@ -148,6 +179,7 @@ function lockHallMenus(locked){
   // A second dialog must not replace the active book while it is in flight.
   $("catalogue-button").disabled=locked;
   $("settings-button").disabled=locked;
+  $("journal-button").disabled=locked;
   $("crosshair").hidden=locked;
 }
 function showReader(){
@@ -159,54 +191,14 @@ function showReader(){
   show("reader");lockHallMenus(false);$("close-book").focus({preventScroll:true});
 }
 function beginReading(book,physical,fromCatalogue=false){
-  const all=[{contents:true}];
-  const chapters=book.chapters.map(chapter=>{
-    const index=all.length;
-    chapter.pages.forEach((html,i)=>all.push({chapter,html,i}));
-    return {chapter,index};
-  });
-  reading={book,physical,fromCatalogue,all,chapters,index:0};
+  visitor.store.find(book.id);
+  reading={book,physical,fromCatalogue,...buildLeaves(book),index:0,noteOrigin:null};
   if(physical){lockHallMenus(true);world.pick(book.id,showReader);}else showReader();
   sound("pick");
 }
 function leaf(node,item,index){
-  node.replaceChildren();node.scrollTop=0;node.hidden=!item;
-  if(!item)return;
-  const colophon=el("p","folio",index===0?"SHELF EDITION / CONTENTS":`${String(index+1).padStart(2,"0")} / MASTER WORLD BIBLE`);
-  node.append(colophon);
-  if(item.contents){
-    node.append(el("h3",null,"Table of contents"),el("p","book-description",reading.book.description));
-    const list=el("ol","chapters");
-    for(const {chapter,index} of reading.chapters){
-      const li=el("li");li.append(button(chapter.title,()=>go(index),"chapter"),el("span","status",chapter.status));list.append(li);
-    }
-    node.append(list,externalRecord("How to read source statuses ↗","../records/index.html#status-key"));
-    if(reading.book.section==="geography")node.append(el("br"),externalRecord("Map Room ↗","../maps/index.html"));
-    return;
-  }
-  const {chapter,html,i}=item;
-  const heading=el("h3",null,chapter.title+(i?" (continued)":""));
-  const text=el("div","source-text");
-  // Generated exclusively by the site's existing Markdown renderer, with raw HTML disabled.
-  text.innerHTML=html;
-  for(const a of text.querySelectorAll("a[href]")){
-    a.setAttribute("href",sourcePath(a.getAttribute("href")));a.target="_blank";a.rel="noopener";
-  }
-  node.append(el("p","status",chapter.status),heading,text);
-  if(i===chapter.pages.length-1){
-    const links=el("p","source-links");
-    links.append(externalRecord("Open the website record ↗",chapter.url)," · ",
-      externalRecord("Master Bible passage ↗",`https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/Osmerra_World_Bible_Master.md#L${chapter.sourceLine}`));
-    node.append(links);
-    if(chapter.related.length){
-      const related=el("details","related");related.append(el("summary",null,"Related records"));
-      const list=el("ul");
-      for(const r of chapter.related){
-        const li=el("li");li.append(externalRecord(r.title+" ↗",sourcePath("/Osmerra"+r.url)));list.append(li);
-      }
-      related.append(list);node.append(related);
-    }
-  }
+  renderLeaf(node,item,index,reading,{data,el,button,go,externalRecord,sourcePath,visitor,checkPageOverflow,
+    nextBook:book=>{reading.nextBook=book;finishReading();}});
 }
 function pagesPerView(){return wide.matches?2:1;}
 function renderSpread(direction=0){
@@ -253,12 +245,13 @@ function go(index){
 function turn(n){if(!reading)return;const page=reading.index+pagesPerView()*n;if(n<0&&reading.index>0||n>0&&page<reading.all.length)go(page);}
 function finishReading(){
   if(!reading)return;
-  const {physical,fromCatalogue}=reading;reading=null;
+  const {physical,fromCatalogue,nextBook}=reading;reading=null;
   if(physical)lockHallMenus(true);
   closeDialog($("reader"),{resume:false});
   const done=()=>{
     lockHallMenus(false);
-    if(fromCatalogue){renderCatalogue();show("catalogue");$("query").focus();}
+    if(nextBook)beginReading(nextBook,false,fromCatalogue);
+    else if(fromCatalogue){renderCatalogue();show("catalogue");$("query").focus();}
     else {returnToWalk();$("catalogue-button").focus({preventScroll:true});}
   };
   if(physical){sound("paper");world.returnBook(done);}else done();
@@ -273,7 +266,15 @@ document.addEventListener("keydown",e=>{
 });
 $("prev").addEventListener("click",()=>turn(-1));
 $("next").addEventListener("click",()=>turn(1));
-$("contents").addEventListener("click",()=>go(0));
+$("contents").addEventListener("click",()=>go(2));
+$("archive-notes").addEventListener("click",()=>{
+  if(!reading)return;
+  const last=reading.all.length-1;
+  if(reading.noteOrigin!==null&&reading.index+(pagesPerView()-1)>=last){
+    const at=reading.noteOrigin;reading.noteOrigin=null;go(at);return;
+  }
+  reading.noteOrigin=reading.index;go(last);
+});
 wide.addEventListener("change",()=>renderSpread(false));
 window.addEventListener("resize",checkPageOverflow);
 document.fonts.ready.then(checkPageOverflow);
@@ -281,8 +282,12 @@ document.fonts.ready.then(checkPageOverflow);
 function aimed(item){
   aim=item;$("context").hidden=!item;
   if(!item)return;
-  const names={door:["South entrance","Open the doors"],map:["Geography & Atlas · Candidate chart","Open Map Room"],
-    globe:["Illustrative armillary · Not a world map","Open Map Room"],catalogue:["Catalogue station","Browse catalogue"]};
+  const names={door:["South entrance","Open the doors"],map:["Geography & Atlas · Candidate chart","Inspect chart"],
+    globe:["Illustrative armillary · Not a world map","Spin & inspect"],catalogue:["Catalogue station","Browse catalogue"],
+    npc:[people[item.id]?.[0],"Speak"],drawer:["Archive cabinet",item.open?"Close drawer":"Open drawer"],
+    discovery:[item.id==="desk-message"?"A folded corner":item.id==="balcony-token"?"An open-book token":"Loose archival leaf","Examine"],seat:["West reading desk","Sit at desk"],
+    screen:["A brass catch in the balcony screen",(item.master||item).open?"Lower screen":"Raise screen"],
+    lamp:["Archive reading lamp",item.on?"Dim the lamp":"Light the lamp"]};
   const b=item.type==="book"?data.books.find(b=>b.id===item.id):null;
   const [label,action]=b?[`${b.title} · ${b.sectionTitle}`,"Pick up and read"]:names[item.type];
   $("target-label").textContent=label;
@@ -291,14 +296,28 @@ function aimed(item){
 function onInteract(item){
   if(item.type==="door"){world.openDoor();sound("door");}
   if(item.type==="book"){if(guide===item.id){guide=null;updateGuide();}beginReading(data.books.find(b=>b.id===item.id),true);}
-  if(item.type==="map"||item.type==="globe")location.assign("../maps/index.html");
+  if(item.type==="map"||item.type==="globe"){if(item.type==="globe")world.examine("globe");visitor.map(item.type);}
   if(item.type==="catalogue"){renderCatalogue();show("catalogue");}
+  if(item.type==="npc")visitor.speak(item.id);
+  if(item.type==="drawer"){
+    if(world.examine("drawer",item)===false){$("target-label").textContent="Step back to clear the drawer.";return;}
+    if(item.open)visitor.discover(item.id);else aimed(item);
+  }
+  if(item.type==="discovery")visitor.discover(item.id);
+  if(item.type==="lamp"){world.examine("lamp",item);aimed(item);}
+  if(item.type==="screen"){
+    if(world.examine("screen",item)===false){$("target-label").textContent="Step clear of the screen before lowering it.";return;}
+    aimed(item);sound("door");
+  }
+  if(item.type==="seat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.desk();}
 }
 function unavailable(){
   if(entered){world?.setMode("paused");entered=false;hud.hidden=true;hud.inert=true;$("entrance").hidden=false;}
   enter.disabled=true;enter.hidden=true;
-  $("load-status").textContent="3D is unavailable in this browser. You can still browse the catalogue and read its records.";
+  $("load-status").textContent="3D is unavailable in this browser. Read the books, explore the exhibits in text, or study the chart.";
   browse.hidden=false;
+  $("no-3d-guide").hidden=!data;
+  $("entry-journal").hidden=!data;
 }
 async function boot(){
   browse.hidden=false;
@@ -306,11 +325,12 @@ async function boot(){
     const r=await fetch("./catalogue.json",{signal:AbortSignal.timeout(8000)});
     if(!r.ok)throw Error(`Catalogue HTTP ${r.status}`);
     data=await r.json();renderCatalogue();
+    $("entry-journal").hidden=false;
   }catch(error){console.warn("Grand Library: using source links instead of generated catalogue",error);unavailable();return;}
   try{
     const {createWorld}=await import("./world.mjs");
     world=createWorld($("viewport"),data,{
-      preferences:prefs,onAim:aimed,onZone:label=>{$("location").textContent=label;},onInteract,
+      preferences:prefs,onAim:aimed,onZone:label=>{$("location").textContent=label;visitor.store.add("sections",label);},onInteract,
       onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:()=>sound("step")
     });
     world.setTouch(isTouch);

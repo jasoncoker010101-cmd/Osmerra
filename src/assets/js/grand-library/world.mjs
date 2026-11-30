@@ -4,6 +4,7 @@ import {workshop,architecture,shelves} from "./models.mjs";
 import {furnish} from "./furnishings.mjs";
 import {canStep,spawn,zoneAt} from "./plan.mjs";
 import {bookPose,damp,interval} from "./animation.mjs";
+import {archiveZone,buildLife} from "./library-life.mjs";
 
 const qualities = {low:[.83,false],medium:[1.15,false],high:[1.65,true]};
 
@@ -30,6 +31,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   architecture(W,M,colliders,effects);
   const volumes=shelves(W,M,library,colliders);
   furnish(scene,W,M,colliders,effects);
+  const life=buildLife(scene,W,M,colliders,effects);
   W.finish();
   effects.orb.traverse(o=>{if(o.isMesh)o.castShadow=true;});
   for(const d of effects.doors)d.children[0].castShadow=true;
@@ -41,7 +43,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   const targets=[...items.keys()];
   const marker=new T.Mesh(new T.OctahedronGeometry(.086),new T.MeshBasicMaterial({color:"#ffd28a"}));
   scene.add(marker);marker.visible=false;
-  let markedBook=null;
+  let markedBook=null, landmark=null, seat=null, seatBlend=0, orbBias=0, orbGoal=0, orbIdle=0;
   const boxes=colliders.map(([x,z,w,d,y=0,top=y+3.1])=>new T.Box3(new T.Vector3(x-w/2,y,z-d/2),new T.Vector3(x+w/2,top,z+d/2)));
   const raycast=new T.Raycaster();raycast.far=3.25;
   const center=new T.Vector2(), test=new T.Vector3();
@@ -49,7 +51,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   let joystick={x:0,y:0},lookPointer=null,walked=0,touch=false,lookActive=false;
   let vx=0,vz=0,gait=0,gaitWeight=0,eyeFloor=0;
   const side=new T.Vector3(), bookUp=new T.Vector3();
-  let lastFrame=0,manualClock=false;
+  let manualClock=false,needsRender=true,drawnMode=null;
   const keys=new Set(), canvas=renderer.domElement;
   const dragging=new Map();
   const controlKeys=new Set(["KeyW","KeyS","KeyA","KeyD","ShiftLeft","ShiftRight"]);
@@ -73,17 +75,17 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     if(aim?.book)aim.book.glow.visible=true;
     onAim(aim);
   }
-  function act(){if(isWalking()&&aim)onInteract(aim);}
+  function act(){if(isWalking()&&!seat&&aim)onInteract(aim);}
   function aimAt(){
     raycast.setFromCamera(center,camera);
     const hits=raycast.intersectObjects(targets,false);
-    let hit=hits.find(({object})=>object!==doorTarget||!doorGoal);
-    if(hit && held?.target===hit.object)hit=null;
-    if(hit){
-      const item=items.get(hit.object), tolerance=item.type==="book"?.31:.14;
+    for(const hit of hits){
+      if(hit.object===doorTarget&&doorGoal||held?.target===hit.object)continue;
+      const item=items.get(hit.object), tolerance=({book:.31,drawer:.45,seat:.32,discovery:.20,npc:.12})[item.type]??.14;
       const blocked=boxes.some(b=>raycast.ray.intersectBox(b,test)&&test.distanceTo(camera.position)<hit.distance-tolerance);
-      setAim(blocked?null:item);
-    }else setAim(null);
+      if(!blocked){setAim(item);return;}
+    }
+    setAim(null);
   }
   function look(dx,dy){
     yaw-=dx*.0027*preferences.look;
@@ -144,6 +146,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   function resize(){
     const w=mount.clientWidth,h=mount.clientHeight;if(w<1||h<1)return;
     camera.aspect=w/h;camera.fov=w/h<.8?76:63;camera.updateProjectionMatrix();renderer.setSize(w,h,false);
+    needsRender=true;
   }
   new ResizeObserver(resize).observe(mount);
   function updateMotion(dt){
@@ -184,7 +187,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   }
   function update(dt){
     time+=dt;
-    if(isWalking()){
+    if(isWalking()&&!seat){
       const x=+keys.has("KeyD")-+keys.has("KeyA")+joystick.x;
       const z=+keys.has("KeyS")-+keys.has("KeyW")+joystick.y;
       const magnitude=Math.max(1,Math.hypot(x,z)),speed=(keys.has("ShiftLeft")||keys.has("ShiftRight")?4.5:3.05)*preferences.speed/magnitude;
@@ -198,11 +201,11 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
       let travelledX=0,travelledZ=0;
       if(dx){
         const y=canStep(p.x+dx,p.z,p.y,colliders,doorOpen);
-        if(y!==null){p.x+=dx;p.y=y;travelledX=dx;}else vx=0;
+        if(y!==null&&!nearActor(p.x+dx,p.z,y)&&!life.blocked(p.x+dx,p.z,y)){p.x+=dx;p.y=y;travelledX=dx;}else vx=0;
       }
       if(dz){
         const y=canStep(p.x,p.z+dz,p.y,colliders,doorOpen);
-        if(y!==null){p.z+=dz;p.y=y;travelledZ=dz;}else vz=0;
+        if(y!==null&&!nearActor(p.x,p.z+dz,y)&&!life.blocked(p.x,p.z+dz,y)){p.z+=dz;p.y=y;travelledZ=dz;}else vz=0;
       }
       const moved=Math.hypot(travelledX,travelledZ);
       walked+=moved;
@@ -211,26 +214,43 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
       gaitWeight=damp(gaitWeight,dt?Math.min(1,moved/dt/3):0,14,dt);
     }
     if(mode==="intro"){camera.position.set(.02,2.22,11.55);camera.rotation.set(.23,0,0,"YXZ");}
-    else if(mode==="walk"||mode==="paused"){
+    else if(mode==="walk"||mode==="paused"||mode==="seated"){
       eyeFloor=preferences.reduce?p.y:damp(eyeFloor,p.y,22,dt);
       const weight=!preferences.reduce&&isWalking()?gaitWeight:0;
       const sway=Math.sin(gait)*.015*weight,bob=Math.cos(gait*2)*.027*weight;
       camera.position.set(p.x+sway*Math.cos(yaw),eyeFloor+1.65+bob,p.z-sway*Math.sin(yaw));
       const roll=Math.sin(gait)*.0038*weight;
       camera.rotation.set(pitch,yaw,roll,"YXZ");
+      if(seat){
+        seatBlend=T.MathUtils.clamp(seatBlend+dt*(preferences.reduce?100:1.9)*(mode==="walk"?-1:1),0,1);
+        const h=interval(seatBlend,0,.60),v=interval(seatBlend,.54,1);
+        camera.position.x=T.MathUtils.lerp(camera.position.x,seat.x,h);
+        camera.position.z=T.MathUtils.lerp(camera.position.z,seat.z,h);
+        camera.position.y=T.MathUtils.lerp(camera.position.y,seat.y,v);
+        camera.rotation.y=yaw+Math.atan2(Math.sin(seat.yaw-yaw),Math.cos(seat.yaw-yaw))*h;
+        camera.rotation.x=T.MathUtils.lerp(pitch,seat.pitch,h);
+        if(mode==="walk"&&seatBlend===0)seat=null;
+      }
     }
     if(door<doorGoal){
       door=Math.min(1,door+dt*(preferences.reduce?25:1.12));
       effects.doors.forEach((d,i)=>d.rotation.y=(i===0?1:-1)*1.43*interval(door,i*.052,.98+i*.02));
     }
     if(!preferences.reduce){
-      effects.orb.rotation.y=time*.105;effects.dust.position.y=Math.sin(time*.21)*.135;
+      orbIdle+=dt*.105;
+      effects.dust.position.y=Math.sin(time*.21)*.135;
       effects.dust.position.x=Math.cos(time*.16)*.105;
       effects.flames.forEach((g,i)=>g.scale.y=.96+.095*Math.sin(time*4+i*1.8)+.038*Math.cos(time*8+i));
     }
-    marker.visible=Boolean(isWalking()&&markedBook&&camera.position.distanceTo(markedBook.home)<7.2);
+    orbBias=preferences.reduce?orbGoal:damp(orbBias,orbGoal,4,dt);
+    effects.orb.rotation.y=orbBias+orbIdle;
+    effects.arm.rotation.y=orbBias*.31;
+    life.step(dt,time,p,mode,preferences.reduce,preferences.quality);
+    const mark=markedBook?.home||landmark;
+    marker.visible=Boolean(isWalking()&&mark&&camera.position.distanceTo(mark)<8.6);
     if(marker.visible){
-      marker.position.copy(markedBook.home).add(new T.Vector3(0,.60,.39).applyQuaternion(markedBook.turn));
+      marker.position.copy(mark);
+      if(markedBook)marker.position.add(new T.Vector3(0,.60,.39).applyQuaternion(markedBook.turn));
       marker.rotation.y=preferences.reduce?0:time*.72;
     }
     updateMotion(dt);
@@ -239,20 +259,25 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
       // The animated doors are the only moving ray blockers in exploration.
       effects.doors.forEach(d=>d.updateMatrixWorld());
       aimAt();
-      const next=zoneAt(p.x,p.y,p.z);
+      const next=p.y>4&&p.x>15.8&&p.z>7.3?"The Quiet Landing":archiveZone(p.x,p.y,p.z)?"The Unanswered Archive":zoneAt(p.x,p.y,p.z);
       if(next!==zone){zone=next;onZone(zone,p);}
     }
   }
-  function render(){renderer.render(scene,camera);}
+  function nearActor(x,z,y){
+    return y<.5&&[...life.agents.values()].some(a=>Math.hypot(x-a.g.position.x,z-a.g.position.z)<.60);
+  }
+  function render(){renderer.render(scene,camera);drawnMode=mode;needsRender=false;}
   function loop(t){
     frame=requestAnimationFrame(loop);
     const dt=Math.min(.055,(t-(rafTime??t))/1000);rafTime=t;
     if(document.hidden||manualClock)return;
-    if(mode==="paused" && !bookMotion && lastFrame && t-lastFrame<180)return;
-    update(dt);render();lastFrame=t;
+    // The title screen uses a fixed view. Leave the GPU idle until entry, while
+    // still repainting if the browser changes size or the rendering quality.
+    if(mode==="intro"&&drawnMode==="intro"&&!needsRender)return;
+    update(dt);render();
   }
   function reset(){
-    p={...spawn};yaw=0;pitch=0;gait=gaitWeight=eyeFloor=walked=0;door=doorGoal=0;
+    p={...spawn};yaw=0;pitch=0;seat=null;seatBlend=0;life.desk(false);gait=gaitWeight=eyeFloor=walked=0;door=doorGoal=0;
     effects.doors.forEach(d=>d.rotation.y=0);zone=null;
   }
   function state(){
@@ -263,11 +288,26 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
       bookAnimation:held?{cover:f(-held.hinge.rotation.y),fromShelf:f(held.group.position.distanceTo(held.home)),
         caseAngle:f(held.spine.rotation.y),progress:bookMotion?f(Math.min(1,bookMotion.elapsed/bookMotion.duration)):1}:null,
       volumes:volumes.size,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,
+      actors:Object.fromEntries([...life.agents].map(([id,a])=>[id,[f(a.g.position.x),f(a.g.position.z),f(a.distance)]])),
+      drawers:effects.links.filter(i=>i.type==="drawer").map(i=>[i.id,i.open]),lamp:effects.links.find(i=>i.type==="lamp").on,seated:!!seat,
+      screen:f(life.screen.position.y),orb:f(effects.orb.rotation.y),lampLevel:f(life.light.intensity),
       home:held?false:[...volumes.values()].every(b=>b.group.position.equals(b.home))};
   }
   applyQuality();update(0);render();frame=requestAnimationFrame(loop);
   return {setMode,pick,returnBook,act,reset,applyQuality,pointerLock,state,release,
-    mark(id){markedBook=volumes.get(id)||null;},
+    mark(id,point){markedBook=volumes.get(id)||null;landmark=point?new T.Vector3(...point):null;},
+    sit(item){seat=item.pose;seatBlend=0;setMode("seated");life.desk(true);},
+    stand(){life.desk(false);setMode("walk");},
+    examine(type,item){
+      if(type==="globe")orbGoal+=Math.PI*.62;
+      if(type==="drawer"){if(!item.clear(p))return false;item.open=!item.open;}
+      if(type==="lamp")item.on=!item.on;
+      if(type==="screen"){
+        const latch=item.master||item;
+        if(latch.open&&Math.abs(p.z-6.86)<.55)return false;
+        latch.open=!latch.open;
+      }
+    },
     setTouch(v){touch=v;},openDoor(){doorGoal=1;setAim(null);},
     advance(ms){
       // QA can capture an exact animation frame; null restores real-time play.

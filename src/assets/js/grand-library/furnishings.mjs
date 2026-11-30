@@ -122,9 +122,9 @@ export function furnish(scene,W,M,colliders,effects){
   for(const s of [-1,1]){
     place("gem",M.brass,0,s*.83,0,.15,.23,.15,0,0,0,arm);
   }
-  effects.orb=orb;
+  effects.orb=orb;effects.arm=arm;
   lamp(-.98,1.06,.386,.53);bookStack(.83,1.07,.38,.3);
-  sign({x:0,y:1.05,z:1.39,angle:0},"ILLUSTRATIVE ARMILLARY  ·  OPEN MAP ROOM",1.27,.145);
+  sign({x:0,y:1.05,z:1.39,angle:0},"ILLUSTRATIVE ARMILLARY  ·  SPIN & INSPECT",1.27,.145);
   target("globe",0,1.85,0,1.84,1.83,1.79);
 
   table(-13.39,-6.75,2.97,1.77,0,false);
@@ -141,7 +141,7 @@ export function furnish(scene,W,M,colliders,effects){
     for(let i=0;i<xyz.count;i++)xyz.setY(i,Math.min(.14,data.samples[i]*.0011));
     xyz.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingSphere();
   }).catch(()=>{/* The proposed plate remains flat if the relief data is unavailable. */});
-  sign({x:-13.39,y:.96,z:-5.82,angle:0},"PROPOSAL RELIEF  ·  OPEN MAP ROOM",1.97,.16,"#3b5044");
+  sign({x:-13.39,y:.96,z:-5.82,angle:0},"PROPOSAL RELIEF  ·  INSPECT CHART",1.97,.16,"#3b5044");
   target("map",-13.39,1.02,-6.75,2.97,.46,1.77);
   for(const [x,z] of [[13.4,-7.3],[13.4,-9.35]]){
     table(x,z,2.21,1.11,0,false);

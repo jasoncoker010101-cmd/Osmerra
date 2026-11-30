@@ -25,6 +25,8 @@ permalink: /grand-library/index.html
       <div class="entry-actions"><button id="enter" class="primary" type="button" disabled>Enter the Library <span aria-hidden="true">↗</span></button><a href="../index.html">Back to website</a></div>
       <p id="load-status" role="status">Preparing the hall…</p>
       <button id="browse" class="quiet" type="button" hidden>Browse the catalogue</button>
+      <button id="entry-journal" class="quiet" type="button" hidden>Visitor journal</button>
+      <div id="no-3d-guide" hidden><button id="entry-librarian" class="quiet" type="button">Ask a librarian</button><button id="entry-map" class="quiet" type="button">Study the chart</button><button id="entry-exhibits" class="quiet" type="button">Explore without 3D</button></div>
     </div>
     <div class="entry-footer"><span>THE GRAND HALL</span><span>01 / THRESHOLD</span></div>
     <noscript>
@@ -35,21 +37,21 @@ permalink: /grand-library/index.html
   <div id="hud" hidden inert>
     <header class="hall-bar">
       <div class="hall-location"><img src="../assets/images/compass.svg" alt=""><div><small>THE GRAND LIBRARY</small><span id="location">South entrance</span></div></div>
-      <nav aria-label="Library controls"><button id="catalogue-button" type="button">Catalogue</button><button id="settings-button" type="button">Settings</button><a href="../index.html">Exit <span aria-hidden="true">↗</span></a></nav>
+      <nav aria-label="Library controls"><button id="catalogue-button" type="button">Catalogue</button><button id="journal-button" type="button">Journal</button><button id="settings-button" type="button">Settings</button><a href="../index.html">Exit <span aria-hidden="true">↗</span></a></nav>
     </header>
     <div id="crosshair" aria-hidden="true"></div>
     <div id="look-area" aria-hidden="true"></div>
     <div id="joystick" aria-hidden="true"><div></div></div>
     <div class="context" id="context" hidden><span id="target-label"></span><button id="interact" type="button"></button></div>
-    <div class="foot-hud"><span id="controls-hint"></span><span id="guidance" role="status" hidden></span></div>
+    <div class="foot-hud"><span id="controls-hint"></span><span id="guidance" role="status" hidden></span><button id="stand-up" type="button" hidden>Stand up</button></div>
   </div>
   <dialog id="catalogue" aria-labelledby="catalogue-title">
     <div class="drawer-head"><div><p class="eyebrow">THE SHELF INDEX</p><h2 id="catalogue-title">Catalogue</h2></div><button data-dismiss type="button" aria-label="Close catalogue">Close ×</button></div>
-    <p>Browse featured volumes by title, record text or status. Each chapter retains its original Bible status.</p>
-    <div class="catalogue-controls"><label>Search volumes<input id="query" type="search" placeholder="Try rivers, Shoma or OPEN"></label><label>Section<select id="category"><option value="">All sections</option>{% for section in grandLibrary.sections %}<option value="{{ section.id }}">{{ section.title }}</option>{% endfor %}</select></label></div>
+    <p>Find a library edition by its title, subject or source record. Exact record statuses appear in the archival notes.</p>
+    <div class="catalogue-controls"><label>Search volumes<input id="query" type="search" placeholder="Try rivers, Shoma or OPEN"></label><label>Section<select id="category"><option value="">All sections</option>{% for section in grandLibrary.sections %}<option value="{{ section.id }}">{{ section.title }}</option>{% endfor %}</select></label><label>Source status<select id="source-status"><option value="">Any status</option>{% for state in ["CANON","WORKING","PROPOSAL","HYPOTHESIS","OPEN","REJECTED"] %}<option>{{ state }}</option>{% endfor %}</select></label></div>
     <p id="result-count" role="status"></p><div id="results">
       {% for book in grandLibrary.books %}
-      <article class="catalogue-row" data-section="{{ book.section }}"><p>{{ book.location }}</p><h3>{{ book.title }}</h3><p>{{ book.description }}</p>
+      <article class="catalogue-row" data-section="{{ book.section }}" data-statuses="{{ book.statuses | join(' ') }}"><p>{{ book.location }}</p><h3>{{ book.title }}</h3><p>{{ book.description }}</p>
       {% for entry in book.entries %}<a href="../lore/{{ entry.category }}/index.html#{{ entry.slug }}">{{ entry.title }} ({{ entry.status }})</a>{% endfor %}</article>
       {% endfor %}
     </div>
@@ -72,8 +74,12 @@ permalink: /grand-library/index.html
     <p>Open the doors, then explore the hall. Aim at gilt books to read real Osmerra records, or use the catalogue to find a shelf or read immediately.</p>
     <p id="tutorial-controls"></p><button class="primary" data-dismiss type="button">Got it</button>
   </dialog>
+  <dialog id="parlour" aria-labelledby="parlour-title" class="parlour">
+    <div class="drawer-head"><div><p id="parlour-kicker" class="eyebrow"></p><h2 id="parlour-title"></h2></div><button data-dismiss type="button">Close ×</button></div>
+    <div id="parlour-body"></div>
+  </dialog>
   <dialog id="reader" aria-labelledby="book-title">
-    <div class="drawer-head"><div><p id="book-section" class="eyebrow"></p><h2 id="book-title"></h2></div><button id="close-book" type="button">Close book ×</button></div>
+    <div class="drawer-head"><div><p id="book-section" class="eyebrow"></p><h2 id="book-title"></h2></div><div class="reader-actions"><button id="archive-notes" type="button">Archival notes</button><button id="close-book" type="button">Close book ×</button></div></div>
     <div class="book-spread" id="spread"><section id="left-page" tabindex="0" aria-label="Left page"></section><section id="right-page" tabindex="0" aria-label="Right page"></section><div id="turning-leaf" aria-hidden="true" hidden></div></div>
     <div>
       <p id="scroll-note" hidden>Scroll within the page to read more.</p>
