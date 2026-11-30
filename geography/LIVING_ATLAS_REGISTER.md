@@ -1,6 +1,6 @@
 # Osmerra Living Atlas implementation register
 
-Release scenario: Western Ledgers (`western-ledgers-v1`). Status: **PROPOSAL**. Source for new story and world content is `geography/living-atlas.json`. Candidate 03 supplies the existing metric frame and mainland terrain. The source registry and its Bible statuses are imported rather than rewritten; new records are separately flagged as proposals. Neither the project’s authoritative earlier map nor the Master Bible has been altered.
+Release scenario: Western Ledgers (`western-ledgers-v1`). Status: **PROPOSAL**. The source for map data and its relative eras is `geography/living-atlas.json`. Candidate 03 supplies the existing metric frame and mainland terrain. The Master Bible indexes supporting scenario material as proposals; the earlier map is not reconstructed or altered.
 
 ## Implemented
 
@@ -36,3 +36,6 @@ Next implementation points:
 4. Add surveyed candidate islands, lakes, bridges, village sites, land-use and ecological records incrementally, then evaluate cross-continent coverage. Weather, erosion, marine systems, fauna distributions and detailed architecture beyond Alder Crossing are not complete.
 
 Deployment: build with `npm run build`, verify with `npm run check:living` and the existing Candidate 03 checks. GitHub Pages uses the existing Actions pipeline. Canon adoption, historical calibration, planet constants, and missing source geometry remain separate from deployment.
+## Master lore publication boundary
+
+The site links the existing scenario to the Master Bible's [Western Ledgers Pass Ledger](../world-bible/Osmerra_World_Bible_Master.md#western-ledgers-pass-ledger) and three polity records. All are **PROPOSALS**. “No adoption” in the source data means that publishing them as proposals does not make them Working or Canon. The [jurisdiction audit](../world-bible/WESTERN_LEDGERS_SETTLEMENT_AND_JURISDICTION_AUDIT.md) distinguishes era markers, static candidate affiliations and sovereignty. The Three Charters Dispute has no assigned era. Northern Shore Working additions are not placed on this map.

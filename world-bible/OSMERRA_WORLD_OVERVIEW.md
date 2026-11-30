@@ -23,6 +23,8 @@ The Gate is a separate geographical feature in the current record. It contains t
 
 ## Drainage and water
 
+The Northern Shore's Working local records include [storm notices](Osmerra_World_Bible_Master.md#northern-shore-storm-boards), [mutual carry and repair customs](Osmerra_World_Bible_Master.md#northern-shore-mutual-carry), the [Two-Marks Flood precedent](Osmerra_World_Bible_Master.md#northern-river-two-marks-flood), and [reedstitchers in river and estuary margins](Osmerra_World_Bible_Master.md#northern-river-reedstitchers). These records describe local practice and natural history, not a new mapped region or sovereign government.
+
 Three independent drainage systems are retained as WORKING constraints:
 
 1. Westward drainage from the eastern slopes into the Inner Sea.

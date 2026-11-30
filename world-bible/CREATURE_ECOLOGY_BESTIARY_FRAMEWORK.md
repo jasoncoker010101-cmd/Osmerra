@@ -167,3 +167,6 @@ These are scientific syntheses and reviews, not direct evidence about fantasy or
 - **CANON / Owner decision:** Individual transformation chains are optional bestiary content and should appear only for creatures that genuinely undergo such transformations in the setting.
 - Keep individual transformation separate from biological phylogeny across generations. Do not infer transformation from species relatedness, or relatedness from a transformation chain.
 - This decision does not establish that any particular creature transforms, that transformations are universal, or that all transformations are biological or supernatural. Populate this field only when a creature's process is independently established.
+## First developed local field entry
+
+The [Northern River Reedstitchers](Osmerra_World_Bible_Master.md#northern-river-reedstitchers) are a Working example of a small biological lineage. The [Northern River Field Notes](NORTHERN_RIVER_FIELD_NOTES.md) describe nursery habitat, moved evidence, and how river work interacts with living margins. They do not establish a system-driven transformation or supernatural bearer.

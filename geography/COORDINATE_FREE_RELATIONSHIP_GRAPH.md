@@ -59,7 +59,7 @@ Arrows indicate flow or a directional relationship only where the Master explici
 ### WORKING relationships
 
 - The Eastern Shore is the Inner-Sea-facing coast, not the open Eastern Ocean coast.
-- Eastern Shore Option 2 turns southeast relatively soon after Eastern Anchorage and reaches the northern entrance of the Narrows.
+- Eastern Shore Option 2 turns southeast relatively soon after Eastern Anchorage. An exact northern-Narrows coastal terminus is a separate PROPOSAL.
 - The Eastern land belt east of the Eastern Gulf is substantial and contains varied terrain and multiple watersheds.
 - The Eastern River drains independently eastward to the open Eastern Ocean.
 - The Southern Coast's eastern extension wraps around the western side of the Narrows and meets the Gulf West Margin.
