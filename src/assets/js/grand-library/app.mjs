@@ -1,17 +1,24 @@
 import {createVisitor,people} from "./visitor.mjs";
 import {buildLeaves,renderLeaf} from "./edition-reader.mjs";
+import {DEFAULT_CONTROLLER_BINDINGS,controllerButtonName} from "./controller.mjs";
 const $ = id => document.getElementById(id);
 const touchQuery=matchMedia("(pointer: coarse)"), wide=matchMedia("(min-width: 760px)");
 const defaultSettings={sound:false,look:1,speed:1,quality:touchQuery.matches?"low":"medium",
-  reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false};
+  reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false,
+  controllerEnabled:true,controllerDeadzone:.18,controllerLook:1,controllerInvertY:false,controllerSwapSticks:false,
+  controllerBindings:{...DEFAULT_CONTROLLER_BINDINGS}};
 let saved={};
 try { saved=JSON.parse(localStorage.getItem("osmerra-grand-library-v1")||"{}")||{}; } catch { /* previews may disable storage */ }
 const prefs={...defaultSettings,...saved};
-for(const k of ["sound","reduce","tutorial"])prefs[k]=!!prefs[k];
-for(const k of ["look","speed"])if(!Number.isFinite(prefs[k])||prefs[k]<.4||prefs[k]>2)prefs[k]=1;
+for(const k of ["sound","reduce","tutorial","controllerEnabled","controllerInvertY","controllerSwapSticks"])prefs[k]=!!prefs[k];
+for(const k of ["look","speed","controllerLook"])if(!Number.isFinite(prefs[k])||prefs[k]<.4||prefs[k]>2)prefs[k]=1;
+if(!Number.isFinite(prefs.controllerDeadzone)||prefs.controllerDeadzone<.08||prefs.controllerDeadzone>.35)prefs.controllerDeadzone=.18;
+prefs.controllerBindings={...DEFAULT_CONTROLLER_BINDINGS,...(saved.controllerBindings&&typeof saved.controllerBindings==="object"?saved.controllerBindings:{})};
+for(const [action,index] of Object.entries(DEFAULT_CONTROLLER_BINDINGS))if(!Number.isInteger(prefs.controllerBindings[action])||prefs.controllerBindings[action]<0||prefs.controllerBindings[action]>31)prefs.controllerBindings[action]=index;
+prefs.remapAction=null;
 if(!["low","medium","high"].includes(prefs.quality))prefs.quality=defaultSettings.quality;
 const save=()=>{try{localStorage.setItem("osmerra-grand-library-v1",JSON.stringify(prefs));}catch{/* defaults still work */}};
-let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,modalOrigin=null,seated=false;
+let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,modalOrigin=null,seated=false,controllerInfo=null;
 const fallbackRows=$("results").cloneNode(true), enter=$("enter"), browse=$("browse"), hud=$("hud");
 const state=()=>JSON.stringify({...world?.state(),entered,dialog:document.querySelector("dialog[open]")?.id??null,
   reader:reading?{id:reading.book.id,page:reading.index,physical:reading.physical}:null,guide,quality:prefs.quality,touch:isTouch});
@@ -51,14 +58,53 @@ function externalRecord(label,href){
 const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,
   guide:guideTo,catalogue:openCatalogue,readBook:id=>{const book=data?.books.find(b=>b.id===id);if(book)beginReading(book,false);},
   spin:()=>world?.examine("globe"),stand:standUp});
+function updateControlHints(){
+  const basic=isTouch?"Touch: left joystick moves; drag the right side to look; tap the action prompt.":"Keyboard: WASD moves; mouse or drag looks; E interacts; Esc opens settings or releases the mouse.";
+  const pad=controllerInfo?.connected?"  ·  Controller: left stick moves, right stick looks, A/Cross interacts, B/Circle backs out, Y/Triangle opens the catalogue, View opens the journal, X/Square opens archival notes while reading, LB/RB turn pages, Menu opens settings, L3 moves faster.":"";
+  $("controls-hint").textContent=basic+pad;
+  $("tutorial-controls").textContent=basic+(controllerInfo?.connected?" Controller support is active; button assignments are listed in Settings.":" A compatible wired or Bluetooth controller can also be connected at any time.");
+}
+function updateControllerStatus(status){
+  controllerInfo=status;
+  document.body.classList.toggle("controller-connected",!!status.connected);
+  const line=!status.available?"Controller input is not available in this browser.":!status.enabled?"Controller support is turned off.":status.connected
+    ?"Connected: "+status.id+" · "+(status.standard?"standard console layout":"generic layout; button remapping is available")
+    :"No controller detected. Connect a wired or Bluetooth controller, then press a button.";
+  $("controller-status").textContent=line;
+  $("controller-entry-status").textContent=status.connected?"Controller ready · Press A / Cross to enter.":!status.available?"Gamepad input is unavailable in this browser.":"";
+  updateControlHints();
+  updateControllerBindingLabels();
+}
+function updateControllerBindingLabels(){
+  document.querySelectorAll("[data-binding-label]").forEach(node=>{
+    const action=node.dataset.bindingLabel;
+    node.textContent=controllerButtonName(prefs.controllerBindings[action],controllerInfo?.standard!==false);
+  });
+}
+function assignControllerButton(index){
+  const action=prefs.remapAction;if(!action)return;
+  const previous=prefs.controllerBindings[action];
+  for(const [other,value] of Object.entries(prefs.controllerBindings))if(other!==action&&value===index)prefs.controllerBindings[other]=previous;
+  prefs.controllerBindings[action]=index;prefs.remapAction=null;save();updateControllerBindingLabels();
+  $("controller-remap-status").textContent=action+" assigned to "+controllerButtonName(index,controllerInfo?.standard!==false)+". Duplicate assignments are swapped where necessary.";
+}
 function device(touch){
-  isTouch=touch;document.body.classList.toggle("touch",touch);world?.setTouch(touch);
-  $("controls-hint").textContent=touch?"LEFT STICK TO WALK  ·  DRAG RIGHT TO LOOK":"WASD WALK  ·  MOUSE / DRAG LOOK  ·  E INTERACT  ·  ESC RELEASE";
-  $("tutorial-controls").textContent=touch?"Use the left joystick to move. Drag on the right to look and tap the action button to interact."
-    :"Use WASD to walk and the mouse to look. Press E to interact and Esc to release the mouse. You can also drag to look.";
+  isTouch=touch;document.body.classList.toggle("touch",touch);world?.setTouch(touch);updateControlHints();
 }
 device(isTouch);
 touchQuery.addEventListener("change",e=>device(e.matches));
+updateControllerBindingLabels();
+for(const remapButton of document.querySelectorAll("[data-remap]"))remapButton.addEventListener("click",()=>{
+  prefs.remapAction=remapButton.dataset.remap;
+  $("controller-remap-status").textContent="Press the controller button you want to assign to "+remapButton.dataset.remap+".";
+});
+$("reset-controller-bindings").addEventListener("click",()=>{
+  prefs.controllerBindings={...DEFAULT_CONTROLLER_BINDINGS};prefs.remapAction=null;save();updateControllerBindingLabels();
+  $("controller-remap-status").textContent="Default controller assignments restored.";
+});
+$("controller-rescan").addEventListener("click",()=>{
+  $("controller-status").textContent="Scanning for connected controllers…";world?.refreshController();
+});
 
 function show(id){
   const d=$(id);
@@ -108,17 +154,90 @@ document.addEventListener("keydown",e=>{
   }
 });
 
-for(const id of ["sound","look","speed","quality","reduce"]){
+for(const id of ["sound","look","speed","quality","reduce","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
   const input=$(id), check=input.type==="checkbox";
   if(check)input.checked=prefs[id];else input.value=prefs[id];
   input.addEventListener("input",()=>{
     prefs[id]=check?input.checked:input.type==="range"?+input.value:input.value;
     document.body.classList.toggle("reduced",prefs.reduce);save();
     if(id==="quality")world?.applyQuality();
+    if(id==="controllerEnabled")world?.refreshController();
     if(id==="sound"&&prefs.sound)sound("pick");
   });
 }
 document.body.classList.toggle("reduced",prefs.reduce);
+
+function controllerFocusables(root){
+  const selector="button:not(:disabled),a[href],input:not(:disabled),select:not(:disabled),[tabindex]:not([tabindex=\"-1\"])";
+  return [...root.querySelectorAll(selector)].filter(node=>node.getClientRects().length&&!node.closest("[hidden]")&&!node.closest("[inert]"));
+}
+function controllerNavigate(direction){
+  const dialog=document.querySelector("dialog[open]");
+  if(dialog?.id==="reader"){
+    if(direction==="left"){turn(-1);return;}
+    if(direction==="right"){turn(1);return;}
+    const page=document.activeElement?.closest("#left-page,#right-page")||$("left-page");
+    page.scrollBy({top:direction==="up"?-150:150,behavior:prefs.reduce?"auto":"smooth"});return;
+  }
+  const root=dialog||(!entered?$("entrance"):hud),active=document.activeElement;
+  if(active instanceof HTMLSelectElement){
+    const step=direction==="left"||direction==="up"?-1:direction==="right"||direction==="down"?1:0;
+    if(step){active.selectedIndex=Math.max(0,Math.min(active.options.length-1,active.selectedIndex+step));active.dispatchEvent(new Event("change",{bubbles:true}));return;}
+  }
+  if(active instanceof HTMLInputElement&&active.type==="range"&&(direction==="left"||direction==="right")){
+    const step=Number(active.step)||.05;active.value=String(Math.max(Number(active.min),Math.min(Number(active.max),Number(active.value)+(direction==="right"?step:-step))));
+    active.dispatchEvent(new Event("input",{bubbles:true}));return;
+  }
+  const items=controllerFocusables(root);if(!items.length)return;
+  const forward=direction==="down"||direction==="right",at=items.indexOf(active);
+  const next=at<0?(forward?0:items.length-1):(at+(forward?1:-1)+items.length)%items.length;
+  items[next].focus({preventScroll:true});items[next].scrollIntoView?.({block:"nearest"});
+}
+function controllerConfirm(root){
+  if(root?.id==="reader"){
+    const active=document.activeElement;
+    if(active?.closest("#left-page,#right-page")&&active.matches("a[href],button:not(:disabled)"))active.click();
+    else turn(1);
+    return;
+  }
+  const active=document.activeElement;
+  if(root&&root.contains(active)&&active.matches("button:not(:disabled),a[href]")){active.click();return;}
+  const first=controllerFocusables(root||document.body)[0];
+  if(first){first.focus({preventScroll:true});if(first.matches("button:not(:disabled),a[href]"))first.click();}
+}
+function handleControllerAction(action,direction){
+  if(action==="navigate"){controllerNavigate(direction);return;}
+  const dialog=document.querySelector("dialog[open]");
+  if(dialog?.id==="reader"){
+    if(action==="back"){finishReading();return;}
+    if(action==="previous"){turn(-1);return;}
+    if(action==="next"){turn(1);return;}
+    if(action==="catalogue"){go(2);return;}
+    if(action==="notes"){$("archive-notes").click();return;}
+    if(action==="confirm"){controllerConfirm(dialog);return;}
+    return;
+  }
+  if(dialog){
+    if(action==="back"){if(dialog.id==="tutorial"){prefs.tutorial=true;save();}closeDialog(dialog);return;}
+    if(action==="confirm"){controllerConfirm(dialog);return;}
+    if(action==="previous"){controllerNavigate("left");return;}
+    if(action==="next"){controllerNavigate("right");return;}
+    return;
+  }
+  if(!entered){
+    if(action==="confirm"){
+      const active=document.activeElement;
+      if(active?.closest("#entrance")&&active.matches("button:not(:disabled),a[href]"))active.click();else enter.click();
+    }else if(action==="catalogue")browse.click();
+    else if(action==="journal"&&!$("entry-journal").hidden)visitor.journal();
+    return;
+  }
+  if(action==="confirm")world?.act();
+  else if(action==="catalogue")openCatalogue();
+  else if(action==="journal")visitor.journal();
+  else if(action==="settings")show("settings");
+  else if(action==="back"&&seated)standUp();
+}
 
 function updateGuide(){
   const box=$("guidance");box.hidden=!guide;
@@ -331,7 +450,8 @@ async function boot(){
     const {createWorld}=await import("./world.mjs");
     world=createWorld($("viewport"),data,{
       preferences:prefs,onAim:aimed,onZone:label=>{$("location").textContent=label;visitor.store.add("sections",label);},onInteract,
-      onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:()=>sound("step")
+      onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:()=>sound("step"),
+      onControllerAction:handleControllerAction,onControllerStatus:updateControllerStatus,onControllerRemap:assignControllerButton
     });
     world.setTouch(isTouch);
     enter.disabled=false;

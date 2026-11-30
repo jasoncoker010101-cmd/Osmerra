@@ -102,6 +102,17 @@ dialog .drawer-head{display:flex;align-items:flex-start;justify-content:space-be
 .setting-list label{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;border-bottom:1px solid var(--line)}
 .setting-list input[type=checkbox]{width:21px;height:21px;accent-color:#d8b174}
 .setting-list input[type=range]{accent-color:#d8b174;max-width:42%}
+.controller-panel{margin-top:1.15rem;padding-top:1rem;border-top:1px solid var(--line)}
+.controller-panel>h3{margin:.8em 0 .35em;font-size:1.35rem}
+.controller-panel>p:not(.eyebrow){font-size:var(--sm);line-height:1.5}
+.controller-entry-status{margin-top:.45rem;color:var(--gold);font-size:var(--sm)}
+.controller-bindings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:.45rem 0}
+.controller-bindings button{display:flex;justify-content:space-between;align-items:center;gap:9px;min-width:0;text-align:left;font-size:var(--sm)}
+.controller-bindings button strong{color:var(--gold);font-size:var(--xs);white-space:nowrap}
+#controller-remap-status{min-height:1.5em;margin:.5em 0;color:var(--gold)}
+.controller-tools{display:flex;flex-wrap:wrap;gap:7px;margin:.5rem 0}
+.controller-tools button{font-size:var(--sm)}
+.controller-help{margin-top:.6rem;color:var(--muted)}
 .catalogue-controls{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin:14px 0 8px}
 .catalogue-controls label{display:grid;gap:5px;color:var(--gold);font-size:var(--sm)}
 input[type=search],select{display:block;min-width:0;min-height:44px;padding:.36rem .55rem;background:#32251d;color:var(--ivory)}
@@ -252,4 +263,5 @@ input[type=search],select{display:block;min-width:0;min-height:44px;padding:.36r
  .parlour[open],.parlour[data-view=talk][open]{margin:auto auto 8px;max-height:81dvh}.speech{grid-template-columns:60px 1fr;gap:8px}
  .portrait{width:60px;height:75px}.journal-list{columns:1}.title-leaf{min-height:90%}
  .hall-bar nav{gap:4px}.hall-bar nav>*{padding-inline:8px}
+ .controller-bindings{grid-template-columns:1fr}.controller-tools button{flex:1}
 }

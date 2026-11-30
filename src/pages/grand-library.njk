@@ -24,6 +24,7 @@ permalink: /grand-library/index.html
       <p class="subtitle">An archive of the world, its history, peoples, creatures, and mysteries.</p>
       <div class="entry-actions"><button id="enter" class="primary" type="button" disabled>Enter the Library <span aria-hidden="true">↗</span></button><a href="../index.html">Back to website</a></div>
       <p id="load-status" role="status">Preparing the hall…</p>
+      <p id="controller-entry-status" role="status" class="controller-entry-status"></p>
       <button id="browse" class="quiet" type="button" hidden>Browse the catalogue</button>
       <button id="entry-journal" class="quiet" type="button" hidden>Visitor journal</button>
       <div id="no-3d-guide" hidden><button id="entry-librarian" class="quiet" type="button">Ask a librarian</button><button id="entry-map" class="quiet" type="button">Study the chart</button><button id="entry-exhibits" class="quiet" type="button">Explore without 3D</button></div>
@@ -66,6 +67,32 @@ permalink: /grand-library/index.html
       <label>Graphics quality <select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
       <label>Reduce motion <input id="reduce" type="checkbox"></label>
     </div>
+    <section class="controller-panel" aria-labelledby="controller-heading">
+      <p class="eyebrow">GAMEPAD SUPPORT</p><h3 id="controller-heading">Controller settings</h3>
+      <p id="controller-status" role="status">Checking for a connected controller…</p>
+      <div class="setting-list">
+        <label>Enable controller support <input id="controllerEnabled" type="checkbox"></label>
+        <label>Stick deadzone <input id="controllerDeadzone" type="range" min=".08" max=".35" step=".01"></label>
+        <label>Look sensitivity <input id="controllerLook" type="range" min=".4" max="2" step=".05"></label>
+        <label>Invert vertical look <input id="controllerInvertY" type="checkbox"></label>
+        <label>Swap movement and look sticks <input id="controllerSwapSticks" type="checkbox"></label>
+      </div>
+      <h3>Button assignments</h3>
+      <div class="controller-bindings">
+        <button type="button" data-remap="confirm"><span>Confirm / interact</span><strong data-binding-label="confirm"></strong></button>
+        <button type="button" data-remap="back"><span>Back / close</span><strong data-binding-label="back"></strong></button>
+        <button type="button" data-remap="catalogue"><span>Catalogue / contents</span><strong data-binding-label="catalogue"></strong></button>
+        <button type="button" data-remap="journal"><span>Visitor journal</span><strong data-binding-label="journal"></strong></button>
+        <button type="button" data-remap="notes"><span>Archival notes</span><strong data-binding-label="notes"></strong></button>
+        <button type="button" data-remap="previous"><span>Previous page</span><strong data-binding-label="previous"></strong></button>
+        <button type="button" data-remap="next"><span>Next page</span><strong data-binding-label="next"></strong></button>
+        <button type="button" data-remap="settings"><span>Settings / pause</span><strong data-binding-label="settings"></strong></button>
+        <button type="button" data-remap="sprint"><span>Faster walking</span><strong data-binding-label="sprint"></strong></button>
+      </div>
+      <p id="controller-remap-status" role="status">Select an assignment, then press the controller button you want to use.</p>
+      <div class="controller-tools"><button id="reset-controller-bindings" type="button">Restore default assignments</button><button id="controller-rescan" type="button">Rescan controller</button></div>
+      <p class="controller-help">Standard layout: left stick walks, right stick looks, A / Cross interacts, B / Circle backs out, Y / Triangle opens the catalogue, View opens the journal, X / Square opens archival notes while reading, LB / L1 and RB / R1 turn pages, Menu / Options opens settings, and L3 moves faster. Use the D-pad or left stick to navigate open menus.</p>
+    </section>
     <p>Desktop: WASD to walk, mouse or drag to look, E to interact. On touchscreens, use the left stick to walk and drag on the right to look. Aim at a gilt volume to pick it up.</p>
     <button id="reset-position" type="button">Return to the entrance</button>
   </dialog>
