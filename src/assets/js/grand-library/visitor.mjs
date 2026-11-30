@@ -1,3 +1,4 @@
+import {outdoorKeepsakes} from "./grounds-stories.mjs";
 export const people={
   librarian:["Head Librarian","Reception","#584058","Welcome to the Grand Library of Osmerra. Its shelves contain records of the known world, from the shape of its lands to the creatures and peoples recorded within them. There is much to discover, though not every question has an answer.","Welcome back. What would you like to find?"],
   archivist:["Archivist","Unanswered Archive","#3b544c","An archive is not only a collection of answers. It is also a record of the questions that remain.","Back to the unfinished shelves? Leave yourself time to look."],
@@ -6,7 +7,7 @@ export const people={
   researcher:["Junior Researcher","East reading desks","#526240","I’m looking for the volume that sets the Northern River’s estuary beside its seasonal floods. Would you help me find it?","Have you had a chance to look through the index?"]
 };
 const key="osmerra-library-journal-v2";
-const fresh=()=>({books:{},read:{},finished:{},sections:{},people:{},discoveries:{},activities:{},quest:false});
+const fresh=()=>({books:{},read:{},finished:{},sections:{},people:{},discoveries:{},activities:{},outdoor:{},outdoorPeople:{},quest:false});
 export function journalStore(storage){
   let data=fresh();
   try{
@@ -42,7 +43,7 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
   function action(text,fn){return button(text,fn,"visitor-choice");}
   const closeThen=fn=>()=>{close($("parlour"));fn();};
   function card(d,full=false){
-    const a=el("article","journal-card"), marked=store.data.discoveries[d.id];
+    const a=el("article","journal-card"), marked=(d.outdoors?store.data.outdoor:store.data.discoveries)[d.id];
     a.append(el("span","status-label",d.label),el("h3",null,d.title),el("p","fine-print",d.location+(marked?" · "+day(marked):"")),el("p",null,d.note));
     if(d.kind==="record"){
       a.append(el("p","fine-print","Documented question · source status: "+d.status),sourceLink("Read the source record",d.url));
@@ -71,11 +72,16 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
       if(!found.length)p.append(el("p","fine-print",kind==="record"?"No documented questions recorded yet.":"No library-only secrets recorded yet."));
       for(const entry of found)p.append(card(entry,true));
     }
+    const outside=Object.keys(d.outdoor).filter(id=>outdoorKeepsakes[id]).map(id=>({id,...outdoorKeepsakes[id]}));
+    if(outside.length){
+      p.append(el("h3",null,"Grounds & Town Keepsakes"));
+      for(const o of outside)p.append(card({...o,note:o.text,kind:"experience",outdoors:true},false));
+    }
     const list=(title,values)=>{if(values.length){p.append(el("h3",null,title));const ul=el("ul","journal-list");for(const v of values)ul.append(el("li",null,v));p.append(ul);}};
     list("Shelf ledger",Object.keys(d.books).map(id=>lib?.books.find(b=>b.id===id)?.title).filter(Boolean));
     list("Finished volumes",Object.keys(d.finished).map(id=>lib?.books.find(b=>b.id===id)?.title).filter(Boolean));
     list("Sections visited",Object.keys(d.sections));
-    list("Conversations",Object.keys(d.people).map(id=>people[id]?.[0]).filter(Boolean));
+    list("Conversations",[...Object.keys(d.people).map(id=>people[id]?.[0]).filter(Boolean),...Object.keys(d.outdoorPeople)]);
     if(d.quest)p.append(el("h3",null,"Research desk"),el("p",null,store.has("activities","river-index")?"Completed · Northern River index card.":"Find Rivers & Waterways. The catalogue or the physical shelf both count."));
     p.append(action("Reset journal progress",()=>{
       const body=panel("LOCAL PROGRESS","Reset visitor journal?");
@@ -160,6 +166,26 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
     p.append(el("p",null,"Choose an edition to read at the desk. You can keep your seat after closing the volume."),
       action("Choose a volume",closeThen(()=>catalogue(""))),action("Stand up",closeThen(stand)));
   }
+  function outdoors(item){
+    if(item.type==="outdoorSecret"){
+      const o=outdoorKeepsakes[item.id];if(!o)return;
+      store.add("outdoor",item.id);
+      const p=panel("OUTDOOR KEEPSAKE · NOT A SOURCE RECORD",o.title);p.append(card({...o,id:item.id,note:o.text,kind:"experience",outdoors:true}));return;
+    }
+    if(item.type==="townNpc"){
+      const seen=store.has("outdoorPeople",item.label);store.add("outdoorPeople",item.label);
+      const p=panel("A CONVERSATION",item.label,"talk"),line=el("p",null,seen?item.repeat:item.text);
+      p.append(line);
+      let replied=false;
+      const b=action("Tell me a little more",()=>{if(replied){close($("parlour"));return;}replied=true;line.textContent=item.reply;b.textContent="Finish conversation";});
+      b.dataset.option="1";p.append(b,action("Leave",()=>close($("parlour"))));return;
+    }
+    if(item.type==="gardenSeat"){
+      const p=panel("A PLACE TO REST",item.label);
+      p.append(el("p",null,"Stay a little while, or get back to the path."),action("Stay seated",()=>close($("parlour"))),action("Stand up",closeThen(stand)));return;
+    }
+    const p=panel("CLOSE LOOK",item.label);p.append(el("p",null,item.text),action("Continue exploring",()=>close($("parlour"))));
+  }
   function fallback(){
     const l=library();if(!l)return;
     const p=panel("FOOTNOTES TO THE HALL","Explore without 3D");
@@ -178,5 +204,5 @@ export function createVisitor({$,el,button,external,open,close,catalogue,guide,l
       group(title,l.discoveries.filter(d=>d.kind===kind).map(d=>[d.location,()=>discover(d.id)]));
     }
   }
-  return {store,discover,journal,speak,map,desk,fallback};
+  return {store,discover,journal,speak,map,desk,fallback,outdoors};
 }

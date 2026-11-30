@@ -1,48 +1,53 @@
 import {createVisitor,people} from "./visitor.mjs";
 import {buildLeaves,renderLeaf} from "./edition-reader.mjs";
 import {DEFAULT_CONTROLLER_BINDINGS,controllerButtonName} from "./controller.mjs";
+import {createAmbience} from "./grounds-audio.mjs";
 const $ = id => document.getElementById(id);
 const touchQuery=matchMedia("(pointer: coarse)"), wide=matchMedia("(min-width: 760px)");
 const defaultSettings={sound:false,look:1,speed:1,quality:touchQuery.matches?"low":"medium",
+  master:.80,environment:.67,music:0,invertY:false,bob:.62,
   reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false,
   controllerEnabled:true,controllerDeadzone:.18,controllerLook:1,controllerInvertY:false,controllerSwapSticks:false,
   controllerBindings:{...DEFAULT_CONTROLLER_BINDINGS}};
 let saved={};
 try { saved=JSON.parse(localStorage.getItem("osmerra-grand-library-v1")||"{}")||{}; } catch { /* previews may disable storage */ }
 const prefs={...defaultSettings,...saved};
-for(const k of ["sound","reduce","tutorial","controllerEnabled","controllerInvertY","controllerSwapSticks"])prefs[k]=!!prefs[k];
+for(const k of ["sound","reduce","tutorial","invertY","controllerEnabled","controllerInvertY","controllerSwapSticks"])prefs[k]=!!prefs[k];
 for(const k of ["look","speed","controllerLook"])if(!Number.isFinite(prefs[k])||prefs[k]<.4||prefs[k]>2)prefs[k]=1;
+for(const k of ["master","environment","music","bob"])if(!Number.isFinite(prefs[k])||prefs[k]<0||prefs[k]>1)prefs[k]=defaultSettings[k];
 if(!Number.isFinite(prefs.controllerDeadzone)||prefs.controllerDeadzone<.08||prefs.controllerDeadzone>.35)prefs.controllerDeadzone=.18;
 prefs.controllerBindings={...DEFAULT_CONTROLLER_BINDINGS,...(saved.controllerBindings&&typeof saved.controllerBindings==="object"?saved.controllerBindings:{})};
 for(const [action,index] of Object.entries(DEFAULT_CONTROLLER_BINDINGS))if(!Number.isInteger(prefs.controllerBindings[action])||prefs.controllerBindings[action]<0||prefs.controllerBindings[action]>31)prefs.controllerBindings[action]=index;
 prefs.remapAction=null;
 if(!["low","medium","high"].includes(prefs.quality))prefs.quality=defaultSettings.quality;
 const save=()=>{try{localStorage.setItem("osmerra-grand-library-v1",JSON.stringify(prefs));}catch{/* defaults still work */}};
-let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,modalOrigin=null,seated=false,controllerInfo=null;
+let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,ambience=null,modalOrigin=null,seated=false,controllerInfo=null;
 const fallbackRows=$("results").cloneNode(true), enter=$("enter"), browse=$("browse"), hud=$("hud");
 const state=()=>JSON.stringify({...world?.state(),entered,dialog:document.querySelector("dialog[open]")?.id??null,
   reader:reading?{id:reading.book.id,page:reading.index,physical:reading.physical}:null,guide,quality:prefs.quality,touch:isTouch});
 window.render_game_to_text=state;
 window.advanceTime=ms=>world?.advance(ms);
-function sound(type){
+function sound(type,surface="interior"){
   if(!prefs.sound)return;
   const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;
   // Audio is opt-in and never creates an AudioContext before visitor interaction.
   try{
     audio ||= new Audio();
+    ambience ||= createAmbience(audio);
     if(audio.state==="suspended")void audio.resume().catch(()=>{});
-    const duration={door:.61,step:.12,paper:.23,pick:.31}[type]||.18;
+    const duration={door:.61,gate:.68,step:surface==="grass"?.16:.105,paper:.23,pick:.31}[type]||.18;
     const n=Math.round(audio.sampleRate*duration), buffer=audio.createBuffer(1,n,audio.sampleRate), samples=buffer.getChannelData(0);
     let smooth=0;
     for(let i=0;i<n;i++){
       const t=i/n, noise=Math.random()*2-1;
       smooth=smooth*.83+noise*.17;
-      const creak=type==="door"?Math.sin(i/audio.sampleRate*(105+t*121)*Math.PI*2)*Math.sin(t*Math.PI)*.12:0;
+      const creak=type==="door"?Math.sin(i/audio.sampleRate*(105+t*121)*Math.PI*2)*Math.sin(t*Math.PI)*.12:type==="gate"?
+        Math.sin(i/audio.sampleRate*(177+t*47)*Math.PI*2)*Math.sin(t*Math.PI)*.21+Math.sin(i/audio.sampleRate*519*Math.PI*2)*Math.exp(-192*(t-.72)**2)*.13:0;
       samples[i]=(creak+(type==="paper"?noise:smooth))*(1-t)**1.85*Math.min(1,t*17);
     }
     const source=audio.createBufferSource(), filter=audio.createBiquadFilter(), gain=audio.createGain();
-    filter.type=type==="paper"?"bandpass":"lowpass";filter.frequency.value=type==="paper"?1840:type==="door"?680:255;
-    gain.gain.value=type==="step"?.15:.28;
+    filter.type=type==="paper"?"bandpass":"lowpass";filter.frequency.value=({paper:1840,door:680,gate:1500,step:({grass:840,stone:465,cobbles:690,interior:255})[surface]??255})[type]??255;
+    gain.gain.value=(type==="step"?(surface==="grass"?.13:.20):.28)*prefs.master;
     source.buffer=buffer;source.connect(filter).connect(gain).connect(audio.destination);source.start();
   }catch{/* Silent exploration still works. */}
 }
@@ -74,6 +79,7 @@ function updateControllerStatus(status){
   $("controller-entry-status").textContent=status.connected?"Controller ready · Press A / Cross to enter.":!status.available?"Gamepad input is unavailable in this browser.":"";
   updateControlHints();
   updateControllerBindingLabels();
+  if(aim)aimed(aim);
 }
 function updateControllerBindingLabels(){
   document.querySelectorAll("[data-binding-label]").forEach(node=>{
@@ -139,6 +145,7 @@ for(const d of document.querySelectorAll("dialog:not(#reader)")){
 }
 enter.addEventListener("click",()=>{
   if(!world)return;
+  if(prefs.sound)sound("pick");
   entered=true;$("entrance").hidden=true;hud.hidden=false;hud.inert=false;
   if(!prefs.tutorial)show("tutorial");else returnToWalk(true);
 });
@@ -159,7 +166,7 @@ document.addEventListener("keydown",e=>{
   }
 });
 
-for(const id of ["sound","look","speed","quality","reduce","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
+for(const id of ["sound","master","environment","music","look","invertY","speed","bob","quality","reduce","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
   const input=$(id), check=input.type==="checkbox";
   if(check)input.checked=prefs[id];else input.value=prefs[id];
   input.addEventListener("input",()=>{
@@ -457,9 +464,10 @@ function aimed(item){
     screen:["A brass catch in the balcony screen",(item.master||item).open?"Lower screen":"Raise screen"],
     lamp:["Archive reading lamp",item.on?"Dim the lamp":"Light the lamp"]};
   const b=item.type==="book"?data.books.find(b=>b.id===item.id):null;
-  const [label,action]=b?[`${b.title} · ${b.sectionTitle}`,"Pick up and read"]:names[item.type];
+  const [label,action]=b?[`${b.title} · ${b.sectionTitle}`,"Pick up and read"]:names[item.type]||
+    [item.label,typeof item.action==="function"?item.action():item.action||"Inspect"];
   $("target-label").textContent=label;
-  $("interact").textContent=isTouch?action:`[E] ${action}`;
+  $("interact").textContent=isTouch?action:controllerInfo?.connected?`[${controllerButtonName(prefs.controllerBindings.confirm,controllerInfo.standard)}] ${action}`:`[E] ${action}`;
 }
 function onInteract(item){
   if(item.type==="door"){world.openDoor();sound("door");}
@@ -478,6 +486,12 @@ function onInteract(item){
     aimed(item);sound("door");
   }
   if(item.type==="seat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.desk();}
+  if(item.type==="gate"){
+    if(!world.examine("gate",item)){$("target-label").textContent="Step clear before closing.";return;}
+    sound("gate");aimed(item);
+  }
+  if(item.type==="gardenSeat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.outdoors(item);}
+  if(["inspect","townNpc","outdoorSecret"].includes(item.type))visitor.outdoors(item);
 }
 function unavailable(){
   if(entered){world?.setMode("paused");entered=false;hud.hidden=true;hud.inert=true;$("entrance").hidden=false;}
@@ -499,7 +513,8 @@ async function boot(){
     const {createWorld}=await import("./world.mjs");
     world=createWorld($("viewport"),data,{
       preferences:prefs,onAim:aimed,onZone:label=>{$("location").textContent=label;visitor.store.add("sections",label);},onInteract,
-      onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:()=>sound("step"),
+      onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:surface=>sound("step",surface),
+      onAmbience:(emitters,mode)=>ambience?.mix(emitters,mode,prefs),
       onControllerAction:handleControllerAction,onControllerStatus:updateControllerStatus,onControllerRemap:assignControllerButton
     });
     world.setTouch(isTouch);

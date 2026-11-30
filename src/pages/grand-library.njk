@@ -65,9 +65,14 @@ permalink: /grand-library/index.html
   <dialog id="settings" aria-labelledby="settings-title">
     <div class="drawer-head"><div><p class="eyebrow">EXPLORATION</p><h2 id="settings-title">Settings</h2></div><button data-dismiss type="button">Close ×</button></div>
     <div class="setting-list">
-      <label>Sound effects <input id="sound" type="checkbox"></label>
+      <label>Enable audio <input id="sound" type="checkbox"></label>
+      <label>Master volume <input id="master" type="range" min="0" max="1" step=".05"></label>
+      <label>Environmental volume <input id="environment" type="range" min="0" max="1" step=".05"></label>
+      <label>Music volume <input id="music" type="range" min="0" max="1" step=".05"></label>
       <label>Look sensitivity <input id="look" type="range" min=".45" max="2" step=".05"></label>
+      <label>Invert mouse / touch look <input id="invertY" type="checkbox"></label>
       <label>Movement speed <input id="speed" type="range" min=".6" max="1.4" step=".05"></label>
+      <label>Camera sway <input id="bob" type="range" min="0" max="1" step=".05"></label>
       <label>Graphics quality <select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
       <label>Reduce motion <input id="reduce" type="checkbox"></label>
     </div>
@@ -102,7 +107,8 @@ permalink: /grand-library/index.html
   </dialog>
   <dialog id="tutorial" aria-labelledby="tutorial-title">
     <p class="eyebrow">VISITOR ORIENTATION</p><h2 id="tutorial-title">Welcome to the Grand Library</h2>
-    <p>Open the doors, then explore the hall. Aim at gilt books to read real Osmerra records, or use the catalogue to find a shelf or read immediately.</p>
+    <p>Open the doors to explore the hall. Aim at gilt books to read Osmerra records, or turn around at the entrance to visit the gardens and nearby market.</p>
+    <p>The grounds, town and their residents are part of this visitor experience, not an official map or historical record.</p>
     <p id="tutorial-controls"></p><button class="primary" data-dismiss type="button">Got it</button>
   </dialog>
   <dialog id="parlour" aria-labelledby="parlour-title" class="parlour">

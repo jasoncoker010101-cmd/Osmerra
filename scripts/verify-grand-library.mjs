@@ -7,6 +7,9 @@ import {archiveClearance,archiveZone,route as scholarRoute,cast,screenBarrier} f
 import {buildLeaves} from "../src/assets/js/grand-library/edition-reader.mjs";
 import {journalStore} from "../src/assets/js/grand-library/visitor.mjs";
 import {DEFAULT_CONTROLLER_BINDINGS,shapeStick,createControllerInput} from "../src/assets/js/grand-library/controller.mjs";
+import {fence,ground,inVestibule,isOutside,outdoorStep,outdoorZone,surfaceAt} from "../src/assets/js/grand-library/grounds-plan.mjs";
+import {outdoorKeepsakes} from "../src/assets/js/grand-library/grounds-stories.mjs";
+import {outsideProfiles} from "../src/assets/js/grand-library/grounds-life.mjs";
 
 const require=createRequire(import.meta.url);
 const {entries}=require("../src/_data/records.js");
@@ -65,6 +68,28 @@ assert(route.includes('id="open-controller-keyboard"'));
 assert(route.includes('id="controller-keyboard-keys"'));
 assert(route.includes('id="keyboard-backspace"'));
 assert(route.includes('id="keyboard-done"'));
+for(const id of ["master","environment","music","invertY","bob"])assert(route.includes(`id="${id}"`));
+assert(inVestibule(0,spawn.z)&&!isOutside(0,spawn.z));
+assert(isOutside(0,18.55));
+let yApproach=0;
+for(let z=18.50;z<91;z+=.055){
+  const x=z>62?1.7:0,y=outdoorStep(x,z,yApproach,[]);
+  assert.notEqual(y,null,`continuous terrain approach at ${z.toFixed(2)}`);yApproach=y;
+}
+assert.equal(outdoorStep(9,15.53,0,[]),null,"front masonry has no side entrance");
+assert.equal(outdoorStep(1.45,18.51,0,[]),null,"vestibule sides are solid");
+assert.equal(outdoorStep(0,-15.56,0,[]),null,"north masonry has no outside entrance");
+assert.equal(outdoorStep(0,60,4.2,[]),null,"upper floor cannot drop to the exterior");
+assert.equal(outdoorStep(fence.east,20,ground(fence.east,20),[[36,20,.42,4.1,-1,3]]),null);
+assert.equal(outdoorZone(10,31),"Fountain court");
+assert.equal(outdoorZone(14,71),"Market square");
+assert.equal(surfaceAt(0,28),"stone");
+assert.equal(surfaceAt(0,58),"cobbles");
+assert.equal(surfaceAt(-16,24),"grass");
+assert.equal(outdoorKeepsakes["seed-ledger"].label,"UNVERIFIED");
+assert.equal(Object.keys(outdoorKeepsakes).length,3);
+assert(new Set(outsideProfiles.map(p=>p.role)).size>=5);
+console.log("PASS: continuous exterior grade, original shell boundaries, garden/market zones, surface-specific steps, separated outdoor keepsakes, and outdoor role diversity.");
 const landingPage=read("lore/index.html");
 assert(landingPage.includes("/Osmerra/grand-library/"));
 assert(route.includes('href="../index.html"'));
