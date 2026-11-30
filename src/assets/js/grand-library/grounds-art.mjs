@@ -22,7 +22,28 @@ export function palette(){
     }
   });
   const turfTex=texture("#647343",12),stoneTex=texture("#938b76",44,true),ashTex=texture("#baa17a",19);
-  for(const t of [turfTex,stoneTex,ashTex]){t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=4;}
+  const plaster=painted(256,256,(c,w,h)=>{
+    const r=rng(1009);c.fillStyle="#e6dece";c.fillRect(0,0,w,h);
+    for(let i=0;i<1400;i++){
+      const x=r()*w,y=r()*h,s=3+r()*19,patch=c.createRadialGradient(x,y,0,x,y,s);
+      patch.addColorStop(0,i%3?"#66594c12":"#fffaf139");patch.addColorStop(1,"#ffffff00");
+      c.fillStyle=patch;c.fillRect(x-s,y-s,s*2,s*2);
+    }
+    for(let i=0;i<9000;i++){c.fillStyle=i%3?"#63564218":"#fff7dd7b";c.fillRect(r()*w,r()*h,.6+r()*1.8,.8+r()*2);}
+  });
+  const shingles=painted(256,256,(c,w,h)=>{
+    const r=rng(911);c.fillStyle="#716961";c.fillRect(0,0,w,h);
+    for(let j=0;j<12;j++)for(let i=-1;i<9;i++){
+      const x=i*32+(j%2)*16,y=j*h/12,v=132+Math.floor(r()*47);
+      const g=c.createLinearGradient(x,y,x,y+h/12);
+      g.addColorStop(0,`rgb(${v-17},${v-21},${v-28})`);g.addColorStop(.24,`rgb(${v+13},${v+8},${v+2})`);
+      g.addColorStop(1,`rgb(${v},${v-5},${v-12})`);
+      c.fillStyle=g;c.beginPath();c.roundRect(x+.7,y,30.6,h/12-.7,[0,0,2,3]);c.fill();
+      c.fillStyle="#eee0ba2a";c.fillRect(x+3,y+h/12-2.4,25,1);
+    }
+  });
+  for(const t of [turfTex,stoneTex,ashTex,plaster,shingles]){t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=4;}
+  plaster.repeat.set(1.6,1.05);shingles.repeat.set(1.05,1.64);
   const m=(color,extra={})=>new T.MeshStandardMaterial({color,roughness:.86,...extra});
   return {m,turf:m("#d7e0b1",{map:turfTex,vertexColors:true}),path:m("#e0c9ab",{map:stoneTex}),paving:m("#d4c7b8",{map:stoneTex}),
     rock:m("#9d9075",{map:ashTex}),stone:m("#c2ac8e",{map:ashTex}),trim:m("#ded0ab"),soil:m("#554536"),
@@ -31,7 +52,7 @@ export function palette(){
     leaf:m("#a5b879",{flatShading:false}),hedge:m("#7d9257",{flatShading:true}),
     grass:m("#859e59",{side:T.DoubleSide,vertexColors:false}),water:m("#4f9c92",{roughness:.24,metalness:.13,transparent:true,opacity:.87}),
     white:m("#ded8b5"),glass:m("#e4ad65",{emissive:"#d28e49",emissiveIntensity:.4,roughness:.37}),
-    roof:["#74504a","#625449","#525a59","#8a6953"].map(c=>m(c)),walls:["#c9ad86","#d6c3a0","#ae9a79","#a6a88d","#be9779"].map(c=>m(c)),
+    roof:["#986455","#847260","#65716f","#a27958"].map(c=>m(c,{map:shingles,roughness:.91})),walls:["#d9bd9c","#e5d3ae","#beaa89","#b8ba9f","#d0a58b"].map(c=>m(c,{map:plaster,roughness:.97})),
     petals:["#dda6b6","#f2c96e","#ddd5a6","#a295ca","#cf7965"].map(c=>m(c,{side:T.DoubleSide})),
     cloth:["#a15e46","#627b73","#c99d64","#94667a"].map(c=>m(c,{side:T.DoubleSide}))};
 }

@@ -2,9 +2,11 @@ import * as T from "three";
 import {rng} from "./materials.mjs";
 import {ground,pathDistance,fence} from "./grounds-plan.mjs";
 import {damp} from "./animation.mjs";
+import {gradeFeet} from "./ground-footprints.mjs";
+import {buildFountain} from "./grounds-fountain.mjs";
 const TAU=Math.PI*2;
 const color=new T.Color();
-export function garden(root,B,M,{add,solid,movers,sources}){
+export function garden(root,B,M,{add,solid,movers,sources,sun}){
   const {box,cyl,orb,put,link,group,sign,tip,tapered,ring}=B;
   const r=rng(1977), gates=[];
   function lantern(x,z,scale=1,y=ground(x,z)){
@@ -26,20 +28,22 @@ export function garden(root,B,M,{add,solid,movers,sources}){
     if(big)lantern(x,z,.35,y+h+.17);
   }
   function rail(a,b,{parent,gate=false}={}){
-    const d=Math.hypot(b[0]-a[0],b[1]-a[1]),n=Math.round(d/.31),rot=Math.atan2(-(b[1]-a[1]),b[0]-a[0]),dy=parent?0:ground((a[0]+b[0])/2,(a[1]+b[1])/2);
+    const d=Math.hypot(b[0]-a[0],b[1]-a[1]),n=Math.round(d/.31),rot=Math.atan2(-(b[1]-a[1]),b[0]-a[0]);
     const opt={parent}, p=t=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
+    const floor=t=>parent?0:ground(...p(t));
     const arch=t=>gate?.42*Math.sin(t*Math.PI/2):0;
     for(const y of [.55,1.80,2.03])for(let i=0;i<(gate?6:1);i++){
       const steps=gate?6:1,t=i/steps,u=(i+1)/steps,[x,z]=p(t),[xx,zz]=p(u);
       const h=v=>gate&&y>1.5?arch(v):0;
-      link(B.cube,M.iron,[x,dy+y+h(t),z],[xx,dy+y+h(u),zz],.083,.083,opt);
+      link(B.cube,M.iron,[x,floor(t)+y+h(t),z],[xx,floor(u)+y+h(u),zz],.060,.060,opt);
     }
     if(!gate){
-      const [x,z]=p(.5);box(M.rock,x,dy+.17,z,d+.03,.39,.37,rot);
-      box(M.trim,x,dy+.37,z,d+.03,.095,.40,rot);
+      const dz=floor(1)-floor(0),dy=(floor(0)+floor(1))*.5,[x,z]=p(.5),pitch=Math.atan2(dz,d);
+      box(M.rock,x,dy+.133,z,Math.hypot(d,dz)+.01,.33,.31,rot,pitch);
+      box(M.trim,x,dy+.31,z,Math.hypot(d,dz)+.01,.071,.34,rot,pitch);
     }
     for(let i=0;i<=n;i++){
-      const t=i/n,[x,z]=p(t),h=arch(t),low=gate?.10:.37;
+      const t=i/n,[x,z]=p(t),h=arch(t),low=gate?.105:.34,dy=floor(t);
       box(M.iron,x,dy+(2.11+h+low)/2,z,i%3?.039:.062,2.11+h-low,.051,rot,0,0,opt);
       put(tip,i%3?M.iron:M.brass,x,dy+2.22+h,z,.147,i%3?.21:.29,.106,rot,0,0,opt);
       if(i%3===1){
@@ -52,21 +56,23 @@ export function garden(root,B,M,{add,solid,movers,sources}){
     const n=Math.ceil(Math.hypot(ax-bx,az-bz)/4.1);
     for(let i=0;i<n;i++){
       const a=[ax+(bx-ax)*i/n,az+(bz-az)*i/n],b=[ax+(bx-ax)*(i+1)/n,az+(bz-az)*(i+1)/n];
-      if(i)pier(...a);
-      rail(a,b);solid((a[0]+b[0])/2,(a[1]+b[1])/2,Math.abs(a[0]-b[0])+.45,Math.abs(a[1]-b[1])+.45,3);
+      if(i){pier(...a);solid(...a,.95,.95,2.75);}
+      rail(a,b);const x=(a[0]+b[0])/2,z=(a[1]+b[1])/2;
+      solid(x,z,Math.hypot(b[0]-a[0],b[1]-a[1]),.34,2.36,.35,ground(x,z),Math.atan2(a[1]-b[1],b[0]-a[0]));
     }
   }
   function gate(id,x,z,width,rotation,label){
     const y=ground(x,z),frame=group(x,y,z,rotation),parents=[],panels=[];
-    const each=width/2;
+    const each=width/2,hinge=each-.525,length=hinge-.026;
     for(const s of [-1,1]){
-      const g=group(s*each,0,0,s===1?Math.PI:0,frame);parents.push(g);rail([.11,0],[each-.035,0],{parent:g,gate:true});
-      cyl(M.brass,each-.17,1.12,0,.17,.18,.12,0,0,0,{parent:g});
+      const g=group(s*hinge,.048,0,s===1?Math.PI:0,frame);parents.push(g);rail([.024,0],[length,0],{parent:g,gate:true});
+      cyl(M.brass,length-.09,1.12,0,.115,.115,.11,0,0,0,{parent:g});
+      for(const yy of [.49,1.74])cyl(M.iron,0,yy,0,.113,.14,.115,0,0,0,{parent:g});
       const qx=x+s*each*Math.cos(rotation),qz=z-s*each*Math.sin(rotation);pier(qx,qz,true);
-      solid(qx,qz,.9,.9,3.6);
+      solid(qx,qz,1.18,1.18,3.45);
       panels.push(s);
     }
-    const item=add(id,"gate",label,x,y+1.14,z,width-.7,2.1,.26,rotation);
+    const item=add(id,"gate",label,x,y+1.12,z,width-1.11,1.95,.18,rotation);
     const frameOpts={parent:frame};
     for(let i=0;i<18;i++){
       const x=width*(i/18-.5),xx=width*((i+1)/18-.5);
@@ -81,31 +87,33 @@ export function garden(root,B,M,{add,solid,movers,sources}){
     item.open=false;item.action=()=>item.open?"Close gate":"Open gate";
     item.toggle=(p)=>{
       const [lx,lz]=local(p.x,p.z);
-      if(item.open&&Math.abs(lx)<each+.43&&(Math.abs(lz)<.64||
-        lz<0&&panels.some(s=>Math.hypot(lx-s*each,lz)<each+.35)))return false;
+      if(Math.abs(lx)<hinge+.35&&((item.open&&Math.abs(lz)<.34)||
+        lz>0&&panels.some(s=>Math.hypot(lx-s*hinge,lz)<length+.30)))return false;
       item.open=!item.open;return true;
     };
-    movers.push((dt,t,wind,reduce)=>{angle=reduce?(item.open?1:0):damp(angle,item.open?1:0,3.65,dt);parents.forEach((g,i)=>g.rotation.y=(i?Math.PI:0)+(i?-1:1)*1.42*angle);});
-    gates.push({item,angle:()=>angle,blocked(px,pz){
+    movers.push((dt,t,wind,reduce)=>{angle=reduce?(item.open?1:0):damp(angle,item.open?1:0,3.65,dt);parents.forEach((g,i)=>g.rotation.y=(i?Math.PI:0)+(i?1:-1)*1.42*angle);});
+    gates.push({item,angle:()=>angle,blocked(px,pz,r=.265){
       const [lx,lz]=local(px,pz);
-      if(angle<.76&&Math.abs(lx)<each+.25&&Math.abs(lz)<.43)return true;
       return panels.some(s=>{
-        const a=s*each, b=a-s*each*Math.cos(1.42*angle),c=-each*Math.sin(1.42*angle);
+        const a=s*hinge, b=a-s*length*Math.cos(1.42*angle),c=length*Math.sin(1.42*angle);
         const vx=b-a,n=(lx-a)*vx+lz*c,t=Math.max(0,Math.min(1,n/(vx*vx+c*c)));
-        return Math.hypot(lx-a-vx*t,lz-c*t)<.36;
+        return Math.hypot(lx-a-vx*t,lz-c*t)<r+.055;
       });
     }});
   }
-  for(const x of [fence.west,fence.east])for(const z of [fence.north,fence.south])pier(x,z,true);
+  for(const x of [fence.west,fence.east])for(const z of [fence.north,fence.south]){pier(x,z,true);solid(x,z,1.18,1.18,3.45);}
   fenceRun(-36,-27,36,-27);fenceRun(-36,-27,-36,48);
   fenceRun(36,-27,36,28.6);fenceRun(36,33.4,36,48);
   fenceRun(-36,48,-3.35,48);fenceRun(3.35,48,36,48);
   gate("garden-gate",0,48,6.7,0,"Garden gates");gate("side-gate",36,31,4.8,Math.PI/2,"East wicket");
 
   function bench(id,x,z,rotation,interactive=true){
-    const y=ground(x,z),g=group(x,y,z,rotation),opt={parent:g};
+    const heights=gradeFeet(ground,x,z,1.82,.50,rotation),y=Math.max(...heights),g=group(x,y,z,rotation),opt={parent:g};
     for(const s of [-1,1]){
-      for(const zz of [-.21,.24])put(tapered,M.iron,s*.91,.24,zz,.12,.48,.12,0,0,0,opt);
+      for(const zz of [-.21,.24]){
+        const u=s*.91,c=Math.cos(rotation),q=Math.sin(rotation),foot=ground(x+u*c+zz*q,z-u*q+zz*c)-y-.018;
+        put(tapered,M.iron,u,(.45+foot)*.5,zz,.10,.45-foot,.10,0,0,0,opt);
+      }
       box(M.iron,s, .68,-.025,.095,.075,.59,0,0,0,opt);
       box(M.iron,s*.92,.66,-.28,.078,.66,.077,0,0,0,opt);
     }
@@ -113,73 +121,46 @@ export function garden(root,B,M,{add,solid,movers,sources}){
       box(M.oak,0,.48,-.23+i*.104,2.17,.065,.086,0,0,0,opt);
       if(i<4)box(M.wood,0,.62+i*.113,-.28,2.16,.083,.058,0,0,-.10,opt);
     }
-    solid(x,z,Math.abs(Math.cos(rotation))*2.2+Math.abs(Math.sin(rotation))*.63,Math.abs(Math.sin(rotation))*2.2+Math.abs(Math.cos(rotation))*.63,1);
+    solid(x,z,2.17,.60,1,.32,y,rotation);
     if(interactive){
-      const item=add(id,"gardenSeat","Garden bench",x,y+.68,z,2.19,.95,.60,rotation);
-      item.pose={x,z,y:y+1.26,yaw:rotation+Math.PI,pitch:-.08};item.action="Sit down";
+      const c=Math.cos(rotation),s=Math.sin(rotation);
+      const item=add(id,"gardenSeat","Garden bench",x+s*.23,y+.57,z+c*.23,1.91,.66,.22,rotation);
+      item.pose={x:x+s*.08,z:z+c*.08,y:y+1.24,yaw:rotation+Math.PI,pitch:-.08};
+      item.approach=p=>(p.x-x)*s+(p.z-z)*c>.26;
+      item.reach=1.85;item.action="Sit down";
     }
   }
-  bench("fountain-bench",9,37.8,Math.PI);bench("reading-bench",-12,33.7,Math.PI/2,false);
-  bench("orchard-bench",-27.8,-12,Math.PI/2);bench("market-bench",21.7,71.2,-Math.PI/2);
-  for(const [x,z] of [[-4,22],[4,22],[-4,44],[4,44],[-18,31],[18,31],[-27.8,14],[27.8,14],[-27,-19],[27,-19],[-13,60],[14,63],[21,76],[37,79],[-29,77],[-24,94],[49,57]]){
-    lantern(x,z);solid(x,z,.35,.35,2.9);
+  bench("fountain-bench",10.55,38.01,Math.PI);bench("reading-bench",-12,33.7,Math.PI/2,false);
+  bench("orchard-bench",-30,-12,Math.PI/2);bench("market-bench",23,70.9,-Math.PI/2);
+  for(const [x,z] of [[-4,22],[4,22],[-4,44],[4,44],[-18,33.1],[18,33.1],[-29.1,14],[29.1,14],[-29,-19],[29,-19],[-13,64.3],[14,64.1],[23.9,76],[37,80.8],[-28.2,75.1],[-24,91.8],[48.8,57]]){
+    lantern(x,z,.82);solid(x,z,.39,.39,2.55,.28,ground(x,z),0,"round");
   }
-  for(const x of [-2.65,2.65])for(const z of [18.95,19.9]){const y=ground(x,z);cyl(M.trim,x,y+.14,z,.75,.28,.75);put(tapered,M.rock,x,y+.42,z,.7,.42,.7);}
-  const fx=10.5,fz=31,fy=ground(fx,fz);
-  cyl(M.rock,fx,fy+.11,fz,5.72,.29,5.72);
-  cyl(M.stone,fx,fy+.40,fz,5.24,.57,5.24);
-  cyl(M.water,fx,fy+.57,fz,4.96,.049,4.96,0,0,0,{shadow:false});
-  for(let i=0;i<24;i++){
-    const a=TAU*i/24;
-    box(i%3?M.trim:M.stone,fx+2.48*Math.cos(a),fy+.69,fz+2.48*Math.sin(a),.72,.21,.27,-a+Math.PI/2);
-  }
-  cyl(M.rock,fx,fy+.90,fz,.85,.67,.85);put(tapered,M.stone,fx,fy+1.30,fz,.64,.6,.64);
-  cyl(M.trim,fx,fy+1.65,fz,1.62,.25,1.62);cyl(M.water,fx,fy+1.79,fz,1.43,.034,1.43,0,0,0,{shadow:false});
-  put(tapered,M.stone,fx,fy+1.99,fz,.37,.39,.37);put(B.leaf,M.brass,fx,fy+2.23,fz,.22,.35,.22);
-  solid(fx,fz,4.9,4.9,.94);
-  const fountain=add("fountain","inspect","Fountain court",fx,fy+1.14,fz,5.14,1.22,5.14);
-  fountain.action="Listen to the fountain";fountain.text="Water spills from the upper bowl in thin threads. Someone has tucked a little boat made from a leaf between two stones.";
-  sources.push(["water",fx,fz,16]);
-  const drop=new T.InstancedMesh(new T.SphereGeometry(.037,5,4),new T.MeshBasicMaterial({color:"#d5f9ee",transparent:true,opacity:.75}),126);
-  drop.frustumCulled=false;root.add(drop);
-  const obj=new T.Object3D();
-  const ripple=[];
-  for(let i=0;i<4;i++){
-    const mesh=new T.Mesh(new T.RingGeometry(.93,1,37),new T.MeshBasicMaterial({color:"#d7eee2",transparent:true,opacity:.21,depthWrite:false,side:T.DoubleSide}));
-    mesh.rotation.x=-Math.PI/2;mesh.position.set(fx,fy+.602+i*.001,fz);root.add(mesh);ripple.push(mesh);
-  }
-  movers.push((dt,t,wind,reduce)=>{
-    if(reduce)t=1;
-    for(let i=0;i<126;i++){
-      const q=(t*.68+(i%21)/21)%1,a=TAU*(i%6)/6,rad=.64+q*1.15;
-      obj.position.set(fx+Math.cos(a)*rad+.11*q*wind,fy+1.82+q*.52-q*q*1.78,fz+Math.sin(a)*rad);
-      obj.scale.set(.48,.8+q*.54,.48);obj.updateMatrix();drop.setMatrixAt(i,obj.matrix);
-    }
-    drop.instanceMatrix.needsUpdate=true;
-    ripple.forEach((o,i)=>{const p=(t*.30+i*.25)%1;o.scale.setScalar(.75+p*1.59);o.material.opacity=(1-p)*.19;});
-  });
+  buildFountain(root,B,M,{add,solid,movers,sources,sun});
   // Raised formal beds, including a mix of clipped edges and loose perennials.
-  const beds=[[-10,25,3.2,1.3],[10,24,3.35,1.2],[-11,40,4.6,1.25],[10,43,4.4,1.25],[-23,35,3.7,1.4],[22,36,3.5,1.6],
-    [-26,13,2.2,1.25],[27,19,2.6,1.2],[-27,-2,2,1.3],[27,-12,2.9,1.4],[-11,-22,3.5,1.2],[11,-22,3.5,1.2]];
+  const beds=[[-10,25,3.2,1.3],[10,24,3.35,1.2],[-12,38.1,3.4,1.02],[10,43.5,3.7,1.04],[-22,35.1,2.9,1.15],[21.5,36.8,2.7,1.08],
+    [-23.8,13,1.3,1.09],[30.35,19,1.3,1.0],[-30,-2,1.22,1.2],[30.2,-12,1.35,1.15],[-11,-22.7,3,1.1],[11,-22.7,3,1.1]];
   const flowerData=[];
   for(const [x,z,rx,rz] of beds){
-    const y=ground(x,z);
-    cyl(M.soil,x,y+.16,z,2*rx,.35,2*rz,0,0,0,{shadow:false});
+    const feet=gradeFeet(ground,x,z,rx*1.4,rz*1.4),y=Math.max(...feet),base=Math.min(...feet),top=y+.24;
+    cyl(M.soil,x,(base+top)/2-.027,z,2*rx,top-base+.06,2*rz,0,0,0,{shadow:false});
     for(let i=0;i<25;i++){
       const a=TAU*i/25,q=a+.16,u=x+rx*Math.cos(a),v=z+rz*Math.sin(a);
-      box(M.stone,u,y+.22,v,Math.hypot(rx*Math.sin(q),rz*Math.cos(q))*.27,.45,.23,Math.atan2(-rz*Math.cos(a),-rx*Math.sin(a)),0,0,{color:color.clone().setScalar(.82+r()*.3)});
+      const foot=ground(u,v)-.055;
+      box(M.stone,u,(top+.05+foot)*.5,v,Math.hypot(rx*Math.sin(q),rz*Math.cos(q))*.255,top+.05-foot,.17,
+        Math.atan2(-rz*Math.cos(a),-rx*Math.sin(a)),0,0,{color:color.clone().setScalar(.82+r()*.3)});
     }
-    solid(x,z,rx*1.7,rz*1.7,.49);
+    solid(x,z,2*rx+.16,2*rz+.16,.29,.35,y,0,"round");
     for(let i=0;i<87;i++){
-      const a=r()*TAU,k=Math.sqrt(r())*.92;flowerData.push([x+rx*Math.cos(a)*k,y+.34,z+rz*Math.sin(a)*k,.22+r()*.58,Math.floor(r()*M.petals.length),r()*TAU]);
+      const a=r()*TAU,k=Math.sqrt(r())*.81;flowerData.push([x+rx*Math.cos(a)*k,top-.017,z+rz*Math.sin(a)*k,.18+r()*.38,Math.floor(r()*M.petals.length),r()*TAU]);
     }
   }
-  sign("FOUNTAIN  ·  ORCHARD  ·  MARKET",-3.35,ground(-3.35,27.8)+1.41,27.8,2.75,.43);
-  cyl(M.wood,-3.35,ground(-3.35,27.8)+.71,27.8,.13,1.43,.13);
-  solid(-3.35,27.8,.17,.17,1.51);
-  const way=add("waypost","inspect","Garden waypost",-3.35,ground(-3.35,27.8)+1.34,27.8,2.72,.64,.22);
+  const wx=-4.32,wz=27.8,wy=ground(wx,wz);
+  sign("FOUNTAIN  ·  ORCHARD  ·  MARKET",wx,wy+1.42,wz,1.91,.32);
+  cyl(M.wood,wx,wy+.72,wz,.13,1.48,.13);
+  solid(wx,wz,.14,.14,1.63);
+  const way=add("waypost","inspect","Garden waypost",wx,wy+1.42,wz,1.91,.37,.15);
   way.text="Fountain court to your left as you leave the library; the orchard walk branches to your right. Follow the broad path through the iron gates for the market.";
-  const herb=add("garden-herbs","inspect","The evening bed",-9,ground(-9,25)+.91,24.11,2,.83,.48);
+  const herb=add("garden-herbs","inspect","The evening bed",-10,ground(-10,25)+.49,23.82,1.42,.49,.18);
   herb.text="Lavender, pale pinks, and a low border of thyme. Every seed envelope tucked into the garden box is folded from a scrap of paper.";
   function arbor(x,z){
     const y=ground(x,z);
@@ -198,11 +179,12 @@ export function garden(root,B,M,{add,solid,movers,sources}){
   arbor(-27,8);arbor(27,11);
   const sx=-29.8,sz=-15.1,sy=ground(sx,sz);
   put(B.leaf,M.rock,sx,sy+.33,sz,1.45,.82,1.17,.28,.24);
-  solid(sx,sz,1.07,.84,.65);
+  solid(sx,sz,1.34,1.02,.70,.34,sy,.28,"round");
   box(M.brass,sx+.25,sy+.66,sz-.16,.22,.075,.17,-.77);
   add("seed-ledger","outdoorSecret","A folded brass tab",sx+.28,sy+.71,sz-.16,.4,.26,.36);
   const tx=-19.9,tz=38.65,ty=ground(tx,tz);
   cyl(M.stone,tx,ty+.26,tz,.84,.55,.84);put(B.leaf,M.rock,tx,ty+.72,tz,.58,.45,.62,.5);
+  solid(tx,tz,.84,.84,.94,.34,ty,0,"round");
   add("stone-sparrow","outdoorSecret","The stone sparrow",tx,ty+.73,tz,.50,.5,.56);
-  return {gates,flowerData,lantern,bench};
+  return {gates,flowerData,lantern,bench,bedMasks:beds};
 }

@@ -1,3 +1,4 @@
+import {contains} from "./ground-footprints.mjs";
 // Presentation space only. These local coordinates are not Osmerra geography.
 export const fence = {west:-36,east:36,north:-27,south:48};
 export const bounds = {west:-72,east:72,north:-48,south:111};
@@ -13,6 +14,8 @@ export const paths = [
 ];
 export const square = {x:13,z:72,w:21,d:14};
 export const bakehouse = {x:-10.8,z:68,w:7.7,d:7.7};
+export const repairShop = {x:28.3,z:68.9,w:7.8,d:6.4};
+export const repairAnvil = {x:27.6,z:65.02};
 export function segmentDistance(x,z,ax,az,bx,bz){
   const dx=bx-ax,dz=bz-az,t=Math.max(0,Math.min(1,((x-ax)*dx+(z-az)*dz)/(dx*dx+dz*dz||1)));
   return Math.hypot(x-ax-dx*t,z-az-dz*t);
@@ -41,10 +44,10 @@ export const gardenZone=(x,z)=>x>fence.west&&x<fence.east&&z>fence.north&&z<fenc
 export const outdoorZone=(x,z)=>gardenZone(x,z)?(x>5&&x<17&&z>25&&z<38?"Fountain court":z<10?"Library grounds":"Library gardens"):
   insideBakehouse(x,z)?"Bakehouse":z>64&&z<79&&x>2&&x<24?"Market square":z>=48?"Town streets":"Outer lane";
 export const insideBakehouse=(x,z)=>Math.abs(x-bakehouse.x)<bakehouse.w/2&&Math.abs(z-bakehouse.z)<bakehouse.d/2;
-export const surfaceAt=(x,z)=>insideBakehouse(x,z)?"interior":pathDistance(x,z)<.15?(z>48?"cobbles":"stone"):"grass";
+export const surfaceAt=(x,z)=>insideBakehouse(x,z)?"wood":pathDistance(x,z)<.12?(z>48?"cobbles":"stone"):pathDistance(x,z)<.64?"dirt":"grass";
 export function overlaps(x,z,y,colliders,r=.27){
-  return colliders.some(([cx,cz,w,d,base=0,top=base+3.1])=>y+1.7>base&&y<top-.005&&
-    Math.abs(cx-x)<w/2+r&&Math.abs(cz-z)<d/2+r);
+  if(!Array.isArray(colliders))return colliders.overlaps(x,z,y,r);
+  return colliders.some(s=>y+1.7>(s[4]??0)&&y<(s[5]??(s[4]??0)+3.1)-.005&&contains(s,x,z,r));
 }
 export function outdoorStep(x,z,previous,colliders){
   if(x<bounds.west||x>bounds.east||z<bounds.north||z>bounds.south||previous>1.8)return null;

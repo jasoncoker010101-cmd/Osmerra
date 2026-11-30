@@ -1,7 +1,8 @@
 import * as T from "three";
 import {damp} from "./animation.mjs";
-import {ground} from "./grounds-plan.mjs";
+import {ground,repairAnvil} from "./grounds-plan.mjs";
 import {makeFace,costume} from "./character-detail.mjs";
+import {buildCastModel} from "./cast-models.mjs";
 const TAU=Math.PI*2;
 const profiles=[
   {id:"gardener",title:"The gardener",role:"water",color:"#66794e",hair:"#735648",skin:"#b57751",size:.98,
@@ -26,7 +27,7 @@ const profiles=[
     route:[[3.5,65.8,1],[8,65.75,5.5],[12.2,65.6,1],[12.5,69.9,3],[4.6,72.8,1.2]],speed:1.17,
     quote:"I came for one pear. Somehow I’m going home with a ribbon and half a loaf.",answer:"That notice about the missing spoon has been there since I got here."},
   {id:"smith",title:"The repair worker",role:"smith",color:"#5d676b",hair:"#4e4544",skin:"#a67753",size:1.08,
-    route:[[24.6,59.65,4.9],[26.4,59.85,4.2],[25.8,58.9,2.5]],speed:.86,face:0,
+    route:[[27.55,64.24,4.9],[28.45,64.35,4.2],[28.7,63.75,2.5]],speed:.86,face:0,
     quote:"Some folks would rather trade a worn hinge than fix it. I’d rather fix it twice than make it once.",answer:"If you hear a ringing sound, that’s me testing a pin. You can tell by the note when it’ll hold."},
   {id:"baker",title:"The baker",role:"sell",color:"#946a52",hair:"#4b342a",skin:"#d9a078",size:.98,
     route:[[-9.82,67.38,14],[-9.92,66.16,6]],speed:.70,face:1.57,
@@ -35,7 +36,7 @@ const profiles=[
 export const outsideProfiles=profiles;
 const angle=(a,b)=>Math.atan2(Math.sin(b-a),Math.cos(b-a));
 export function populate(root,B,M,{add,solid,blocked}){
-  const {group,orb,box,cyl,put,link}=B,cast=new Map(),hidden=new T.MeshBasicMaterial({visible:false});
+  const {group,orb,box,cyl,put,link}=B,cast=new Map();
   for(const [idx,d] of profiles.entries()){
     const [x,z,wait]=d.route[0],g=group(x,ground(x,z),z,d.face??0),s=d.size;
     g.scale.setScalar(s);
@@ -76,10 +77,12 @@ export function populate(root,B,M,{add,solid,blocked}){
     }
     const item=add(d.id,"townNpc",d.title,0,1.18,0,.73,1.46,.68,0,g);
     item.action="Speak";item.text=d.quote;item.reply=d.answer;item.repeat="Anything else?";item.actor=d.id;
-    cast.set(d.id,{d,g,hips,torso,head,tail,arms,legs,face,item,idx,index:d.route.length===1?0:1,wait,dist:idx*.13,v:0,sit:d.role==="read"?1:0,notice:0,cool:0,speech:0});
+    if(d.role==="read"){item.target.position.y=1.17;item.approach=p=>p.x>x+.38&&Math.abs(p.z-z)<(p.x-x)*1.3;}
+    const model=buildCastModel(g,d,[hips],idx+5);
+    cast.set(d.id,{d,g,hips,torso,head,tail,arms,legs,face,item,model,idx,index:d.route.length===1?0:1,wait,dist:idx*.13,v:0,notice:0,cool:0,detour:null,stuck:0});
   }
   // An anvil and a shallow work table give the hammering routine a physical target.
-  const sx=24.7,sz=60.55,sy=ground(sx,sz);
+  const {x:sx,z:sz}=repairAnvil,sy=ground(sx,sz);
   cyl(M.wood,sx,sy+.33,sz,.63,.68,.60);box(M.iron,sx,sy+.74,sz,.70,.16,.32);
   put(B.tip,M.iron,sx+.43,sy+.75,sz,.29,.43,.30,0,-Math.PI/2);
   solid(sx,sz,.91,.63,.85);
@@ -88,18 +91,39 @@ export function populate(root,B,M,{add,solid,blocked}){
     a.g.rotation.y+=T.MathUtils.clamp(angle(a.g.rotation.y,yaw),-dt*2.42,dt*2.42);
     return Math.abs(angle(a.g.rotation.y,yaw));
   };
-  function step(dt,t,p,mode,reduce,wind,quality){
+  function clearLine(x,z,tx,tz){
+    const count=Math.ceil(Math.hypot(tx-x,tz-z)/.24);
+    for(let i=1;i<=count;i++){
+      const nx=T.MathUtils.lerp(x,tx,i/count),nz=T.MathUtils.lerp(z,tz,i/count);
+      if(blocked(nx,nz,ground(nx,nz),.28))return false;
+    }
+    return true;
+  }
+  function detour(a,target,p){
+    const {x,z}=a.g.position,heading=Math.atan2(target[0]-x,target[1]-z);
+    let best=null,cost=Infinity;
+    for(const offset of [1,-1,1.54,-1.54,2.05,-2.05])for(const span of [1.35,2.35,3.45]){
+      const nx=x+Math.sin(heading+offset)*span,nz=z+Math.cos(heading+offset)*span;
+      if(Math.hypot(nx-p.x,nz-p.z)<.9||!clearLine(x,z,nx,nz))continue;
+      const value=span*.62+Math.hypot(nx-target[0],nz-target[1])+(clearLine(nx,nz,target[0],target[1])?0:6);
+      if(value<cost){best=[nx,nz];cost=value;}
+    }
+    return best;
+  }
+  function step(dt,t,p,mode,reduce,wind,quality,conversation){
     for(const a of cast.values()){
       const {g,d,idx}=a, pos=g.position,dist=Math.hypot(pos.x-p.x,pos.z-p.z);
       g.visible=dist<(quality==="low"?38:60);
       if(dist>69)continue;
-      let moving=false,target=a.d.route[a.index];
+      const engaged=conversation===d.id;
+      let moving=false,target=a.detour||a.d.route[a.index];
       if(!reduce&&mode==="walk"&&dist<3.4&&dist>1.0&&a.cool<=0&&d.role!=="read"){a.notice=.9;a.cool=7.5+idx*.35;}
       a.cool-=dt;a.notice=Math.max(0,a.notice-dt);
-      if(a.wait>0){a.wait-=dt;}
-      else if(d.route.length>1){
+      if(engaged){a.v=0;if(d.role!=="read")turnTo(a,p.x,p.z,dt);}
+      else if(a.wait>0){if(mode==="walk")a.wait-=dt;}
+      else if(mode==="walk"&&d.route.length>1){
         const remain=Math.hypot(target[0]-pos.x,target[1]-pos.z);
-        if(remain<.19){a.wait=target[2];a.index=(a.index+1)%d.route.length;}
+        if(remain<.19){if(a.detour)a.detour=null;else{a.wait=target[2];a.index=(a.index+1)%d.route.length;}a.stuck=0;}
         else if(!a.notice||dist>1.65){
           const err=turnTo(a,target[0],target[1],dt);
           const pace=err<.99?d.speed*Math.min(1,remain/.49)*Math.max(.3,Math.cos(err)):0;
@@ -107,13 +131,18 @@ export function populate(root,B,M,{add,solid,blocked}){
           const f=Math.min(remain,a.v*dt);
           const nx=pos.x+Math.sin(g.rotation.y)*f,nz=pos.z+Math.cos(g.rotation.y)*f;
           const nextDist=Math.hypot(nx-p.x,nz-p.z);
-          if(f>.0001&&nextDist>.63&&!blocked(nx,nz,ground(nx,nz),.25)){
-            pos.x=nx;pos.z=nz;a.dist+=f;moving=true;
-          }else if(nextDist>.63&&f>.02){a.wait=.85;a.index=(a.index+1)%d.route.length;}
+          const occupied=(x,z)=>[...cast.values()].some(b=>b!==a&&Math.hypot(x-b.g.position.x,z-b.g.position.z)<.63&&
+            Math.hypot(x-b.g.position.x,z-b.g.position.z)<Math.hypot(pos.x-b.g.position.x,pos.z-b.g.position.z));
+          if(f>.0001&&(nextDist>.63||nextDist>dist)&&!blocked(nx,nz,ground(nx,nz),.25)&&!occupied(nx,nz)){
+            pos.x=nx;pos.z=nz;a.dist+=f;moving=true;a.stuck=0;
+          }else if(f>.003){
+            a.stuck+=dt;
+            if(a.stuck>.36){a.detour=detour(a,a.d.route[a.index],p);a.stuck=0;if(!a.detour){a.wait=.65;}}
+          }
         }
       }
       if(!moving)a.v=damp(a.v,0,12,dt);
-      if(!moving&&a.wait>0&&d.role!=="read"){
+      if(!engaged&&!moving&&a.wait>0&&d.role!=="read"){
         const companion=d.partner&&cast.get(d.partner);
         if(d.role==="water")turnTo(a,pos.x,25,dt);
         if(d.role==="smith")turnTo(a,sx,sz,dt);
@@ -128,13 +157,15 @@ export function populate(root,B,M,{add,solid,blocked}){
       a.hips.position.y=h;
       a.torso.rotation.set(.06*v+.19*crouch,.065*Math.sin(cycle*TAU)*v,.019*breath);
       const playerYaw=Math.atan2(p.x-pos.x,p.z-pos.z);
-      const headTarget=dist<3.45&&Math.abs(angle(g.rotation.y,playerYaw))<1.6?T.MathUtils.clamp(angle(g.rotation.y,playerYaw),-.70,.70):idle*.22;
+      const headTarget=engaged||dist<3.45&&Math.abs(angle(g.rotation.y,playerYaw))<1.6?T.MathUtils.clamp(angle(g.rotation.y,playerYaw),-.70,.70):idle*.22;
       a.head.rotation.y=damp(a.head.rotation.y,headTarget,6,dt);
       a.head.rotation.x=(d.role==="read"?.30:0)+breath*.034;
-      a.speech=Math.max(0,a.speech-dt);
       const chatting=d.role==="social"&&a.wait>0&&Math.sin(t*1.14+idx*Math.PI)>.65;
+      a.model.step(dt,t,{moving:moving?a.v:0,engaged,gaze:headTarget,pitch:engaged&&d.role==="read"?-.15:0,dist,quality,reduce,
+        chatting:mode==="walk"&&chatting,activity:mode==="walk"&&a.wait>0&&!moving?d.role:null});
+      if(a.model.state.loaded)continue;
       a.face.update(dt,t,{dist,engaged:dist<3.1&&Math.abs(angle(g.rotation.y,playerYaw))<1.45||chatting,
-        talking:mode==="paused"?a.speech>0:chatting,effort:d.role==="smith"&&a.wait>0?.66:0,
+        talking:engaged||chatting,effort:d.role==="smith"&&a.wait>0?.66:0,
         reading:d.role==="read"&&dist>2.2,glance:headTarget*.85,reduce,quality});
       a.tail.rotation.x=-.18-v*.12+Math.sin(t*5+idx)*wind*.13*(reduce?0:1);
       a.tail.rotation.z=Math.sin(t*3.1+idx)*wind*.13*(reduce?0:1);
@@ -164,7 +195,7 @@ export function populate(root,B,M,{add,solid,blocked}){
       }
     }
   }
-  return {cast,step,speak(id){const a=cast.get(id);if(a)a.speech=2.35;},
+  return {cast,step,
     occupied:(x,z,r)=>[...cast.values()].some(a=>Math.hypot(x-a.g.position.x,z-a.g.position.z)<r),
     blocked:(x,z,y)=>y<1.5&&[...cast.values()].some(a=>Math.hypot(x-a.g.position.x,z-a.g.position.z)<.53)};
 }

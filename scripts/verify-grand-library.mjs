@@ -7,7 +7,9 @@ import {archiveClearance,archiveZone,route as scholarRoute,cast,screenBarrier} f
 import {buildLeaves} from "../src/assets/js/grand-library/edition-reader.mjs";
 import {journalStore} from "../src/assets/js/grand-library/visitor.mjs";
 import {DEFAULT_CONTROLLER_BINDINGS,shapeStick,createControllerInput} from "../src/assets/js/grand-library/controller.mjs";
-import {fence,ground,inVestibule,isOutside,outdoorStep,outdoorZone,surfaceAt} from "../src/assets/js/grand-library/grounds-plan.mjs";
+import {fence,ground,inVestibule,isOutside,outdoorStep,outdoorZone,pathDistance,surfaceAt} from "../src/assets/js/grand-library/grounds-plan.mjs";
+import {townLots,frontageProps} from "../src/assets/js/grand-library/grounds-town.mjs";
+import {makeFootprints} from "../src/assets/js/grand-library/ground-footprints.mjs";
 import {outdoorKeepsakes} from "../src/assets/js/grand-library/grounds-stories.mjs";
 import {outsideProfiles} from "../src/assets/js/grand-library/grounds-life.mjs";
 import {makeFace} from "../src/assets/js/grand-library/character-detail.mjs";
@@ -92,7 +94,7 @@ assert(route.includes('id="open-controller-keyboard"'));
 assert(route.includes('id="controller-keyboard-keys"'));
 assert(route.includes('id="keyboard-backspace"'));
 assert(route.includes('id="keyboard-done"'));
-for(const id of ["master","environment","music","invertY","bob"])assert(route.includes(`id="${id}"`));
+for(const id of ["master","environment","footsteps","effects","crowd","music","invertY","bob"])assert(route.includes(`id="${id}"`));
 assert(inVestibule(0,spawn.z)&&!isOutside(0,spawn.z));
 assert(isOutside(0,18.55));
 let yApproach=0;
@@ -110,6 +112,27 @@ assert.equal(outdoorZone(14,71),"Market square");
 assert.equal(surfaceAt(0,28),"stone");
 assert.equal(surfaceAt(0,58),"cobbles");
 assert.equal(surfaceAt(-16,24),"grass");
+assert.equal(surfaceAt(-10.8,68),"wood");
+for(const {x,z,w,d,front=-1,awning} of townLots){
+  for(let i=0;i<=Math.ceil((w+.12)/.19);i++){
+    for(let j=0;j<=Math.ceil((d+.10)/.19);j++){
+      const xx=x+(i/Math.ceil((w+.12)/.19)-.5)*(w+.12),zz=z+(j/Math.ceil((d+.10)/.19)-.5)*(d+.10);
+      assert(pathDistance(xx,zz)>.36,`building clearance at ${x},${z}`);
+    }
+  }
+  if(awning)for(const s of [-1,1])assert(pathDistance(x-w*.23+s*w*.22,z+front*(d/2+1.73))>.42,`canopy post at ${x},${z}`);
+}
+for(const [x,z] of frontageProps)for(const xx of [-1.13,0,1.13])for(const zz of [-.86,0,1.57])
+  assert(pathDistance(x+xx,z+zz)>.28,`cart and shafts at ${x},${z}`);
+const testFootprints=makeFootprints(2);
+testFootprints.add([0,0,4,.5,-.2,1,Math.PI/4,"box"]);
+testFootprints.add([5,0,1,1,-.2,1,0,"round"]);
+assert(testFootprints.overlaps(1, -1,0,.2));
+assert(!testFootprints.overlaps(1, 1,0,.2));
+assert(!testFootprints.overlaps(5,0,1.1,.2));
+assert(testFootprints.occluded({x:3,y:.6,z:0},{x:1,y:0,z:0},3));
+assert(!testFootprints.occluded({x:3,y:1.4,z:0},{x:1,y:0,z:0},3));
+console.log("PASS: all 24 building bases, awning posts and cart shafts clear road surfaces; rotated and round footprints share physical and optical boundaries.");
 assert.equal(outdoorKeepsakes["seed-ledger"].label,"UNVERIFIED");
 assert.equal(Object.keys(outdoorKeepsakes).length,3);
 assert(new Set(outsideProfiles.map(p=>p.role)).size>=5);

@@ -7,24 +7,24 @@ import {vegetation} from "./grounds-vegetation.mjs";
 import {populate} from "./grounds-life.mjs";
 import {wildlife} from "./grounds-wildlife.mjs";
 import {damp} from "./animation.mjs";
+import {makeFootprints} from "./ground-footprints.mjs";
 
 export function buildGrounds(scene){
   const root=new T.Group();root.name="Living grounds · non-canon presentation";scene.add(root);
-  const M=palette(),B=builder(root,M),sky=atmosphere(scene),targets=[],colliders=[],movers=[],sources=[];
+  const M=palette(),B=builder(root,M),sky=atmosphere(scene),targets=[],index=makeFootprints(),movers=[],sources=[];
   const hidden=new T.MeshBasicMaterial({visible:false});
   function add(id,type,label,x,y,z,w,h,d,ry=0,parent=root){
     const target=new T.Mesh(new T.BoxGeometry(w,h,d),hidden);target.position.set(x,y,z);target.rotation.y=ry;parent.add(target);
     const item={id,type,label,target};targets.push(item);return item;
   }
-  function solid(x,z,w,d,h,depth=.34,y=ground(x,z)){colliders.push([x,z,w,d,y-depth,y+h]);}
-  const near=(x,z,y,r)=>overlaps(x,z,y,colliders,r);
+  function solid(x,z,w,d,h,depth=.34,y=ground(x,z),rotation=0,shape="box"){return index.add([x,z,w,d,y-depth,y+h,rotation,shape]);}
+  const near=(x,z,y,r)=>overlaps(x,z,y,index,r);
   land(root,M,B);
-  const {gates,flowerData,lantern}=garden(root,B,M,{add,solid,movers,sources});
+  const {gates,flowerData,lantern,bedMasks}=garden(root,B,M,{add,solid,movers,sources,sun:sky.direction});
   const {doors,lots}=town(root,B,M,{add,solid,movers,sources,lantern});
-  const vegetationSystem=vegetation(root,B,M,flowerData,movers,lots);
-  for(const [x,z,s] of vegetationSystem.treePositions)solid(x,z,.45*s,.45*s,3.5);
+  const vegetationSystem=vegetation(root,B,M,flowerData,movers,lots,{mask:(x,z,r)=>index.masks(x,z,r),solid,bedMasks});
   const leaves=[...gates,...doors];
-  const sweep=(x,z)=>leaves.some(g=>g.blocked(x,z));
+  const sweep=(x,z,r)=>leaves.some(g=>g.blocked(x,z,r));
   const population=populate(root,B,M,{add,solid,blocked:(x,z,y,r)=>near(x,z,y,r)||sweep(x,z)});
   const animals=wildlife(B,M,{add,blocked:(x,z)=>near(x,z,ground(x,z),.23)||sweep(x,z)||population.occupied(x,z,.52)});
 
@@ -77,7 +77,7 @@ export function buildGrounds(scene){
   const distance=new T.Vector3(),fogColor=new T.Color(),interiorFog=new T.Color("#705746"),outdoorFog=new T.Color("#b7c5ad");
   let blend=0;
   function quality(q){vegetationSystem.quality(q);}
-  function step(dt,t,p,camera,mode,prefs,sun,ambient){
+  function step(dt,t,p,camera,mode,prefs,sun,ambient,conversation){
     const outside=isOutside(p.x,p.z),reduced=prefs.reduce;
     // Cave/sky boundary is driven by position, not a separate scene or a loading screen.
     blend=damp(blend,outside?1:0,5.8,dt);
@@ -106,8 +106,8 @@ export function buildGrounds(scene){
     if(mode!=="intro"&&root.visible){
       dir=.30+.47*Math.sin(t*.12)+.12*Math.sin(t*.61);
       gust=reduced?0:.35+.16*Math.sin(t*.43)+.41*Math.pow(.5+.5*Math.sin(t*.154+.4),9);
-      for(const move of movers)move(dt,t,gust,reduced,p,dir);
-      population.step(dt,t,p,mode,reduced,gust,prefs.quality);
+      for(const move of movers)move(dt,t,gust,reduced,p,dir,prefs.quality);
+      population.step(dt,t,p,mode,reduced,gust,prefs.quality,conversation);
       animals.step(dt,t,p,mode,reduced,gust,prefs.quality);
       for(const mesh of B.detail){
         distance.copy(mesh.boundingSphere.center);distance.y=0;
@@ -131,13 +131,14 @@ export function buildGrounds(scene){
     }
     return emitters;
   }
-  return {targets,colliders,root,quality,step,audioAt,speak:population.speak,callDog:animals.call,
+  return {targets,colliders:index.rows,occluded:index.occluded,root,quality,step,audioAt,callDog:animals.call,
     gateBlocked:sweep,
-    move(x,z,y){const floor=outdoorStep(x,z,y,colliders);return floor===null||sweep(x,z)||population.blocked(x,z,floor)?null:floor;},
+    move(x,z,y){const floor=outdoorStep(x,z,y,index);return floor===null||sweep(x,z)||population.blocked(x,z,floor)?null:floor;},
     reset(){for(const g of leaves)g.item.open=false;},
     state(){const f=n=>Math.round(n*1000)/1000;
       return {wind:f(gust),openings:Object.fromEntries(leaves.map(g=>[g.item.id,[g.item.open,f(g.angle())]])),
         ...animals.state(),outdoorFaces:Object.fromEntries([...population.cast].map(([id,a])=>[id,a.face.state().map(f)])),
+        outdoorModels:Object.fromEntries([...population.cast].map(([id,a])=>[id,a.model.state])),
         outdoorActors:Object.fromEntries([...population.cast].map(([id,a])=>[id,[f(a.g.position.x),f(a.g.position.z),f(a.dist),f(a.g.rotation.y)]]))};}
   };
 }

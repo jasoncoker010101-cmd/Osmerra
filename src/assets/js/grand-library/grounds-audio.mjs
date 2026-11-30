@@ -1,21 +1,24 @@
 export function createAmbience(ctx){
-  const world=ctx.createGain(),music=ctx.createGain(),master=ctx.createGain(),channels={};
+  const world=ctx.createGain(),music=ctx.createGain(),master=ctx.createGain(),footsteps=ctx.createGain(),effects=ctx.createGain(),crowd=ctx.createGain(),channels={};
+  const limiter=ctx.createDynamicsCompressor();
+  limiter.threshold.value=-14;limiter.knee.value=12;limiter.ratio.value=6;limiter.attack.value=.006;limiter.release.value=.17;
   world.gain.value=0;music.gain.value=0;master.gain.value=0;
-  world.connect(master);music.connect(master);master.connect(ctx.destination);
+  for(const bus of [world,music,footsteps,effects,crowd])bus.connect(master);
+  master.connect(limiter).connect(ctx.destination);
   const len=ctx.sampleRate*4,noise=ctx.createBuffer(1,len,ctx.sampleRate),raw=noise.getChannelData(0);
   let brown=0;
   for(let i=0;i<len;i++){brown=brown*.87+(Math.random()*2-1)*.13;raw[i]=brown;}
   const channel=(id,freq,type,amp,loop)=>{
     const dry=ctx.createGain(),pan=typeof ctx.createStereoPanner==="function"?ctx.createStereoPanner():ctx.createGain();
-    dry.gain.value=0;dry.connect(pan).connect(world);channels[id]={dry,pan,amp,next:0};
+    dry.gain.value=0;dry.connect(pan).connect(id==="market"?crowd:world);channels[id]={dry,pan,amp,next:0};
     if(loop){
       const s=ctx.createBufferSource(),f=ctx.createBiquadFilter();
       s.buffer=noise;s.loop=true;f.type=type;f.frequency.value=freq;f.Q.value=type==="bandpass"?.84:.48;
       s.connect(f).connect(dry);s.start(0,Math.random()*3.8);
     }
   };
-  channel("wind",480,"lowpass",.34,true);channel("water",1350,"bandpass",.39,true);
-  channel("market",285,"bandpass",.38,true);channel("birds",0,"lowpass",.34,false);channel("forge",0,"lowpass",.43,false);
+  channel("wind",620,"lowpass",.48,true);channel("water",1580,"bandpass",.88,true);
+  channel("market",390,"bandpass",.52,true);channel("birds",0,"lowpass",.48,false);channel("forge",0,"lowpass",.65,false);
   channel("dog",0,"lowpass",.68,false);
   for(const hz of [110,164.81,220,261.63]){
     const sine=ctx.createOscillator(),amp=ctx.createGain(),lfo=ctx.createOscillator(),w=ctx.createGain();
@@ -38,9 +41,13 @@ export function createAmbience(ctx){
     n.connect(filter).connect(burst).connect(output);n.start(at,Math.random()*3.7,.19);
     note(output,at,hz*1.13,hz*.66,.16,.17,"sawtooth");
   }
-  function mix(emitters,mode,prefs){
+  function mix(emitters,mode,prefs,levelsOnly=false){
     const at=ctx.currentTime,active=prefs.sound&&mode!=="intro";
-    master.gain.setTargetAtTime(active?prefs.master:0,at,.15);
+    master.gain.setTargetAtTime(active?prefs.master:0,at,.065);
+    footsteps.gain.setTargetAtTime(prefs.footsteps,at,.045);
+    effects.gain.setTargetAtTime(prefs.effects,at,.045);
+    crowd.gain.setTargetAtTime(prefs.crowd*(mode==="paused"?.20:1),at,.18);
+    if(levelsOnly)return;
     world.gain.setTargetAtTime(prefs.environment*(mode==="paused"?.24:1),at,.18);
     music.gain.setTargetAtTime(prefs.music,at,.35);
     for(const [id,c] of Object.entries(channels)){
@@ -70,5 +77,5 @@ export function createAmbience(ctx){
       }
     }
   }
-  return {mix,output:master};
+  return {mix,footsteps,effects};
 }
