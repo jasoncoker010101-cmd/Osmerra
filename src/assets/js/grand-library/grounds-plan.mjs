@@ -1,4 +1,5 @@
 import {contains} from "./ground-footprints.mjs";
+import {vestibuleEnd} from "./plan.mjs";
 // Presentation space only. These local coordinates are not Osmerra geography.
 export const fence = {west:-36,east:36,north:-27,south:48};
 export const bounds = {west:-72,east:72,north:-48,south:111};
@@ -38,8 +39,8 @@ export function ground(x,z){
   const rough=grade*(shape*(.37+.63*smooth((pathDistance(x,z)+1.4)/3.5))+verge*3.4);
   return rough*smooth((bakery+.18)/1.65);
 }
-export const inVestibule=(x,z)=>z>14.58&&z<=18.5&&Math.abs(x)<=1.25;
-export const isOutside=(x,z)=>z>18.5||z< -15.45||Math.abs(x)>18.55||(!inVestibule(x,z)&&z>15.43);
+export const inVestibule=(x,z)=>z>14.58&&z<=vestibuleEnd&&Math.abs(x)<=1.25;
+export const isOutside=(x,z)=>z>vestibuleEnd||z< -15.45||Math.abs(x)>18.55||(!inVestibule(x,z)&&z>15.43);
 export const gardenZone=(x,z)=>x>fence.west&&x<fence.east&&z>fence.north&&z<fence.south;
 export const outdoorZone=(x,z)=>gardenZone(x,z)?(x>5&&x<17&&z>25&&z<38?"Fountain court":z<10?"Library grounds":"Library gardens"):
   insideBakehouse(x,z)?"Bakehouse":z>64&&z<79&&x>2&&x<24?"Market square":z>=48?"Town streets":"Outer lane";

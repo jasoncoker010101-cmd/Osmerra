@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createRequire} from "node:module";
-import {canStep, landing, stairCenters, stairFoot, upperY, shelfPosition, spawn} from "../src/assets/js/grand-library/plan.mjs";
+import {canStep, landing, stairCenters, stairFoot, upperY, shelfPosition, spawn, vestibuleEnd} from "../src/assets/js/grand-library/plan.mjs";
 import {bookPose,damp} from "../src/assets/js/grand-library/animation.mjs";
 import {archiveClearance,archiveZone,route as scholarRoute,cast,screenBarrier} from "../src/assets/js/grand-library/library-life.mjs";
 import {buildLeaves} from "../src/assets/js/grand-library/edition-reader.mjs";
@@ -122,6 +122,16 @@ assert(route.includes('id="keyboard-done"'));
 for(const id of ["master","environment","footsteps","effects","crowd","music","invertY","bob"])assert(route.includes(`id="${id}"`));
 assert(inVestibule(0,spawn.z)&&!isOutside(0,spawn.z));
 assert(isOutside(0,18.55));
+// Match world.mjs's movement handoff, including increments small enough
+// to land inside the former 2 cm gap from either direction.
+for(const x of [-1.15,0,1.15])for(const direction of [-1,1]){
+  let y=0;
+  for(let n=-40;n<=40;n++){
+    const z=vestibuleEnd+direction*n*.005;
+    y=isOutside(x,z)?outdoorStep(x,z,y,[]):canStep(x,z,y,[],false);
+    assert.notEqual(y,null,`walkable portico handoff at x=${x}, z=${z}, direction=${direction}`);
+  }
+}
 let yApproach=0;
 for(let z=18.50;z<91;z+=.055){
   const x=z>62?1.7:0,y=outdoorStep(x,z,yApproach,[]);

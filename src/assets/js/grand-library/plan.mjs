@@ -2,6 +2,7 @@
 export const landing = -12.55, stairFoot = -4.05, upperY = 4.2;
 export const stairCenters = [-11.1, 11.1], stairWidth = 1.82, radius = .27;
 export const spawn = { x: 0, z: 17.55, y: 0 };
+export const vestibuleEnd = 18.5;
 export const plan = {
   geography: { x: -17.52, z: -7.6, angle: Math.PI/2, dx: 0, dz: 2.65 },
   bestiary: { x: 17.52, z: -7.6, angle: -Math.PI/2, dx: 0, dz: 2.65 },
@@ -32,7 +33,7 @@ export function floorAt(x,z,previous) {
   return 0;
 }
 export function canStep(x,z,previous,colliders,doorOpen) {
-  if (Math.abs(x)>18-radius || z< -15+radius || z>18.75-radius) return null;
+  if (Math.abs(x)>18-radius || z< -15+radius || z>vestibuleEnd) return null;
   if (z>14.58 && Math.abs(x)>1.52-radius) return null;
   if (!doorOpen && z>14.64 && z<15.32) return null;
   const y = floorAt(x,z,previous);
