@@ -55,9 +55,11 @@ The Master now contains 110 status-bearing entries: 39 WORKING, 32 PROPOSAL, 6 H
 
 The canon expansion was merged into `main` through [PR #24](https://github.com/jasoncoker010101-cmd/Osmerra/pull/24), merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
 
-## Western Ledgers historical expansion — 30 November 2026
+## Western Ledgers historical expansion — merged 30 November 2026
 
-Seven new Master Bible entries are added as **PROPOSAL**, not CANON:
+PR [#25 — Develop Western Ledgers history, dynasties, and everyday society](https://github.com/jasoncoker010101-cmd/Osmerra/pull/25) was merged into `main` at `9460bef6fd378f6a944d50cb5f639a5b3e0b10d5`.
+
+Seven new Master Bible entries were added as **PROPOSAL**, not CANON:
 
 1. **Alenren Meeting and the Killing of Eren II:** a proposed diplomatic crime and its effects on safe-conduct, route access, and Varkelan legitimacy.
 2. **Varkelan Crown and March Compact:** a proposed transition from hereditary rule to a limited compact of member communities.
@@ -67,15 +69,8 @@ Seven new Master Bible entries are added as **PROPOSAL**, not CANON:
 6. **Broken Charter and High Cairn Reopening:** a proposed explanation for the Living Atlas's changing High Cairn claim and route state.
 7. **Merethan Succession of Sera I:** a proposed collateral succession after Eren II leaves no acknowledged child.
 
-The three longer supporting dossiers are:
-- [Historical Kingdoms and Settlement Memory](../world-bible/WESTERN_LEDGERS_HISTORICAL_KINGDOMS_AND_SETTLEMENT_MEMORY.md)
-- [Dynasties and Regional Chronicle](../world-bible/WESTERN_LEDGERS_DYNASTIES_AND_REGIONAL_CHRONICLE.md)
-- [Everyday Life and Local Society](../world-bible/WESTERN_LEDGERS_EVERYDAY_LIFE_AND_LOCAL_SOCIETY.md)
+The three longer supporting dossiers cover historical kingdoms and settlement memory, dynasties and regional chronology, and everyday life and local society. The existing language-history dossier supplies the candidate root inventory used by the town-name proposals. All remain proposal-level; no absolute calendar, final border, or verified geography is established.
 
-The new sequence uses relative dates only. It does not assign an absolute calendar, alter the ancient civilization's chronology, move any site, establish final borders, or resolve the earlier map. Candidate local names remain proposals under the existing language model. The historical dossier includes comparative links to real scholarship on town-lord relations, dynastic transitions, and guild/civic governance; these sources inform the method and do not establish fictional events.
+The continuity review reconciled Cairn Road across the Master Bible, Dynasties dossier, and Living Atlas: the road falls out of use during the Broken Charter scenario, with traffic shifting to the older eastward market corridor; a narrower reopening settlement follows later. No site IDs, route geometry, or accepted geographical decisions changed. No mass renaming was performed.
 
-### Status and integration
-
-The Master Bible now contains **117 status-bearing entries** on this branch: 39 WORKING, 39 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. The seven new historical entries account for the increase from 110 to 117; no additional canon has been created in this expansion. The validator expected counts, Master-derived archive, Grand Library Chronicle, Source Records links, Project State, and Coverage Roadmap are updated together.
-
-The build must pass before merge. A previous build attempt exposed a stale Reedstitchers library fingerprint; the chapter was rechecked against the current Master entry and its fingerprint refreshed rather than bypassing the editorial check.
+The Master Bible on `main` now contains **117 status-bearing entries**: 39 WORKING, 39 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. The seven new historical entries account for the increase from 110 to 117; no new CANON entries were created. The Grand Library Chronicle and Source Records integration are merged. Full PR validation passed on head commit `3534bc836e26f89036ff65b5751ab9fb10182c2e` in [workflow run 46347471902](https://github.com/jasoncoker010101-cmd/Osmerra/actions/runs/46347471902). The main-branch build and Pages deployment are verified separately.
