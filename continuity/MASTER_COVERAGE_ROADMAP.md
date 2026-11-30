@@ -10,7 +10,7 @@ The audit checked the current full Master World Bible, World Overview, Map Regis
 
 This is a coverage audit of the setting records, not a line-by-line audit of every website template, asset, or build dependency. No map image is currently tracked in the repository, so coastline and terrain cannot be visually re-verified against a source map here.
 
-### Current Master Bible status count
+### PR #24 merged main baseline — 29 November 2026
 
 The 29 November 2026 pre-canon-expansion baseline contained 104 entries; the merged main baseline after PR #24 contains **110 status-bearing entries**:
 
@@ -511,10 +511,16 @@ The current development branch baseline is 117 entries (39 WORKING, 39 PROPOSAL,
 
 The canon-expansion change was merged as PR #24 at `553d01e69d9c3364b88a6920c6a75831da18a2cb`. The Master Bible and validator are now aligned on main at 110 entries.
 
-## Western Ledgers historical expansion — 30 November 2026
+## Western Ledgers historical expansion merged — 30 November 2026
 
-The current lore branch adds seven status-bearing PROPOSAL entries to Section I of the Master Bible: the Alenren Meeting and killing of Eren II; the former Varkelan crown and March Compact; the Treaty of Witnesses; the Charter of Measures; the First Berth Accord; the Broken Charter and High Cairn reopening; and the Merethan succession of Sera I. These entries are supported by three longer dossiers covering historical kingdoms and settlement memory, dynasties and regional chronology, and everyday life and local society.
+PR [#25 — Develop Western Ledgers history, dynasties, and everyday society](https://github.com/jasoncoker010101-cmd/Osmerra/pull/25) was merged into `main` at commit `9460bef6fd378f6a944d50cb5f639a5b3e0b10d5`.
 
-The relative chronology is deliberately regional and provisional. It is not tied to an absolute Osmerra calendar or the ancient civilization's chronology. The six Living Atlas eras remain scenario states rather than verified historical dates. The named rulers, events, town origins, and institutions are proposals, not recovered history or CANON.
+Seven new status-bearing **PROPOSAL** entries were added to Master Bible Section I: the Alenren Meeting and killing of Eren II; the former Varkelan crown and March Compact; the Treaty of Witnesses; the Charter of Measures; the First Berth Accord; the Broken Charter and High Cairn reopening; and the Merethan succession of Sera I. No new CANON entries were created.
 
-The Grand Library's Western Ledgers Chronicle and Source Records page are being updated on the same branch. The archive parser derives the new proposal entries from the Master Bible; the validator expectation is updated from 110 to 117 in the same change. The full build must pass before merge. This work expands historical and social coverage but does not verify geography, borders, settlement population, or the proposed language model.
+The supporting historical, dynastic, language/naming, and everyday-life dossiers are linked from Source Records. The Grand Library's Western Ledgers Chronicle contains the three existing polity entries and seven new historical entries, each with a matching chapter edition and source fingerprint.
+
+The continuity review aligned the Broken Charter account across the Master Bible, Dynasties dossier, and Living Atlas: Cairn Road falls out of use during the Broken Charter scenario; the older eastward market corridor remains available; the narrower reopening settlement occurs later. No route geometry, settlement IDs, final borders, or accepted geography changed. Candidate local names were checked against the existing proposed root inventory; no mass renaming was performed.
+
+The Master Bible on `main` now contains **117 status-bearing entries**: 39 WORKING, 39 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. The full PR validation passed on head commit `3534bc836e26f89036ff65b5751ab9fb10182c2e` in [workflow run 46347471902](https://github.com/jasoncoker010101-cmd/Osmerra/actions/runs/46347471902). The post-merge main-branch build and Pages deployment are being verified separately.
+
+The relative chronology remains regional and provisional. It is not tied to an absolute Osmerra calendar or the ancient civilization's chronology. The six Living Atlas eras remain scenario states rather than verified historical dates. Named rulers, events, town origins, and institutions remain proposals, not recovered history or CANON. This work does not verify geography, borders, settlement population, or the proposed language model.
