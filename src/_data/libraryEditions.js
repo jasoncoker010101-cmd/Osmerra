@@ -60,8 +60,7 @@ These are distances along the coast. Their use depends on its eventual curvature
 This is a proposal for arranging the intervals, not a measurement. It does not replace the separate working range of 130–170 km for the full reach.`],
   "eastern-shore-allocation-and-orientation":["587f590043210a7d","Projecting the eastern turn",`One proposed layout allots 700–900 km of coast to the Eastern Shore, from the Anchorage toward the northern entrance of the Narrows. In this layout a short eastward reach precedes a turn to the southeast.
 
-The figures describe a construction on paper. They do not measure a shoreline, place the entrance, or include the Narrows port system.`]
-
+The figures describe a construction on paper. They do not measure a shoreline, place the entrance, or include the Narrows port system.`],
   "western-ledgers-alenren-meeting-and-the-killing-of-eren-ii":["f4909abc26beb6e4","The meeting that broke the safe-conduct",`Alenren was chosen because roads and obligations met there. The rulers came to settle passage dues, not to redraw the whole region. That narrow purpose makes the breach remembered so bitterly: the meeting was meant to make travel more predictable, yet its outcome made every promise of safe passage suspect.
 
 The court accounts do not agree. Meretha remembers a murdered king; Varkela remembers the collapse of a ruler's authority; merchants remember the risk of trusting a guarantee that only one court can interpret. The town remembers all three, and none has fully displaced the others.`],
