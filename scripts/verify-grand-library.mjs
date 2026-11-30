@@ -49,6 +49,10 @@ for(const [i,value] of exhibit.samples.entries()){
   assert.equal(value,Math.round(Math.max(0,field.values[y*(field.nx+1)+x])*100));
 }
 const route=read("grand-library/index.html");
+assert(route.includes('id="open-controller-keyboard"'));
+assert(route.includes('id="controller-keyboard-keys"'));
+assert(route.includes('id="keyboard-backspace"'));
+assert(route.includes('id="keyboard-done"'));
 const landingPage=read("lore/index.html");
 assert(landingPage.includes("/Osmerra/grand-library/"));
 assert(route.includes('href="../index.html"'));

@@ -173,6 +173,12 @@ function controllerFocusables(root){
 }
 function controllerNavigate(direction){
   const dialog=document.querySelector("dialog[open]");
+  if(dialog?.id==="catalogue"&&!$("controller-keyboard").hidden){
+    const items=controllerFocusables($("controller-keyboard"));if(!items.length)return;
+    const forward=direction==="down"||direction==="right",at=items.indexOf(document.activeElement);
+    const next=at<0?(forward?0:items.length-1):(at+(forward?1:-1)+items.length)%items.length;
+    items[next].focus({preventScroll:true});items[next].scrollIntoView?.({block:"nearest"});return;
+  }
   if(dialog?.id==="reader"){
     if(direction==="left"){turn(-1);return;}
     if(direction==="right"){turn(1);return;}
@@ -201,6 +207,7 @@ function controllerConfirm(root){
     return;
   }
   const active=document.activeElement;
+  if(root?.id==="catalogue"&&active?.id==="query"){openControllerKeyboard();return;}
   if(root&&root.contains(active)&&active.matches("button:not(:disabled),a[href]")){active.click();return;}
   const first=controllerFocusables(root||document.body)[0];
   if(first){first.focus({preventScroll:true});if(first.matches("button:not(:disabled),a[href]"))first.click();}
@@ -218,6 +225,7 @@ function handleControllerAction(action,direction){
     return;
   }
   if(dialog){
+    if(action==="back"&&dialog.id==="catalogue"&&!$("controller-keyboard").hidden){closeControllerKeyboard();return;}
     if(action==="back"){if(dialog.id==="tutorial"){prefs.tutorial=true;save();}closeDialog(dialog);return;}
     if(action==="confirm"){controllerConfirm(dialog);return;}
     if(action==="previous"){controllerNavigate("left");return;}
@@ -283,6 +291,37 @@ function renderCatalogue(){
     a.append(text,actions);return a;
   }));
 }
+function typeCatalogueText(value){
+  const input=$("query"),start=input.selectionStart??input.value.length,end=input.selectionEnd??input.value.length;
+  input.value=input.value.slice(0,start)+value+input.value.slice(end);
+  const cursor=start+value.length;input.setSelectionRange?.(cursor,cursor);
+  input.dispatchEvent(new Event("input",{bubbles:true}));
+}
+function openControllerKeyboard(){
+  const panel=$("controller-keyboard");if(!panel.hidden)return;
+  panel.hidden=false;
+  const first=panel.querySelector("button");first?.focus({preventScroll:true});
+  first?.scrollIntoView?.({block:"nearest"});
+}
+function closeControllerKeyboard(){
+  $("controller-keyboard").hidden=true;
+  $("query").focus({preventScroll:true});
+}
+for(const key of "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-".split("")){
+  const b=button(key,()=>typeCatalogueText(key.toLowerCase()),"keyboard-key");
+  b.setAttribute("aria-label","Type "+key);$("controller-keyboard-keys").append(b);
+}
+$("open-controller-keyboard").addEventListener("click",openControllerKeyboard);
+$("keyboard-space").addEventListener("click",()=>typeCatalogueText(" "));
+$("keyboard-backspace").addEventListener("click",()=>{
+  const input=$("query"),start=input.selectionStart??input.value.length,end=input.selectionEnd??input.value.length;
+  if(start===end&&start>0)input.value=input.value.slice(0,start-1)+input.value.slice(end);
+  else input.value=input.value.slice(0,start)+input.value.slice(end);
+  const cursor=start===end?Math.max(0,start-1):start;input.setSelectionRange?.(cursor,cursor);
+  input.dispatchEvent(new Event("input",{bubbles:true}));
+});
+$("keyboard-clear").addEventListener("click",()=>{$("query").value="";$("query").dispatchEvent(new Event("input",{bubbles:true}));});
+$("keyboard-done").addEventListener("click",closeControllerKeyboard);
 $("query").addEventListener("input",renderCatalogue);
 $("category").addEventListener("change",renderCatalogue);
 $("source-status").addEventListener("change",renderCatalogue);
