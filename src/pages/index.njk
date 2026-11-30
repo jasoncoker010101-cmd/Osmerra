@@ -37,7 +37,7 @@ permalink: /index.html
   <section class="page-block" aria-labelledby="library-heading">
     <div class="section-heading">
       <div><p class="eyebrow">02 / LORE LIBRARY</p><h2 id="library-heading">Beyond the coastline</h2><p class="section-intro">Explore the waters, settlements, cultures, and histories still being pieced together.</p></div>
-      <a class="text-link" href="{{ '/lore/' | url }}">All archives {{ icon("arrow", 19) }}</a>
+      <div><a class="text-link" href="{{ '/lore/' | url }}">All archives {{ icon("arrow", 19) }}</a><br><a class="text-link" href="{{ '/grand-library/' | url }}">Explore the Grand Library in 3D {{ icon("arrow", 19) }}</a></div>
     </div>
     {% set archives = site.loreSections %}
     {% include "components/archive-list.njk" %}

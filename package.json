@@ -16,6 +16,7 @@
     "check:atlas-assets": "node scripts/verify-atlas-assets.js",
     "check:foundation": "node scripts/verify-foundation.js",
     "check:living": "node scripts/verify-living.mjs",
+    "check:grand-library": "node scripts/verify-grand-library.mjs",
     "scenario:runoff": "node scripts/runoff-scenario.js"
   },
   "devDependencies": {
