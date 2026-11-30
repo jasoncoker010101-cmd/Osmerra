@@ -136,7 +136,7 @@ The dispute began when the March council attempted to revise the distribution of
 
 The disagreement was not initially about independence. It concerned which charter applied, who could collect dues, and whether a community could refuse a shared duty after the route's use changed.
 
-After negotiations failed, the March withdrew its formal claim around High Cairn. The north road was no longer maintained as a continuous Compact route. Some travelers used it seasonally; others shifted to the older eastward market corridor. The settlement did not vanish, and its people did not become culturally or politically empty.
+After negotiations failed, the March withdrew its formal claim around High Cairn. The north road fell out of use in this scenario. Travelers shifted to the older eastward market corridor; this account does not assume seasonal passage on Cairn Road during the Broken Charter period. The settlement did not vanish, and its people did not become culturally or politically empty.
 
 The event became known as the **Broken Charter** because neither side agreed that the old obligations still applied. March records describe a necessary withdrawal from an unsustainable duty. High Cairn's local account describes a community refusing to carry a burden imposed without fair representation.
 
