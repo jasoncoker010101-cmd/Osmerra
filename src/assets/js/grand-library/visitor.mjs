@@ -24,15 +24,20 @@ export function journalStore(storage){
     reset(){data=fresh();save();}};
 }
 
-export function createVisitor({$,el,button,external,open,close,catalogue,guide,library,readBook,spin,stand}){
+export function createVisitor({$,el,button,external,open,close,catalogue,guide,library,readBook,spin,stand,controllerActive=()=>false}){
   const store=journalStore(()=>window.localStorage);
   const day=value=>new Date(value).toLocaleDateString();
   const sourceLink=(title,url)=>external(title+" ↗",url);
   function panel(kicker,title,view="notes"){
     $("parlour").dataset.view=view;
     $("parlour-kicker").textContent=kicker;$("parlour-title").textContent=title;
-    $("parlour-body").replaceChildren();open("parlour");
-    return $("parlour-body");
+    const body=$("parlour-body");body.replaceChildren();open("parlour");
+    if(controllerActive())requestAnimationFrame(()=>{
+      if(!$("parlour").open||!controllerActive())return;
+      const target=body.querySelector("button:not(:disabled),a[href],input:not(:disabled),select:not(:disabled)");
+      target?.focus({preventScroll:true});target?.scrollIntoView?.({block:"nearest"});
+    });
+    return body;
   }
   function action(text,fn){return button(text,fn,"visitor-choice");}
   const closeThen=fn=>()=>{close($("parlour"));fn();};

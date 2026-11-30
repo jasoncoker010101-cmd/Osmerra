@@ -55,7 +55,7 @@ function button(label,cb,cls){
 function externalRecord(label,href){
   const a=el("a",null,label);a.href=href;a.target="_blank";a.rel="noopener";return a;
 }
-const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,
+const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,controllerActive:()=>!!controllerInfo?.connected,
   guide:guideTo,catalogue:openCatalogue,readBook:id=>{const book=data?.books.find(b=>b.id===id);if(book)beginReading(book,false);},
   spin:()=>world?.examine("globe"),stand:standUp});
 function updateControlHints(){
