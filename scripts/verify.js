@@ -11,12 +11,12 @@ function validateMaster() {
   // The build fails rather than allowing stale dashboard counts or incomplete entries.
   const expected = {
     WORKING: 39,
-    PROPOSAL: 32,
+    PROPOSAL: 39,
     HYPOTHESIS: 6,
     OPEN: 20,
     CANON: 13,
     REJECTED: 0,
-    total: 110
+    total: 117
   };
 
   const allowed = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
