@@ -794,3 +794,6 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Kept portal mechanics, ancient civilization location/fate, exact earlier coastlines and timing, the older system's ontology, and the game-to-world transmission explanation unresolved.
 - Updated Master Bible counts, website record categorization, publication assertions, and validator expectations together: 110 total (39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED).
 - Updated Project State, Master Coverage Roadmap, and Master Lore Integration. Overall estimate moves to approximately 34%; the 35% milestone has not yet been reached.
+
+
+- PR #24, “Expand Osmerra canon and separate recovered foundations,” merged into `main` at `553d01e69d9c3364b88a6920c6a75831da18a2cb`. Main now contains 110 Master Bible entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED. Merge verified; post-merge Pages deployment not yet independently confirmed.
