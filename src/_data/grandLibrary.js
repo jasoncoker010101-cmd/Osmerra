@@ -36,7 +36,9 @@ const manifest = [
   ["magic","reference-form","The Reference Form","The source record behind the instinctive gloss.",1,0,
     ["instinctive-reference-form-phenomenon"]],
   ["archives","coastal-proposals","Coastal Planning Papers","Working distances and proposals that remain open to revision.",0,0,
-    ["provisional-coastal-distances","alternative-bay-spacing-reconciliation","eastern-shore-allocation-and-orientation"]]
+    ["provisional-coastal-distances","alternative-bay-spacing-reconciliation","eastern-shore-allocation-and-orientation"]],
+  ["history","western-ledgers-chronicle","The Western Ledgers Chronicle","Three political systems, their historical turning points, and the communities that remember them.",1,0,
+    ["western-ledgers-sable-march","western-ledgers-amber-crown","western-ledgers-stillwater-league"]]
 ];
 
 const books = manifest.map(([section,id,title,description,caseIndex,slot,slugs]) => {
