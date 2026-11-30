@@ -785,3 +785,12 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 - Reviewed open PR #17: eight supporting Western Ledgers proposal dossiers, 10 commits ahead and 22 behind current main at audit baseline, diverged, with a stale Living Atlas source reference in the jurisdiction audit. No merge was performed; branch refresh and source reconciliation remain required.
 - No Master Bible status or accepted geography changed. No coordinates, elevations, coastlines, watershed divides, named river courses, or political borders were adopted.
 - Overall project estimate updated from the outdated 30% snapshot to approximately 33% checklist-weighted progress. This remains an estimate, not a measured completion fact; the 35% milestone has not yet been reached.
+
+
+## 2026-11-29 — Canon expansion and world-foundation separation
+
+- Promoted Northern Shore Storm Boards, Northern Shore Mutual Carry, Northern River Two-Marks Flood, and Northern River Reedstitchers from WORKING to CANON after bounded continuity review. Their exact scope and unresolved limits are recorded in Master Bible Section I.
+- Added six narrow CANON entries separating recovered premises from the broader OPEN cosmology: Osmerra as one world; Earth and Osmerra as separate worlds connected by portals; the pre-kingdom ancient civilization; the earlier world's mostly joined arrangement; the shared ancestry and deliberate unknowability of the older system; and Shoma's game's distorted-history premise.
+- Kept portal mechanics, ancient civilization location/fate, exact earlier coastlines and timing, the older system's ontology, and the game-to-world transmission explanation unresolved.
+- Updated Master Bible counts, website record categorization, publication assertions, and validator expectations together: 110 total (39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED).
+- Updated Project State, Master Coverage Roadmap, and Master Lore Integration. Overall estimate moves to approximately 34%; the 35% milestone has not yet been reached.
