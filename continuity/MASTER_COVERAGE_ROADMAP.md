@@ -12,19 +12,19 @@ This is a coverage audit of the setting records, not a line-by-line audit of eve
 
 ### Current Master Bible status count
 
-The 29 November 2026 pre-integration audit baseline contained **95 status-bearing entries**:
+The 29 November 2026 pre-canon-expansion baseline contained 104 entries; the current canon-expansion branch contains **110 status-bearing entries**:
 
 | Status | Entries |
 |---|---:|
 | WORKING | 39 |
-| PROPOSAL | 27 |
+| PROPOSAL | 32 |
 | HYPOTHESIS | 6 |
 | OPEN | 20 |
-| CANON | 3 |
+| CANON | 13 |
 | REJECTED | 0 |
-| **Total** | **95** |
+| **Total** | **110** |
 
-The three CANON entries are **Instinctive reference-form phenomenon**, **Magic: innate and learned forms**, and **Potential non-person magic bearers**. See [Project State](PROJECT_STATE.md) for current counts. The archive parser and dashboard derive their counts from the Master Bible.
+The 13 CANON entries comprise those three earlier entries, four bounded Northern Shore/Northern River additions, and six recovered world-foundation premises. The new additions are listed in [Master Lore Integration](MASTER_LORE_INTEGRATION.md). See [Project State](PROJECT_STATE.md) for the current branch snapshot. The archive parser derives its counts from the Master Bible; the validator's expected baseline is updated in the same branch.
 
 ### Coverage labels used below
 
@@ -501,3 +501,10 @@ The current `main` baseline was checked at commit `2bc14beca346d68cd5a1d23331c48
 The broad domain coverage labels above remain the correct description of content maturity: the atlas/site infrastructure is further developed than the actual geography, ecology, species, society, and historical content. Candidate 03 is synthetic engineering geometry, not approved map geography. No Owner-supplied authoritative source map image is registered. The Western Ledgers civilization, culture, population, migration, neighboring-community, and naming package remains on open PR #17 and is not included in the current `main` Bible or atlas. The PR is 10 commits ahead and 22 behind the current main baseline, and its settlement/jurisdiction audit references an older Living Atlas blob; refresh and reconcile that branch before merging.
 
 Project completion is estimated at approximately **33%**, checklist-based and deliberately conservative. The project has not yet reached the 35% milestone. The next substantive gains should come from verified physical geography/climate work, actual ecological and creature development, and integration of well-supported societies rather than documentation alone.
+
+
+## Canon expansion update — 29 November 2026
+
+The Lead has adopted four bounded Northern Shore/Northern River records as CANON after checking their internal continuity: Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers. Six additional CANON entries isolate established premises from the larger OPEN cosmology record: Osmerra is one world; Earth and Osmerra are separate worlds connected by portals; an ancient civilization preceded later kingdoms; the earlier world was mostly joined with some separate lands; magic/murim/cultivation descend from an older system whose exact nature is deliberately unknowable; and Shoma's Earth game contains distorted fragments of Osmerra history. Each entry is narrowly scoped; adjacent mechanisms, dates, exact geography, and causal explanations remain unresolved.
+
+The branch baseline is 110 entries (39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED). The public archive and validator are being updated together. This is meaningful continuity progress, but does not complete the physical model, intelligent-species roster, ecosystems, broad regional societies, or full chronology. The overall estimate is approximately 34%; the 35% milestone has not yet been reached.
