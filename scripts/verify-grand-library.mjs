@@ -34,6 +34,12 @@ fakePad.buttons[7]={pressed:true,value:1};controller.poll(1/60,false);
 assert.equal(actions.filter(a=>a[0]==="confirm").length,3,"remapped control triggers its new action");
 controllerPrefs.controllerSwapSticks=true;fakePad.axes=[0,0,.72,0];const swapped=controller.poll(1/60,false);
 assert(swapped.moveX>.6&&Math.abs(swapped.lookX)<.001,"stick swapping changes movement and camera axes");
+const blocked=controller.poll(1/60,true);
+assert.equal(blocked.moveX,0,"controller axes must not move the visitor while a dialog is active");
+assert.equal(blocked.lookX,0,"controller camera input must pause while a dialog is active");
+controllerPrefs.controllerEnabled=false;const disabled=controller.poll(1/60,false);
+assert.equal(disabled.moveX,0);assert.equal(controller.status().enabled,false,"controller can be disabled in settings");
+controllerPrefs.controllerEnabled=true;
 pads=[];controller.poll(1/60,false);assert.equal(controller.status().connected,false,"disconnect clears controller state");
 assert(statuses.some(s=>s.connected)&&statuses.some(s=>!s.connected),"connection changes are reported");
 

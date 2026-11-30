@@ -315,7 +315,7 @@ function openControllerKeyboard(){
 }
 function closeControllerKeyboard(){
   $("controller-keyboard").hidden=true;
-  $("query").focus({preventScroll:true});
+  $("open-controller-keyboard").focus({preventScroll:true});
 }
 for(const key of "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-".split("")){
   const b=button(key,()=>typeCatalogueText(key.toLowerCase()),"keyboard-key");
