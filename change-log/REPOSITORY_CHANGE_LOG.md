@@ -797,3 +797,14 @@ The imported file is the current consolidated Draft 2.4 working record, not a cl
 
 
 - PR #24, “Expand Osmerra canon and separate recovered foundations,” merged into `main` at `553d01e69d9c3364b88a6920c6a75831da18a2cb`. Main now contains 110 Master Bible entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED. Merge verified; post-merge Pages deployment not yet independently confirmed.
+
+## 2026-11-30 — Western Ledgers historical expansion and PR #25 merge
+
+- Merged PR [#25 — Develop Western Ledgers history, dynasties, and everyday society](https://github.com/jasoncoker010101-cmd/Osmerra/pull/25) into `main` at `9460bef6fd378f6a944d50cb5f639a5b3e0b10d5`.
+- Added seven status-bearing PROPOSAL entries to Master Bible Section I: the Alenren Meeting and killing of Eren II; the former Varkelan crown and March Compact; the Treaty of Witnesses; the Charter of Measures; the First Berth Accord; the Broken Charter and High Cairn reopening; and the Merethan succession of Sera I.
+- Added and linked the historical kingdoms/settlement memory, dynasties/regional chronicle, and everyday-life/local-society dossiers; integrated the Western Ledgers Chronicle into the Grand Library and Source Records.
+- Added chapter editions for the three existing polity records and seven historical records, refreshed the exact source fingerprints, and corrected the Project State distinction between the 110-entry PR #24 baseline and the 117-entry PR #25 result.
+- Reconciled the Broken Charter account with the Living Atlas: Cairn Road falls out of use during that scenario, and the older eastward market corridor remains the alternative until a later limited reopening. No route geometry or stable site ID changed.
+- Checked candidate local settlement names against the existing proposed language roots. No mass renaming, final borders, or verified geography were introduced.
+- The full PR validation passed on head commit `3534bc836e26f89036ff65b5751ab9fb10182c2e` in [workflow run 46347471902](https://github.com/jasoncoker010101-cmd/Osmerra/actions/runs/46347471902).
+- Main now contains 117 Master Bible entries: 39 WORKING, 39 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. No new CANON entries were created by PR #25.
