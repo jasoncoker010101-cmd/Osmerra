@@ -39,7 +39,7 @@ Do not reopen settled decisions unless a clear contradiction or new constraint r
 
 **Owner-established bestiary documentation rule:** Individual transformation chains are optional bestiary content. Include one only when a creature genuinely undergoes that individual transformation in the setting. Keep individual transformation separate from biological phylogeny across generations. This is a documentation rule, not a universal world-evolution mechanic; it does not establish that any creature transforms. Provenance: Owner decision, 28 November 2026.
 
-As of the current reconciled Draft 2.4 record, all 93 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
+All status-bearing entries require a Provenance field; the live index derives the current count from these entries. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin.
 
 Distinguish physical possibility from practical, commercial, or political importance.
 
@@ -776,7 +776,7 @@ See Section G — Eastern Shore Option 2 orientation for the authoritative WORKI
 
 **Depends on:** Earlier worldbuilding notes.
 
-**Reasoning:** These records are not fully reproduced in this draft. Do not invent governments, cultural practices, historical events, or political relationships to fill gaps.
+**Reasoning:** These records are not fully reproduced in this draft. Section I adopts a limited Northern Shore baseline and separates it from the Western Ledgers scenario. Those additions do not resolve the continent-wide political roster, the earlier source record, or interregional chronology. Do not fill those gaps by treating new local material as recovered history.
 
 **Provenance:** Legacy entry; origin not recorded.
 
@@ -1604,3 +1604,119 @@ The Owner-established decisions below are formally recorded in the status system
 - Individual transformation chains are optional bestiary content and remain separate from biological phylogeny across generations — see the Owner-established bestiary documentation rule under “Record-keeping rules.” This is an editorial/documentation constraint, not a universal world-evolution mechanic.
 
 This index preserves the date of the Owner clarifications; the formal entries above are authoritative if wording is updated later.
+
+# I. Local societies, natural history, and the Western Ledgers
+
+The Northern Shore records here are bounded Working additions, not recovered text or continent-wide claims. The Western Ledgers remain Proposals for a separate scenario. Neither supplies an origin or location for the illustrative Grand Library town.
+
+## Northern Shore Storm Boards
+
+**Status:** WORKING
+
+**Depends on:** Northern Shore harbor and dredging responsibilities; Estuary coastal flood hazard; Northern Shore bay shelter by season.
+
+**Reasoning:** Harbor works, channel notices and pilotage are distinct responsibilities and need not give the same answer on a storm day.
+
+**Provenance:** Lead decision under delegated authority; newly authored local practice, not recovered Owner wording.
+
+At Deepwater Harbor, a storm board distinguishes the condition of the outer approach from the usability of the inner basin. At Northern River Port the board instead separates **channel passage** and **quay access**. The river-navigation office supplies the passage notice using reports from pilots; the port authority supplies the quay notice. Each line bears its own issue mark. A hinged crossbar means “no current confirmation,” not legal closure or permission to rely on yesterday's report. A dry quay can face an unsafe channel; a safe passage for a suitable boat does not promise a usable quay. At busy departures, a quay hand reads both lines aloud. The boards issue no fishing rights, transit dues or sovereign orders.
+
+## Northern Shore Mutual Carry
+
+**Status:** WORKING
+
+**Depends on:** Deepwater Harbor internal layout; Northern River Port and side basin; Northern Shore Storm Boards.
+
+**Reasoning:** Two ports facing related hazards can share skills without sharing identical customs or institutions.
+
+**Provenance:** Lead decision under delegated authority; newly authored household and harbor lore.
+
+The **carry** is a river-port custom for moving food, cordage and portable tools off a threatened quay. Labor and ownership go on separate tallies: carrying a sack can earn payment or credit, but not title. Rescue and first aid require no tally. Dry relief stores keep blankets and a quiet bench apart from damaged cargo. A raised store that only strong hands can reach becomes a liability; where the ground allows, crews favor ramped approaches and resting ledges. Apprentices learn the board marks and tally calls alongside loading and rope work, without having to read every clerk's script. Disputes over labor credit and storage bills are common enough that apprentices practice reading both tallies back to the people concerned.
+
+At Deepwater Harbor some repair crews keep a **spare place** on a bench when an inbound working boat is overdue. It may hold a tool or an empty cup. It is a gesture of waiting, not a funeral or a required belief. At Northern River Port, families who can spare provisions put a pot out for the first tired crew after reopening, not necessarily their own. It may be little more than meal, greens and preserved food. The practice does not establish staple species, a common religion or a regional court.
+
+## Northern River Two-Marks Flood
+
+**Status:** WORKING
+
+**Depends on:** Northern River four-stage flood cycle; Estuary coastal flood hazard; Northern Shore harbor and dredging responsibilities; Northern Shore Storm Boards.
+
+**Reasoning:** A local event can explain the separation of reporting and storage practices without establishing an absolute date or cross-regional synchronism.
+
+**Provenance:** Lead decision under delegated authority; new local historical development. “Two-Marks Flood” is an editorial rendering, not a recovered name or chronology.
+
+After the side basin entered commercial use, a moist-season river rise coincided with a coastal storm. A basin store assumed to be safe took water while boats at a higher landing stayed afloat and provisioned. Harbor crews marked the storage loss; pilots kept a separate record of the passage hazard. Merchants wanted one return-to-trade signal. Crews kept both because a quay warning and a channel warning demanded different decisions. The two records became the local precedent for split notices and movable dry reserves. The exact water mark, year, casualties and storm track remain unresolved.
+
+## Northern River Reedstitchers
+
+**Status:** WORKING
+
+**Depends on:** Northern River estuary character; Northern River four-stage flood cycle; Creature Ecology and Bestiary Framework.
+
+**Reasoning:** Connect a first ordinary lineage to sheltered estuarine and freshwater margins instead of adding a disconnected creature roster.
+
+**Provenance:** Lead decision under delegated authority; new natural history constrained by the existing river and estuary records. Both species names are editorial forms.
+
+Reedstitchers are thumb-joint-sized aquatic invertebrates with six legs and overlapping back plates. Both graze microorganisms and soft matter from submerged stems and fold fragments of dead leaves around eggs. The folds are nursery cases, not supernatural cocoons. The **bar reedstitcher** has a low profile and hooked front feet, and tolerates fluctuating salinity in sheltered lower-estuary margins. Despite its name, it does not occupy the exposed navigational bar. The freshwater **bank reedstitcher** has longer hind legs and works its way through submerged flood litter above recurrent brackish influence. Neither range is mapped beyond these habitat descriptions. Scouring can remove whole nursery beds; long isolation can leave pools stagnant. Small fish and other margin foragers take them. Their relatedness describes ancestry across generations, not one animal turning into the other.
+
+Quay instructors use stitched leaves to teach young crews where quiet margins occur. A case in wash or dredge spoil may have drifted: it is not a salinity reading or a passage clearance. Crews taking old reed litter for demonstrations leave occupied cases in place. Existing navigation and dredging responsibilities still apply. No magic or system command is recorded for either species.
+
+## Western Ledgers Sable March
+
+**Status:** PROPOSAL
+
+**Depends on:** Living Atlas `western-ledgers-v1`; Western Ledgers Pass Ledger; Western Ledgers Civilizations Dossier.
+
+**Reasoning:** Tie the March's authority to work people can verify rather than to a preset ancestry or temperament.
+
+**Provenance:** New proposal extending and reconciling PR #17 against the current Living Atlas.
+
+Blackbriar's Compact would recognize slope inspection, warning stones and emergency provisions as passage work. Wardens could attest the work and coordinate a suspension without owning nearby villages. Where a local compact allows it, a carrier may earn credit by working rather than paying for a maintained stretch. High Cairn can dispute a distant claim without rejecting every rescue or trade agreement. Wage carriers and service households disagree over who should fund a road too costly to repair. Tinwake's proposed trade is not proof of a surveyed ore body.
+
+## Western Ledgers Amber Crown
+
+**Status:** PROPOSAL
+
+**Depends on:** Living Atlas `western-ledgers-v1`; Western Ledgers Pass Ledger; Western Ledgers Civilizations Dossier.
+
+**Reasoning:** Keep reserve obligations, land access, public weights and private credit distinct.
+
+**Provenance:** New proposal extending and reconciling PR #17 against the current Living Atlas.
+
+At Alder Crossing, assessors would record grain actually leaving a reserve, not grain still promised in a field. A public measure is tested before competing private receipts are heard. Lowmere flax work and Red Loom cloth exchange give households ways to earn reserve credit other than grain. Stewards want predictable release prices; growers need to sell before debts fall due. Neither a royal dynasty nor a reliable agricultural surplus follows from the proposal.
+
+## Western Ledgers Stillwater League
+
+**Status:** PROPOSAL
+
+**Depends on:** Living Atlas `western-ledgers-v1`; Western Ledgers Pass Ledger; Western Ledgers Civilizations Dossier.
+
+**Reasoning:** Make federation useful to smaller markets without letting Bent Quay dictate every landing.
+
+**Provenance:** New proposal extending and reconciling PR #17 against the current Living Atlas.
+
+The League would recognize bonds for storage, transfer and loss. Local wharves still decide who can use a berth; a bond cannot compel a harbor to take an unsafe boat. Bent Quay's raised stores favor firms with paper claims, while repair households at Pitch Haven want a witness who saw the load shift. Marl End can offer wagon space without becoming a port. Late arrivals can owe storage only after a receiver agrees that custody changed. This does not establish a centralized navy, common native tongue or territorial waters.
+
+## Western Ledgers Pass Ledger
+
+**Status:** PROPOSAL
+
+**Depends on:** The three Western Ledgers polity proposals; Atlas era and site IDs; Western Ledgers jurisdiction, contact and settlement-history dossiers.
+
+**Reasoning:** Use a commercial dispute to show why the three systems cooperate, and why their cooperation does not settle sovereignty.
+
+**Provenance:** New proposal extending PR #17's Three Charters Dispute and reconciled with the current route chronology.
+
+On the proposed pass ledger a load has separate columns for passage work, measure and custody. In the Three Charters Dispute a Crown receipt might correctly describe the amount dispatched but still fail a League receiver's custody test. A March attestation that a stretch was maintained cannot settle either question. In the trial settlement the weighers compare the dispatch and arrival measures while carriers produce handover witnesses; payment is released separately for passage work. A Free Furrow witness can attest what happened without joining a charter. Unassigned White Post can shelter travelers without being an independent government. During the Atlas's Broken Charter state, the March claim around High Cairn is withdrawn and Cairn Road is not in use. Neither the dispute nor the trial settlement is assigned to that era. Old Weighhouse remains a local ruin, not evidence for the ancient civilization.
+
+## Northern River Witness Tiles
+
+**Status:** PROPOSAL
+
+**Depends on:** Magic: innate and learned forms; Potential non-person magic bearers; Northern Shore Storm Boards.
+
+**Reasoning:** Test a low-stakes everyday use without deciding who bears magic or what powers any other tradition.
+
+**Provenance:** New proposal using the Magic Foundations Research distinction between a reported effect and a mechanism.
+
+A repairer offers a scored ceramic copy of a notice. A treated mark seems to remain legible longer after washing than ordinary ink; cuts remain readable after the claimed effect fails. Untreated copies, with and without scoring, distinguish longer-lasting ink from persistent cuts. The clerk, not the repairer, issues the notice. The tile cannot authenticate a speaker, forecast a flood or replace a pilot. Repeatability, adoption and whether the bearer would be a person, object or neither all remain OPEN.

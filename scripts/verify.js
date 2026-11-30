@@ -10,13 +10,13 @@ function validateMaster() {
   // Update these expected values in the same commit as any master status-count change.
   // The build fails rather than allowing stale dashboard counts or incomplete entries.
   const expected = {
-    WORKING: 39,
-    PROPOSAL: 27,
+    WORKING: 43,
+    PROPOSAL: 32,
     HYPOTHESIS: 6,
     OPEN: 20,
     CANON: 3,
     REJECTED: 0,
-    total: 95
+    total: 104
   };
 
   const allowed = new Set(["CANON", "WORKING", "PROPOSAL", "HYPOTHESIS", "OPEN", "REJECTED"]);
@@ -253,6 +253,26 @@ function checkGeneratedEntries() {
   if (primaryRendered.size !== records.entries.length) throw new Error("Primary archive count mismatch: expected " + records.entries.length + ", found " + primaryRendered.size);
   for (const entry of records.entries) {
     if (primaryRendered.get(entry.slug) !== entry.status) throw new Error("Missing or status-mismatched subject entry: " + entry.title);
+  }
+  const publication = {
+    "northern-shore-storm-boards": ["settlements", "WORKING"],
+    "northern-shore-mutual-carry": ["peoples", "WORKING"],
+    "northern-river-two-marks-flood": ["history", "WORKING"],
+    "northern-river-reedstitchers": ["other-records", "WORKING", "lore/creatures"],
+    "western-ledgers-sable-march": ["peoples", "PROPOSAL", "living"],
+    "western-ledgers-amber-crown": ["peoples", "PROPOSAL", "living"],
+    "western-ledgers-stillwater-league": ["peoples", "PROPOSAL", "living"],
+    "western-ledgers-pass-ledger": ["peoples", "PROPOSAL", "living"],
+    "northern-river-witness-tiles": ["other-records", "PROPOSAL"]
+  };
+  for (const [id, [category, status, guide]] of Object.entries(publication)) {
+    const html = fs.readFileSync(path.join(siteDir, "lore", category, "index.html"), "utf8");
+    if (!html.includes(`id="${id}"`) || primaryRendered.get(id) !== status) {
+      throw new Error("Master lore publication mismatch: " + id);
+    }
+    if (guide && !fs.readFileSync(path.join(siteDir, guide, "index.html"), "utf8").includes(`href="/Osmerra/lore/${category}/#${id}"`)) {
+      throw new Error("Missing master lore guide link: " + id);
+    }
   }
   if (openRendered.size !== records.openQuestions.length) throw new Error("Open Questions count mismatch: expected " + records.openQuestions.length + ", found " + openRendered.size);
   for (const entry of records.openQuestions) {

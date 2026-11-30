@@ -181,7 +181,7 @@ These should also receive proper names eventually, but the present candidate evi
 - **Old Weighhouse** — a local ruin in the proposed scenario. A historical name may survive from its former function, but the current label does not establish the original name.
 - **Granite Spur** — a ridge. “Granite” is a geological claim and should not be retained as a local etymology until lithology is verified.
 - **Rainwood** — a forest. “Rain” implies a climate signal not yet established; the local name should wait for the regional climate and vegetation record.
-- **Tarn Vale / Tarn Valley** — one feature with stable ID `tarn-valley`. Keep the current editor label discrepancy visible for correction; do not create a second place. “Tarn” must not be treated as evidence of a permanent lake.
+- **Tarn Vale**: candidate editor label, stable ID `tarn-valley`. “Tarn” must not be treated as evidence of a permanent lake or a native etymology.
 
 The same restraint applies to the 17 road labels in the audit. Route names should be derived after their local naming communities and historical naming layers are better understood. They should not simply inherit the English labels by translation.
 

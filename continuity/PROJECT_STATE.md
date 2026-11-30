@@ -4,17 +4,17 @@
 
 ## Current working position
 
-The current Master World Bible contains **95 status-bearing entries**:
+The current Master World Bible contains **104 status-bearing entries**. See the [Master Lore Integration record](MASTER_LORE_INTEGRATION.md) for the current scope and open decisions.
 
 | Status | Count |
 |---|---:|
-| WORKING | 39 |
-| PROPOSAL | 27 |
+| WORKING | 43 |
+| PROPOSAL | 32 |
 | HYPOTHESIS | 6 |
 | OPEN | 20 |
 | CANON | 3 |
 | REJECTED | 0 |
-| **Total** | **95** |
+| **Total** | **104** |
 
 The three CANON entries are **Instinctive reference-form phenomenon**, **Magic: innate and learned forms**, and **Potential non-person magic bearers**. Formal entries require Status, Depends on, Reasoning, and Provenance. The validator and generated site archive are synchronized to this baseline.
 

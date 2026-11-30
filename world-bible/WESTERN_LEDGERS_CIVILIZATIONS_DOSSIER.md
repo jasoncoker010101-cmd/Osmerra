@@ -444,6 +444,8 @@ A negotiated settlement may establish:
 
 The agreement is called the **Three Charters** because it recognizes the distinct legal traditions of the three participants rather than replacing them with one uniform code.
 
+In the [Pass Ledger trial](Osmerra_World_Bible_Master.md#western-ledgers-pass-ledger), a grain load can reach a League store with a perfectly valid Crown dispatch measure and still leave the receiving clerk unable to assign liability for a shortfall. The carrier produces a March repair attestation, which proves work on the passage but not delivery. Rather than discard all three systems, the trial pays for the verified road work, compares dispatch and receipt measures, and hears the transfer witnesses before releasing the disputed balance. A Free Furrow witness can be heard without surrendering the village's independence. The parties can resume accepting one another's loads while still disputing the wider toll question. This episode remains a proposal without an assigned Atlas era.
+
 Its date, exact signatories, route coverage, final clauses, and long-term success remain OPEN. The event should be placed in the historical timeline only after the chronology is developed.
 
 ## 6.3 Diplomacy beyond commerce

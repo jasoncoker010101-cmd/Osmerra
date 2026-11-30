@@ -244,4 +244,3 @@ The next step is to identify where the established geography permits such commun
 6. Add neighboring communities where geographic and historical evidence permits.
 7. Build a dated timeline only after the relative sequence and evidence are stable.
 8. Link timeline entries to settlement IDs, political institutions, cultural records, and atlas snapshots.
-

@@ -2,6 +2,12 @@
 
 This log records repository-level changes made after the public GitHub repository was created. The master world bible retains the detailed worldbuilding change log through item 51.
 
+## Draft 2.4 — Master lore integration
+
+- Added four Working local entries for Northern Shore harbor procedure, mutual aid, relative flood history, and two related river-margin species.
+- Reconciled PR #17's eight Western Ledgers dossiers and indexed four Western proposals and one separate Northern River magic proposal. Preserved existing statuses and candidate atlas geometry and added status-qualified site links.
+- Recorded scope, conflicts resolved and outstanding decisions in the [Master Lore Integration record](../continuity/MASTER_LORE_INTEGRATION.md).
+
 ## 2026-11-28 — Initial GitHub setup
 
 - Verified repository: `jasoncoker010101-cmd/Osmerra`.

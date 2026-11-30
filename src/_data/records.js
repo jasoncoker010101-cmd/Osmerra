@@ -46,6 +46,11 @@ function categoryFor(rootTitle, title) {
     if (/port|harbor|dredging|road|navigation/.test(value)) return "settlements";
     return "atlas";
   }
+  if (root.startsWith("I.")) {
+    if (value === "northern shore storm boards") return "settlements";
+    if (value === "northern river two-marks flood") return "history";
+    if (value === "northern shore mutual carry" || value.startsWith("western ledgers ")) return "peoples";
+  }
   return "other-records";
 }
 

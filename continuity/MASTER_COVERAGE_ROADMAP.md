@@ -12,7 +12,7 @@ This is a coverage audit of the setting records, not a line-by-line audit of eve
 
 ### Current Master Bible status count
 
-The current Master Bible at the 29 November 2026 audit baseline contains **95 status-bearing entries**:
+The 29 November 2026 pre-integration audit baseline contained **95 status-bearing entries**:
 
 | Status | Entries |
 |---|---:|
@@ -24,7 +24,7 @@ The current Master Bible at the 29 November 2026 audit baseline contains **95 st
 | REJECTED | 0 |
 | **Total** | **95** |
 
-The three CANON entries are **Instinctive reference-form phenomenon**, **Magic: innate and learned forms**, and **Potential non-person magic bearers**. The repository validator is synchronized to the 95-entry baseline. The archive parser and dashboard derive their counts from the Master Bible.
+The three CANON entries are **Instinctive reference-form phenomenon**, **Magic: innate and learned forms**, and **Potential non-person magic bearers**. See [Project State](PROJECT_STATE.md) for current counts. The archive parser and dashboard derive their counts from the Master Bible.
 
 ### Coverage labels used below
 
@@ -50,7 +50,7 @@ Established or recorded:
 - The present-day documented map inventory establishes the Great Continent as one connected landmass; it does not establish that no other present-day major landmasses exist.
 - An ancient civilization existed before the later kingdoms, based on the recovered Owner decision record.
 - The older system existed, but its exact original nature is deliberately unknowable.
-- The Owner-established instinctive reference-form phenomenon is recorded as the sole CANON entry.
+- The Owner-established instinctive reference-form phenomenon was the first CANON entry; two Owner-established magic decisions now accompany it.
 
 Still open or unsupported:
 - Planetary size, gravity, rotation period and direction, axial orientation, orbit, latitude framework, moons, stars, and astronomical details.
@@ -349,7 +349,7 @@ Apply these to every domain:
 ## 4. Dependency-aware roadmap
 
 ### Phase 0 — Coverage and record integrity
-**Core coverage audit completed; maintenance remains active.** The validator and website are synchronized to the 95-entry Master Bible baseline. The repository README, Project State, and Change Log record this coverage framework; continue to update these records as major domains change. Preserve the six-status distinctions and the Owner's final veto.
+**Core coverage audit completed; maintenance remains active.** See [Project State](PROJECT_STATE.md) for the current validated baseline and [Master Lore Integration](MASTER_LORE_INTEGRATION.md) for the first bounded regional additions. Preserve the six-status distinctions and the Owner's final veto.
 
 ### Phase 1 — Physical-world constraint model
 

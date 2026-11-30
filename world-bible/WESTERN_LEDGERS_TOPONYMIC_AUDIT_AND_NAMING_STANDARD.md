@@ -93,7 +93,7 @@ A polity's everyday name, formal constitutional name, foreign name, and historic
 
 Do not force the three polities into parallel naming structures. Real political names are not required to have matching grammar or length.
 
-## 6. Audit of the 16 settlement-like atlas entries
+## 6. Audit of the 16 polity-assigned atlas sites
 
 All entries below are current candidate labels, not confirmed local endonyms. The audit distinguishes names that look like transparent English descriptions from names whose visible meaning is uncertain or potentially misleading.
 
@@ -147,11 +147,11 @@ The remaining six named entries are not all settlements. They require the same n
 | old-weighhouse | Old Weighhouse | Ruin | Functional English label. Its role as a produce-exchange platform is a local scenario proposal; “old” is relative and does not establish ancient-civilization age. |
 | granite-spur | Granite Spur | Ridge | English geological/landform compound. Granite and the spur morphology require geological and terrain verification. |
 | rainwood | Rainwood | Forest | English weather-plus-woodland compound. It implies a rainfall regime not yet established and must not be used to prove one. |
-| tarn-valley | Tarn Vale in the site list; “Tarn Valley” in one era note | Valley | Internal spelling inconsistency. “Tarn” implies a mountain lake, which is explicitly not established; “Vale” and “Valley” are competing editor forms. |
+| tarn-valley | Tarn Vale | Valley | Candidate editor label. “Tarn” must not be read as establishing a lake. |
 
 ### Immediate data consistency issue
 
-The site registry's display name is **Tarn Vale**, while an era note refers to **Tarn Valley**. This is a documentation inconsistency, not evidence for two places. Keep the stable ID `tarn-valley`; do not create a duplicate site. The display label should remain flagged OPEN until the intended form and its naming history are decided.
+Use the registry's candidate display name **Tarn Vale** in era references. Keep `tarn-valley` stable; do not create a duplicate site. Native forms and naming history remain unresolved.
 
 ## 8. Road and route-name audit
 

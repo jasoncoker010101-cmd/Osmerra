@@ -286,4 +286,3 @@ The following remain OPEN unless supported elsewhere in the Master Bible or by r
 - the relationship between the Western Ledgers and the ancient civilization.
 
 **Lead conclusion:** The Western Ledgers should be developed as a region of overlapping jurisdictions and practical relationships, not as three exhaustive cultural blocks. The most useful next additions are likely to be independent communities and specific cross-border agreements, but no particular community or agreement is established by this framework.
-

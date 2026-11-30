@@ -75,13 +75,13 @@ The current Living Atlas contains the following named sites. Their category and 
 | Old Weighhouse | Ruin | None assigned |
 | Granite Spur | Ridge | None assigned |
 | Rainwood | Forest | None assigned |
-| Tarn Valley | Valley | None assigned |
+| Tarn Vale | Valley | None assigned |
 
-These six entries must not be counted as part of one of the three polities without a documented change. Free Furrow is explicitly described as outside the charter scenario. White Post is beyond any assigned government in the current atlas. Old Weighhouse is a proposed local ruin and is not evidence of the ancient civilization. Granite Spur, Rainwood, and Tarn Valley are geographic features, not settlements.
+These six entries must not be counted as part of one of the three polities without a documented change. Free Furrow is explicitly independent in the scenario. White Post is beyond any assigned government in the current atlas. Old Weighhouse is a proposed local ruin and is not evidence of the ancient civilization. Granite Spur, Rainwood, and Tarn Vale are geographic features, not settlements.
 
 ## 3. Do not confuse site count with population
 
-A list of sixteen settlements across three proposed polities does not imply a small or large population by itself. The current inventory is a candidate site list, not a complete gazetteer.
+A list of sixteen polity-assigned sites, including a seasonal camp and a service outpost, does not imply a small or large population. The current inventory is a candidate site list, not a complete gazetteer.
 
 Missing settlement types may include:
 - unnamed farmsteads and dispersed households;
@@ -116,7 +116,7 @@ A basic historical accounting identity is:
 P_{t+1}=P_t+B_t-D_t+M^{in}_t-M^{out}_t
 ]
 
-where births, deaths, immigration, and emigration are period-specific quantities. This is an accounting framework, not a claim that the necessary records exist.
+where births, deaths, immigration, and emigration are period-specific quantities for fixed membership and boundaries. For changing jurisdictions, account separately for residents in territory or communities added or removed at the time of the change. Those residents change the polity total without necessarily migrating; count actual moves only once. This is an accounting framework, not a claim that the necessary records exist.
 
 Do not select a household size, birth rate, death rate, or migration rate simply to make a preferred total work. If these variables are unknown, report a range and its assumptions.
 
@@ -277,4 +277,3 @@ Do not add empty numeric fields to the public registry until estimates are actua
 5. Build low, middle, and high support scenarios with transparent assumptions.
 6. Reconcile the three population ranges and the regional total.
 7. Extend the same method to other regions rather than extrapolating Western Ledgers density across the continent.
-
