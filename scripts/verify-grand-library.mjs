@@ -174,7 +174,7 @@ for(const entry of Object.values(outdoorKeepsakes))assert(entry.point?.length===
 assert(new Set(outsideProfiles.map(p=>p.role)).size>=5);
 console.log("PASS: continuous exterior grade, original shell boundaries, garden/market zones, surface-specific steps, separated outdoor keepsakes, and outdoor role diversity.");
 const landingPage=read("lore/index.html");
-assert(landingPage.includes("/Osmerra/grand-library/"));
+assert(landingPage.includes("/grand-library/"));
 assert(route.includes('href="../index.html"'));
 assert.equal(library.sections.length,6);
 const allIds=new Set(), slots=new Set();

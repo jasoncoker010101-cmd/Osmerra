@@ -69,8 +69,8 @@ jobs:
           test -f _site/index.html
           test -s _site/assets/models/osmerra-terrain.glb
           test -s _site/assets/models/osmerra-terrain.blend
-          grep -q 'href="/Osmerra/assets/css/site.css"' _site/index.html
-          grep -q 'href="/Osmerra/lore/"' _site/index.html
+          grep -q 'href="/assets/css/site.css"' _site/index.html
+          grep -q 'href="/lore/"' _site/index.html
       - name: Upload GitHub Pages artifact
         if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa

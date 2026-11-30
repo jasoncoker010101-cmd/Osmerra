@@ -45,7 +45,7 @@ markdown.core.ruler.after("inline", "osmerra-exact-title-crosslinks", function (
           rebuilt.push(plain);
         }
         const open = new state.Token("link_open", "a", 1);
-        open.attrSet("href", "/Osmerra/lore/" + match.target.category + "/#" + match.target.slug);
+        open.attrSet("href", "/lore/" + match.target.category + "/#" + match.target.slug);
         open.attrSet("class", "entry-crosslink");
         const linkedText = new state.Token("text", "", 0);
         linkedText.content = match.target.title;
@@ -107,7 +107,7 @@ module.exports = function (eleventyConfig) {
     return JSON.stringify({ sections: catalogue.sections, books, discoveries: catalogue.discoveries, exhibit:catalogue.exhibit });
   });
   return {
-    pathPrefix: "/Osmerra/",
+    pathPrefix: "/",
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     templateFormats: ["njk", "md", "html"],
     markdownTemplateEngine: "njk",

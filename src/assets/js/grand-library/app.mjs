@@ -374,8 +374,8 @@ $("category").addEventListener("change",renderCatalogue);
 $("source-status").addEventListener("change",renderCatalogue);
 
 function sourcePath(href){
-  if(href.startsWith("/Osmerra/lore/")){
-    const [path,anchor]=href.slice(9).split("#");
+  if(href.startsWith("/lore/")){
+    const [path,anchor]=href.slice(6).split("#");
     return `../${path.replace(/\/?$/,"/")}index.html${anchor?"#"+anchor:""}`;
   }
   return href;

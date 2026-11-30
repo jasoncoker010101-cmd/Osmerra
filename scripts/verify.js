@@ -135,7 +135,7 @@ function validateMaster() {
 
 function checkGeneratedLinks() {
   const siteDir = path.resolve(__dirname, "..", "_site");
-  const basePath = "/Osmerra/";
+  const basePath = "/";
   if (!fs.existsSync(siteDir)) throw new Error("_site/ does not exist. Run the build first.");
 
   function collectHtml(directory) {
@@ -270,7 +270,7 @@ function checkGeneratedEntries() {
     if (!html.includes(`id="${id}"`) || primaryRendered.get(id) !== status) {
       throw new Error("Master lore publication mismatch: " + id);
     }
-    if (guide && !fs.readFileSync(path.join(siteDir, guide, "index.html"), "utf8").includes(`href="/Osmerra/lore/${category}/#${id}"`)) {
+    if (guide && !fs.readFileSync(path.join(siteDir, guide, "index.html"), "utf8").includes(`href="/lore/${category}/#${id}"`)) {
       throw new Error("Missing master lore guide link: " + id);
     }
   }
@@ -292,8 +292,8 @@ function checkGeneratedEntries() {
       const parts = href.split("#");
       const fragment = parts[1] || "";
       const targetPath = parts[0];
-      if (!fragment || !targetPath.startsWith("/Osmerra/")) throw new Error("Invalid generated title cross-link: " + href);
-      const relative = targetPath.slice("/Osmerra/".length);
+      if (!fragment || !targetPath.startsWith("/")) throw new Error("Invalid generated title cross-link: " + href);
+      const relative = targetPath.slice("/".length);
       let targetFile = path.join(siteDir, relative);
       if (targetPath.endsWith("/")) targetFile = path.join(targetFile, "index.html");
       if (!path.extname(targetFile)) targetFile = path.join(targetFile, "index.html");
