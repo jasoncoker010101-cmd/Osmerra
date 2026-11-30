@@ -10,6 +10,30 @@ import {DEFAULT_CONTROLLER_BINDINGS,shapeStick,createControllerInput} from "../s
 import {fence,ground,inVestibule,isOutside,outdoorStep,outdoorZone,surfaceAt} from "../src/assets/js/grand-library/grounds-plan.mjs";
 import {outdoorKeepsakes} from "../src/assets/js/grand-library/grounds-stories.mjs";
 import {outsideProfiles} from "../src/assets/js/grand-library/grounds-life.mjs";
+import {makeFace} from "../src/assets/js/grand-library/character-detail.mjs";
+import {dogRoute,wildlife} from "../src/assets/js/grand-library/grounds-wildlife.mjs";
+import * as T from "three";
+
+const head=new T.Group(), face=makeFace(head,{id:"test-courier",skin:"#b57751",hair:"#382c26",style:"braid"});
+const steps=(seconds,cb)=>{for(let i=0;i<seconds*60;i++)cb(1/60,i/60);};
+steps(1,(dt,t)=>face.update(dt,t,{dist:1.5,engaged:true,talking:true,quality:"high"}));
+assert(face.state()[0]>.45&&face.state()[1]>.4&&face.state()[2]>.18,"conversation drives distinct smile, brows, and jaw");
+steps(1,(dt,t)=>face.update(dt,t,{dist:1.5,reading:true,reduce:true,quality:"low"}));
+assert(face.state()[2]<.01&&face.state()[3]===1,"reduced motion stops frequent blinks and settles the speech pose");
+const animalScene=new T.Group(), noOp=()=>{}, mkGroup=(x,y,z,ry=0,parent=animalScene)=>{
+  const g=new T.Group();g.position.set(x,y,z);g.rotation.y=ry;parent.add(g);return g;
+};
+const wild=wildlife({group:mkGroup,cyl:noOp,orb:noOp,put:noOp},{m:()=>null},{add:()=>({}),blocked:()=>false});
+const visitor={x:0,z:21};
+wild.call();
+steps(1,(dt,t)=>wild.step(dt,t,visitor,"walk",false,.4,"high"));
+assert.equal(wild.state().dog[4],1,"calling schedules exactly one initial bark");
+assert(wild.state().dog[5]>0,"dog acknowledges the visitor");
+steps(35,(dt,t)=>wild.step(dt,t+1,visitor,"walk",false,.4,"high"));
+assert(wild.state().dog[3]>23&&wild.state().dog[4]>=3,"dog resumes its route and barks at the alert stop");
+assert(dogRoute.every(([x,z])=>isOutside(x,z)&&outdoorStep(x,z,ground(x,z),[])!==null));
+wild.step(1/60,37,visitor,"walk",true,.4,"low");
+assert.deepEqual(wild.state().wildlife,[0,0],"reduced motion skips ambient flying decorations");
 
 const require=createRequire(import.meta.url);
 const {entries}=require("../src/_data/records.js");

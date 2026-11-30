@@ -1,6 +1,7 @@
 import * as T from "three";
 import {damp} from "./animation.mjs";
 import {ground} from "./grounds-plan.mjs";
+import {makeFace,costume} from "./character-detail.mjs";
 const TAU=Math.PI*2;
 const profiles=[
   {id:"gardener",title:"The gardener",role:"water",color:"#66794e",hair:"#735648",skin:"#b57751",size:.98,
@@ -38,7 +39,7 @@ export function populate(root,B,M,{add,solid,blocked}){
   for(const [idx,d] of profiles.entries()){
     const [x,z,wait]=d.route[0],g=group(x,ground(x,z),z,d.face??0),s=d.size;
     g.scale.setScalar(s);
-    const coat=M.m(d.color),hair=M.m(d.hair),skin=M.m(d.skin),trousers=M.m(idx%2?"#54473e":"#414a46");
+    const coat=M.m(d.color),skin=M.m(d.skin),trousers=M.m(idx%2?"#54473e":"#414a46");
     const hips=group(0,.75,0,0,g),torso=group(0,.22,0,0,hips),head=group(0,.44,.005,0,torso);
     const ell=(mat,x,y,z,w,h,l,parent)=>orb(mat,x,y,z,w,h,l,0,0,0,{parent});
     ell(coat,0,.13,0,.46,.54,.32,torso);ell(coat,0,-.14,0,.47,.39,.36,torso);
@@ -46,15 +47,10 @@ export function populate(root,B,M,{add,solid,blocked}){
     box(M.brass,.021,-.148,.17,.064,.055,.024,0,0,0,{parent:torso});
     const tail=group(0,-.08,-.115,0,hips);
     box(coat,0,-.065,-.025,.34,.22,.072,0,0,0,{parent:tail});
-    ell(skin,0,.075,.01,.25,.315,.238,head);ell(hair,0,.177,-.023,.27,.17,.26,head);
-    ell(hair,0,.082,-.091,.255,.21,.107,head);ell(skin,0,.057,.124,.051,.068,.051,head);
-    for(const side of [-1,1]){
-      ell(skin,side*.119,.055,-.015,.045,.066,.051,head);ell(M.dark,side*.053,.101,.109,.023,.011,.013,head);
-    }
-    if(idx%3===0){
-      const opt={parent:head};cyl(M.wood,0,.179,0,.46,.032,.40,0,0,0,opt);cyl(coat,0,.243,0,.28,.123,.25,0,0,0,opt);
-    }else if(idx%3===1)ell(hair,0,.163,-.154,.139,.140,.125,head);
-    else ell(hair,0,-.035,.078,.181,.10,.13,head);
+    const style=["cap","braid","crop","bun","wrap","beard","braid","crop","cap"][idx];
+    const face=makeFace(head,{...d,index:idx+5,style});
+    costume(torso,{tone:d.color,variant:idx+5});
+    torso.scale.x=[1.12,.87,.96,1.03,.89,1.16,.90,1.14,1.05][idx];
     const arms=[],legs=[];
     for(const side of [-1,1]){
       const shoulder=group(side*.208,.25,0,0,torso),elbow=group(0,-.245,0,0,shoulder);
@@ -80,7 +76,7 @@ export function populate(root,B,M,{add,solid,blocked}){
     }
     const item=add(d.id,"townNpc",d.title,0,1.18,0,.73,1.46,.68,0,g);
     item.action="Speak";item.text=d.quote;item.reply=d.answer;item.repeat="Anything else?";item.actor=d.id;
-    cast.set(d.id,{d,g,hips,torso,head,tail,arms,legs,item,idx,index:d.route.length===1?0:1,wait,dist:idx*.13,v:0,sit:d.role==="read"?1:0,notice:0,cool:0});
+    cast.set(d.id,{d,g,hips,torso,head,tail,arms,legs,face,item,idx,index:d.route.length===1?0:1,wait,dist:idx*.13,v:0,sit:d.role==="read"?1:0,notice:0,cool:0,speech:0});
   }
   // An anvil and a shallow work table give the hammering routine a physical target.
   const sx=24.7,sz=60.55,sy=ground(sx,sz);
@@ -135,6 +131,11 @@ export function populate(root,B,M,{add,solid,blocked}){
       const headTarget=dist<3.45&&Math.abs(angle(g.rotation.y,playerYaw))<1.6?T.MathUtils.clamp(angle(g.rotation.y,playerYaw),-.70,.70):idle*.22;
       a.head.rotation.y=damp(a.head.rotation.y,headTarget,6,dt);
       a.head.rotation.x=(d.role==="read"?.30:0)+breath*.034;
+      a.speech=Math.max(0,a.speech-dt);
+      const chatting=d.role==="social"&&a.wait>0&&Math.sin(t*1.14+idx*Math.PI)>.65;
+      a.face.update(dt,t,{dist,engaged:dist<3.1&&Math.abs(angle(g.rotation.y,playerYaw))<1.45||chatting,
+        talking:mode==="paused"?a.speech>0:chatting,effort:d.role==="smith"&&a.wait>0?.66:0,
+        reading:d.role==="read"&&dist>2.2,glance:headTarget*.85,reduce,quality});
       a.tail.rotation.x=-.18-v*.12+Math.sin(t*5+idx)*wind*.13*(reduce?0:1);
       a.tail.rotation.z=Math.sin(t*3.1+idx)*wind*.13*(reduce?0:1);
       for(const [j,leg] of a.legs.entries()){
@@ -163,5 +164,7 @@ export function populate(root,B,M,{add,solid,blocked}){
       }
     }
   }
-  return {cast,step,blocked:(x,z,y)=>y<1.5&&[...cast.values()].some(a=>Math.hypot(x-a.g.position.x,z-a.g.position.z)<.53)};
+  return {cast,step,speak(id){const a=cast.get(id);if(a)a.speech=2.35;},
+    occupied:(x,z,r)=>[...cast.values()].some(a=>Math.hypot(x-a.g.position.x,z-a.g.position.z)<r),
+    blocked:(x,z,y)=>y<1.5&&[...cast.values()].some(a=>Math.hypot(x-a.g.position.x,z-a.g.position.z)<.53)};
 }

@@ -16,6 +16,7 @@ export function createAmbience(ctx){
   };
   channel("wind",480,"lowpass",.34,true);channel("water",1350,"bandpass",.39,true);
   channel("market",285,"bandpass",.38,true);channel("birds",0,"lowpass",.34,false);channel("forge",0,"lowpass",.43,false);
+  channel("dog",0,"lowpass",.68,false);
   for(const hz of [110,164.81,220,261.63]){
     const sine=ctx.createOscillator(),amp=ctx.createGain(),lfo=ctx.createOscillator(),w=ctx.createGain();
     sine.type="sine";sine.frequency.value=hz;amp.gain.value=.013;lfo.frequency.value=.055+Math.random()*.08;w.gain.value=.009;
@@ -28,15 +29,25 @@ export function createAmbience(ctx){
     g.gain.exponentialRampToValueAtTime(.0001,at+duration);
     o.connect(g).connect(output);o.start(at);o.stop(at+duration+.02);
   }
+  function bark(output,at){
+    const n=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),burst=ctx.createGain(),hz=177+Math.random()*39;
+    n.buffer=noise;filter.type="bandpass";filter.Q.value=.81;
+    filter.frequency.setValueAtTime(1100,at);filter.frequency.exponentialRampToValueAtTime(610,at+.16);
+    burst.gain.setValueAtTime(.001,at);burst.gain.linearRampToValueAtTime(.52,at+.024);
+    burst.gain.exponentialRampToValueAtTime(.001,at+.18);
+    n.connect(filter).connect(burst).connect(output);n.start(at,Math.random()*3.7,.19);
+    note(output,at,hz*1.13,hz*.66,.16,.17,"sawtooth");
+  }
   function mix(emitters,mode,prefs){
     const at=ctx.currentTime,active=prefs.sound&&mode!=="intro";
     master.gain.setTargetAtTime(active?prefs.master:0,at,.15);
     world.gain.setTargetAtTime(prefs.environment*(mode==="paused"?.24:1),at,.18);
     music.gain.setTargetAtTime(prefs.music,at,.35);
     for(const [id,c] of Object.entries(channels)){
-      const [weight,pan]=emitters[id]??[0,0];
-      c.dry.gain.setTargetAtTime(c.amp*weight,at,.22);
+      const [weight,pan,serial]=emitters[id]??[0,0];
+      c.dry.gain.setTargetAtTime(c.amp*weight,at,id==="dog"?.035:.22);
       c.pan.pan?.setTargetAtTime(pan,at,.21);
+      if(id==="dog"&&serial!==undefined&&serial!==c.last){c.last=serial;if(active&&weight>.03)bark(c.dry,at);}
       if(active&&weight>.035&&c.next<at){
         if(id==="birds"){
           const base=1550+Math.random()*850;

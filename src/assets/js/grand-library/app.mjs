@@ -474,7 +474,7 @@ function onInteract(item){
   if(item.type==="book"){if(guide===item.id){guide=null;updateGuide();}beginReading(data.books.find(b=>b.id===item.id),true);}
   if(item.type==="map"||item.type==="globe"){if(item.type==="globe")world.examine("globe");visitor.map(item.type);}
   if(item.type==="catalogue"){renderCatalogue();show("catalogue");}
-  if(item.type==="npc")visitor.speak(item.id);
+  if(item.type==="npc"){world.examine("npc",item);visitor.speak(item.id);}
   if(item.type==="drawer"){
     if(world.examine("drawer",item)===false){$("target-label").textContent="Step back to clear the drawer.";return;}
     if(item.open)visitor.discover(item.id);else aimed(item);
@@ -491,6 +491,8 @@ function onInteract(item){
     sound("gate");aimed(item);
   }
   if(item.type==="gardenSeat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.outdoors(item);}
+  if(item.type==="townNpc")world.examine("townNpc",item);
+  if(item.type==="dog")world.examine("dog",item);
   if(["inspect","townNpc","outdoorSecret"].includes(item.type))visitor.outdoors(item);
 }
 function unavailable(){

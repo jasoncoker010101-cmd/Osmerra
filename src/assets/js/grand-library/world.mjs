@@ -279,7 +279,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     if(isWalking()){
       // Update moving targets before casting; static transforms are set by the render pass.
       effects.doors.forEach(d=>d.updateMatrixWorld());
-      if(grounds.root.visible)for(const item of grounds.targets)if(item.type==="townNpc")item.target.updateWorldMatrix(true,false);
+      if(grounds.root.visible)for(const item of grounds.targets)if(item.type==="townNpc"||item.type==="dog")item.target.updateWorldMatrix(true,false);
       aimAt();
       const next=isOutside(p.x,p.z)?outdoorZone(p.x,p.z):p.y>4&&p.x>15.8&&p.z>7.3?"The Quiet Landing":archiveZone(p.x,p.y,p.z)?"The Unanswered Archive":zoneAt(p.x,p.y,p.z);
       if(next!==zone){zone=next;onZone(zone,p);}
@@ -311,6 +311,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
         caseAngle:f(held.spine.rotation.y),progress:bookMotion?f(Math.min(1,bookMotion.elapsed/bookMotion.duration)):1}:null,
       volumes:volumes.size,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,
       actors:Object.fromEntries([...life.agents].map(([id,a])=>[id,[f(a.g.position.x),f(a.g.position.z),f(a.distance)]])),
+      indoorFaces:Object.fromEntries([...life.agents].map(([id,a])=>[id,a.face.state().map(f)])),
       drawers:effects.links.filter(i=>i.type==="drawer").map(i=>[i.id,i.open]),lamp:effects.links.find(i=>i.type==="lamp").on,seated:!!seat,
       screen:f(life.screen.position.y),orb:f(effects.orb.rotation.y),lampLevel:f(life.light.intensity),controller:controller.status(),...grounds.state(),
       home:held?false:[...volumes.values()].every(b=>b.group.position.equals(b.home))};
@@ -322,6 +323,9 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     sit(item){seat=item.pose;seatBlend=0;setMode("seated");if(item.type==="seat")life.desk(true);},
     stand(){life.desk(false);setMode("walk");},
     examine(type,item){
+      if(type==="npc")life.speak(item.id);
+      if(type==="townNpc")grounds.speak(item.id);
+      if(type==="dog")grounds.callDog();
       if(type==="globe")orbGoal+=Math.PI*.62;
       if(type==="drawer"){if(!item.clear(p))return false;item.open=!item.open;}
       if(type==="lamp")item.on=!item.on;

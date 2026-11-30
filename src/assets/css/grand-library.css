@@ -51,6 +51,7 @@ button.quiet{background:transparent;border:0;padding:0;text-decoration:underline
 .entry-actions .primary{font-size:var(--sm);letter-spacing:.09em;text-transform:uppercase;min-height:54px;padding:0 21px}
 .entry-actions .primary span{margin-inline-start:18px}
 .entry-actions a{font-size:var(--sm);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.entry-secondary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
 #load-status{margin-top:15px;font-size:var(--sm);color:var(--muted)}
 .entry-footer{display:flex;justify-content:space-between;gap:.5rem;padding-top:.62rem;align-items:center;border-top:1px solid var(--line);font:600 var(--xs)/1.2 var(--font);letter-spacing:.13em;color:var(--gold)}
 #hud{pointer-events:none}

@@ -1,5 +1,7 @@
 # Osmerra release checks
 
+- Garden wildlife and character expressions: leave the library by the south doors, find the dog and move your aim down to “Call the dog”. It should slow, turn toward you, wag, and bark nearby when sound is enabled. Give it room and watch it resume its route, lower its nose at a stop, and run with a four-legged gait. Check for butterflies by the beds and birds overhead. Speak to a staff member and a town resident; nearby eyes and brows should react, and mouths should animate behind the dialogue panel without moving the player. Reduce motion should quiet decorative flight and idle movements without disabling navigation or a dog interaction.
+
 - Home: open Map Room and the Lore Library; the landing plate must be identified as candidate geometry.
 - World Overview: follow the geography glossary and source entry links. Records: open the Bible, registers, audit, and status index. Check the custom 404 keeps an exit.
 - Lore Library: browse every subject, use a status filter, open a record and follow a Bible cross-reference. Check development guides label gaps and link to exact source passages.

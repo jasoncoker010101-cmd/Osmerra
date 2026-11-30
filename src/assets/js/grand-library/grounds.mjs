@@ -5,6 +5,7 @@ import {garden} from "./grounds-garden.mjs";
 import {town} from "./grounds-town.mjs";
 import {vegetation} from "./grounds-vegetation.mjs";
 import {populate} from "./grounds-life.mjs";
+import {wildlife} from "./grounds-wildlife.mjs";
 import {damp} from "./animation.mjs";
 
 export function buildGrounds(scene){
@@ -25,6 +26,7 @@ export function buildGrounds(scene){
   const leaves=[...gates,...doors];
   const sweep=(x,z)=>leaves.some(g=>g.blocked(x,z));
   const population=populate(root,B,M,{add,solid,blocked:(x,z,y,r)=>near(x,z,y,r)||sweep(x,z)});
+  const animals=wildlife(B,M,{add,blocked:(x,z)=>near(x,z,ground(x,z),.23)||sweep(x,z)||population.occupied(x,z,.52)});
 
   // Exterior-only ashlar, buttresses and portico join the original shell; no duplicate doorway.
   const {box,cyl}=B;
@@ -106,6 +108,7 @@ export function buildGrounds(scene){
       gust=reduced?0:.35+.16*Math.sin(t*.43)+.41*Math.pow(.5+.5*Math.sin(t*.154+.4),9);
       for(const move of movers)move(dt,t,gust,reduced,p,dir);
       population.step(dt,t,p,mode,reduced,gust,prefs.quality);
+      animals.step(dt,t,p,mode,reduced,gust,prefs.quality);
       for(const mesh of B.detail){
         distance.copy(mesh.boundingSphere.center);distance.y=0;
         mesh.visible=Math.hypot(distance.x-p.x,distance.z-p.z)<(prefs.quality==="low"?31:prefs.quality==="medium"?49:68)+mesh.boundingSphere.radius;
@@ -123,15 +126,18 @@ export function buildGrounds(scene){
         const pan=Math.sin(az+yaw)*Math.min(1,d/5);
         if(!emitters[id]||emitters[id][0]<weight)emitters[id]=[weight,pan];
       }
+      const [dx,dz,serial,bark]=animals.sound(),range=Math.hypot(dx-x,dz-z),az=Math.atan2(dx-x,dz-z);
+      if(bark>0&&range<23)emitters.dog=[(1-range/23)**1.75*(sheltered?.17:1),Math.sin(az+yaw)*Math.min(1,range/5),serial];
     }
     return emitters;
   }
-  return {targets,colliders,root,quality,step,audioAt,
+  return {targets,colliders,root,quality,step,audioAt,speak:population.speak,callDog:animals.call,
     gateBlocked:sweep,
     move(x,z,y){const floor=outdoorStep(x,z,y,colliders);return floor===null||sweep(x,z)||population.blocked(x,z,floor)?null:floor;},
     reset(){for(const g of leaves)g.item.open=false;},
     state(){const f=n=>Math.round(n*1000)/1000;
       return {wind:f(gust),openings:Object.fromEntries(leaves.map(g=>[g.item.id,[g.item.open,f(g.angle())]])),
+        ...animals.state(),outdoorFaces:Object.fromEntries([...population.cast].map(([id,a])=>[id,a.face.state().map(f)])),
         outdoorActors:Object.fromEntries([...population.cast].map(([id,a])=>[id,[f(a.g.position.x),f(a.g.position.z),f(a.dist),f(a.g.rotation.y)]]))};}
   };
 }
