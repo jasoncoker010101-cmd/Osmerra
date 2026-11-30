@@ -37,6 +37,8 @@ The Owner has delegated broad decision authority to the Lead Worldbuilder. The L
 
 Do not reopen settled decisions unless a clear contradiction or new constraint requires it.
 
+**Owner-established bestiary documentation rule:** Individual transformation chains are optional bestiary content. Include one only when a creature genuinely undergoes that individual transformation in the setting. Keep individual transformation separate from biological phylogeny across generations. This is a documentation rule, not a universal world-evolution mechanic; it does not establish that any creature transforms. Provenance: Owner decision, 28 November 2026.
+
 As of the current reconciled Draft 2.4 record, all 93 status-bearing entries have a Provenance field. If a future legacy entry is found without Provenance and no traceable origin is available, use exactly “Legacy entry; origin not recorded”; do not infer an origin. Every new or materially revised substantive entry must include Status, Depends on, Reasoning, and Provenance.
 
 Distinguish physical possibility from practical, commercial, or political importance.
@@ -53,11 +55,11 @@ Exact geometry may remain OPEN even when the broader arrangement is WORKING.
 
 **Depends on:** Earlier worldbuilding records.
 
-**Reasoning:** The available continuity notes establish that Osmerra has a shattered ancient civilization, but the full cosmological account, cause of the collapse, portal origins, and detailed historical sequence must be restored before this section can be considered complete.
+**Reasoning:** A legacy account describes an ancient civilization as “shattered.” The meaning, extent, and cause of any event implied by that term are not established. The full cosmological account, ancient history, portal origins, and detailed historical sequence remain incomplete.
 
 **Provenance:** Legacy entry; origin not recorded; Confirmed in an earlier session (per summary), source not checked.
 
-Known from the recovered story brief: Osmerra is one world with multiple landmasses, regions, and cultures. “One world” identifies Osmerra as a single world; it does not mean that Earth is part of Osmerra, that all land is physically joined, or that the portals are ordinary geographical connections. Earth and Osmerra are separate worlds connected by portals of unknown origin. This broad world premise does not settle the present-day count of major landmasses in the current map inventory; the Great Continent remains the only present-day major landmass established in the documented map record, and additional present-day major landmasses remain undocumented. An ancient civilization was shattered long ago, but the cause remains undecided. Regions preserved divergent traditions with a shared historical descent from one older system. This does not establish that the older system belonged to the ancient civilization, that the civilization created it, or that the shattering caused the traditions to diverge. Those relationships remain unresolved. The recovered tradition labels include magic, martial arts/murim, and cultivation; related practices and structures include dungeon/hunter practices and RPG-like structures. Creature and monster evolution is a phenomenon/system to document separately, not automatically a learned regional tradition. These categories are descriptive labels in this record; they are not established as the names inhabitants use for themselves. The traditions' shared historical ancestry is established, but the extent to which their present-day mechanisms, resources, or power sources remain common—or have diverged—remains unresolved. The fantasy game Shoma played on Earth for ten years contains distorted fragments of Osmerra's real history. The game-to-world connection and how those fragments entered the game remain unexplained. Shoma knows the game's version, not the actual world, and its representations must not be treated as a reliable atlas or complete historical record. Do not invent the missing explanations.
+Known from the recovered story brief: Osmerra is one world with multiple landmasses, regions, and cultures. “One world” identifies Osmerra as a single world; it does not mean that Earth is part of Osmerra, that all land is physically joined, or that the portals are ordinary geographical connections. Earth and Osmerra are separate worlds connected by portals of unknown origin. This broad world premise does not settle the present-day count of major landmasses in the current map inventory; the Great Continent remains the only present-day major landmass established in the documented map record, and additional present-day major landmasses remain undocumented. An ancient civilization existed before the later kingdoms. A legacy account describes it as “shattered,” but the meaning, extent, and any cause implied by that term remain unresolved. Regions preserved divergent traditions with a shared historical descent from one older system. This does not establish that the older system belonged to the ancient civilization, that the civilization created it, or that the shattering caused the traditions to diverge. Those relationships remain unresolved. The recovered tradition labels include magic, martial arts/murim, and cultivation; related practices and structures include dungeon/hunter practices and RPG-like structures. Creature and monster evolution is a phenomenon/system to document separately, not automatically a learned regional tradition. These categories are descriptive labels in this record; they are not established as the names inhabitants use for themselves. The traditions' shared historical ancestry is established, but the extent to which their present-day mechanisms, resources, or power sources remain common—or have diverged—remains unresolved. The fantasy game Shoma played on Earth for ten years contains distorted fragments of Osmerra's real history. The game-to-world connection and how those fragments entered the game remain unexplained. Shoma knows the game's version, not the actual world, and its representations must not be treated as a reliable atlas or complete historical record. Do not invent the missing explanations.
 
 The Owner's recovered decision record includes the shorthand "Before kingdoms: ancient." The Lead has additionally recovered the context of the original multiple-choice question: the options contrasted an ancient civilization before kingdoms with alternative historical arrangements, and the Owner selected "ancient." The option wording was Lead-authored; the selection is Owner-confirmed as reported by the Lead, while the original conversation has not been independently checked by the Second Worldbuilder. In that question's context, the selection supports an ancient civilization in the pre-kingdom period. It does not establish the civilization's fate, disappearance, destruction, or survival.
 
@@ -69,7 +71,7 @@ The relationship between the legacy civilization account and any geographical tr
 
 **Evidence and recovery classification:**
 
-The entry's Reasoning states that the full cosmological account, collapse cause, portal origins, and detailed historical sequence must be restored before the section is complete. These are recovery targets, not automatically deliberate in-world mysteries.
+The entry's Reasoning identifies the full cosmological account, the meaning and implications of the legacy term “shattered,” portal origins, and detailed historical sequence as incomplete. These are recovery targets, not automatically deliberate in-world mysteries.
 
 A recoverable documentation gap means earlier records may contain information that has not yet been restored. It does not guarantee that the information has already been found.
 
@@ -87,7 +89,7 @@ The ancient civilization's location, extent, political organization, population,
 
 **Depends on:** Present-day geographical evidence; ancient history; paired-map reconstruction.
 
-**Reasoning:** The earlier and present maps represent the same world at different historical points. The Lead-reported context of the Owner's multiple-choice selection establishes that "mostly" selected the Lead-authored option "Mostly joined, with some islands or smaller separate lands." The option wording was authored by the Lead; the Owner's selection confirms that arrangement as the chosen constraint, subject to the original conversation not yet being independently checked by the Second Worldbuilder. This is a world-level constraint only; it does not establish the number, size, placement, coastlines, or connections of those separate lands.
+**Reasoning:** The earlier and present maps represent the same world at different historical points, and the broad earlier land arrangement is Owner-established: mostly joined, with some islands or smaller separate lands. This entry remains OPEN for the exact spatial realization, number, size, placement, coastline, and correspondence of those lands, not for the broad relationship itself. The Lead-reported context of the Owner's multiple-choice selection establishes that "mostly" selected the Lead-authored option "Mostly joined, with some islands or smaller separate lands." The option wording was authored by the Lead; the Owner's selection confirms that arrangement as the chosen constraint, subject to the original conversation not yet being independently checked by the Second Worldbuilder. This is a world-level constraint only; it does not establish the number, size, placement, coastlines, or connections of those separate lands.
 
 The present-day map provides reference areas for investigation, not proof that the same geographical features existed there in the earlier period. Reference areas, historical features, and geographical connections must be recorded separately.
 
@@ -119,7 +121,7 @@ The surrounding explanations in this entry are paraphrases. The earlier assistan
 
 **Depends on:** Earlier magic, creature, and evolution-system notes.
 
-**Reasoning:** The existence of magic, martial arts/murim, and cultivation as named tradition categories is established in the recovered brief. Dungeon/hunter practices and RPG-like structures are also part of the setting's recovered descriptive framework, but should not be collapsed into the same category as the three named traditions. Whether those traditions are learned disciplines, innate capabilities, or mixed forms has not yet been established. Creature evolution is documented separately as a creature/system phenomenon. The labels “murim,” “cultivation/xianxia,” “dungeon/hunter,” and “RPG-like” are descriptive shorthand in this Bible unless an in-world name is independently established.
+**Reasoning:** The existence of magic, martial arts/murim, and cultivation as named tradition categories is established in the recovered brief. Dungeon/hunter practices and RPG-like structures are also part of the setting's recovered descriptive framework, but should not be collapsed into the same category as the three named traditions. Magic is both learned and innate; see the separate CANON entry below. This does not establish how those routes relate within any individual or practice. Whether martial arts/murim and cultivation are learned disciplines, innate capabilities, or mixed forms remains OPEN. Creature evolution is documented separately as a creature/system phenomenon. The labels “murim,” “cultivation/xianxia,” “dungeon/hunter,” and “RPG-like” are descriptive shorthand in this Bible unless an in-world name is independently established.
 
 **Provenance:** Recovered story brief and prior-session continuity summaries; the original source wording has not been independently checked in this repository audit.
 
@@ -130,6 +132,17 @@ Not all inhabitants perceive or use a literal game interface. “RPG-like” doe
 **Shoma-specific creature-evolution record:** The recovered Shoma story brief describes creature evolution through power-linked commands; Shoma's command is “EVOLVE.” At level 10, his skeleton form reaches a branching evolution choice; further choices become available later, and a hidden branch leads toward the Demon King path. This is a fact about Shoma's described evolution, not a universal rule for all skeletons, monsters, humans, or creatures. Do not invent the other branches, the full level schedule, the command-selection rules, or the system's creator. A copy of Shoma's maxed Demon King character exists with the same name and powers, but it is not Shoma. Its creator, nature, sentience, and purpose are unknown; it is encountered as the evolution process begins. Neither the copy nor the hidden path establishes that Shoma will become the Demon King, is destined to follow that path, or has any necessary connection to the copy.
 
 **Epistemic boundary and historical-evidence method:** The older system is a known historical antecedent whose exact original nature is unknowable by deliberate setting design. Do not investigate or propose its original ontology, function, mechanism, access conditions, users, limits, or internal plurality as if these were recoverable questions. Do not explain why it is unknowable through a curse, catastrophe, lost archive, memory failure, or other in-world mechanism. Its unknowability is not itself a supernatural rule. The statement that its existence is known is an authorial/Owner-established fact; it does not establish that inhabitants generally know it existed, agree about its existence, or possess reliable knowledge of its history. The identity and extent of in-world knowledge remain unestablished.
+
+
+Investigate only bounded historical claims about the three descendant traditions and their relationship to one another. Separate: (1) Owner-established setting facts; (2) directly observed or documented in-world evidence, with observer, place, date/period, and source where available; (3) attributed in-world interpretations, including myths, religious explanations, folk accounts, and scholarly theories; and (4) Lead inference or proposal. A claim that a tradition currently has a particular practice or effect does not by itself establish that the older system had that feature or caused it. Similarities between descendant traditions may be documented descriptively, but the explanation for a particular similarity—inheritance through descent, later borrowing, convergence, or another process—must remain qualified unless supported. Shared descent is established at the broad level; it does not establish a simple family tree, equal proximity to the antecedent, or a common present-day mechanism. Do not assume that each tradition already has a distinct, established origin story; those accounts may be developed as attributed in-world beliefs when appropriate.
+
+**Documentation rule for further development:** For each proposed or recovered tradition/system, distinguish (1) an objective in-world rule, (2) an in-world belief or interpretation, (3) a game depiction, and (4) a Lead inference or proposal. Record whether the item is a learned discipline, innate capability, creature phenomenon, institution/practice, or interface/representation. Record region and users only when established. Mark source, costs, limits, compatibility with other systems, and historical divergence OPEN unless supported. Do not place traditions on either map period without evidence. Keep Shoma's specific evolution rules in the separate creature-evolution record rather than generalizing them into magic, martial arts, or cultivation.
+
+Before finalizing geography, climate, ecology, settlement routes, or trade assumptions that could depend on these systems, establish the minimum rules that determine whether portals, dungeons, creatures, or spiritual energy affect physical geography, climate, travel, resource distribution, or regional hazards. Do not assume that any such effect exists, and do not assume that none exists, until the relevant rules are recovered or deliberately established. The cause of the ancient civilization's shattering, the origins of the older system, the origins and rules of portals, the relationship between Earth's game and Osmerra, the creator of the evolution system, and the creator/nature/purpose of the Demon King copy remain unresolved.
+
+**Research companions:** The evidence-led present-day magic research method is maintained in [MAGIC_FOUNDATIONS_RESEARCH.md](https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/MAGIC_FOUNDATIONS_RESEARCH.md). The evolutionary ecology, creature-development method, and naturalist bestiary record standard are maintained in [CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md](https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md). These companion documents guide research and documentation; they do not establish unapproved magic mechanics or creature facts.
+
+**Provenance:** Legacy entry; origin not recorded; Confirmed in an earlier session (per summary), source not checked.
 
 ### Instinctive reference-form phenomenon
 
@@ -145,15 +158,26 @@ Do not explain the blank through memory manipulation, a curse, supernatural infl
 
 **Provenance:** Confirmed in current session; Owner clarification (2026-11-28).
 
-Investigate only bounded historical claims about the three descendant traditions and their relationship to one another. Separate: (1) Owner-established setting facts; (2) directly observed or documented in-world evidence, with observer, place, date/period, and source where available; (3) attributed in-world interpretations, including myths, religious explanations, folk accounts, and scholarly theories; and (4) Lead inference or proposal. A claim that a tradition currently has a particular practice or effect does not by itself establish that the older system had that feature or caused it. Similarities between descendant traditions may be documented descriptively, but the explanation for a particular similarity—inheritance through descent, later borrowing, convergence, or another process—must remain qualified unless supported. Shared descent is established at the broad level; it does not establish a simple family tree, equal proximity to the antecedent, or a common present-day mechanism. Do not assume that each tradition already has a distinct, established origin story; those accounts may be developed as attributed in-world beliefs when appropriate.
+### Magic: innate and learned forms
 
-**Documentation rule for further development:** For each proposed or recovered tradition/system, distinguish (1) an objective in-world rule, (2) an in-world belief or interpretation, (3) a game depiction, and (4) a Lead inference or proposal. Record whether the item is a learned discipline, innate capability, creature phenomenon, institution/practice, or interface/representation. Record region and users only when established. Mark source, costs, limits, compatibility with other systems, and historical divergence OPEN unless supported. Do not place traditions on either map period without evidence. Keep Shoma's specific evolution rules in the separate creature-evolution record rather than generalizing them into magic, martial arts, or cultivation.
+**Status:** CANON
 
-Before finalizing geography, climate, ecology, settlement routes, or trade assumptions that could depend on these systems, establish the minimum rules that determine whether portals, dungeons, creatures, or spiritual energy affect physical geography, climate, travel, resource distribution, or regional hazards. Do not assume that any such effect exists, and do not assume that none exists, until the relevant rules are recovered or deliberately established. The cause of the ancient civilization's shattering, the origins of the older system, the origins and rules of portals, the relationship between Earth's game and Osmerra, the creator of the evolution system, and the creator/nature/purpose of the Demon King copy remain unresolved.
+**Depends on:** The Owner's explicit clarification of magic's possible access forms (2026-11-28).
 
-**Research companions:** The evidence-led present-day magic research method is maintained in [MAGIC_FOUNDATIONS_RESEARCH.md](https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/MAGIC_FOUNDATIONS_RESEARCH.md). The evolutionary ecology, creature-development method, and naturalist bestiary record standard are maintained in [CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md](https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md). These companion documents guide research and documentation; they do not establish unapproved magic mechanics or creature facts.
+**Reasoning:** Magic can be both learned and innate. Both forms or routes of access exist in Osmerra. This does not establish whether they overlap in one person or practice, how either route manifests, what can be learned, who can learn it, their prevalence, or any source, mechanism, cost, limitation, institution, or regional distribution. Do not treat “innate” as synonymous with hereditary bloodline or assume that learned and innate access are mutually exclusive populations.
 
-**Provenance:** Legacy entry; origin not recorded; Confirmed in an earlier session (per summary), source not checked.
+**Provenance:** Confirmed in current session; Owner-established decision (2026-11-28).
+
+### Potential non-person magic bearers
+
+**Status:** CANON
+
+**Depends on:** The Owner's explicit clarification of the possible scope of magic-bearing entities (2026-11-28).
+
+**Reasoning:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities. This establishes a possibility of scope, not a claim that every category contains a bearer or that any specific non-person bearer exists. Keep bearer, agent/operator, instrument/medium, target/recipient, and surrounding context analytically distinct; these roles may coincide or differ, and no arrangement is universal. This decision applies to magic alone. It does not extend non-person bearer status to martial arts/murim or cultivation. Actual examples, identification, capabilities, prevalence, mechanisms, sources, costs, and limitations remain OPEN. The decision does not alter the older system's deliberately unknowable nature or establish a connection to another descendant tradition.
+
+**Provenance:** Confirmed in current session; Owner-established decision and scope clarification (2026-11-28).
+
 
 # 2. Continents, regions, and seas
 
@@ -774,11 +798,11 @@ Bay spacing: the reconciled overall 130–170 km distance and approximately 140 
 
 Tidal calculation: explicitly conditional on proposed Inner Sea dimensions and Gate cross-section.
 
-The later delegated decisions and watershed proposals are recorded in Section E, items 47–55; see also Sections G and H for restored decisions and verification notes.
+The later delegated decisions and watershed proposals are recorded in Section E, items 47–66; see also Sections G and H for restored decisions and verification notes.
 
 # 8. Current decisions, proposals, and unresolved items
 
-Inner Sea (summary derived from Section G — canonical dimensional record): east–west 850–1,000 km (preferred planning range 925–950 km) PROPOSAL; north–south 650–800 km PROPOSAL. The earlier 1,100–1,300 km east–west range is superseded.
+Inner Sea (summary derived from Section G — consolidated proposal record): east–west 850–1,000 km (preferred planning range 925–950 km) PROPOSAL; north–south 650–800 km PROPOSAL. The earlier 1,100–1,300 km east–west range is superseded.
 
 Northern Shore: Deepwater Harbor–Northern River estuary distance 130–170 km WORKING, with approximately 140 km as the planning distance. The alternative 105–175 km segment reconciliation remains PROPOSAL.
 
@@ -810,7 +834,7 @@ No rejected decisions are recorded in this draft. This does not mean no ideas ha
 
 # 10. Completeness warning
 
-This is a consolidated Draft 2.4 working record, not the complete Osmerra World Bible. It retains and corrects the available Draft 1.1 material and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Do not treat absence from this document as evidence that a subject has no established canon.
+This is the consolidated Master World Bible, but it is not yet a complete world encyclopedia. Selected cosmological and historical facts, physical-world constraints, and system boundaries have been restored. Important work remains: full Gate and Narrows geometry and hydrology; complete Southern and Eastern basin records; detailed politics, cultures, and chronology; present-day magic practices and mechanics; a developed creature catalogue and ecological record; and any general evolution-system rules. Shoma-specific evolution details are recorded but must not be generalized. Companion research dossiers provide methods and bounded proposals; they do not fill these gaps or establish unapproved mechanics. Do not treat absence from this document as evidence that a subject has no established canon.
 
 
 
@@ -832,7 +856,7 @@ Provenance labels used here: “Legacy entry; origin not recorded”; “Restore
 
 ## Inner Sea east–west maximum span
 
-See Section G — Inner Sea east–west dimensions for the authoritative dimensional proposal. This is a navigation pointer only and carries no separate status or dimensional values..
+See Section G — Inner Sea east–west dimensions for the authoritative dimensional proposal. This is a navigation pointer only and carries no separate status or dimensional values.
 
 ## Eastern Shore allocation and orientation
 
@@ -1207,10 +1231,19 @@ The second map and documents that depend on a defined geographical change remain
 
 61. Estuary authority consolidation: converted the duplicate legacy “Estuary dredging and authority” WORKING entry into a statusless pointer to the fuller Section G “Northern Shore harbor and dredging responsibilities” entry. All functional assignments remain recorded in the authoritative entry; no responsibility or political authority was added or removed. Current status-bearing total is 92: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 
+62. Instinctive reference-form phenomenon formalized as CANON: recorded the Owner-established phenomenon that speakers instinctively use a definite-feeling third-person reference form for the older system, while its conscious referent remains blank and unidentified. Preserved the safeguards against inventing a referent, cause, language-specific pronoun, or universal distribution. This formalization added one CANON entry, bringing the status-bearing total from 92 to 93: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED.
+
+63. Northern River seasonal timing clarification: reconciled the detailed four-stage flood-cycle wording with the broader annual seasonal-cycle entry. Colder/drier conditions remain generally low-flow, while a snowmelt contribution may occur late in that stage and/or continue into the warming transition if sufficiently elevated, snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven flood peak remains in the moist season, followed by cooling-transition recession. This is a wording/continuity clarification only: the snowmelt condition remains conditional, the Snowmelt dependency remains HYPOTHESIS, and no topography, elevation, river course, or status changed. Status counts remained 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED (93 total).
+
+64. Owner-established magic-scope decisions formalized in the status system: added separate CANON entries for the fact that magic can be both learned and innate, and for the possibility that magic may be borne by persons, creatures, objects, places, or other entities. The latter is explicitly limited to magic and does not extend to martial arts/murim or cultivation; it does not establish any actual non-person bearer or mechanism. Corrected the parent magic-system entry so it no longer says the learned/innate question is wholly unresolved. Recorded the Owner's separate individual-transformation-chain instruction as a bestiary documentation rule rather than a universal world-evolution rule. Current status counts after this formalization are 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, and 0 REJECTED (95 total). The repository validator and full site checks passed on commit `4ea0c0cd2498cfdb2f4002e84bcfe957664483f3` on 29 November 2026.
+
+65. Full Master Bible and adjacent-data audit: formalized the Owner-established magic access and potential-bearer decisions as separate CANON entries; recorded the optional individual-transformation-chain decision as a bestiary documentation rule rather than a universal evolution mechanic; corrected the contradictory earlier magic-access wording in the Master and magic research dossier; corrected the duplicated change-log number, stale cross-reference, stale completeness descriptions, and punctuation error; updated the World Overview's remaining-work description; and repaired the dangling `charter-hall` identifier in the fourth Living Atlas scenario era by referencing the already registered `old-weighhouse` feature. No site, coordinate, coastline, watershed, or other geographical feature was added or moved. No existing WORKING decision was reversed. The Master status system remains at 95 entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, and 0 REJECTED. The complete validation and Pages deployment passed on commit `4ea0c0cd2498cfdb2f4002e84bcfe957664483f3`; see Section H.
+
+66. Draft 2.4 and Candidate 02 independent review: verified the latest available Draft 2.4 Word master (36 pages, 89 status-bearing entries) against the current 95-entry GitHub Master and identified it as an earlier snapshot, not the current authority. Recorded the superseding governance distinction, clarified that the ancient civilization's “shattering” is a legacy description whose meaning and extent remain unresolved, and removed wording that could imply the PROPOSAL Inner Sea spans were canon. Clarified the scope of the OPEN earlier-world entry: the broad same-world/mostly-joined arrangement is Owner-established, while exact spatial correspondences remain open. Moved the descendant-tradition evidence method under its parent system entry and removed the website parser workaround that had to relocate it from the neighboring CANON entry. Reviewed Candidate 02 as a historical topology-tested visual proposal; pinned its reproducible source snapshot to commit `b6c4be84b3a4239956355d95236b893bec2c6ad7` and distinguished it from Candidate 03. Searched the repository and available project file collection for the Owner's present-day source map; none was located, so no source-map registration or geography promotion was made. No coastline, coordinate, elevation, watershed, river route, or other geographical feature was added, moved, or approved. Status counts remain 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, and 0 REJECTED (95 total).
 
 # F. Draft 2.4 completeness and verification note
 
-Draft 2.4 is a consolidated working record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Detailed cosmology, full Gate and Narrows records, complete Southern and Eastern basin records, politics, cultures, history, magic, creatures, and evolution-system rules still require restoration from earlier source notes. Absence from this document is not evidence that a subject has no established canon.
+Draft 2.4 is the consolidated Master World Bible record. It retains the available Draft 1.1 material, corrects superseded or contradictory legacy statements, and adds later decisions and proposals. Selected cosmological and historical facts, physical-world constraints, and system boundaries have been restored, but the record remains incomplete: full Gate and Narrows geometry and hydrology; complete Southern and Eastern basin records; detailed politics, cultures, and chronology; present-day magic practices and mechanics; a developed creature catalogue and ecological record; and any general evolution-system rules remain unfinished. Shoma-specific evolution details are recorded but are not universal rules. Companion research dossiers provide methods and bounded proposals, not established mechanics. Absence from this document is not evidence that a subject has no established canon.
 
 Image verification: the completed DOCX package was scanned after all edits. Results are recorded in Section H.
 
@@ -1222,7 +1255,7 @@ Image verification: the completed DOCX package was scanned after all edits. Resu
 
 **Depends on:** Eastern Shore allocation, basin geometry, Gate geometry, and final coastline.
 
-**Reasoning:** The east–west maximum span is a PROPOSAL of 850–1,000 km, with 925–950 km as the preferred planning range. The north–south maximum span is a PROPOSAL of 650–800 km. These are maximum spans of the main basin, not coastline-following distances; the Eastern Gulf is measured separately. The earlier 1,100–1,300 km east–west range is superseded. Do not use the superseded range in calculations. This Section G entry is the single canonical dimensional record; the legacy and Section A entries are pointers, and Section 8 is a derived summary.
+**Reasoning:** The east–west maximum span is a PROPOSAL of 850–1,000 km, with 925–950 km as the preferred planning range. The north–south maximum span is a PROPOSAL of 650–800 km. These are maximum spans of the main basin, not coastline-following distances; the Eastern Gulf is measured separately. The earlier 1,100–1,300 km east–west range is superseded. Do not use the superseded range in calculations. This Section G entry is the sole consolidated dimensional record for these proposed spans; the values remain PROPOSAL. The legacy and Section A entries are pointers, and Section 8 is a derived summary.
 
 **Provenance:** Assistant-derived in current session; unapproved
 
@@ -1447,7 +1480,7 @@ The following material is retained as a research lead only. It is not a geograph
 
 # H. Draft 2.4 package verification
 
-Historical Draft 2.4 package verification note: the earlier DOCX/package audit reported 92 status fields and 89 entries with Provenance at that historical point. Those figures describe that earlier package and must not be used as current validation results. The subsequent 102-entry baseline was later consolidated to the current 92-entry baseline. The historical image scan applied to the DOCX package then available; it does not verify a present-day map or image repository.
+Historical Draft 2.4 package verification note: the earlier DOCX/package audit reported 92 status fields and 89 entries with Provenance at that historical point. Those figures describe that earlier package and must not be used as current validation results. The subsequent 102-entry baseline was later consolidated to 92 entries, then expanded to the validator-checked 93-entry state in item 63; item 64 records the later formalization of two additional Owner-established CANON entries. The current total is recorded after validation. The historical image scan applied to the DOCX package then available; it does not verify a present-day map or image repository.
 
 Current verification is performed by `scripts/verify.js` and the repository's GitHub Actions workflows. The validator checks all current status-bearing entries, required fields, unique anchors, derived archive counts, and generated-site consistency. Record the actual workflow result and commit in the repository change log; do not infer a pass from this historical package note.
 
@@ -1486,7 +1519,7 @@ PASS — Monsoon reassessment dependency: Status, Depends on, Reasoning, Provena
 PASS — Inner Sea east–west dimensions: Status, Depends on, Reasoning, Provenance.
 PASS — Legacy Inner Sea dimensions entry is a four-field pointer to Section G and contains no dimensional values.
 PASS — Section A Inner Sea east–west maximum span is a four-field pointer to Section G and contains no dimensional values.
-PASS — Section G is the single canonical Inner Sea dimensional entry; Status remains PROPOSAL and Provenance remains “Assistant-derived in current session; unapproved”.
+PASS — Section G is the sole consolidated Inner Sea dimensional proposal entry; Status remains PROPOSAL and Provenance remains “Assistant-derived in current session; unapproved”.
 PASS — Section 8 Inner Sea measurements are explicitly labelled as a summary derived from Section G.
 PASS — Conditional eastern-sector envelope Depends on field explicitly identifies the 250–450 km eastern land-belt width as a PROPOSAL input.
 
@@ -1542,33 +1575,32 @@ Final watershed addendum — 28 November 2026: added PROPOSAL entries “Gulf Ea
 
 Historical verification above records earlier Draft 2.4 checks and counts; those figures are retained as historical audit results, not current totals.
 
-Historical reconciliation snapshot — 28 November 2026 (superseded by the validator-checked 93-entry state recorded in item 61):
+Current verification — 29 November 2026
+
+Validated source commit: `4ea0c0cd2498cfdb2f4002e84bcfe957664483f3`.
+
+- PASS — `npm run validate`: 95 status-bearing entries; 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, and 0 REJECTED. Every status-bearing entry has Status, Depends on, Reasoning, and Provenance; generated anchors are unique; all entries are assigned to an archive.
+- PASS — static site build and Pagefind search-index generation.
+- PASS — generated links, assets, search, and base-path checks.
+- PASS — geographic, foundation, living-atlas, atlas-asset, and generated-entry checks.
+- PASS — Blender candidate terrain GLB and blend generation. This verifies the build pipeline, not the accuracy or approval of the illustrative terrain.
+- PASS — GitHub Pages deployment workflow completed successfully.
+
+The source map register remains unchanged: no authoritative Owner-supplied map image is tracked in the repository. Successful software validation does not establish unverified geography or convert proposals into approved map data.
+
+Historical reconciliation snapshot — 28 November 2026 (superseded by the validator-checked 93-entry state recorded in item 63):
 - Status-bearing entry count at this historical snapshot: 102.
 - Status counts at this historical snapshot: 47 WORKING, 29 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 0 CANON, and 0 REJECTED.
 - Every status-bearing entry has a Provenance field.
 - No status was promoted or demoted by this reconciliation.
 - At the time of this historical snapshot, the revised master had not yet been run through the repository's automated validator modes; the historical PASS lines above do not validate that earlier revision.
 
-## Owner-established decisions — 2026-11-28
+## Owner-established decision index — 2026-11-28
 
-- **CANON:** Magic can be both learned and innate. The relative prevalence, overlap, manifestations, mechanisms, access conditions, costs, limits, and institutions remain OPEN.
-- **CANON:** Individual transformation chains are optional bestiary content, included only where a creature genuinely undergoes such a transformation. They remain categorically separate from biological phylogeny across generations.
+The Owner-established decisions below are formally recorded in the status system or record-keeping rules above:
 
+- Magic can be both learned and innate — see Section 1, “Magic: innate and learned forms” (CANON).
+- Magic may potentially be borne by persons, creatures, objects, places, or other entities — see Section 1, “Potential non-person magic bearers” (CANON). This scope applies to magic alone, not martial arts/murim or cultivation, and does not establish an actual non-person bearer.
+- Individual transformation chains are optional bestiary content and remain separate from biological phylogeny across generations — see the Owner-established bestiary documentation rule under “Record-keeping rules.” This is an editorial/documentation constraint, not a universal world-evolution mechanic.
 
-## Owner-established clarification — potential non-person magic bearers (2026-11-28)
-
-- **CANON / Owner decision:** Magic may potentially be borne by persons, creatures, objects, places, or other kinds of entities. Magic-bearing possibility is not restricted to persons.
-- This is a statement of possible scope, not a claim that every member of any category bears magic or that any specific creature, object, place, or other entity currently does.
-- Keep the following roles distinct in future analysis: bearer (if any), agent or operator (if any), instrument or medium (if any), target or recipient (if any), and surrounding context. These roles may coincide or differ; no arrangement is established universally.
-- Whether non-person bearers actually occur, how they are identified, what they can do, and whether different bearer types operate differently remain OPEN. No mechanism, source, cost, limitation, or prevalence is established.
-- This decision does not alter the older system's deliberately unknowable nature or establish any connection to other descendant traditions.
-
-
-
-## Scope clarification — non-person bearers (2026-11-28)
-
-- The Owner's decision that magic may potentially be borne by persons, creatures, objects, places, or other entities applies to **magic alone**. It does not extend this possibility to martial arts/murim or cultivation.
-- This does not establish that any particular non-person entity is an actual bearer. Specific examples, roles, effects, and mechanisms remain open.
-
-
-61. Northern River seasonal timing clarification: reconciled the detailed four-stage flood-cycle wording with the broader annual seasonal-cycle entry. Colder/drier conditions remain generally low-flow, while a snowmelt contribution may occur late in that stage and/or continue into the warming transition if sufficiently elevated, snow-bearing Northern Ridge tributaries exist. The larger rainfall-driven flood peak remains in the moist season, followed by cooling-transition recession. This is a wording/continuity clarification only: the snowmelt condition remains conditional, the Snowmelt dependency remains HYPOTHESIS, and no topography, elevation, river course, or status changed. Current status counts remain 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 1 CANON, and 0 REJECTED (93 total), as checked against the repository validator. Earlier counts in item 60 describe that earlier snapshot and are not the current totals.
+This index preserves the date of the Owner clarifications; the formal entries above are authoritative if wording is updated later.

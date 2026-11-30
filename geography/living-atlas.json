@@ -7,7 +7,7 @@
     {"name":"Land before the ledgers","note":"Candidate land and habitat, before the mapped settlements. This is not the missing ancient world map. The pre-kingdom civilization is not located here as a fact.","places":["granite-spur","rainwood","tarn-valley"]},
     {"name":"Hearths and waystones","note":"The scenario’s first farming and exchange sites grow apart. The Old Weighhouse belongs to this local sequence, not to the established ancient civilization.","places":["alder-crossing","old-weighhouse","lowmere"]},
     {"name":"Three charter lands","note":"The March, Crown, and League take distinct forms around their seats. Their edges are modeled claims, not verified borders.","places":["sable-march","amber-crown","stillwater-league"]},
-    {"name":"The roads of measure","note":"New overland links bring timber, tin, grain and preserved food into a common market. The old weighhouse falls out of use; its mapped footprint survives.","places":["charter-hall","tinwake","route-barleyroad"]},
+    {"name":"The roads of measure","note":"New overland links bring timber, tin, grain and preserved food into a common market. The old weighhouse falls out of use; its mapped footprint survives.","places":["old-weighhouse","tinwake","route-barleyroad"]},
     {"name":"The broken charter","note":"The March withdraws its claim around High Cairn in this proposed dispute. The north road falls out of use, but the older eastward market corridor remains.","places":["high-cairn","sable-march"]},
     {"name":"Present candidate","note":"A revised boundary and reopened north road support a mixed frontier of charter towns and unaffiliated uplands. The untouched map is not assumed uninhabited.","places":["alder-crossing","maple-gate","route-cairnroad"]}
   ],

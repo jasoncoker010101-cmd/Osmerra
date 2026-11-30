@@ -1,0 +1,138 @@
+---
+permalink: /grand-library/index.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191410">
+<title>The Grand Library of Osmerra</title>
+<meta name="description" content="Explore the Grand Library in first person and read records drawn from the Master World Bible.">
+<link rel="icon" href="../assets/images/compass.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/grand-library.css">
+<noscript><style>#enter,#load-status{display:none!important}</style></noscript>
+</head>
+<body>
+<main class="library" data-pagefind-ignore="all">
+  <div id="viewport" aria-hidden="true"></div>
+  <section id="entrance" aria-labelledby="library-title">
+    <div class="entry-brand"><img src="../assets/images/compass.svg" alt=""> OSMERRA <span> / </span> THE WORLD ARCHIVE</div>
+    <div class="entry-copy">
+      <p class="eyebrow"><span>✦</span> &nbsp; THE ARCHIVE IN THREE DIMENSIONS</p>
+      <h1 id="library-title">The Grand Library<br><span>of Osmerra</span></h1>
+      <p class="subtitle">An archive of the world, its history, peoples, creatures, and mysteries.</p>
+      <div class="entry-actions"><button id="enter" class="primary" type="button" disabled>Enter the Library <span aria-hidden="true">↗</span></button><a href="../index.html">Back to website</a></div>
+      <p id="load-status" role="status">Preparing the hall…</p>
+      <p id="controller-entry-status" role="status" class="controller-entry-status"></p>
+      <div class="entry-secondary">
+        <button id="browse" class="quiet" type="button" hidden>Browse the catalogue</button>
+        <button id="entry-journal" class="quiet" type="button" hidden>Visitor journal</button>
+      </div>
+      <div id="no-3d-guide" hidden><button id="entry-librarian" class="quiet" type="button">Ask a librarian</button><button id="entry-map" class="quiet" type="button">Study the chart</button><button id="entry-exhibits" class="quiet" type="button">Explore without 3D</button></div>
+    </div>
+    <div class="entry-footer"><span>THE GRAND HALL</span><span>01 / THRESHOLD</span></div>
+    <noscript>
+      <p>JavaScript is required for 3D exploration. You can still browse the <a href="../lore/index.html">Lore Library</a> or the <a href="../records/index.html">Source Records</a>.</p>
+      <ul>{% for book in grandLibrary.books %}<li>{{ book.title }}: {% for entry in book.entries %}<a href="../lore/{{ entry.category }}/index.html#{{ entry.slug }}">{{ entry.title }} ({{ entry.status }})</a>{% if not loop.last %}; {% endif %}{% endfor %}</li>{% endfor %}</ul>
+    </noscript>
+  </section>
+  <div id="hud" hidden inert>
+    <header class="hall-bar">
+      <div class="hall-location"><img src="../assets/images/compass.svg" alt=""><div><small>THE GRAND LIBRARY</small><span id="location">South entrance</span><small id="world-conditions"></small></div></div>
+      <nav aria-label="Library controls"><button id="catalogue-button" type="button">Catalogue</button><button id="journal-button" type="button">Journal</button><button id="settings-button" type="button">Settings</button><a href="../index.html">Exit <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <div id="crosshair" aria-hidden="true"></div>
+    <div id="look-area" aria-hidden="true"></div>
+    <div id="joystick" aria-hidden="true"><div></div></div>
+    <div class="context" id="context" hidden><span id="target-label"></span><button id="interact" type="button"></button></div>
+    <div class="foot-hud"><span id="controls-hint"></span><span id="guidance" role="status" hidden></span><button id="stand-up" type="button" hidden>Stand up</button></div>
+  </div>
+  <dialog id="catalogue" aria-labelledby="catalogue-title">
+    <div class="drawer-head"><div><p class="eyebrow">THE SHELF INDEX</p><h2 id="catalogue-title">Catalogue</h2></div><button data-dismiss type="button" aria-label="Close catalogue">Close ×</button></div>
+    <p>Find a library edition by its title, subject or source record. Exact record statuses appear in the archival notes.</p>
+    <div class="catalogue-controls"><div class="catalogue-search"><label for="query">Search volumes</label><input id="query" type="search" placeholder="Try rivers, Shoma or OPEN"><button id="open-controller-keyboard" type="button">On-screen keyboard</button></div><label>Section<select id="category"><option value="">All sections</option>{% for section in grandLibrary.sections %}<option value="{{ section.id }}">{{ section.title }}</option>{% endfor %}</select></label><label>Source status<select id="source-status"><option value="">Any status</option>{% for state in ["CANON","WORKING","PROPOSAL","HYPOTHESIS","OPEN","REJECTED"] %}<option>{{ state }}</option>{% endfor %}</select></label></div>
+    <section id="controller-keyboard" class="controller-keyboard" hidden aria-label="On-screen catalogue keyboard">
+      <div id="controller-keyboard-keys" class="controller-keyboard-keys"></div>
+      <div class="controller-keyboard-tools"><button id="keyboard-space" type="button">Space</button><button id="keyboard-backspace" type="button">Backspace</button><button id="keyboard-clear" type="button">Clear</button><button id="keyboard-done" type="button">Done</button></div>
+    </section>
+    <p id="result-count" role="status"></p><div id="results">
+      {% for book in grandLibrary.books %}
+      <article class="catalogue-row" data-section="{{ book.section }}" data-statuses="{{ book.statuses | join(' ') }}"><p>{{ book.location }}</p><h3>{{ book.title }}</h3><p>{{ book.description }}</p>
+      {% for entry in book.entries %}<a href="../lore/{{ entry.category }}/index.html#{{ entry.slug }}">{{ entry.title }} ({{ entry.status }})</a>{% endfor %}</article>
+      {% endfor %}
+    </div>
+    <a href="../search/index.html">Search the full Osmerra archive ↗</a>
+  </dialog>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <div class="drawer-head"><div><p class="eyebrow">EXPLORATION</p><h2 id="settings-title">Settings</h2></div><button data-dismiss type="button">Close ×</button></div>
+    <div class="setting-list">
+      <label>Enable audio <input id="sound" type="checkbox"></label>
+      <label>Master volume <input id="master" type="range" min="0" max="1" step=".05"></label>
+      <label>Environmental volume <input id="environment" type="range" min="0" max="1" step=".05"></label>
+      <label>Footstep volume <input id="footsteps" type="range" min="0" max="1" step=".05"></label>
+      <label>Interaction volume <input id="effects" type="range" min="0" max="1" step=".05"></label>
+      <label>Crowd volume <input id="crowd" type="range" min="0" max="1" step=".05"></label>
+      <label>Music volume <input id="music" type="range" min="0" max="1" step=".05"></label>
+      <label>Look sensitivity <input id="look" type="range" min=".45" max="2" step=".05"></label>
+      <label>Invert mouse / touch look <input id="invertY" type="checkbox"></label>
+      <label>Movement speed <input id="speed" type="range" min=".6" max="1.4" step=".05"></label>
+      <label>Camera sway <input id="bob" type="range" min="0" max="1" step=".05"></label>
+      <label>Graphics quality <select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+      <label>Reduce motion <input id="reduce" type="checkbox"></label>
+      <label>Day progression <select id="dayRate"><option value="hold">Hold time</option><option value="gentle">Gentle</option><option value="normal">Normal</option><option value="fast">Fast</option></select></label>
+      <label>Weather <select id="weather"><option value="auto">Changing weather</option><option value="clear">Clear</option><option value="clouds">Cloudy</option><option value="drizzle">Light rain</option><option value="rain">Heavy rain</option><option value="mist">Mist</option></select></label>
+      <label>Set time of day <select id="day-preset"><option value="">Choose a time</option><option value="morning">Morning</option><option value="midday">Midday</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option><option value="night">Night</option></select></label>
+    </div>
+    <section class="controller-panel" aria-labelledby="controller-heading">
+      <p class="eyebrow">GAMEPAD SUPPORT</p><h3 id="controller-heading">Controller settings</h3>
+      <p id="controller-status" role="status">Checking for a connected controller…</p>
+      <div class="setting-list">
+        <label>Enable controller support <input id="controllerEnabled" type="checkbox"></label>
+        <label>Stick deadzone <input id="controllerDeadzone" type="range" min=".08" max=".35" step=".01"></label>
+        <label>Look sensitivity <input id="controllerLook" type="range" min=".4" max="2" step=".05"></label>
+        <label>Invert vertical look <input id="controllerInvertY" type="checkbox"></label>
+        <label>Swap movement and look sticks <input id="controllerSwapSticks" type="checkbox"></label>
+      </div>
+      <h3>Button assignments</h3>
+      <div class="controller-bindings">
+        <button type="button" data-remap="confirm"><span>Confirm / interact</span><strong data-binding-label="confirm"></strong></button>
+        <button type="button" data-remap="back"><span>Back / close</span><strong data-binding-label="back"></strong></button>
+        <button type="button" data-remap="catalogue"><span>Catalogue / contents</span><strong data-binding-label="catalogue"></strong></button>
+        <button type="button" data-remap="journal"><span>Visitor journal</span><strong data-binding-label="journal"></strong></button>
+        <button type="button" data-remap="notes"><span>Archival notes</span><strong data-binding-label="notes"></strong></button>
+        <button type="button" data-remap="previous"><span>Previous page</span><strong data-binding-label="previous"></strong></button>
+        <button type="button" data-remap="next"><span>Next page</span><strong data-binding-label="next"></strong></button>
+        <button type="button" data-remap="settings"><span>Settings / pause</span><strong data-binding-label="settings"></strong></button>
+        <button type="button" data-remap="sprint"><span>Faster walking</span><strong data-binding-label="sprint"></strong></button>
+      </div>
+      <p id="controller-remap-status" role="status">Select an assignment, then press the controller button you want to use.</p>
+      <div class="controller-tools"><button id="reset-controller-bindings" type="button">Restore default assignments</button><button id="controller-rescan" type="button">Rescan controller</button></div>
+      <p class="controller-help">Standard layout: left stick walks, right stick looks, A / Cross interacts, B / Circle backs out, Y / Triangle opens the catalogue, View opens the journal, X / Square opens archival notes while reading, LB / L1 and RB / R1 turn pages, Menu / Options opens settings, and L3 moves faster. In menus, use up/down to move focus and left/right to adjust a dropdown or slider.</p>
+    </section>
+    <p>Desktop: WASD to walk, mouse or drag to look, E to interact. On touchscreens, use the left stick to walk and drag on the right to look. Aim at a gilt volume to pick it up.</p>
+    <button id="reset-position" type="button">Return to the entrance</button>
+  </dialog>
+  <dialog id="tutorial" aria-labelledby="tutorial-title">
+    <p class="eyebrow">VISITOR ORIENTATION</p><h2 id="tutorial-title">Welcome to the Grand Library</h2>
+    <p>Open the doors to explore the hall. Aim at gilt books to read Osmerra records, or turn around at the entrance to visit the gardens and nearby market.</p>
+    <p>The grounds, town and their residents are part of this visitor experience, not an official map or historical record.</p>
+    <p id="tutorial-controls"></p><button class="primary" data-dismiss type="button">Got it</button>
+  </dialog>
+  <dialog id="parlour" aria-labelledby="parlour-title" class="parlour">
+    <div class="drawer-head"><div><p id="parlour-kicker" class="eyebrow"></p><h2 id="parlour-title"></h2></div><button data-dismiss type="button">Close ×</button></div>
+    <div id="parlour-body"></div>
+  </dialog>
+  <dialog id="reader" aria-labelledby="book-title">
+    <div class="drawer-head"><div><p id="book-section" class="eyebrow"></p><h2 id="book-title"></h2></div><div class="reader-actions"><button id="archive-notes" type="button">Archival notes</button><button id="close-book" type="button">Close book ×</button></div></div>
+    <div class="book-spread" id="spread"><section id="left-page" tabindex="0" aria-label="Left page"></section><section id="right-page" tabindex="0" aria-label="Right page"></section><div id="turning-leaf" aria-hidden="true" hidden></div></div>
+    <div>
+      <p id="scroll-note" hidden>Scroll within the page to read more.</p>
+      <footer class="book-controls"><button id="prev" type="button" aria-label="Previous page">← <span>Previous</span></button><button id="contents" type="button">Contents</button><span id="pagination" aria-live="polite"></span><button id="next" type="button" aria-label="Next page"><span>Next</span> →</button></footer>
+    </div>
+  </dialog>
+</main>
+<script type="importmap">{"imports":{"three":"../assets/three/three.module.js"}}</script>
+<script type="module" src="../assets/js/grand-library/app.mjs"></script>
+</body>
+</html>

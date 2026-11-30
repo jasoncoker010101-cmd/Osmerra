@@ -161,3 +161,14 @@ The candidate topology's first-pass compatibility matrix is in Section 10 of [DR
 ## 2026-11-29 — Eastern and Gulf drainage corridor follow-up
 
 Added [EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md](EASTERN_AND_GULF_DRAINAGE_CORRIDOR_TEST.md) as a focused follow-up to the watershed topology and candidate relief assessments. The review distinguishes the Inner Sea westward corridor, the Eastern River's independent eastward corridor across the eastern land belt, and the gulf-head river's independent southward corridor. It confirms that the three destinations can coexist conceptually without a direct Eastern Gulf outlet to the Eastern Ocean. It does **not** prove the exact relief geometry: the southern ranges' broad separation is WORKING, but their exact positions remain PROPOSAL, so the divide-corridor fit is undetermined. River Mouth Port's classification remains OPEN and unassigned; Northern River snowmelt remains conditional on unresolved Northern Ridge terrain. No Master Bible status changed.
+
+
+## Whole-project verification update — 29 November 2026
+
+The later full-repository audit supersedes the entry counts and workflow baselines recorded above. On the audited `main` snapshot `2bc14beca346d68cd5a1d23331c48e052078cc45`, the Master Bible contains 95 status-bearing entries: 39 WORKING, 27 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 3 CANON, and 0 REJECTED. The 93-entry figure in the earlier sections was correct for the earlier audit snapshot, not for the current Bible.
+
+The repository contains 94 tracked files across 20 directories. The current map is Candidate 03, a synthetic metric engineering proposal. Candidate 02 remains a pinned historical visualization prototype. Neither is an Owner-supplied source map or geographically approved map. The coordinate-free relationship graph, Candidate 02 review, Candidate 03 engineering review, and the Draft 2.4 review separate textual constraints, software topology tests, synthetic modeling, and missing source evidence.
+
+The public site build and Pages deployment both passed on the audited baseline. The full Pages build validates the Master, geographic relationships, Candidate 03 foundation calculations and drainage, Living Atlas data, generated site links and search, Blender terrain export, and atlas assets. These passes verify reproducibility and encoded constraints; they do not certify actual coastline or terrain accuracy. Manual desktop/tablet/mobile visual QA remains a separate release check.
+
+PR #17 remains open and unmerged. It contains eight supporting Western Ledgers dossiers, all explicitly proposal/open, but its branch is stale relative to current `main` and the settlement/jurisdiction audit cites an older Living Atlas JSON blob. Do not count it as merged setting content until it has been refreshed, source references reconciled, and the updated checks passed.

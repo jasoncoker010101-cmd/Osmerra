@@ -247,7 +247,7 @@ The original framework risked assuming an individual practitioner. Add a neutral
 - **Target/recipient:** what or whom does an effect act upon?
 - **Context/conditions:** what surrounding circumstances are relevant?
 
-These categories must not be collapsed. An object involved in an effect is not automatically its bearer or cause; a place where an effect occurs is not automatically its source. Non-person bearers remain OPEN, not established.
+These categories must not be collapsed. An object involved in an effect is not automatically its bearer or cause; a place where an effect occurs is not automatically its source. Owner-established CANON allows magic to be borne by non-person entities as a possibility of scope; whether any specific non-person bearer actually exists, and its role or effects, remain OPEN.
 
 ### 7. Add plurality and classification
 
@@ -314,7 +314,7 @@ Every field may be unknown, disputed, context-specific, or not applicable. This 
 
 ### Owner decisions
 
-No additional Owner decision is required at this stage. The meaning of "innate" and whether anything other than persons can bear a magical capacity remain OPEN. Defer these questions until a concrete, evidence-informed proposal makes a decision useful. The broad Owner-established premise that magic can be both innate and learned remains unchanged.
+This paragraph records the status of the questions when this earlier research section was drafted. It is superseded on one point by the Owner's later 2026-11-28 clarification: magic may potentially be borne by non-person entities. That possibility is now CANON; actual examples and their identification, roles, capabilities, and effects remain OPEN. The operational meaning of "innate" also remains OPEN, while the broad Owner-established premise that magic can be both innate and learned remains CANON.
 
 
 ## Owner-established clarification — potential non-person magic bearers (2026-11-28)

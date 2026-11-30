@@ -77,9 +77,9 @@ for(let j=0;j<=ny;j++) for(let i=0;i<=nx;i++){
 const hydro=drain(metricZ,water,stride,ny+1,(xmax-xmin)*hm/nx,(ymax-ymin)*hm/ny);
 const mix=(c,d,t)=>c.map((v,k)=>v+(d[k]-v)*Math.max(0,Math.min(1,t)));
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
-function writePlate(mode) {
+function writePlate(mode, width=1380, height=903) {
   const flat=mode==="flat";
-  const image = new PNG({width: 1380,height: 903});
+  const image = new PNG({width,height});
   for(let j=0;j<image.height;j++) for(let i=0;i<image.width;i++){
     const u=i/(image.width-1)*nx,v=(1-j/(image.height-1))*ny;
     const x=Math.min(nx-1,Math.floor(u)),y=Math.min(ny-1,Math.floor(v)), idx=y*stride+x;
@@ -125,6 +125,19 @@ for(const [file,mode] of [["relief","relief"],["plan","flat"],["bathymetry","bat
 }
 const field={id:plate.id,status:"PROPOSAL",bounds:plate.bounds,nx,ny,values,...profile.frame};
 fs.writeFileSync("_site/assets/maps/heightfield.json",JSON.stringify(field));
+// A small, vertically exaggerated exhibit derived from the same proposal as the
+// Map Room. The exhibit neither assigns locations nor extends the candidate bounds.
+const exhibitWidth=49,exhibitHeight=33;
+const exhibitSamples=Array.from({length:exhibitWidth*exhibitHeight},(_,i)=>{
+  const x=Math.round((i%exhibitWidth)*nx/(exhibitWidth-1));
+  const y=Math.round((1-Math.floor(i/exhibitWidth)/(exhibitHeight-1))*ny);
+  return Math.round(Math.max(0,values[y*stride+x])*100);
+});
+fs.mkdirSync("_site/assets/library",{recursive:true});
+fs.writeFileSync("_site/assets/library/candidate-exhibit.png",writePlate("relief",414,271));
+fs.writeFileSync("_site/assets/library/candidate-exhibit.json",JSON.stringify({
+  id:field.id,status:field.status,width:exhibitWidth,height:exhibitHeight,samples:exhibitSamples
+}));
 require("./lib/foundation-export.js").write({field,plate,profile,water,hydro});
 fs.mkdirSync("_site/assets/fonts",{recursive:true});
 for(const [from,to] of [
@@ -134,7 +147,7 @@ for(const [from,to] of [
   ["@fontsource-variable/source-sans-3/LICENSE","source-sans-LICENSE"]
 ])fs.copyFileSync(`node_modules/${from}`,`_site/assets/fonts/${to}`);
 fs.mkdirSync("_site/assets/three",{recursive:true});
-for(const [from,to] of [["build/three.module.js","three.module.js"],["examples/jsm/controls/OrbitControls.js","OrbitControls.js"],["examples/jsm/loaders/GLTFLoader.js","GLTFLoader.js"],["examples/jsm/utils/BufferGeometryUtils.js","utils/BufferGeometryUtils.js"],["LICENSE","LICENSE"]]){
+for(const [from,to] of [["build/three.module.js","three.module.js"],["examples/jsm/controls/OrbitControls.js","OrbitControls.js"],["examples/jsm/loaders/GLTFLoader.js","GLTFLoader.js"],["examples/jsm/libs/meshopt_decoder.module.js","libs/meshopt_decoder.module.js"],["examples/jsm/utils/SkeletonUtils.js","utils/SkeletonUtils.js"],["examples/jsm/utils/BufferGeometryUtils.js","utils/BufferGeometryUtils.js"],["LICENSE","LICENSE"]]){
   fs.mkdirSync(require("node:path").dirname(`_site/assets/three/${to}`),{recursive:true});
   let src=fs.readFileSync(`node_modules/three/${from}`,"utf8");
   if(to==="GLTFLoader.js")src=src.replace("../utils/BufferGeometryUtils.js","./utils/BufferGeometryUtils.js");

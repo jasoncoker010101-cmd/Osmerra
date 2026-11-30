@@ -69,6 +69,43 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("renderEntryMarkdown", function (source, entry) {
     return markdown.render(source || "", { currentEntry: entry || {} });
   });
+  eleventyConfig.addFilter("libraryCatalogue", function (catalogue) {
+    const books = catalogue.books.map(({ entries, ...book }) => ({
+      ...book,
+      chapters: entries.map(entry => {
+        const [key,heading,prose]=catalogue.chapters[entry.slug]||[];
+        if(!key)throw new Error(`Missing library edition: ${entry.slug}`);
+        const current=catalogue.sourceKey(entry)===key;
+        const narrative=current?markdown.render(prose):"";
+        const env = { currentEntry: entry };
+        const tokens = markdown.parse(entry.bodyMarkdown, env);
+        const pages = [];
+        let pending = [], weight = 0;
+        for (let i = 0; i < tokens.length;) {
+          const start = i++;
+          if (tokens[start].nesting === 1) {
+            while (i < tokens.length && !(tokens[i].level === 0 && tokens[i].nesting === -1)) i++;
+            if (i < tokens.length) i++;
+          }
+          const block = tokens.slice(start, i);
+          const size = block.reduce((sum, t) => sum + (t.content?.length || 0), 0) + 80;
+          if (pending.length && weight + size > 1550) {
+            pages.push(markdown.renderer.render(pending, markdown.options, env));
+            pending = []; weight = 0;
+          }
+          pending.push(...block);
+          weight += size;
+        }
+        if (pending.length) pages.push(markdown.renderer.render(pending, markdown.options, env));
+        return {
+          id: entry.slug, title: entry.title, status: entry.status,
+          url: `../lore/${entry.category}/index.html#${entry.slug}`, sourceLine: entry.sourceLine,
+          text: entry.bodyMarkdown, pages, related: entry.mentionedIn, edition:{heading,narrative,current}
+        };
+      })
+    }));
+    return JSON.stringify({ sections: catalogue.sections, books, discoveries: catalogue.discoveries, exhibit:catalogue.exhibit });
+  });
   return {
     pathPrefix: "/Osmerra/",
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },

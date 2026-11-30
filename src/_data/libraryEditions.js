@@ -1,0 +1,71 @@
+// Interpretive library editions, not additional canon. The fingerprint binds
+// each treatment to the exact reviewed source text and status.
+const chapters={
+  "great-continent-and-eastern-ocean":["6e54084cb1f6bdb5","The land and its eastern water",`Begin with the land as a whole, rather than with the indentations of its shore. On the present chart the Great Continent forms one connected mass. Beyond its eastern coast lies the Eastern Ocean.
+
+That broad arrangement is more certain than the linework needed to draw it. The final coast and its watersheds are not yet settled, and this chart is not a complete inventory of the world's lands.`],
+  "old-lands-and-the-gate-division":["aff478984fcb6c42","The two sides of the Gate",`Old Lands is a name for a broad geographical area, not a claim about its former rulers. Its northern and western parts lie in one connected land sector. The sector facing the Inner Sea, which includes Steppe Edge and Gate Peninsula, lies across the Gate.
+
+The division matters to anyone tracing a route. A journey by land is possible, but exceptionally long and difficult; water provides the practical connection. The origin of the name Old Lands is not established, and the name alone ties neither sector to a former polity.`],
+  "northern-ridges":["46771cbab2e21cf7","Where the contour must stop",`A name on a chart need not fix a line on the ground. The Northern Ridges have a place in the account of the continent, but their exact position, extent and elevation are not settled.
+
+Headwater questions must therefore remain open alongside the relief. The absence of a precise contour is intentional; a confident-looking line would answer more than the evidence can.`],
+  "northern-river-estuary-character":["2b1e5053bd581b11","At the mouth of the Northern River",`In the present account this is a river-dominated estuary, not a vast delta. One maintained channel carries navigation, with roughly two to four smaller channels or distributaries beside it. Marshes and shallow wetlands occupy parts of the lower estuary.
+
+A shifting shallow bar lies at the mouth. The important distinction for navigation is not simply water against land, but the maintained deep-water route known to pilots against less dependable shallows.`],
+  "northern-river-four-stage-flood-cycle":["2cf63d1f0edd4b4a","The river through four seasons",`The colder, drier part of the year ordinarily brings low flow. A late rise might begin if tributaries drain sufficiently high, snow-bearing slopes, and that rise might continue into the warming transition. Neither rise can be assumed without those headwaters.
+
+The larger crest in this account comes later, with rain in the moist season. In the cooling transition the river recedes. A possible thaw rise and the greater rain flood are different events, not rival names for the same crest.`],
+  "snowmelt-dependency":["b3e54e2d65dc80ce","A question for the headwaters",`Could thaw feed the Northern River? The suggestion depends on where its tributaries begin. For snowmelt to contribute in the proposed way, the tributaries must reach Northern Ridge slopes high enough to bear snow.
+
+The relief and tributaries have not been placed with that precision. Treat the thaw as a possibility to be tested, not an established part of the river's year.`],
+  "magic-creatures-and-evolution-system":["51eaf96454ea1c99","The case of Shoma",`A natural history must distinguish a case from a class. The account of Shoma describes a skeleton form and an evolution process involving a command, rendered “EVOLVE.” At level ten the account describes a branching choice. Further choices follow, including a concealed branch leading toward a Demon King path.
+
+This is a description of one subject. It does not show that other skeletons change in the same way, that any other creature follows the same schedule, or even that Shoma must take the concealed branch. A useful description ends at the edge of the case: neither habitat, ordinary behaviour nor species anatomy can be supplied from it.`],
+  "potential-non-person-magic-bearers":["5c9a2bf9dd181d55","Possibility is not a specimen",`In considering who or what might bear magic, it is too narrow to consider persons alone. The possible scope includes creatures, objects, places and other entities.
+
+Those are possibilities, not a register of specimens. No particular bearer's identity, operation or purpose follows from admitting such a broad scope. An entry in a bestiary would require evidence about the creature itself.`],
+  "cosmology-and-ancient-history":["781c70b24c3328b0","Before the later kingdoms",`The broad sequence is short: an ancient civilization preceded the later kingdoms. Beyond that ordering, neither the dates nor a continuous account are established.
+
+One account uses the word “shattered.” It is a striking word, but it does not tell us the scale, cause or even precise character of what it describes. It does not establish a disappearance. Nor can the civilization's location, population or political shape be recovered by reading those details into the word.`],
+  "earlier-world-connectivity-model":["bb2ce903b1369091","Two views of one world",`The earlier and present charts concern the same world at different times. The earlier arrangement was mostly joined, with islands or smaller separate lands. This is a relationship between broad shapes, not a traced coastline.
+
+A name on the present chart is a place to begin asking a question, not proof that the same feature stood there in the earlier period. Neither the sequence of geographical change nor a connection between such change and the civilization's shattering has been established.`],
+  "politics-cultures-history-and-regional-societies":["bcaec2969de4e853","At the edge of the account",`This collection cannot yet give a continuous account of regional societies. The material available for this edition is incomplete. It does not warrant a survey of governments, customs or agreements between peoples.
+
+These omissions should not be mistaken for absences in the world. A settlement can be described as a landing without assigning its inhabitants a political allegiance or a set of customs. The companion volume begins with just such limited descriptions.`],
+  "northern-river-port-and-side-basin":["4be07e5a8ac14467","A harbour out of the current",`The working account places the commercial harbour in a natural basin off the Northern River's principal channel. Quays, landing stages and cargo storage belong to the basin, while the pilot station, navigation anchorage and riverboat traffic remain associated with the river itself.
+
+The distinction between basin and main channel is central to the account. The direction of the basin entrance and the shape of its protective works are not settled. A plan that fixes either should be read with that limitation in mind.`],
+  "eastern-anchorage":["f26af7ea8d91cd64","A landing on the Eastern Shore",`Eastern Anchorage is described in the working account as a small fishing and landing settlement on a gentler, shoal-prone coast. It is not described as a major harbour.
+
+The coast itself is not fixed in its final shape. The Anchorage can be distinguished from a large port without giving the landing a precise outline, or attributing to it a town's hinterland, customs or population.`],
+  "magic-innate-and-learned-forms":["ee524ff4b800b4b1","Two ways of access",`Among the forms of magic, two paths of access are distinguished: one innate and the other learned. The distinction does not require that these paths belong to separate groups of people. Nor does an innate capacity, by itself, imply descent through a family.
+
+How either path manifests, who can learn it and whether the paths overlap in a person or practice remain unsettled. This is a distinction between forms of access, not a theory of their source, cost or operation.`],
+  "instinctive-reference-form-phenomenon":["a9e6417a5e6382a3","A form with no named referent",`In speech about the older system, a third-person form comes naturally, as though it pointed to something definite. When a speaker deliberately asks what it refers to, there is nothing they can identify. This is not simply the forgetting of a once-known identity.
+
+“They” is a gloss for the usage, not a transcription of an established pronoun. It supplies neither number nor identity. The expression names no people, beings or institution, and it cannot tell us what the older system was.`],
+  "provisional-coastal-distances":["66f950b1cb79cd7f","Ranges along the coast",`Coastal distances should be read as ranges, not survey marks. The current working figures allow 120–150 km from Gate Fortress-City to Deepwater Harbor; 130–170 km from that harbor to the Northern River estuary; and 70–90 km onward to Eastern Anchorage.
+
+These are distances along the coast. Their use depends on its eventual curvature and the placement of the bays.`],
+  "alternative-bay-spacing-reconciliation":["542599d2f8972fb8","One way to divide a reach",`An alternative calculation divides the coast between Deepwater Harbor and the estuary into shorter reaches, with a longer rocky stretch between the bay pairs. Adding the proposed segments gives 105–175 km.
+
+This is a proposal for arranging the intervals, not a measurement. It does not replace the separate working range of 130–170 km for the full reach.`],
+  "eastern-shore-allocation-and-orientation":["587f590043210a7d","Projecting the eastern turn",`One proposed layout allots 700–900 km of coast to the Eastern Shore, from the Anchorage toward the northern entrance of the Narrows. In this layout a short eastward reach precedes a turn to the southeast.
+
+The figures describe a construction on paper. They do not measure a shoreline, place the entrance, or include the Narrows port system.`]
+};
+const books={
+  "continental-records":["A cartographer’s reading of the present coast","A coastline, a crossing and a range whose contours are still absent: each tells us something different about how to read a chart.","A map earns its silences as well as its lines.","waterways"],
+  "waterways":["The mouth and seasons of the Northern River","Follow the river first to its mouth, then through a year. The two views explain why a maintained channel is not the same thing as a predictable river.","Where the sources of the water remain uncertain, so must the account of the thaw.","coastal-settlements"],
+  "creature-records":["A natural history of one recorded case","A single case can be described precisely without becoming a rule for all creatures. This brief edition is arranged around that distinction.","A case faithfully bounded is more useful than a classification supplied by guesswork.","non-person-bearers"],
+  "non-person-bearers":["On the possible scope of magical capacity","This is a note on the kinds of things that might bear magic, rather than a field guide to beings that do.","The question of what might bear magic remains wider than the catalogue of anything shown to bear it.","forms-of-magic"],
+  "ancient-history":["Before the kingdoms and between the maps","Begin with the simple ordering the evidence permits, then set it beside the earlier map. The two lines of enquiry need not tell a single story.","A broad sequence survives scrutiny. A full chronology does not.","continental-records"],
+  "regional-societies":["A short reading guide to an incomplete collection","This brief survey concerns the limits of the available social record. It is deliberately shorter than a description of the ports beside it.","An omitted custom is not a refusal to imagine it; it is a refusal to attribute it without evidence.","coastal-settlements"],
+  "coastal-settlements":["Two landings, two scales of description","The commercial basin beside a navigable river and a small landing on a shoal-prone shore invite comparison, not equivalence.","The accounts differ in detail, but neither permits a complete plan of the coast or a social history of either settlement.","regional-societies"],
+  "forms-of-magic":["A study of access and attribution","To ask how magic may be accessed is not the same as asking where it comes from. The chapters keep access and the possible scope of bearers separate.","The distinction is useful precisely because it need not pretend to explain the mechanism.","reference-form"],
+  "reference-form":["Notes on an expression without an identifiable referent","A form of speech can be described more closely than the thing to which it seems to point. This edition confines itself to the expression.","The expression leaves a linguistic observation, not a recovered identity.","forms-of-magic"],
+  "coastal-proposals":["Ranges, alternatives and projections","Read this notebook as a comparison of estimates. A working distance, a proposed partition and a diagrammatic projection serve different purposes.","The coast remains the subject of the notebook, not its result.","continental-records"]
+};
+module.exports={chapters,books};
