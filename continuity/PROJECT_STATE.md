@@ -4,9 +4,9 @@
 
 ## Current working position
 
-The merged `main` baseline after PR #24 contains **110 status-bearing entries** (merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`). PR #25 is a separate open development branch; its Master Bible currently contains **117 status-bearing entries** after adding seven proposals. Do not treat those seven entries as merged until PR #25 passes its checks and is merged.
+The Master World Bible on `main` now contains **117 status-bearing entries** after PR #25 merged on 30 November 2026 at `9460bef6fd378f6a944d50cb5f639a5b3e0b10d5`. The previous PR #24 baseline contained 110 entries; PR #25 added seven PROPOSAL entries without changing the existing CANON count.
 
-**Current PR #25 development-branch count (not yet on `main`):**
+**Current merged `main`-branch count after PR #25:**
 
 | Status | Count |
 |---|---:|
@@ -18,9 +18,9 @@ The merged `main` baseline after PR #24 contains **110 status-bearing entries** 
 | REJECTED | 0 |
 | **Total** | **117** |
 
-The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. PR #25 adds seven PROPOSAL entries without changing the CANON count; its validator and generated archive are synchronized to the 117-entry development snapshot.
+The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. PR #25 added seven PROPOSAL entries and created no new CANON entries; the validator and generated archive on `main` are synchronized to the 117-entry baseline.
 
-At the audited snapshot, the repository contained **94 tracked files across 20 directories**. The public site includes the Master-derived Lore Library and search, World Overview, Map Room, 3D terrain viewer, Source Records, and a Living Atlas with six historical scenario states. The Candidate 03 2D/3D terrain and atlas software are implemented and deployed; the candidate geography itself remains PROPOSAL.
+At the 29 November audited snapshot, the repository contained **94 tracked files across 20 directories**. The public site includes the Master-derived Lore Library and search, World Overview, Map Room, 3D terrain viewer, Source Records, and a Living Atlas with six historical scenario states. The Candidate 03 2D/3D terrain and atlas software are implemented and deployed; the candidate geography itself remains PROPOSAL.
 
 The latest audited baseline's GitHub Actions build and GitHub Pages deployment both passed. These checks validate Master data, encoded geographic constraints, static-site links and search, Candidate 03 foundation calculations, Living Atlas data, Blender terrain export, and generated assets. They do not establish that the synthetic map matches the intended world, and they are not a substitute for manual device-by-device visual QA.
 
@@ -43,15 +43,15 @@ Candidate 02 is retained as a historical visualization/topology test. Candidate 
 
 No Owner-supplied authoritative present-day map source image was located in the repository or the project-file collection searched for this audit. The Map Register records this source gap. This does not prove that no map exists elsewhere. It means we have no traceable original to compare against. Do not promote Candidate 02 or 03 geometry to accepted geography.
 
-## Open development branch
+## Merged development
 
 PR #17 — Western Ledgers civilizations and societies — is MERGED into `main` at `ea3a2063e519608e8962d25b32e35f0da1d35ad3`. Its eight supporting dossiers are integrated as proposal/open material, not canon. The Master Bible's five Western Ledgers additions remain PROPOSAL, and the Living Atlas scenario remains a scenario rather than verified census or historical fact.
 
-PR #25 — Historical Kingdoms and Settlement Memory — is the current open development branch, `lore/historical-kingdoms-and-naming-foundations`. It adds connected political history, a relative chronology, a proposed dynastic succession, the Alenren Meeting and its consequences, the Treaty of Witnesses, the Charter of Measures, the First Berth Accord, the High Cairn Broken Charter, the reopening settlement, town-origin sketches, and an everyday-life dossier. These additions remain PROPOSAL. Seven bounded historical entries now appear in Section I of the Master Bible and are included in the formal archive count: the Alenren Meeting, Varkelan Crown and March Compact, Treaty of Witnesses, Charter of Measures, First Berth Accord, Broken Charter and High Cairn Reopening, and Merethan Succession of Sera I. The longer historical, dynastic, naming, and everyday-life dossiers remain linked supporting material. The Grand Library now includes a Western Ledgers Chronicle using the three polity entries and seven historical entries; Source Records links the supporting dossiers.
+PR #25 — Historical Kingdoms and Settlement Memory — was merged into `main` on 30 November 2026 at `9460bef6fd378f6a944d50cb5f639a5b3e0b10d5`. It adds connected political history, a relative chronology, a proposed dynastic succession, the Alenren Meeting and its consequences, the Treaty of Witnesses, the Charter of Measures, the First Berth Accord, the High Cairn Broken Charter, the reopening settlement, town-origin sketches, and an everyday-life dossier. Seven bounded historical entries appear in Section I of the Master Bible and are included in the 117-entry archive: the Alenren Meeting, Varkelan Crown and March Compact, Treaty of Witnesses, Charter of Measures, First Berth Accord, Broken Charter and High Cairn Reopening, and Merethan Succession of Sera I. All seven remain PROPOSAL. The longer historical, dynastic, naming, and everyday-life dossiers remain linked supporting material. The Grand Library Chronicle contains the three polity entries and seven historical entries with matching editions; Source Records links the supporting dossiers. Full PR validation passed on head commit `3534bc836e26f89036ff65b5751ab9fb10182c2e` in [workflow run 46347471902](https://github.com/jasoncoker010101-cmd/Osmerra/actions/runs/46347471902). The main-branch deployment after merge is verified separately.
 
 ## Immediate priorities
 
-1. Complete PR #25 validation, check its chronology against the six Living Atlas scenario states, and review the proposed names against the candidate language model before merging.
+1. Continue the text-first geographic relationship and relief/watershed work, followed by climate compatibility. Preserve accepted relationships and keep generated terrain clearly marked PROPOSAL.
 2. Continue the text-first geographic relationship and relief/watershed work, followed by climate compatibility. Preserve accepted relationships and keep generated terrain clearly marked PROPOSAL.
 3. Develop actual ecosystems and the first creature lineage from the bestiary framework.
 4. Restore the intelligent-species roster and population foundations from source material before inventing species or demographic totals.
@@ -64,7 +64,7 @@ The whole project is estimated at approximately **34% complete** on a checklist-
 
 ## Next-step order
 
-1. Complete PR #25's full validation and continuity review, then merge and verify the main-branch deployment.
+1. Continue physical-world geography, relief, drainage, and climate compatibility without using synthetic coordinates as authority.
 2. Continue physical-world geography, relief, drainage, and climate compatibility without using synthetic coordinates as authority.
 3. Build the ecological foundation and first real creature lineage.
 4. Restore the intelligent-species roster and develop population distribution.
