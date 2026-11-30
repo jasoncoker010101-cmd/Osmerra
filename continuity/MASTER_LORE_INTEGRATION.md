@@ -52,3 +52,5 @@ The four local additions and five Western Ledgers/Witness Tiles proposals were i
 ### Status and validation
 
 The Master now contains 110 status-bearing entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. No existing proposal was silently promoted except the four bounded local records identified above; the six world-foundation entries are narrowly split from previously recorded recovered premises. Website parser categories, validator expectations, and public archive checks are updated in the same branch. Overall completion is approximately 34%, not yet the 35% milestone.
+
+The canon expansion was merged into `main` through [PR #24](https://github.com/jasoncoker010101-cmd/Osmerra/pull/24), merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
