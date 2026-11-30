@@ -54,3 +54,28 @@ The four local additions and five Western Ledgers/Witness Tiles proposals were i
 The Master now contains 110 status-bearing entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. No existing proposal was silently promoted except the four bounded local records identified above; the six world-foundation entries are narrowly split from previously recorded recovered premises. Website parser categories, validator expectations, and public archive checks are updated in the same branch. Overall completion is approximately 34%, not yet the 35% milestone.
 
 The canon expansion was merged into `main` through [PR #24](https://github.com/jasoncoker010101-cmd/Osmerra/pull/24), merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
+
+## Western Ledgers historical expansion — 30 November 2026
+
+Seven new Master Bible entries are added as **PROPOSAL**, not CANON:
+
+1. **Alenren Meeting and the Killing of Eren II:** a proposed diplomatic crime and its effects on safe-conduct, route access, and Varkelan legitimacy.
+2. **Varkelan Crown and March Compact:** a proposed transition from hereditary rule to a limited compact of member communities.
+3. **Treaty of Witnesses:** a narrow diplomatic convention requiring host-community witnesses and written terms, without creating a universal court.
+4. **Charter of Measures:** a proposed Merethan reform of public market standards, inspections, and appeals.
+5. **First Berth Accord:** a gradual network of harbor agreements that precedes the later Selvara League.
+6. **Broken Charter and High Cairn Reopening:** a proposed explanation for the Living Atlas's changing High Cairn claim and route state.
+7. **Merethan Succession of Sera I:** a proposed collateral succession after Eren II leaves no acknowledged child.
+
+The three longer supporting dossiers are:
+- [Historical Kingdoms and Settlement Memory](../world-bible/WESTERN_LEDGERS_HISTORICAL_KINGDOMS_AND_SETTLEMENT_MEMORY.md)
+- [Dynasties and Regional Chronicle](../world-bible/WESTERN_LEDGERS_DYNASTIES_AND_REGIONAL_CHRONICLE.md)
+- [Everyday Life and Local Society](../world-bible/WESTERN_LEDGERS_EVERYDAY_LIFE_AND_LOCAL_SOCIETY.md)
+
+The new sequence uses relative dates only. It does not assign an absolute calendar, alter the ancient civilization's chronology, move any site, establish final borders, or resolve the earlier map. Candidate local names remain proposals under the existing language model. The historical dossier includes comparative links to real scholarship on town-lord relations, dynastic transitions, and guild/civic governance; these sources inform the method and do not establish fictional events.
+
+### Status and integration
+
+The Master Bible now contains **117 status-bearing entries** on this branch: 39 WORKING, 39 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. The seven new historical entries account for the increase from 110 to 117; no additional canon has been created in this expansion. The validator expected counts, Master-derived archive, Grand Library Chronicle, Source Records links, Project State, and Coverage Roadmap are updated together.
+
+The build must pass before merge. A previous build attempt exposed a stale Reedstitchers library fingerprint; the chapter was rechecked against the current Master entry and its fingerprint refreshed rather than bypassing the editorial check.
