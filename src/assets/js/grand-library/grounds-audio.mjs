@@ -18,6 +18,7 @@ export function createAmbience(ctx){
     }
   };
   channel("wind",620,"lowpass",.48,true);channel("water",1580,"bandpass",.88,true);
+  channel("rain",2240,"bandpass",.66,true);
   channel("market",390,"bandpass",.52,true);channel("birds",0,"lowpass",.48,false);channel("forge",0,"lowpass",.65,false);
   channel("dog",0,"lowpass",.68,false);
   for(const hz of [110,164.81,220,261.63]){

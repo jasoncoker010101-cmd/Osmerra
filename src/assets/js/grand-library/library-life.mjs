@@ -167,6 +167,7 @@ export function buildLife(scene,W,M,colliders,effects){
   sign({x:17.67,y:5.59,z:8.69,angle:-Math.PI/2},"THE QUIET LANDING",1.16,.17,"#333a42");
   const direction=(a,b)=>Math.atan2(Math.sin(b-a),Math.cos(b-a));
   function step(dt,time,p,mode,reduce,quality,conversation){
+    const running=mode==="walk"||mode==="seated";
     for(const f of animations)f(dt,reduce);
     for(const [id,a] of agents){
       const g=a.g, d=cast[id], near=Math.hypot(g.position.x-p.x,g.position.z-p.z);
@@ -176,9 +177,9 @@ export function buildLife(scene,W,M,colliders,effects){
       let heading=d.yaw, walking=0;
       if(id==="scholar"){
         const [x,z]=route[a.pathIndex],dist=Math.hypot(x-g.position.x,z-g.position.z);
-        if(!engaged&&a.wait>0&&mode==="walk"&&near>.92)a.wait-=dt;
-        if(!engaged&&mode==="walk"&&dist<.075&&a.wait<=0){a.pathIndex=(a.pathIndex+1)%route.length;a.wait=2.2;}
-        const allow=!engaged&&mode==="walk"&&a.wait<=0&&near>1.08&&dist>.075;
+        if(!engaged&&a.wait>0&&running&&near>.92)a.wait-=dt;
+        if(!engaged&&running&&dist<.075&&a.wait<=0){a.pathIndex=(a.pathIndex+1)%route.length;a.wait=2.2;}
+        const allow=!engaged&&running&&a.wait<=0&&near>1.08&&dist>.075;
         a.pace=damp(a.pace,allow?1:0,9,dt);
         heading=allow?Math.atan2(x-g.position.x,z-g.position.z):g.rotation.y;
         if(allow){

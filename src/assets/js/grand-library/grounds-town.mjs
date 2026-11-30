@@ -165,7 +165,7 @@ export function town(root,B,M,{add,solid,movers,sources,lantern}){
       solid(ovenX,ovenZ,2.70,1.27,1.60);
       const sconce=new T.PointLight("#ffc48a",14,6,2);
       sconce.position.set(ovenX,y+2.28,ovenZ-.67);root.add(sconce);
-      movers.push((dt,t,wind,reduce,p)=>{sconce.visible=Math.hypot(p.x-x,p.z-z)<7;sconce.intensity=reduce?14:13.5+Math.sin(t*5.6)*1.2;});
+      movers.push((dt,t,wind,reduce,p,dir,quality,world)=>{sconce.intensity=Math.hypot(p.x-x,p.z-z)<7?(reduce?14:13.5+Math.sin(t*5.6)*1.2)*(.35+.65*world.lamps):0;});
       const bread=add("bakers-loaf","inspect","Cooling loaves",x+1.51,y+1.14,z-.24,.38,.26,1.62);
       bread.approach=p=>p.x<x+1.2;bread.reach=1.9;
       bread.text="The crusts are dusted with flour. One loaf has been scored into the shape of an open book.";
@@ -295,6 +295,14 @@ export function town(root,B,M,{add,solid,movers,sources,lantern}){
     entry.text=["Pear skins gleam in the shade. A crooked pear sits by itself beneath a sign marked “for the cook.”",
       "Ribbon ends dance over a stack of handmade paper. The edge of every sheet is a little different.",
       "The seed envelopes are weighted down with three smooth stones and a bent copper spoon."][k];
+    if(k===2){
+      entry.discovery="lost-spoon";
+      const px=x-.85,pz=z-.32;
+      box(M.brass,px+.065,y+.965,pz,.16,.018,.022,.37,0,0,shadowless);
+      orb(M.brass,px-.026,y+.972,pz+.037,.085,.026,.057,.37,0,0,shadowless);
+      const spoon=add("lost-spoon","outdoorSecret","A bent copper spoon",px,y+1.035,pz,.24,.235,.23);
+      spoon.reach=2.25;spoon.action="Examine the spoon";spoon.approach=p=>p.z<z-.58;
+    }
   }
   stall(8,67.5,0);stall(15.1,67.8,1);stall(20.4,74.7,2);
   function cart(x,z){

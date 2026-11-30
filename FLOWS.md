@@ -1,5 +1,8 @@
 # Osmerra release checks
 
+- World immersion: outside the library, open Settings, hold the clock, and select Heavy rain. At the fountain, look for wet stone, puddles, rain lines and extra small surface ripples; enter the bakehouse and check for quieter weather without interior rain lines. Choose Clear and Night; lamps should illuminate nearby paths, daytime birds should be absent, and the fruit seller should describe end-of-day work. Return to normal progression and changing weather after testing.
+- Discovery and dialogue: read the market notice; examine the seed stall and look beneath its envelopes; tell the fruit seller what you found. Ask about the weather, leave and speak again. In the Visitor Journal, verify the discovery time and the completed errand, mark its location, and reload to verify the journal retains both. In controller settings and catalogue use up/down to move past dropdowns and left/right to change their values.
+
 - Garden wildlife and character expressions: leave the library by the south doors, find the dog and move your aim down to “Call the dog”. It should slow, turn toward you, wag, and bark nearby when sound is enabled. Give it room and watch it resume its route, lower its nose at a stop, and run with a four-legged gait. Check for butterflies by the beds and birds overhead. Speak to a staff member and a town resident; nearby eyes and brows should react, and mouths should animate behind the dialogue panel without moving the player. Reduce motion should quiet decorative flight and idle movements without disabling navigation or a dog interaction.
 
 - Home: open Map Room and the Lore Library; the landing plate must be identified as candidate geometry.

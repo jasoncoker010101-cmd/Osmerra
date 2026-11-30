@@ -2,11 +2,12 @@ import {createVisitor,people} from "./visitor.mjs";
 import {buildLeaves,renderLeaf} from "./edition-reader.mjs";
 import {DEFAULT_CONTROLLER_BINDINGS,controllerButtonName} from "./controller.mjs";
 import {createAmbience} from "./grounds-audio.mjs";
+import {clockPresets,weatherProfiles,weatherLabels} from "./world-clock.mjs";
 const $ = id => document.getElementById(id);
 const touchQuery=matchMedia("(pointer: coarse)"), wide=matchMedia("(min-width: 760px)");
 const defaultSettings={sound:true,look:1,speed:1,quality:touchQuery.matches?"low":"medium",
   master:.75,environment:.75,footsteps:.74,effects:.78,crowd:.63,music:0,invertY:false,bob:.62,
-  reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false,
+  reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false,dayRate:"normal",weather:"auto",
   controllerEnabled:true,controllerDeadzone:.18,controllerLook:1,controllerInvertY:false,controllerSwapSticks:false,
   controllerBindings:{...DEFAULT_CONTROLLER_BINDINGS}};
 let saved={};
@@ -20,6 +21,8 @@ prefs.controllerBindings={...DEFAULT_CONTROLLER_BINDINGS,...(saved.controllerBin
 for(const [action,index] of Object.entries(DEFAULT_CONTROLLER_BINDINGS))if(!Number.isInteger(prefs.controllerBindings[action])||prefs.controllerBindings[action]<0||prefs.controllerBindings[action]>31)prefs.controllerBindings[action]=index;
 prefs.remapAction=null;
 if(!["low","medium","high"].includes(prefs.quality))prefs.quality=defaultSettings.quality;
+if(!["hold","gentle","normal","fast"].includes(prefs.dayRate))prefs.dayRate="normal";
+if(!Object.hasOwn(weatherProfiles,prefs.weather))prefs.weather="auto";
 const save=()=>{try{localStorage.setItem("osmerra-grand-library-v1",JSON.stringify(prefs));}catch{/* defaults still work */}};
 let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,ambience=null,modalOrigin=null,seated=false,controllerInfo=null;
 const fallbackRows=$("results").cloneNode(true), enter=$("enter"), browse=$("browse"), hud=$("hud");
@@ -79,7 +82,7 @@ function button(label,cb,cls){
 function externalRecord(label,href){
   const a=el("a",null,label);a.href=href;a.target="_blank";a.rel="noopener";return a;
 }
-const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,controllerActive:()=>!!controllerInfo?.connected,
+const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,visitConditions:()=>world?.conditions(),canGuide:()=>entered,controllerActive:()=>!!controllerInfo?.connected,
   guide:guideTo,catalogue:openCatalogue,readBook:id=>{const book=data?.books.find(b=>b.id===id);if(book)beginReading(book,false);},
   spin:()=>world?.examine("globe"),stand:standUp});
 function updateControlHints(){
@@ -185,7 +188,7 @@ document.addEventListener("keydown",e=>{
   }
 });
 
-for(const id of ["sound","master","environment","footsteps","effects","crowd","music","look","invertY","speed","bob","quality","reduce","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
+for(const id of ["sound","master","environment","footsteps","effects","crowd","music","look","invertY","speed","bob","quality","reduce","dayRate","weather","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
   const input=$(id), check=input.type==="checkbox";
   if(check)input.checked=prefs[id];else input.value=prefs[id];
   input.addEventListener("input",()=>{
@@ -196,6 +199,9 @@ for(const id of ["sound","master","environment","footsteps","effects","crowd","m
     if(id==="sound"&&prefs.sound)sound("pick");
   });
 }
+$("day-preset").addEventListener("change",e=>{
+  const value=clockPresets[e.target.value];if(value!==undefined)world?.setHour(value);
+});
 document.body.classList.toggle("reduced",prefs.reduce);
 
 function controllerFocusables(root){
@@ -217,9 +223,11 @@ function controllerNavigate(direction){
     page.scrollBy({top:direction==="up"?-150:150,behavior:prefs.reduce?"auto":"smooth"});return;
   }
   const root=dialog||(!entered?$("entrance"):hud),active=document.activeElement;
-  if(active instanceof HTMLSelectElement){
-    const step=direction==="left"||direction==="up"?-1:direction==="right"||direction==="down"?1:0;
-    if(step){active.selectedIndex=Math.max(0,Math.min(active.options.length-1,active.selectedIndex+step));active.dispatchEvent(new Event("change",{bubbles:true}));return;}
+  if(active instanceof HTMLSelectElement&&(direction==="left"||direction==="right")){
+    const step=direction==="left"?-1:1;
+    const next=Math.max(0,Math.min(active.options.length-1,active.selectedIndex+step));
+    if(next!==active.selectedIndex){active.selectedIndex=next;for(const type of ["input","change"])active.dispatchEvent(new Event(type,{bubbles:true}));}
+    return;
   }
   if(active instanceof HTMLInputElement&&active.type==="range"&&(direction==="left"||direction==="right")){
     const step=Number(active.step)||.05;active.value=String(Math.max(Number(active.min),Math.min(Number(active.max),Number(active.value)+(direction==="right"?step:-step))));
@@ -244,7 +252,9 @@ function controllerConfirm(root){
   }
   if(root&&root.contains(active)&&active instanceof HTMLInputElement)return;
   if(root&&root.contains(active)&&active.matches("button:not(:disabled),a[href]")){active.click();return;}
-  if(root&&root.contains(active)&&active instanceof HTMLSelectElement){active.click();return;}
+  if(root&&root.contains(active)&&active instanceof HTMLSelectElement){
+    controllerNavigate(active.selectedIndex===active.options.length-1?"left":"right");return;
+  }
   const first=controllerFocusables(root||document.body).find(node=>node.id!=="query")||controllerFocusables(root||document.body)[0];
   if(first){first.focus({preventScroll:true});if(first.matches("button:not(:disabled),a[href]"))first.click();}
 }
@@ -289,7 +299,8 @@ function updateGuide(){
   world?.mark(typeof guide==="string"?guide:null,guide?.point);
   if(!guide)return;
   const b=data.books.find(item=>item.id===guide);
-  box.append(el("span",null,b?`${b.title} · ${b.location} · Case ${b.caseIndex+1}`:guide.label),button("Clear",()=>{guide=null;updateGuide();}));
+  const base=b?`${b.title} · ${b.location} · Case ${b.caseIndex+1}`:guide.label;
+  const title=el("span",null,base);title.id="guide-title";box.append(title,el("span","guide-direction"),button("Clear",()=>{guide=null;updateGuide();}));
 }
 function guideTo(id,point,label){
   if(!entered){
@@ -512,7 +523,7 @@ function onInteract(item){
   if(item.type==="gardenSeat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.outdoors(item);}
   if(item.type==="townNpc")world.examine("townNpc",item);
   if(item.type==="dog")world.examine("dog",item);
-  if(["inspect","townNpc","outdoorSecret"].includes(item.type))visitor.outdoors(item);
+  if(["inspect","townNpc","outdoorSecret"].includes(item.type))visitor.outdoors(item,world?.conditions());
 }
 function unavailable(){
   if(entered){world?.setMode("paused");entered=false;hud.hidden=true;hud.inert=true;$("entrance").hidden=false;}
@@ -535,7 +546,16 @@ async function boot(){
     world=createWorld($("viewport"),data,{
       preferences:prefs,onAim:aimed,onZone:label=>{$("location").textContent=label;visitor.store.add("sections",label);},onInteract,
       onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:surface=>sound("step",surface),
-      onAmbience:(emitters,mode)=>ambience?.mix(emitters,mode,prefs),
+      onAmbience:(emitters,mode)=>{
+        ambience?.mix(emitters,mode,prefs);
+        const conditions=world?.conditions();
+        if(conditions){
+          const label=`${conditions.period} · ${weatherLabels[conditions.weather]}`;
+          if($("world-conditions").textContent!==label)$("world-conditions").textContent=label;
+        }
+        const direction=$("guidance").querySelector(".guide-direction"),path=direction&&world?.direction();
+        if(path&&direction.textContent!==path)direction.textContent=path;
+      },
       onControllerAction:handleControllerAction,onControllerStatus:updateControllerStatus,onControllerRemap:assignControllerButton
     });
     world.setTouch(isTouch);

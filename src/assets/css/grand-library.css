@@ -60,6 +60,9 @@ button.quiet{background:transparent;border:0;padding:0;text-decoration:underline
 .hall-location div{display:grid}
 .hall-location small{color:var(--gold);font-size:var(--xs);letter-spacing:.1em;line-height:1.05}
 .hall-location span{font-weight:600;font-size:var(--sm);line-height:1.22;margin-top:4px}
+#world-conditions{margin-top:4px;letter-spacing:.045em;color:#e0c7a2}
+body:has(dialog[open]) .foot-hud{visibility:hidden}
+#guidance .guide-direction{padding-inline:.55em;color:var(--gold)}
 .hall-bar nav{display:flex;gap:5px}
 .hall-bar nav>*{pointer-events:auto;min-height:44px;display:flex;align-items:center;background:#211610eb;padding:6px .75rem;border:1px solid var(--line);border-radius:3px;color:var(--ivory);font-size:var(--sm);text-decoration:none;white-space:nowrap}
 .hall-bar nav>*:hover{background:#503727}
