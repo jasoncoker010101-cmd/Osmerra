@@ -28,4 +28,27 @@ The [population model](../world-bible/WESTERN_LEDGERS_SETTLEMENT_AND_POPULATION_
 - **Political and human geography:** Larger polities and borders, a defensible settlement hierarchy and census, migration evidence, native languages and names, cultures and belief systems beyond the bounded additions, and the roster or distribution of intelligent species.
 - **Natural history and systems:** Habitat boundaries, quantitative food-web measurements, broader biomes and creature lineages, the scope of modern magical practice, and the relationship (if any) among distinct present-day special systems.
 
-Only the four local Working entries and the five specified proposals are new Master entries. Prior statuses remain unchanged. The live archive derives status, source references and counts from the Master.
+The four local additions and five Western Ledgers/Witness Tiles proposals were integrated on main; the five proposals remain PROPOSAL. The four local additions have since been promoted to CANON under delegated authority, and six recovered world/story premises have been separated into new CANON entries in Section J. Prior unrelated statuses remain unchanged. The live archive derives status, source references and counts from the Master.
+
+
+## Canon expansion — 29 November 2026
+
+### Four bounded local records adopted as canon
+
+- **Northern Shore Storm Boards:** separate channel-passage and quay-usability notices remain distinct; a warning is not a sovereign order, fishing right, or dues instrument.
+- **Northern Shore Mutual Carry:** emergency carrying, labor credit, ownership, relief stores, the spare place, and reopening meal are distinct local practices; they do not imply a universal religion, staple crop, court, or medical system.
+- **Northern River Two-Marks Flood:** a moist-season river rise coincided with a coastal storm after the side basin entered commercial use; separate passage and storage records shaped the local warning practice. Exact year, water mark, casualties, and storm track remain unresolved.
+- **Northern River Reedstitchers:** two related nonmagical aquatic invertebrate species occupy distinct estuarine/freshwater margins; their relationship is phylogenetic, not an individual transformation. Habitat boundaries remain qualitative and local.
+
+### Six recovered premises separated from broader OPEN entries
+
+1. Osmerra is one world containing multiple landmasses, regions, and cultures.
+2. Earth and Osmerra are separate worlds connected by portals; portal origin and mechanics remain OPEN.
+3. An ancient civilization preceded the later kingdoms; its location, fate, and relationship to other events remain OPEN.
+4. The earlier map represents the same world in an earlier period, with a mostly joined land arrangement and some islands or smaller separate lands; exact geometry and timing remain OPEN.
+5. Magic, murim, and cultivation share historical descent from an older system whose exact original nature is deliberately unknowable; this does not establish shared present-day mechanisms.
+6. Shoma's Earth game contains distorted fragments of Osmerra's real history; the transmission path and degree of accuracy remain OPEN.
+
+### Status and validation
+
+The Master now contains 110 status-bearing entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, and 0 REJECTED. No existing proposal was silently promoted except the four bounded local records identified above; the six world-foundation entries are narrowly split from previously recorded recovered premises. Website parser categories, validator expectations, and public archive checks are updated in the same branch. Overall completion is approximately 34%, not yet the 35% milestone.
