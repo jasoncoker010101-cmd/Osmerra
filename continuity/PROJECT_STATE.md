@@ -4,19 +4,19 @@
 
 ## Current working position
 
-The current Master World Bible contains **104 status-bearing entries**. See the [Master Lore Integration record](MASTER_LORE_INTEGRATION.md) for the current scope and open decisions.
+The current Master World Bible contains **110 status-bearing entries** on the canon-expansion branch. The new branch snapshot is based on main after PR #17 merged (merge commit `ea3a2063e519608e8962d25b32e35f0da1d35ad3`).
 
 | Status | Count |
 |---|---:|
-| WORKING | 43 |
+| WORKING | 39 |
 | PROPOSAL | 32 |
 | HYPOTHESIS | 6 |
 | OPEN | 20 |
-| CANON | 3 |
+| CANON | 13 |
 | REJECTED | 0 |
-| **Total** | **104** |
+| **Total** | **110** |
 
-The three CANON entries are **Instinctive reference-form phenomenon**, **Magic: innate and learned forms**, and **Potential non-person magic bearers**. Formal entries require Status, Depends on, Reasoning, and Provenance. The validator and generated site archive are synchronized to this baseline.
+The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. The validator and generated site archive must be synchronized to this baseline before merge.
 
 At the audited snapshot, the repository contained **94 tracked files across 20 directories**. The public site includes the Master-derived Lore Library and search, World Overview, Map Room, 3D terrain viewer, Source Records, and a Living Atlas with six historical scenario states. The Candidate 03 2D/3D terrain and atlas software are implemented and deployed; the candidate geography itself remains PROPOSAL.
 
@@ -43,7 +43,7 @@ No Owner-supplied authoritative present-day map source image was located in the 
 
 ## Open development branch
 
-[PR #17 — Western Ledgers civilizations and societies](https://github.com/jasoncoker010101-cmd/Osmerra/pull/17) is OPEN and UNMERGED. It contains eight supporting proposals for civilizations, regional cultures, population/settlement modeling, migration/history, neighboring communities, jurisdiction, naming, and language history. The documents are carefully marked PROPOSAL/OPEN and do not alter the Master Bible. However, the branch is 10 commits ahead and 22 behind the audited `main` baseline, has diverged, and its jurisdiction audit cites an older Living Atlas blob. Refresh the branch and reconcile those source references before treating it as merge-ready. Nothing in PR #17 is counted as integrated or deployed Master content.
+PR #17 — Western Ledgers civilizations and societies — is MERGED into `main` at `ea3a2063e519608e8962d25b32e35f0da1d35ad3`. Its eight supporting dossiers are integrated as proposal/open material, not canon. The Master Bible's five Western Ledgers additions remain PROPOSAL, and the Living Atlas scenario remains a scenario rather than verified census or historical fact. No open lore PR was present when this canon-expansion branch was started.
 
 ## Immediate priorities
 
@@ -56,7 +56,7 @@ No Owner-supplied authoritative present-day map source image was located in the 
 
 ## Progress estimate
 
-The whole project is estimated at approximately **33% complete** on a checklist-weighted planning basis. This is an approximate planning estimate, not a measured fact and not a claim that 33% of every domain has been written. Atlas infrastructure and continuity controls are much further developed than the actual physical geography, ecology, species, populations, and regional societies. The project has **not yet reached the 35% milestone**.
+The whole project is estimated at approximately **34% complete** on a checklist-weighted planning basis. This is an approximate planning estimate, not a measured fact and not a claim that 33% of every domain has been written. Atlas infrastructure and continuity controls are much further developed than the actual physical geography, ecology, species, populations, and regional societies. The project has **not yet reached the 35% milestone**.
 
 ## Next-step order
 
@@ -444,3 +444,8 @@ The whole project is estimated at approximately **33% complete** on a checklist-
 - Updated the Map Register and feature registry to document the generated candidate and the source/verification gap.
 - No Master Bible status or accepted geography changed. The current public model remains a detailed candidate, not a geographically verified map.
 - Next: complete the written relief/range reconciliation, then develop candidate spatial geometry with explicit proposal provenance and run drainage/climate compatibility tests. Recover and register the Owner's source map if available; compare it before claiming spatial verification.
+
+
+## Canon expansion — 29 November 2026
+
+The canon-expansion branch separates six recovered world/story premises from the broader OPEN cosmology records and adopts four bounded Northern Shore/Northern River additions as CANON under the Lead's delegated authority. See [Master Lore Integration](MASTER_LORE_INTEGRATION.md) and Master Bible Section J. This raises the Bible to 110 entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED. These promotions do not settle portal mechanics, ancient civilization fate/location, exact earlier coastlines, the older system's ontology, regional population, or wider geography.
