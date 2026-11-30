@@ -1611,25 +1611,25 @@ The Northern Shore records here are bounded Working additions, not recovered tex
 
 ## Northern Shore Storm Boards
 
-**Status:** WORKING
+**Status:** CANON
 
 **Depends on:** Northern Shore harbor and dredging responsibilities; Estuary coastal flood hazard; Northern Shore bay shelter by season.
 
 **Reasoning:** Harbor works, channel notices and pilotage are distinct responsibilities and need not give the same answer on a storm day.
 
-**Provenance:** Lead decision under delegated authority; newly authored local practice, not recovered Owner wording.
+**Provenance:** Lead decision under delegated authority; adopted as CANON after continuity and functional review on 29 November 2026. Newly authored local practice, not recovered Owner wording.
 
 At Deepwater Harbor, a storm board distinguishes the condition of the outer approach from the usability of the inner basin. At Northern River Port the board instead separates **channel passage** and **quay access**. The river-navigation office supplies the passage notice using reports from pilots; the port authority supplies the quay notice. Each line bears its own issue mark. A hinged crossbar means “no current confirmation,” not legal closure or permission to rely on yesterday's report. A dry quay can face an unsafe channel; a safe passage for a suitable boat does not promise a usable quay. At busy departures, a quay hand reads both lines aloud. The boards issue no fishing rights, transit dues or sovereign orders.
 
 ## Northern Shore Mutual Carry
 
-**Status:** WORKING
+**Status:** CANON
 
 **Depends on:** Deepwater Harbor internal layout; Northern River Port and side basin; Northern Shore Storm Boards.
 
 **Reasoning:** Two ports facing related hazards can share skills without sharing identical customs or institutions.
 
-**Provenance:** Lead decision under delegated authority; newly authored household and harbor lore.
+**Provenance:** Lead decision under delegated authority; adopted as CANON after continuity and social-practice review on 29 November 2026. Newly authored household and harbor lore.
 
 The **carry** is a river-port custom for moving food, cordage and portable tools off a threatened quay. Labor and ownership go on separate tallies: carrying a sack can earn payment or credit, but not title. Rescue and first aid require no tally. Dry relief stores keep blankets and a quiet bench apart from damaged cargo. A raised store that only strong hands can reach becomes a liability; where the ground allows, crews favor ramped approaches and resting ledges. Apprentices learn the board marks and tally calls alongside loading and rope work, without having to read every clerk's script. Disputes over labor credit and storage bills are common enough that apprentices practice reading both tallies back to the people concerned.
 
@@ -1637,25 +1637,25 @@ At Deepwater Harbor some repair crews keep a **spare place** on a bench when an 
 
 ## Northern River Two-Marks Flood
 
-**Status:** WORKING
+**Status:** CANON
 
 **Depends on:** Northern River four-stage flood cycle; Estuary coastal flood hazard; Northern Shore harbor and dredging responsibilities; Northern Shore Storm Boards.
 
 **Reasoning:** A local event can explain the separation of reporting and storage practices without establishing an absolute date or cross-regional synchronism.
 
-**Provenance:** Lead decision under delegated authority; new local historical development. “Two-Marks Flood” is an editorial rendering, not a recovered name or chronology.
+**Provenance:** Lead decision under delegated authority; adopted as CANON after historical-sequence and hazard-continuity review on 29 November 2026. New local historical development. “Two-Marks Flood” is an editorial rendering, not a recovered name or chronology.
 
 After the side basin entered commercial use, a moist-season river rise coincided with a coastal storm. A basin store assumed to be safe took water while boats at a higher landing stayed afloat and provisioned. Harbor crews marked the storage loss; pilots kept a separate record of the passage hazard. Merchants wanted one return-to-trade signal. Crews kept both because a quay warning and a channel warning demanded different decisions. The two records became the local precedent for split notices and movable dry reserves. The exact water mark, year, casualties and storm track remain unresolved.
 
 ## Northern River Reedstitchers
 
-**Status:** WORKING
+**Status:** CANON
 
 **Depends on:** Northern River estuary character; Northern River four-stage flood cycle; Creature Ecology and Bestiary Framework.
 
 **Reasoning:** Connect a first ordinary lineage to sheltered estuarine and freshwater margins instead of adding a disconnected creature roster.
 
-**Provenance:** Lead decision under delegated authority; new natural history constrained by the existing river and estuary records. Both species names are editorial forms.
+**Provenance:** Lead decision under delegated authority; adopted as CANON after habitat, life-history, and food-web consistency review on 29 November 2026. New natural history constrained by the existing river and estuary records. Both species names are editorial forms.
 
 Reedstitchers are thumb-joint-sized aquatic invertebrates with six legs and overlapping back plates. Both graze microorganisms and soft matter from submerged stems and fold fragments of dead leaves around eggs. The folds are nursery cases, not supernatural cocoons. The **bar reedstitcher** has a low profile and hooked front feet, and tolerates fluctuating salinity in sheltered lower-estuary margins. Despite its name, it does not occupy the exposed navigational bar. The freshwater **bank reedstitcher** has longer hind legs and works its way through submerged flood litter above recurrent brackish influence. Neither range is mapped beyond these habitat descriptions. Scouring can remove whole nursery beds; long isolation can leave pools stagnant. Small fish and other margin foragers take them. Their relatedness describes ancestry across generations, not one animal turning into the other.
 
@@ -1720,3 +1720,68 @@ On the proposed pass ledger a load has separate columns for passage work, measur
 **Provenance:** New proposal using the Magic Foundations Research distinction between a reported effect and a mechanism.
 
 A repairer offers a scored ceramic copy of a notice. A treated mark seems to remain legible longer after washing than ordinary ink; cuts remain readable after the claimed effect fails. Untreated copies, with and without scoring, distinguish longer-lasting ink from persistent cuts. The clerk, not the repairer, issues the notice. The tile cannot authenticate a speaker, forecast a flood or replace a pilot. Repeatability, adoption and whether the bearer would be a person, object or neither all remain OPEN.
+
+# J. Recovered world foundations — canon separation
+
+These entries isolate settled premises from the larger OPEN cosmology and earlier-world records. Their CANON status applies only to the precise claims stated here; it does not settle adjacent questions.
+
+### Osmerra is one world
+
+**Status:** CANON
+
+**Depends on:** Recovered story brief; cosmology and world-structure record.
+
+**Reasoning:** Osmerra is a single world containing multiple landmasses, regions, and cultures. “One world” does not mean one continuous continent, does not establish the present-day number of major landmasses, and does not place Earth within Osmerra. The Great Continent remains the only present-day major landmass established in the current documented map inventory; other landmasses remain undocumented rather than disproven.
+
+**Provenance:** Recovered story brief; Lead decision under delegated authority, separated from unresolved cosmology on 29 November 2026. Original source wording not independently checked in this repository review.
+
+### Earth and Osmerra are separate worlds connected by portals
+
+**Status:** CANON
+
+**Depends on:** Recovered story brief; Osmerra world-structure entry.
+
+**Reasoning:** Earth and Osmerra are distinct worlds, and portals connect them. A portal is not an ordinary geographical passage within Osmerra. This establishes the cross-world connection only; portal origin, construction, operation, access, distribution, stability, directionality, historical role, and rules remain OPEN. No particular portal network or mechanism is implied.
+
+**Provenance:** Recovered story brief; Lead decision under delegated authority, separated from unresolved portal mechanics on 29 November 2026. Original source wording not independently checked in this repository review.
+
+### An ancient civilization preceded the later kingdoms
+
+**Status:** CANON
+
+**Depends on:** Recovered Owner decision record; cosmology and ancient-history record.
+
+**Reasoning:** An ancient civilization existed before the later kingdoms. This does not establish that it was “great,” that it disappeared, that it was destroyed, or that it caused or experienced a geographical transformation. Its location, extent, population, organization, achievements, surviving communities, relationship to the older system, and fate remain unresolved. The legacy word “shattered” remains a separate unverified description whose meaning is not settled by this entry.
+
+**Provenance:** Recovered Owner decision shorthand “Before kingdoms: ancient,” with multiple-choice context reported in prior continuity records; Lead decision under delegated authority, bounded on 29 November 2026. The original conversation has not been independently retrieved.
+
+### The earlier world was mostly joined, with some separate lands
+
+**Status:** CANON
+
+**Depends on:** Owner's recovered earlier-world map decision; paired-map project record.
+
+**Reasoning:** The earlier map represents the same world as present-day Osmerra at an earlier historical point. Its broad land arrangement was mostly joined, with some islands or smaller separate lands. This is a world-level arrangement, not a finished coastline model. It does not establish the exact number, size, placement, coastline, connection, or correspondence of any landmass, nor the date or cause of any later geographical change. The earlier map's precise snapshot remains OPEN.
+
+**Provenance:** Owner decision recovered from the shorthand “Two-map relationship: same” and “Ancient land arrangement: mostly,” with the multiple-choice context reported in prior continuity records; Lead decision under delegated authority, separated from unresolved geometry on 29 November 2026. The original conversation has not been independently retrieved.
+
+### Magic, murim, and cultivation descend from an older system
+
+**Status:** CANON
+
+**Depends on:** Recovered story brief; magic and descendant-tradition continuity record.
+
+**Reasoning:** Magic, martial arts/murim, and cultivation are named traditions with a shared historical descent from one older system. The older system existed as a historical antecedent, but its exact original nature is deliberately unknowable. The Big Bang comparison describes the limit of knowledge; it does not establish a cosmic creation event, explosion, energy source, technology, institution, unified mechanism, or cause of unknowability. Shared ancestry does not prove that the present-day traditions retain a common source, mechanism, access model, or compatibility. Dungeon/hunter practices, RPG-like structures, and creature evolution remain distinct subjects.
+
+**Provenance:** Recovered story brief and Owner clarification recorded in prior continuity summaries; Lead decision under delegated authority, bounded on 29 November 2026. Original source wording not independently checked in this repository review.
+
+### Shoma's Earth game contains distorted fragments of Osmerra's history
+
+**Status:** CANON
+
+**Depends on:** Recovered Shoma story brief; Earth–Osmerra connection record.
+
+**Reasoning:** The fantasy game Shoma played on Earth for ten years contains distorted fragments of Osmerra's real history. The game is therefore not a reliable atlas, complete chronology, or authoritative explanation of the world. This establishes the story premise only. It does not establish who created the game, how the fragments entered it, whether portals caused the connection, how much of the game is accurate, or whether any specific game event corresponds to a real historical event unless separately verified.
+
+**Provenance:** Recovered Shoma story brief; Lead decision under delegated authority, isolated from unresolved game-to-world explanation on 29 November 2026. Original source wording not independently checked in this repository review.
+

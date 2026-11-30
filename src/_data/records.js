@@ -46,6 +46,11 @@ function categoryFor(rootTitle, title) {
     if (/port|harbor|dredging|road|navigation/.test(value)) return "settlements";
     return "atlas";
   }
+  if (root.startsWith("J.")) {
+    if (/earth|osmerra|ancient civilization|earlier world|shoma/.test(value)) return "history";
+    if (/magic|murim|cultivation|older system/.test(value)) return "other-records";
+    return "other-records";
+  }
   if (root.startsWith("I.")) {
     if (value === "northern shore storm boards") return "settlements";
     if (value === "northern river two-marks flood") return "history";

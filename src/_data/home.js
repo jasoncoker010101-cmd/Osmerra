@@ -2,7 +2,7 @@
 // Entry totals and status counts are derived from the master world bible by records.js.
 const records = require("./records.js");
 module.exports = {
-  overallProgress: 30,
+  overallProgress: 34,
   overallDisclaimer: "Approximate checklist estimate from the project records.",
   progressDisclaimer: "All area figures are rough planning estimates, not measured completion scores.",
   progressGroups: [
@@ -18,16 +18,16 @@ module.exports = {
     {
       title: "Civilization & Lore",
       areas: [
-        { title: "Cosmology & ancient history", value: 15, description: "A few foundational facts survive; the larger account still needs restoration and development." },
+        { title: "Cosmology & ancient history", value: 22, description: "Core world, portal, ancient-period, earlier-map, and Shoma-game premises are now separated as canon; detailed cosmology and chronology remain open." },
         { title: "Politics & government", value: 10, description: "Major political structures and relationships need to be developed." },
-        { title: "Cultures & societies", value: 10, description: "Regional cultures, customs, and social structures need substantial development." }
+        { title: "Cultures & societies", value: 14, description: "Four bounded Northern Shore customs, practices, and local history are now canon; broad regional societies remain unfinished." }
       ]
     },
     {
       title: "World Systems",
       areas: [
         { title: "Magic", value: 10, description: "The existence of magic is established in the record; its systems and rules need restoration." },
-        { title: "Creatures & evolution", value: 10, description: "The broad system is known to exist; its mechanics and creature records remain largely undeveloped." }
+        { title: "Creatures & evolution", value: 14, description: "The older-system ancestry boundary is canon; present-day mechanics and most creature lineages remain undeveloped." }
       ]
     },
     {
