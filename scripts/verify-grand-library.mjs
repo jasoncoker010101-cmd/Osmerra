@@ -1,21 +1,48 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createRequire} from "node:module";
-import {canStep, landing, stairCenters, stairFoot, upperY, shelfPosition, spawn} from "../src/assets/js/grand-library/plan.mjs";
+import {canStep, landing, stairCenters, stairFoot, upperY, shelfPosition, spawn, vestibuleEnd} from "../src/assets/js/grand-library/plan.mjs";
 import {bookPose,damp} from "../src/assets/js/grand-library/animation.mjs";
 import {archiveClearance,archiveZone,route as scholarRoute,cast,screenBarrier} from "../src/assets/js/grand-library/library-life.mjs";
 import {buildLeaves} from "../src/assets/js/grand-library/edition-reader.mjs";
 import {journalStore} from "../src/assets/js/grand-library/visitor.mjs";
 import {DEFAULT_CONTROLLER_BINDINGS,shapeStick,createControllerInput} from "../src/assets/js/grand-library/controller.mjs";
-import {fence,ground,inVestibule,isOutside,outdoorStep,outdoorZone,surfaceAt} from "../src/assets/js/grand-library/grounds-plan.mjs";
+import {fence,ground,inVestibule,isOutside,outdoorStep,outdoorZone,pathDistance,surfaceAt} from "../src/assets/js/grand-library/grounds-plan.mjs";
+import {townLots,frontageProps} from "../src/assets/js/grand-library/grounds-town.mjs";
+import {makeFootprints} from "../src/assets/js/grand-library/ground-footprints.mjs";
 import {outdoorKeepsakes} from "../src/assets/js/grand-library/grounds-stories.mjs";
 import {outsideProfiles} from "../src/assets/js/grand-library/grounds-life.mjs";
 import {makeFace} from "../src/assets/js/grand-library/character-detail.mjs";
 import {dogRoute,wildlife} from "../src/assets/js/grand-library/grounds-wildlife.mjs";
+import {createWorldClock,dayState,clockPresets} from "../src/assets/js/grand-library/world-clock.mjs";
+import {townRoutine,townWeatherReply} from "../src/assets/js/grand-library/town-routines.mjs";
+import {underCover} from "../src/assets/js/grand-library/grounds-weather.mjs";
 import * as T from "three";
 
 const head=new T.Group(), face=makeFace(head,{id:"test-courier",skin:"#b57751",hair:"#382c26",style:"braid"});
 const steps=(seconds,cb)=>{for(let i=0;i<seconds*60;i++)cb(1/60,i/60);};
+assert.deepEqual(Object.values(clockPresets).map(h=>dayState(h).period),["Morning","Midday","Afternoon","Evening","Night"]);
+assert(dayState(7.5).sun[0]>0&&dayState(17).sun[0]<0);
+const patterns=createWorldClock(),sampled=new Set();
+for(let second=0;second<290;second++)sampled.add(patterns.step(1,"normal","auto",true).weather);
+assert.deepEqual([...sampled],["clear","clouds","drizzle","rain","mist"]);
+const clock=createWorldClock();
+let env=clock.step(0,"normal","clear",true),initial=env.hour;
+env=clock.step(1/60,"normal","rain",false);
+assert(env.rain>0&&env.rain<.02,"switching weather blends instead of snapping");
+assert.equal(env.hour,initial,"pause freezes the clock");
+steps(12,dt=>env=clock.step(dt,"hold","rain",true));
+assert(env.rain>.9&&env.wet>.5&&env.hour===initial);
+const before=env.wet;steps(8,dt=>env=clock.step(dt,"hold","clear",true));
+assert(env.rain<.02&&env.wet<before&&env.wet>.35,"surfaces dry slower than the sky clears");
+clock.setHour(22);env=clock.step(0,"hold","clear",true);
+assert(env.lamps>.95&&env.daylight===0&&townRoutine("merchant",env).mode==="late");
+assert.equal(townRoutine("courier",{hour:10,rain:.8}).stop,5);
+assert.equal(townRoutine("gardener",{hour:8,rain:0}).mode,"day");
+assert.equal(townRoutine("town-customer",{hour:8,rain:0}).mode,"late");
+assert.notEqual(townWeatherReply("baker",{rain:.8}),townWeatherReply("baker",{rain:0}));
+assert(underCover(-10.8,68)&&underCover(-.82,18.88)&&!underCover(0,36));
+assert.equal(outdoorStep(-10.8,67,0,[]),.094,"interior walking height matches the bakehouse boards");
 steps(1,(dt,t)=>face.update(dt,t,{dist:1.5,engaged:true,talking:true,quality:"high"}));
 assert(face.state()[0]>.45&&face.state()[1]>.4&&face.state()[2]>.18,"conversation drives distinct smile, brows, and jaw");
 steps(1,(dt,t)=>face.update(dt,t,{dist:1.5,reading:true,reduce:true,quality:"low"}));
@@ -92,9 +119,19 @@ assert(route.includes('id="open-controller-keyboard"'));
 assert(route.includes('id="controller-keyboard-keys"'));
 assert(route.includes('id="keyboard-backspace"'));
 assert(route.includes('id="keyboard-done"'));
-for(const id of ["master","environment","music","invertY","bob"])assert(route.includes(`id="${id}"`));
+for(const id of ["master","environment","footsteps","effects","crowd","music","invertY","bob"])assert(route.includes(`id="${id}"`));
 assert(inVestibule(0,spawn.z)&&!isOutside(0,spawn.z));
 assert(isOutside(0,18.55));
+// Match world.mjs's movement handoff, including increments small enough
+// to land inside the former 2 cm gap from either direction.
+for(const x of [-1.15,0,1.15])for(const direction of [-1,1]){
+  let y=0;
+  for(let n=-40;n<=40;n++){
+    const z=vestibuleEnd+direction*n*.005;
+    y=isOutside(x,z)?outdoorStep(x,z,y,[]):canStep(x,z,y,[],false);
+    assert.notEqual(y,null,`walkable portico handoff at x=${x}, z=${z}, direction=${direction}`);
+  }
+}
 let yApproach=0;
 for(let z=18.50;z<91;z+=.055){
   const x=z>62?1.7:0,y=outdoorStep(x,z,yApproach,[]);
@@ -110,8 +147,30 @@ assert.equal(outdoorZone(14,71),"Market square");
 assert.equal(surfaceAt(0,28),"stone");
 assert.equal(surfaceAt(0,58),"cobbles");
 assert.equal(surfaceAt(-16,24),"grass");
+assert.equal(surfaceAt(-10.8,68),"wood");
+for(const {x,z,w,d,front=-1,awning} of townLots){
+  for(let i=0;i<=Math.ceil((w+.12)/.19);i++){
+    for(let j=0;j<=Math.ceil((d+.10)/.19);j++){
+      const xx=x+(i/Math.ceil((w+.12)/.19)-.5)*(w+.12),zz=z+(j/Math.ceil((d+.10)/.19)-.5)*(d+.10);
+      assert(pathDistance(xx,zz)>.36,`building clearance at ${x},${z}`);
+    }
+  }
+  if(awning)for(const s of [-1,1])assert(pathDistance(x-w*.23+s*w*.22,z+front*(d/2+1.73))>.42,`canopy post at ${x},${z}`);
+}
+for(const [x,z] of frontageProps)for(const xx of [-1.13,0,1.13])for(const zz of [-.86,0,1.57])
+  assert(pathDistance(x+xx,z+zz)>.28,`cart and shafts at ${x},${z}`);
+const testFootprints=makeFootprints(2);
+testFootprints.add([0,0,4,.5,-.2,1,Math.PI/4,"box"]);
+testFootprints.add([5,0,1,1,-.2,1,0,"round"]);
+assert(testFootprints.overlaps(1, -1,0,.2));
+assert(!testFootprints.overlaps(1, 1,0,.2));
+assert(!testFootprints.overlaps(5,0,1.1,.2));
+assert(testFootprints.occluded({x:3,y:.6,z:0},{x:1,y:0,z:0},3));
+assert(!testFootprints.occluded({x:3,y:1.4,z:0},{x:1,y:0,z:0},3));
+console.log("PASS: all 24 building bases, awning posts and cart shafts clear road surfaces; rotated and round footprints share physical and optical boundaries.");
 assert.equal(outdoorKeepsakes["seed-ledger"].label,"UNVERIFIED");
-assert.equal(Object.keys(outdoorKeepsakes).length,3);
+assert.equal(Object.keys(outdoorKeepsakes).length,4);
+for(const entry of Object.values(outdoorKeepsakes))assert(entry.point?.length===3&&entry.point.every(Number.isFinite));
 assert(new Set(outsideProfiles.map(p=>p.role)).size>=5);
 console.log("PASS: continuous exterior grade, original shell boundaries, garden/market zones, surface-specific steps, separated outdoor keepsakes, and outdoor role diversity.");
 const landingPage=read("lore/index.html");
@@ -172,6 +231,11 @@ for(const [i,[x,z]] of scholarRoute.entries()){
 }
 const storage=new Map(), memory=()=>({getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)});
 const progress=journalStore(memory);progress.start();progress.find("waterways");progress.add("discoveries","ridge-card");
+assert(progress.discover("outdoor","lost-spoon","Evening"));
+assert(!progress.discover("outdoor","lost-spoon","Morning"));
+progress.add("activities","spoon-returned");
+assert.equal(journalStore(memory).data.discoveryPeriods["lost-spoon"],"Evening");
+assert(journalStore(memory).has("activities","spoon-returned"));
 assert(journalStore(memory).has("activities","river-index")&&journalStore(memory).has("discoveries","ridge-card"));
 progress.reset();assert(!journalStore(memory).has("discoveries","ridge-card"));
 for(const section of library.sections)assert(library.books.some(b=>b.section===section.id),section.id);

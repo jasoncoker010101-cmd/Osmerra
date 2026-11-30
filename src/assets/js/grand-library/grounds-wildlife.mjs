@@ -122,10 +122,10 @@ export function wildlife(B,M,{add,blocked}){
     }
     insects.push({g,wings,x,z,i});
   }
-  function step(dt,t,p,mode,reduce,wind,quality){
+  function step(dt,t,p,mode,reduce,wind,quality,world={daylight:1,rain:0}){
     dogStep(dt,t,p,mode,reduce);
     for(const [i,[g,wings]] of flock.entries()){
-      g.visible=!reduce&&(quality!=="low"||i<3);
+      g.visible=!reduce&&(quality!=="low"||i<3)&&world.daylight>.22+i*.09&&world.rain<.67-i*.065;
       if(!g.visible)continue;
       const phase=t*.148+i*.058,spread=14-i*.30,x=-3+spread*Math.cos(phase)+(i%2)*.74,z=42+18*Math.sin(phase)-i*.72;
       g.position.set(x,9.4+Math.sin(phase*2+i)*.48+i*.18,z);
@@ -134,7 +134,7 @@ export function wildlife(B,M,{add,blocked}){
       for(const [w,s] of wings)w.rotation.z=s*flap;
     }
     for(const {g,wings,x,z,i} of insects){
-      g.visible=!reduce&&Math.hypot(x-p.x,z-p.z)<(quality==="low"?9:17);
+      g.visible=!reduce&&world.daylight>.53+i*.07&&world.rain<.22+i*.042&&Math.hypot(x-p.x,z-p.z)<(quality==="low"?9:17);
       if(!g.visible)continue;
       const a=t*(.71+i*.1)+i*2.9,b=t*.81+i;
       g.position.set(x+Math.cos(a)*(.73+i*.1)+wind*.15,ground(x,z)+1.03+.22*Math.sin(t*1.8+i),z+Math.sin(b)*.77);

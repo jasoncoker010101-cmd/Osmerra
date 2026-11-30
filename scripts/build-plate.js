@@ -147,7 +147,7 @@ for(const [from,to] of [
   ["@fontsource-variable/source-sans-3/LICENSE","source-sans-LICENSE"]
 ])fs.copyFileSync(`node_modules/${from}`,`_site/assets/fonts/${to}`);
 fs.mkdirSync("_site/assets/three",{recursive:true});
-for(const [from,to] of [["build/three.module.js","three.module.js"],["examples/jsm/controls/OrbitControls.js","OrbitControls.js"],["examples/jsm/loaders/GLTFLoader.js","GLTFLoader.js"],["examples/jsm/utils/BufferGeometryUtils.js","utils/BufferGeometryUtils.js"],["LICENSE","LICENSE"]]){
+for(const [from,to] of [["build/three.module.js","three.module.js"],["examples/jsm/controls/OrbitControls.js","OrbitControls.js"],["examples/jsm/loaders/GLTFLoader.js","GLTFLoader.js"],["examples/jsm/libs/meshopt_decoder.module.js","libs/meshopt_decoder.module.js"],["examples/jsm/utils/SkeletonUtils.js","utils/SkeletonUtils.js"],["examples/jsm/utils/BufferGeometryUtils.js","utils/BufferGeometryUtils.js"],["LICENSE","LICENSE"]]){
   fs.mkdirSync(require("node:path").dirname(`_site/assets/three/${to}`),{recursive:true});
   let src=fs.readFileSync(`node_modules/three/${from}`,"utf8");
   if(to==="GLTFLoader.js")src=src.replace("../utils/BufferGeometryUtils.js","./utils/BufferGeometryUtils.js");

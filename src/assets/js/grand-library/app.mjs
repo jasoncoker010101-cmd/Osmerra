@@ -2,11 +2,12 @@ import {createVisitor,people} from "./visitor.mjs";
 import {buildLeaves,renderLeaf} from "./edition-reader.mjs";
 import {DEFAULT_CONTROLLER_BINDINGS,controllerButtonName} from "./controller.mjs";
 import {createAmbience} from "./grounds-audio.mjs";
+import {clockPresets,weatherProfiles,weatherLabels} from "./world-clock.mjs";
 const $ = id => document.getElementById(id);
 const touchQuery=matchMedia("(pointer: coarse)"), wide=matchMedia("(min-width: 760px)");
-const defaultSettings={sound:false,look:1,speed:1,quality:touchQuery.matches?"low":"medium",
-  master:.80,environment:.67,music:0,invertY:false,bob:.62,
-  reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false,
+const defaultSettings={sound:true,look:1,speed:1,quality:touchQuery.matches?"low":"medium",
+  master:.75,environment:.75,footsteps:.74,effects:.78,crowd:.63,music:0,invertY:false,bob:.62,
+  reduce:matchMedia("(prefers-reduced-motion: reduce)").matches,tutorial:false,dayRate:"normal",weather:"auto",
   controllerEnabled:true,controllerDeadzone:.18,controllerLook:1,controllerInvertY:false,controllerSwapSticks:false,
   controllerBindings:{...DEFAULT_CONTROLLER_BINDINGS}};
 let saved={};
@@ -14,12 +15,14 @@ try { saved=JSON.parse(localStorage.getItem("osmerra-grand-library-v1")||"{}")||
 const prefs={...defaultSettings,...saved};
 for(const k of ["sound","reduce","tutorial","invertY","controllerEnabled","controllerInvertY","controllerSwapSticks"])prefs[k]=!!prefs[k];
 for(const k of ["look","speed","controllerLook"])if(!Number.isFinite(prefs[k])||prefs[k]<.4||prefs[k]>2)prefs[k]=1;
-for(const k of ["master","environment","music","bob"])if(!Number.isFinite(prefs[k])||prefs[k]<0||prefs[k]>1)prefs[k]=defaultSettings[k];
+for(const k of ["master","environment","footsteps","effects","crowd","music","bob"])if(!Number.isFinite(prefs[k])||prefs[k]<0||prefs[k]>1)prefs[k]=defaultSettings[k];
 if(!Number.isFinite(prefs.controllerDeadzone)||prefs.controllerDeadzone<.08||prefs.controllerDeadzone>.35)prefs.controllerDeadzone=.18;
 prefs.controllerBindings={...DEFAULT_CONTROLLER_BINDINGS,...(saved.controllerBindings&&typeof saved.controllerBindings==="object"?saved.controllerBindings:{})};
 for(const [action,index] of Object.entries(DEFAULT_CONTROLLER_BINDINGS))if(!Number.isInteger(prefs.controllerBindings[action])||prefs.controllerBindings[action]<0||prefs.controllerBindings[action]>31)prefs.controllerBindings[action]=index;
 prefs.remapAction=null;
 if(!["low","medium","high"].includes(prefs.quality))prefs.quality=defaultSettings.quality;
+if(!["hold","gentle","normal","fast"].includes(prefs.dayRate))prefs.dayRate="normal";
+if(!Object.hasOwn(weatherProfiles,prefs.weather))prefs.weather="auto";
 const save=()=>{try{localStorage.setItem("osmerra-grand-library-v1",JSON.stringify(prefs));}catch{/* defaults still work */}};
 let data,world,entered=false,isTouch=touchQuery.matches,aim=null,guide=null,reading=null,audio=null,ambience=null,modalOrigin=null,seated=false,controllerInfo=null;
 const fallbackRows=$("results").cloneNode(true), enter=$("enter"), browse=$("browse"), hud=$("hud");
@@ -27,28 +30,47 @@ const state=()=>JSON.stringify({...world?.state(),entered,dialog:document.queryS
   reader:reading?{id:reading.book.id,page:reading.index,physical:reading.physical}:null,guide,quality:prefs.quality,touch:isTouch});
 window.render_game_to_text=state;
 window.advanceTime=ms=>world?.advance(ms);
+const samplesByType=new Map();
+const steps={
+  grass:[.19,1120,.47,.54,0],dirt:[.15,510,.56,.31,103],stone:[.10,1040,.42,.61,147],
+  cobbles:[.124,1430,.48,.59,179],wood:[.15,840,.51,.46,220],interior:[.112,645,.39,.49,132]
+};
 function sound(type,surface="interior"){
   if(!prefs.sound)return;
   const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;
-  // Audio is opt-in and never creates an AudioContext before visitor interaction.
+  // Create/resume only after an interaction; saved mute preferences remain intact.
   try{
     audio ||= new Audio();
     ambience ||= createAmbience(audio);
     if(audio.state==="suspended")void audio.resume().catch(()=>{});
-    const duration={door:.61,gate:.68,step:surface==="grass"?.16:.105,paper:.23,pick:.31}[type]||.18;
-    const n=Math.round(audio.sampleRate*duration), buffer=audio.createBuffer(1,n,audio.sampleRate), samples=buffer.getChannelData(0);
-    let smooth=0;
-    for(let i=0;i<n;i++){
-      const t=i/n, noise=Math.random()*2-1;
-      smooth=smooth*.83+noise*.17;
-      const creak=type==="door"?Math.sin(i/audio.sampleRate*(105+t*121)*Math.PI*2)*Math.sin(t*Math.PI)*.12:type==="gate"?
-        Math.sin(i/audio.sampleRate*(177+t*47)*Math.PI*2)*Math.sin(t*Math.PI)*.21+Math.sin(i/audio.sampleRate*519*Math.PI*2)*Math.exp(-192*(t-.72)**2)*.13:0;
-      samples[i]=(creak+(type==="paper"?noise:smooth))*(1-t)**1.85*Math.min(1,t*17);
+    const step=type==="step",spec=steps[surface]||steps.interior,key=step?`step:${surface}`:type;
+    if(!samplesByType.has(key)){
+      const variants=[];
+      for(let j=0;j<(step?3:1);j++){
+        const duration=step?spec[0]:({door:.61,gate:.68,paper:.23,pick:.31}[type]||.18);
+        const n=Math.round(audio.sampleRate*duration),buffer=audio.createBuffer(1,n,audio.sampleRate),samples=buffer.getChannelData(0);
+        let smooth=0;
+        for(let i=0;i<n;i++){
+          const t=i/n,sec=i/audio.sampleRate,noise=Math.random()*2-1;
+          smooth=smooth*.79+noise*.21;
+          const tone=type==="door"?Math.sin(sec*(105+t*121)*Math.PI*2)*Math.sin(t*Math.PI)*.18:type==="gate"?
+            Math.sin(sec*(177+t*47)*Math.PI*2)*Math.sin(t*Math.PI)*.25+Math.sin(sec*519*Math.PI*2)*Math.exp(-192*(t-.72)**2)*.20:0;
+          const heel=step?Math.sin(sec*spec[4]*Math.PI*2)*Math.exp(-13*t)*spec[3]*.49:0;
+          const brush=step?smooth*(.72+.28*Math.sin(t*(j+4)*12))+noise*(surface==="grass"?.29:.09):type==="paper"?noise:smooth;
+          samples[i]=(tone+heel+brush)*(1-t)**1.75*Math.min(1,t*22);
+        }
+        variants.push(buffer);
+      }
+      samplesByType.set(key,variants);
     }
+    ambience.mix({},entered?"walk":"entry",prefs,true);
     const source=audio.createBufferSource(), filter=audio.createBiquadFilter(), gain=audio.createGain();
-    filter.type=type==="paper"?"bandpass":"lowpass";filter.frequency.value=({paper:1840,door:680,gate:1500,step:({grass:840,stone:465,cobbles:690,interior:255})[surface]??255})[type]??255;
-    gain.gain.value=(type==="step"?(surface==="grass"?.13:.20):.28)*prefs.master;
-    source.buffer=buffer;source.connect(filter).connect(gain).connect(audio.destination);source.start();
+    filter.type=type==="paper"?"bandpass":"lowpass";filter.frequency.value=step?spec[1]:({paper:1840,door:680,gate:1500}[type]??440);
+    gain.gain.value=step?spec[2]:.41;
+    const variants=samplesByType.get(key);
+    source.buffer=variants[Math.floor(Math.random()*variants.length)];
+    source.playbackRate.value=step?.93+Math.random()*.14:1;
+    source.connect(filter).connect(gain).connect(step?ambience.footsteps:ambience.effects);source.start();
   }catch{/* Silent exploration still works. */}
 }
 function el(tag,cls,text){
@@ -60,7 +82,7 @@ function button(label,cb,cls){
 function externalRecord(label,href){
   const a=el("a",null,label);a.href=href;a.target="_blank";a.rel="noopener";return a;
 }
-const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,controllerActive:()=>!!controllerInfo?.connected,
+const visitor=createVisitor({$,el,button,external:externalRecord,open:show,close:closeDialog,library:()=>data,visitConditions:()=>world?.conditions(),canGuide:()=>entered,controllerActive:()=>!!controllerInfo?.connected,
   guide:guideTo,catalogue:openCatalogue,readBook:id=>{const book=data?.books.find(b=>b.id===id);if(book)beginReading(book,false);},
   spin:()=>world?.examine("globe"),stand:standUp});
 function updateControlHints(){
@@ -166,7 +188,7 @@ document.addEventListener("keydown",e=>{
   }
 });
 
-for(const id of ["sound","master","environment","music","look","invertY","speed","bob","quality","reduce","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
+for(const id of ["sound","master","environment","footsteps","effects","crowd","music","look","invertY","speed","bob","quality","reduce","dayRate","weather","controllerEnabled","controllerDeadzone","controllerLook","controllerInvertY","controllerSwapSticks"]){
   const input=$(id), check=input.type==="checkbox";
   if(check)input.checked=prefs[id];else input.value=prefs[id];
   input.addEventListener("input",()=>{
@@ -177,6 +199,9 @@ for(const id of ["sound","master","environment","music","look","invertY","speed"
     if(id==="sound"&&prefs.sound)sound("pick");
   });
 }
+$("day-preset").addEventListener("change",e=>{
+  const value=clockPresets[e.target.value];if(value!==undefined)world?.setHour(value);
+});
 document.body.classList.toggle("reduced",prefs.reduce);
 
 function controllerFocusables(root){
@@ -198,9 +223,11 @@ function controllerNavigate(direction){
     page.scrollBy({top:direction==="up"?-150:150,behavior:prefs.reduce?"auto":"smooth"});return;
   }
   const root=dialog||(!entered?$("entrance"):hud),active=document.activeElement;
-  if(active instanceof HTMLSelectElement){
-    const step=direction==="left"||direction==="up"?-1:direction==="right"||direction==="down"?1:0;
-    if(step){active.selectedIndex=Math.max(0,Math.min(active.options.length-1,active.selectedIndex+step));active.dispatchEvent(new Event("change",{bubbles:true}));return;}
+  if(active instanceof HTMLSelectElement&&(direction==="left"||direction==="right")){
+    const step=direction==="left"?-1:1;
+    const next=Math.max(0,Math.min(active.options.length-1,active.selectedIndex+step));
+    if(next!==active.selectedIndex){active.selectedIndex=next;for(const type of ["input","change"])active.dispatchEvent(new Event(type,{bubbles:true}));}
+    return;
   }
   if(active instanceof HTMLInputElement&&active.type==="range"&&(direction==="left"||direction==="right")){
     const step=Number(active.step)||.05;active.value=String(Math.max(Number(active.min),Math.min(Number(active.max),Number(active.value)+(direction==="right"?step:-step))));
@@ -225,7 +252,9 @@ function controllerConfirm(root){
   }
   if(root&&root.contains(active)&&active instanceof HTMLInputElement)return;
   if(root&&root.contains(active)&&active.matches("button:not(:disabled),a[href]")){active.click();return;}
-  if(root&&root.contains(active)&&active instanceof HTMLSelectElement){active.click();return;}
+  if(root&&root.contains(active)&&active instanceof HTMLSelectElement){
+    controllerNavigate(active.selectedIndex===active.options.length-1?"left":"right");return;
+  }
   const first=controllerFocusables(root||document.body).find(node=>node.id!=="query")||controllerFocusables(root||document.body)[0];
   if(first){first.focus({preventScroll:true});if(first.matches("button:not(:disabled),a[href]"))first.click();}
 }
@@ -270,7 +299,8 @@ function updateGuide(){
   world?.mark(typeof guide==="string"?guide:null,guide?.point);
   if(!guide)return;
   const b=data.books.find(item=>item.id===guide);
-  box.append(el("span",null,b?`${b.title} · ${b.location} · Case ${b.caseIndex+1}`:guide.label),button("Clear",()=>{guide=null;updateGuide();}));
+  const base=b?`${b.title} · ${b.location} · Case ${b.caseIndex+1}`:guide.label;
+  const title=el("span",null,base);title.id="guide-title";box.append(title,el("span","guide-direction"),button("Clear",()=>{guide=null;updateGuide();}));
 }
 function guideTo(id,point,label){
   if(!entered){
@@ -487,13 +517,13 @@ function onInteract(item){
   }
   if(item.type==="seat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.desk();}
   if(item.type==="gate"){
-    if(!world.examine("gate",item)){$("target-label").textContent="Step clear before closing.";return;}
+    if(!world.examine("gate",item)){$("target-label").textContent="Step clear of the swing before moving this.";return;}
     sound("gate");aimed(item);
   }
   if(item.type==="gardenSeat"){seated=true;world.sit(item);$("stand-up").hidden=false;visitor.outdoors(item);}
   if(item.type==="townNpc")world.examine("townNpc",item);
   if(item.type==="dog")world.examine("dog",item);
-  if(["inspect","townNpc","outdoorSecret"].includes(item.type))visitor.outdoors(item);
+  if(["inspect","townNpc","outdoorSecret"].includes(item.type))visitor.outdoors(item,world?.conditions());
 }
 function unavailable(){
   if(entered){world?.setMode("paused");entered=false;hud.hidden=true;hud.inert=true;$("entrance").hidden=false;}
@@ -516,7 +546,16 @@ async function boot(){
     world=createWorld($("viewport"),data,{
       preferences:prefs,onAim:aimed,onZone:label=>{$("location").textContent=label;visitor.store.add("sections",label);},onInteract,
       onPause:()=>show("settings"),onDevice:v=>{device(v);if(aim)aimed(aim);},onError:unavailable,onStep:surface=>sound("step",surface),
-      onAmbience:(emitters,mode)=>ambience?.mix(emitters,mode,prefs),
+      onAmbience:(emitters,mode)=>{
+        ambience?.mix(emitters,mode,prefs);
+        const conditions=world?.conditions();
+        if(conditions){
+          const label=`${conditions.period} · ${weatherLabels[conditions.weather]}`;
+          if($("world-conditions").textContent!==label)$("world-conditions").textContent=label;
+        }
+        const direction=$("guidance").querySelector(".guide-direction"),path=direction&&world?.direction();
+        if(path&&direction.textContent!==path)direction.textContent=path;
+      },
       onControllerAction:handleControllerAction,onControllerStatus:updateControllerStatus,onControllerRemap:assignControllerButton
     });
     world.setTouch(isTouch);

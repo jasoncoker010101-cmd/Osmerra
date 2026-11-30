@@ -22,7 +22,28 @@ export function palette(){
     }
   });
   const turfTex=texture("#647343",12),stoneTex=texture("#938b76",44,true),ashTex=texture("#baa17a",19);
-  for(const t of [turfTex,stoneTex,ashTex]){t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=4;}
+  const plaster=painted(256,256,(c,w,h)=>{
+    const r=rng(1009);c.fillStyle="#e6dece";c.fillRect(0,0,w,h);
+    for(let i=0;i<1400;i++){
+      const x=r()*w,y=r()*h,s=3+r()*19,patch=c.createRadialGradient(x,y,0,x,y,s);
+      patch.addColorStop(0,i%3?"#66594c12":"#fffaf139");patch.addColorStop(1,"#ffffff00");
+      c.fillStyle=patch;c.fillRect(x-s,y-s,s*2,s*2);
+    }
+    for(let i=0;i<9000;i++){c.fillStyle=i%3?"#63564218":"#fff7dd7b";c.fillRect(r()*w,r()*h,.6+r()*1.8,.8+r()*2);}
+  });
+  const shingles=painted(256,256,(c,w,h)=>{
+    const r=rng(911);c.fillStyle="#716961";c.fillRect(0,0,w,h);
+    for(let j=0;j<12;j++)for(let i=-1;i<9;i++){
+      const x=i*32+(j%2)*16,y=j*h/12,v=132+Math.floor(r()*47);
+      const g=c.createLinearGradient(x,y,x,y+h/12);
+      g.addColorStop(0,`rgb(${v-17},${v-21},${v-28})`);g.addColorStop(.24,`rgb(${v+13},${v+8},${v+2})`);
+      g.addColorStop(1,`rgb(${v},${v-5},${v-12})`);
+      c.fillStyle=g;c.beginPath();c.roundRect(x+.7,y,30.6,h/12-.7,[0,0,2,3]);c.fill();
+      c.fillStyle="#eee0ba2a";c.fillRect(x+3,y+h/12-2.4,25,1);
+    }
+  });
+  for(const t of [turfTex,stoneTex,ashTex,plaster,shingles]){t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=4;}
+  plaster.repeat.set(1.6,1.05);shingles.repeat.set(1.05,1.64);
   const m=(color,extra={})=>new T.MeshStandardMaterial({color,roughness:.86,...extra});
   return {m,turf:m("#d7e0b1",{map:turfTex,vertexColors:true}),path:m("#e0c9ab",{map:stoneTex}),paving:m("#d4c7b8",{map:stoneTex}),
     rock:m("#9d9075",{map:ashTex}),stone:m("#c2ac8e",{map:ashTex}),trim:m("#ded0ab"),soil:m("#554536"),
@@ -31,7 +52,7 @@ export function palette(){
     leaf:m("#a5b879",{flatShading:false}),hedge:m("#7d9257",{flatShading:true}),
     grass:m("#859e59",{side:T.DoubleSide,vertexColors:false}),water:m("#4f9c92",{roughness:.24,metalness:.13,transparent:true,opacity:.87}),
     white:m("#ded8b5"),glass:m("#e4ad65",{emissive:"#d28e49",emissiveIntensity:.4,roughness:.37}),
-    roof:["#74504a","#625449","#525a59","#8a6953"].map(c=>m(c)),walls:["#c9ad86","#d6c3a0","#ae9a79","#a6a88d","#be9779"].map(c=>m(c)),
+    roof:["#986455","#847260","#65716f","#a27958"].map(c=>m(c,{map:shingles,roughness:.91})),walls:["#d9bd9c","#e5d3ae","#beaa89","#b8ba9f","#d0a58b"].map(c=>m(c,{map:plaster,roughness:.97})),
     petals:["#dda6b6","#f2c96e","#ddd5a6","#a295ca","#cf7965"].map(c=>m(c,{side:T.DoubleSide})),
     cloth:["#a15e46","#627b73","#c99d64","#94667a"].map(c=>m(c,{side:T.DoubleSide}))};
 }
@@ -129,23 +150,31 @@ export function land(root,M,B){
 }
 export function atmosphere(scene){
   const direction=new T.Vector3(-.47,.49,.73).normalize();
-  const uniforms={sun:{value:direction},time:{value:0},warm:{value:0}};
+  const uniforms={sun:{value:direction},time:{value:0},warm:{value:0},day:{value:1},cover:{value:.1},mist:{value:0}};
   const sky=new T.Mesh(new T.SphereGeometry(155,36,24),new T.ShaderMaterial({
     side:T.BackSide,depthWrite:false,fog:false,uniforms,
     vertexShader:"varying vec3 vDir; void main(){vDir=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
-    fragmentShader:`varying vec3 vDir; uniform vec3 sun; uniform float time,warm;
+    fragmentShader:`varying vec3 vDir; uniform vec3 sun; uniform float time,warm,day,cover,mist;
     float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
     float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
     float cloud(vec2 p){return n(p)*.53+n(p*2.03)*.26+n(p*4.01)*.135+n(p*8.07)*.075;}
     void main(){vec3 d=normalize(vDir);float h=clamp(d.y,0.,1.);float facing=max(0.,dot(d,sun));
       vec3 base=mix(vec3(.74,.83,.82),vec3(.26,.52,.74),pow(h,.46));
-      base=mix(base,mix(vec3(.88,.64,.42),vec3(.40,.53,.68),h),warm*.48);
+      base=mix(base,mix(vec3(.94,.53,.27),vec3(.38,.48,.66),h),warm*.67);
+      vec3 night=mix(vec3(.11,.16,.23),vec3(.022,.048,.102),pow(h,.42));
       vec2 p=d.xz/(.24+max(h,.02))*3.+vec2(time*.007,-time*.011);
       float c=cloud(p);float shade=cloud(p+vec2(-.09,.18));
       vec3 white=mix(vec3(.63,.70,.73),vec3(1.,.95,.84),smoothstep(.37,.72,c+(c-shade)*1.25));
-      base=mix(base,white,smoothstep(.51,.7,c)*smoothstep(.034,.19,d.y)*.95);
-      base+=vec3(1.,.72,.34)*pow(facing,25.)*.29+vec3(1.,.78,.39)*pow(facing,135.)*.28;
-      base=mix(base,vec3(1.0,.98,.86),smoothstep(.99922,.99960,facing));
+      vec2 starUV=vec2(atan(d.z,d.x),asin(d.y))*95.;
+      float star=step(.992,hash(floor(starUV)))*(1.-smoothstep(.07,.19,length(fract(starUV)-.5)))*smoothstep(.09,.27,h);
+      night+=star*(1.-cover)*.52;
+      base=mix(night,base,max(day,warm*.46));
+      white=mix(vec3(.077,.105,.16),mix(white,vec3(.43,.49,.54),cover),day);
+      base=mix(base,white,smoothstep(.57-cover*.22,.75-cover*.25,c)*mix(smoothstep(.034,.19,d.y),1.,cover*.75)*.94);
+      float sunWeight=(1.-cover*.92)*smoothstep(-.06,.05,sun.y);
+      base+=(vec3(1.,.72,.34)*pow(facing,25.)*.29+vec3(1.,.78,.39)*pow(facing,135.)*.28)*sunWeight;
+      base=mix(base,vec3(1.0,.98,.86),smoothstep(.99905,.99955,facing)*sunWeight);
+      base=mix(base,mix(vec3(.17,.23,.30),vec3(.60,.67,.70),day),mist*(1.-smoothstep(.03,.68,h))*.81);
       gl_FragColor=vec4(base,1.);
     }`}));
   sky.frustumCulled=false;sky.renderOrder=-10;scene.add(sky);

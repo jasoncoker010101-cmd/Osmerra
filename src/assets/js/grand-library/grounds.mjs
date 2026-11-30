@@ -7,24 +7,28 @@ import {vegetation} from "./grounds-vegetation.mjs";
 import {populate} from "./grounds-life.mjs";
 import {wildlife} from "./grounds-wildlife.mjs";
 import {damp} from "./animation.mjs";
+import {makeFootprints} from "./ground-footprints.mjs";
+import {createWorldClock,weatherLabels} from "./world-clock.mjs";
+import {buildGroundWeather,underCover} from "./grounds-weather.mjs";
 
 export function buildGrounds(scene){
   const root=new T.Group();root.name="Living grounds · non-canon presentation";scene.add(root);
-  const M=palette(),B=builder(root,M),sky=atmosphere(scene),targets=[],colliders=[],movers=[],sources=[];
+  const M=palette(),B=builder(root,M),sky=atmosphere(scene),targets=[],index=makeFootprints(),movers=[],sources=[],lanterns=[];
+  const clock=createWorldClock();
+  let weather=clock.step(0,"normal","auto",false);
   const hidden=new T.MeshBasicMaterial({visible:false});
   function add(id,type,label,x,y,z,w,h,d,ry=0,parent=root){
     const target=new T.Mesh(new T.BoxGeometry(w,h,d),hidden);target.position.set(x,y,z);target.rotation.y=ry;parent.add(target);
     const item={id,type,label,target};targets.push(item);return item;
   }
-  function solid(x,z,w,d,h,depth=.34,y=ground(x,z)){colliders.push([x,z,w,d,y-depth,y+h]);}
-  const near=(x,z,y,r)=>overlaps(x,z,y,colliders,r);
+  function solid(x,z,w,d,h,depth=.34,y=ground(x,z),rotation=0,shape="box"){return index.add([x,z,w,d,y-depth,y+h,rotation,shape]);}
+  const near=(x,z,y,r)=>overlaps(x,z,y,index,r);
   land(root,M,B);
-  const {gates,flowerData,lantern}=garden(root,B,M,{add,solid,movers,sources});
+  const {gates,flowerData,lantern,bedMasks}=garden(root,B,M,{add,solid,movers,sources,sun:sky.direction,lanterns});
   const {doors,lots}=town(root,B,M,{add,solid,movers,sources,lantern});
-  const vegetationSystem=vegetation(root,B,M,flowerData,movers,lots);
-  for(const [x,z,s] of vegetationSystem.treePositions)solid(x,z,.45*s,.45*s,3.5);
+  const vegetationSystem=vegetation(root,B,M,flowerData,movers,lots,{mask:(x,z,r)=>index.masks(x,z,r),solid,bedMasks});
   const leaves=[...gates,...doors];
-  const sweep=(x,z)=>leaves.some(g=>g.blocked(x,z));
+  const sweep=(x,z,r)=>leaves.some(g=>g.blocked(x,z,r));
   const population=populate(root,B,M,{add,solid,blocked:(x,z,y,r)=>near(x,z,y,r)||sweep(x,z)});
   const animals=wildlife(B,M,{add,blocked:(x,z)=>near(x,z,ground(x,z),.23)||sweep(x,z)||population.occupied(x,z,.52)});
 
@@ -73,42 +77,51 @@ export function buildGrounds(scene){
     }return o;
   }
   B.finish();
+  const skyEffects=buildGroundWeather(root,M);
   let gust=.35,dir=.28;
-  const distance=new T.Vector3(),fogColor=new T.Color(),interiorFog=new T.Color("#705746"),outdoorFog=new T.Color("#b7c5ad");
+  const distance=new T.Vector3(),fogColor=new T.Color(),interiorFog=new T.Color("#705746"),outdoorFog=new T.Color("#b7c5ad"),
+    stormFog=new T.Color("#a5b4b9"),nightFog=new T.Color("#3e5269"),airFog=new T.Color(),warmLight=new T.Color("#ffe3ba"),
+    blueLight=new T.Color("#b2c6ed"),roomLight=warmLight.clone();
   let blend=0;
   function quality(q){vegetationSystem.quality(q);}
-  function step(dt,t,p,camera,mode,prefs,sun,ambient){
+  function step(dt,t,p,camera,mode,prefs,sun,ambient,conversation){
     const outside=isOutside(p.x,p.z),reduced=prefs.reduce;
+    weather=clock.step(dt,prefs.dayRate,prefs.weather,["walk","seated"].includes(mode));
+    const {daylight,twilight,lamps,rain,mist,cloud}=weather;
     // Cave/sky boundary is driven by position, not a separate scene or a loading screen.
     blend=damp(blend,outside?1:0,5.8,dt);
     if(mode==="intro")blend=0;
     const lit=mode!=="intro"&&(outside||p.z>15.25);
+    const exteriorLight=blend*(insideBakehouse(p.x,p.z)?.33:1);
     const backdrop=mode!=="intro"&&(outside||p.z>12&&Math.abs(p.x)<3.5);
     root.visible=backdrop;sky.sky.visible=backdrop;
     sky.sky.position.copy(camera.position);
-    const phase=.5+.5*Math.sin(t*.011-.68);
     sky.uniforms.time.value=reduced?0:t;
-    sky.uniforms.warm.value=phase*phase*.42;
-    sky.direction.set(-.24-phase*.12,.235+(1-phase)*.16,.88).normalize();
+    sky.uniforms.warm.value=twilight;sky.uniforms.day.value=daylight;sky.uniforms.cover.value=cloud;sky.uniforms.mist.value=mist;
+    sky.direction.set(...weather.sun).normalize();
     sun.castShadow=prefs.quality==="high"||prefs.quality==="medium"&&lit;
-    ambient.intensity=T.MathUtils.lerp(2.18,1.75,blend);
-    sun.intensity=T.MathUtils.lerp(2.45,2.32+phase*.21,blend);
-    sun.color.setRGB(1,.79+phase*.04,.65-phase*.04);
+    ambient.intensity=T.MathUtils.lerp(2.18,.52+daylight*(1.27-cloud*.21),exteriorLight);
+    ambient.color.copy(roomLight).lerp(blueLight,exteriorLight*(.64*(1-daylight)+cloud*.26));
+    sun.intensity=T.MathUtils.lerp(2.45,.08+daylight*(2.73-cloud*1.65-mist*.36),exteriorLight);
+    sun.color.setRGB(.64+.36*Math.max(daylight,1-exteriorLight),.68+daylight*.18-twilight*.10,.78+exteriorLight*(.14*(1-daylight)-twilight*.19));
+    M.glass.emissiveIntensity=.09+lamps*1.27;
     const sx=lit?Math.round(p.x/4)*4:0,sz=lit?Math.round(p.z/4)*4:0;
     sun.target.position.set(sx,0,sz);
-    if(lit)sun.position.copy(sun.target.position).addScaledVector(sky.direction,33);else sun.position.set(-9,13,6);
+    if(lit){sun.position.copy(sun.target.position).addScaledVector(sky.direction,33);sun.position.y=Math.max(4,sun.position.y);}
+    else sun.position.set(-9,13,6);
     if(sun.shadow.camera.right!==(lit?23:15)){
       const s=lit?23:15;Object.assign(sun.shadow.camera,{left:-s,right:s,top:s,bottom:-s,far:lit?62:37});
       sun.shadow.camera.updateProjectionMatrix();
     }
-    scene.fog.color.copy(fogColor.copy(interiorFog).lerp(outdoorFog,blend));
-    scene.fog.density=T.MathUtils.lerp(.024,prefs.quality==="low"?.018:.013,blend);
+    airFog.copy(outdoorFog).lerp(stormFog,cloud*.74).lerp(nightFog,1-daylight);
+    scene.fog.color.copy(fogColor.copy(interiorFog).lerp(airFog,blend));
+    scene.fog.density=T.MathUtils.lerp(.024,(prefs.quality==="low"?.018:.013)+rain*.009+mist*.021,blend);
+    skyEffects.step(t,p,weather,prefs.quality,reduced,lanterns,root.visible);
     if(mode!=="intro"&&root.visible){
-      dir=.30+.47*Math.sin(t*.12)+.12*Math.sin(t*.61);
-      gust=reduced?0:.35+.16*Math.sin(t*.43)+.41*Math.pow(.5+.5*Math.sin(t*.154+.4),9);
-      for(const move of movers)move(dt,t,gust,reduced,p,dir);
-      population.step(dt,t,p,mode,reduced,gust,prefs.quality);
-      animals.step(dt,t,p,mode,reduced,gust,prefs.quality);
+      dir=weather.dir;gust=reduced?0:weather.wind;
+      for(const move of movers)move(dt,t,gust,reduced,p,dir,prefs.quality,weather);
+      population.step(dt,t,p,mode,reduced,gust,prefs.quality,conversation,weather);
+      animals.step(dt,t,p,mode,reduced,gust,prefs.quality,weather);
       for(const mesh of B.detail){
         distance.copy(mesh.boundingSphere.center);distance.y=0;
         mesh.visible=Math.hypot(distance.x-p.x,distance.z-p.z)<(prefs.quality==="low"?31:prefs.quality==="medium"?49:68)+mesh.boundingSphere.radius;
@@ -118,26 +131,35 @@ export function buildGrounds(scene){
   function audioAt(x,z,yaw){
     const outside=isOutside(x,z),emitters={};
     if(outside){
-      const sheltered=insideBakehouse(x,z);
-      emitters.wind=[(.37+gust*.52)*(sheltered?.14:1),0];
+      const sheltered=underCover(x,z);
+      emitters.wind=[(.24+weather.wind*.71)*(sheltered?.14:1),0];
+      emitters.rain=[weather.rain*(sheltered?.30:1),0];
       for(const [id,sx,sz,max] of sources){
-        const d=Math.hypot(sx-x,sz-z),weight=(1-Math.min(1,d/max))**1.8*(sheltered?.28:1);
+        const d=Math.hypot(sx-x,sz-z);
+        const active=id==="birds"?weather.daylight*(1-weather.rain)**2:
+          id==="market"||id==="forge"?(.05+.95*weather.daylight)*(1-weather.rain*.78):1;
+        const weight=(1-Math.min(1,d/max))**1.8*(sheltered?.28:1)*active;
         const az=Math.atan2(sx-x,sz-z);
         const pan=Math.sin(az+yaw)*Math.min(1,d/5);
         if(!emitters[id]||emitters[id][0]<weight)emitters[id]=[weight,pan];
       }
       const [dx,dz,serial,bark]=animals.sound(),range=Math.hypot(dx-x,dz-z),az=Math.atan2(dx-x,dz-z);
       if(bark>0&&range<23)emitters.dog=[(1-range/23)**1.75*(sheltered?.17:1),Math.sin(az+yaw)*Math.min(1,range/5),serial];
-    }
+    }else if(z>12)emitters.rain=[weather.rain*.18,0];
     return emitters;
   }
-  return {targets,colliders,root,quality,step,audioAt,speak:population.speak,callDog:animals.call,
+  return {targets,colliders:index.rows,occluded:index.occluded,root,quality,step,audioAt,callDog:animals.call,
+    setHour:clock.setHour,conditions:()=>weather,
     gateBlocked:sweep,
-    move(x,z,y){const floor=outdoorStep(x,z,y,colliders);return floor===null||sweep(x,z)||population.blocked(x,z,floor)?null:floor;},
+    move(x,z,y){const floor=outdoorStep(x,z,y,index);return floor===null||sweep(x,z)||population.blocked(x,z,floor)?null:floor;},
     reset(){for(const g of leaves)g.item.open=false;},
     state(){const f=n=>Math.round(n*1000)/1000;
-      return {wind:f(gust),openings:Object.fromEntries(leaves.map(g=>[g.item.id,[g.item.open,f(g.angle())]])),
+      return {wind:f(gust),conditions:{hour:f(weather.hour),period:weather.period,weather:weatherLabels[weather.weather],
+        rain:f(weather.rain),wet:f(weather.wet),mist:f(weather.mist),lamps:f(weather.lamps),sun:weather.sun.map(f),...skyEffects.state()},
+        openings:Object.fromEntries(leaves.map(g=>[g.item.id,[g.item.open,f(g.angle())]])),
         ...animals.state(),outdoorFaces:Object.fromEntries([...population.cast].map(([id,a])=>[id,a.face.state().map(f)])),
+        routines:Object.fromEntries([...population.cast].map(([id,a])=>[id,a.routine?.activity??null])),
+        outdoorModels:Object.fromEntries([...population.cast].map(([id,a])=>[id,a.model.state])),
         outdoorActors:Object.fromEntries([...population.cast].map(([id,a])=>[id,[f(a.g.position.x),f(a.g.position.z),f(a.dist),f(a.g.rotation.y)]]))};}
   };
 }
