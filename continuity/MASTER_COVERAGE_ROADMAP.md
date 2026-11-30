@@ -12,7 +12,7 @@ This is a coverage audit of the setting records, not a line-by-line audit of eve
 
 ### Current Master Bible status count
 
-The 29 November 2026 pre-canon-expansion baseline contained 104 entries; the current canon-expansion branch contains **110 status-bearing entries**:
+The 29 November 2026 pre-canon-expansion baseline contained 104 entries; the merged main baseline after PR #24 contains **110 status-bearing entries**:
 
 | Status | Entries |
 |---|---:|
@@ -508,3 +508,5 @@ Project completion is estimated at approximately **33%**, checklist-based and de
 The Lead has adopted four bounded Northern Shore/Northern River records as CANON after checking their internal continuity: Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers. Six additional CANON entries isolate established premises from the larger OPEN cosmology record: Osmerra is one world; Earth and Osmerra are separate worlds connected by portals; an ancient civilization preceded later kingdoms; the earlier world was mostly joined with some separate lands; magic/murim/cultivation descend from an older system whose exact nature is deliberately unknowable; and Shoma's Earth game contains distorted fragments of Osmerra history. Each entry is narrowly scoped; adjacent mechanisms, dates, exact geography, and causal explanations remain unresolved.
 
 The branch baseline is 110 entries (39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED). The public archive and validator are being updated together. This is meaningful continuity progress, but does not complete the physical model, intelligent-species roster, ecosystems, broad regional societies, or full chronology. The overall estimate is approximately 34%; the 35% milestone has not yet been reached.
+
+The canon-expansion change was merged as PR #24 at `553d01e69d9c3364b88a6920c6a75831da18a2cb`. The Master Bible and validator are now aligned on main at 110 entries.
