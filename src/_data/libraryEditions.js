@@ -61,6 +61,28 @@ This is a proposal for arranging the intervals, not a measurement. It does not r
   "eastern-shore-allocation-and-orientation":["587f590043210a7d","Projecting the eastern turn",`One proposed layout allots 700–900 km of coast to the Eastern Shore, from the Anchorage toward the northern entrance of the Narrows. In this layout a short eastward reach precedes a turn to the southeast.
 
 The figures describe a construction on paper. They do not measure a shoreline, place the entrance, or include the Narrows port system.`]
+
+  "western-ledgers-alenren-meeting-and-the-killing-of-eren-ii":["f4909abc26beb6e4","The meeting that broke the safe-conduct",`Alenren was chosen because roads and obligations met there. The rulers came to settle passage dues, not to redraw the whole region. That narrow purpose makes the breach remembered so bitterly: the meeting was meant to make travel more predictable, yet its outcome made every promise of safe passage suspect.
+
+The court accounts do not agree. Meretha remembers a murdered king; Varkela remembers the collapse of a ruler's authority; merchants remember the risk of trusting a guarantee that only one court can interpret. The town remembers all three, and none has fully displaced the others.`],
+  "western-ledgers-varkelan-crown-and-march-compact":["7ffc16cc696887b6","From hereditary crown to shared compact",`The old Varkelan crown depended on work performed far from its hall. Pass shelters, route stores, bridges and warning stations were maintained by communities that expected the crown to keep its obligations as carefully as they kept theirs.
+
+After Varek's fall, the communities did not simply choose another royal house. They chose to bind themselves through a compact, limiting the authority of the office that coordinated their shared work. The old seal remained a reminder that public authority could be inherited, but need not be.`],
+  "western-ledgers-treaty-of-witnesses":["8a087768e4954af1","A promise with witnesses",`The Treaty of Witnesses did not promise peace forever. It tried to make a particular kind of meeting safer by ensuring that the terms of arrival were recorded and that the host community had witnesses of its own.
+
+The treaty's modest reach was also its strength. It could be followed by towns that wanted reliable passage without pretending that every ruler would obey it. A written guarantee could be broken; a record of the breach was harder to erase from every copy.`],
+  "western-ledgers-charter-of-measures":["5b9a935857a8c935","The measure kept in public",`A market measure is an instrument of trust. If one town's vessel holds more than another's, a contract can be obeyed in words and still be unfair in practice. Meretha's charter sought to make the standard visible, inspectable and open to appeal.
+
+The reform did not make every exchange identical. Household measures and local practice persisted, and the officials who guarded the public standards gained influence of their own. The Crown became more capable, but it also became more answerable to the markets whose cooperation it needed.`],
+  "western-ledgers-first-berth-accord":["3f116a38eae6c640","An accord before a league",`The First Berth Accord began with practical questions: who may tie up, how long a vessel may occupy a working space, who records a transfer, and who bears the loss when cargo changes hands. It did not begin as a grand declaration of unity.
+
+The later League selected the accord as a founding memory, but the harbors that joined it did so at different times and for different reasons. Some accepted common storage rules while keeping their local dues; others resisted any rule that seemed to favor the largest port.`],
+  "western-ledgers-broken-charter-and-high-cairn-reopening":["2d068b4954fc44b8","The road that was no longer shared",`High Cairn's dispute began with a question of obligation: should a community maintain a road when the tolls and trade it produced flowed elsewhere? The March council called the route a shared responsibility. The town's representatives argued that shared duties required shared decisions.
+
+The withdrawal of the March claim did not empty the town or erase its local charter. It changed the terms of connection. When the road later reopened under a narrower agreement, the communities accepted practical cooperation without restoring the old jurisdiction. The disagreement remained part of the frontier's memory.`],
+  "western-ledgers-merethan-succession-of-sera-i":["f3a3edd9133858a8","The sister who inherited the crown",`Eren II's death left Meretha with a question that law alone could not answer. Several lines of the royal family could make a claim, but the towns feared that a contested succession would turn the Alenren crisis into a longer war.
+
+Sera I's succession was therefore both a family matter and a political settlement. Her authority depended on descent, but also on the support of communities that wanted the markets and agreements preserved. Later histories praise her restraint or condemn it, depending on what their authors believe justice required.`]
 };
 const books={
   "continental-records":["A cartographer’s reading of the present coast","A coastline, a crossing and a range whose contours are still absent: each tells us something different about how to read a chart.","A map earns its silences as well as its lines.","waterways"],
