@@ -4,7 +4,7 @@
 
 ## Current working position
 
-The current Master World Bible contains **110 status-bearing entries** on the canon-expansion branch. The new branch snapshot is based on main after PR #17 merged (merge commit `ea3a2063e519608e8962d25b32e35f0da1d35ad3`).
+The current Master World Bible contains **110 status-bearing entries** on main after PR #24 merged (merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`). The new main snapshot includes PR #17 and PR #24; PR #24 merged at `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
 
 | Status | Count |
 |---|---:|
@@ -16,7 +16,7 @@ The current Master World Bible contains **110 status-bearing entries** on the ca
 | REJECTED | 0 |
 | **Total** | **110** |
 
-The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. The validator and generated site archive must be synchronized to this baseline before merge.
+The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. The validator and generated site archive are synchronized to this baseline in the merged change.
 
 At the audited snapshot, the repository contained **94 tracked files across 20 directories**. The public site includes the Master-derived Lore Library and search, World Overview, Map Room, 3D terrain viewer, Source Records, and a Living Atlas with six historical scenario states. The Candidate 03 2D/3D terrain and atlas software are implemented and deployed; the candidate geography itself remains PROPOSAL.
 
@@ -449,3 +449,7 @@ The whole project is estimated at approximately **34% complete** on a checklist-
 ## Canon expansion — 29 November 2026
 
 The canon-expansion branch separates six recovered world/story premises from the broader OPEN cosmology records and adopts four bounded Northern Shore/Northern River additions as CANON under the Lead's delegated authority. See [Master Lore Integration](MASTER_LORE_INTEGRATION.md) and Master Bible Section J. This raises the Bible to 110 entries: 39 WORKING, 32 PROPOSAL, 6 HYPOTHESIS, 20 OPEN, 13 CANON, 0 REJECTED. These promotions do not settle portal mechanics, ancient civilization fate/location, exact earlier coastlines, the older system's ontology, regional population, or wider geography.
+
+## Canon expansion merge — 29 November 2026
+
+PR [#24 — Expand Osmerra canon and separate recovered foundations](https://github.com/jasoncoker010101-cmd/Osmerra/pull/24) was merged into `main` at `553d01e69d9c3364b88a6920c6a75831da18a2cb`. The Master Bible, validator, archive categorization, dashboard, coverage records, and change log now share the 110-entry baseline. The merge is verified; the GitHub Actions build and Pages deployment for this merge commit have not yet been independently confirmed in this record.
