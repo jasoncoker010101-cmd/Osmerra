@@ -216,6 +216,7 @@ function controllerConfirm(root){
   if(root&&root.contains(active)&&active instanceof HTMLInputElement&&active.type==="checkbox"){
     active.checked=!active.checked;active.dispatchEvent(new Event("input",{bubbles:true}));return;
   }
+  if(root&&root.contains(active)&&active instanceof HTMLInputElement)return;
   if(root&&root.contains(active)&&active.matches("button:not(:disabled),a[href]")){active.click();return;}
   if(root&&root.contains(active)&&active instanceof HTMLSelectElement){active.click();return;}
   const first=controllerFocusables(root||document.body).find(node=>node.id!=="query")||controllerFocusables(root||document.body)[0];
