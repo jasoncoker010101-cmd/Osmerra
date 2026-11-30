@@ -4,7 +4,9 @@
 
 ## Current working position
 
-The current Master World Bible contains **117 status-bearing entries** on main after PR #24 merged (merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`). The new main snapshot includes PR #17 and PR #24; PR #24 merged at `553d01e69d9c3364b88a6920c6a75831da18a2cb`.
+The merged `main` baseline after PR #24 contains **110 status-bearing entries** (merge commit `553d01e69d9c3364b88a6920c6a75831da18a2cb`). PR #25 is a separate open development branch; its Master Bible currently contains **117 status-bearing entries** after adding seven proposals. Do not treat those seven entries as merged until PR #25 passes its checks and is merged.
+
+**Current PR #25 development-branch count (not yet on `main`):**
 
 | Status | Count |
 |---|---:|
@@ -16,7 +18,7 @@ The current Master World Bible contains **117 status-bearing entries** on main a
 | REJECTED | 0 |
 | **Total** | **117** |
 
-The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. The validator and generated site archive are synchronized to this baseline in the merged change.
+The 13 CANON entries comprise the three prior established entries, four bounded Northern Shore/Northern River additions (Storm Boards, Mutual Carry, Two-Marks Flood, and Reedstitchers), and six separated world-foundation premises covering Osmerra, Earth/portals, the ancient civilization, the earlier world's broad land arrangement, the older system's descendant traditions, and Shoma's game-history connection. The new canon entries preserve unresolved mechanics, precise geography, dates, and causes as OPEN. PR #25 adds seven PROPOSAL entries without changing the CANON count; its validator and generated archive are synchronized to the 117-entry development snapshot.
 
 At the audited snapshot, the repository contained **94 tracked files across 20 directories**. The public site includes the Master-derived Lore Library and search, World Overview, Map Room, 3D terrain viewer, Source Records, and a Living Atlas with six historical scenario states. The Candidate 03 2D/3D terrain and atlas software are implemented and deployed; the candidate geography itself remains PROPOSAL.
 
@@ -62,11 +64,11 @@ The whole project is estimated at approximately **34% complete** on a checklist-
 
 ## Next-step order
 
-1. Refresh PR #17, reconcile its data dependencies, and run the current full validation before merge.
+1. Complete PR #25's full validation and continuity review, then merge and verify the main-branch deployment.
 2. Continue physical-world geography, relief, drainage, and climate compatibility without using synthetic coordinates as authority.
 3. Build the ecological foundation and first real creature lineage.
 4. Restore the intelligent-species roster and develop population distribution.
-5. Integrate the Western Ledgers proposals after refresh/review, then broaden civilization and regional society coverage carefully.
+5. Extend grounded historical, linguistic, and everyday-life work beyond the Western Ledgers without assuming that the three candidate polities cover the Great Continent.
 6. Ground subsistence, settlement, technology, labour, economy, medicine, education, and everyday life in the established ecology and population model.
 7. Develop regional histories and languages from the relative chronology and evidenced contact history.
 8. Expand regional tiles, settlements, infrastructure, atlas detail, and bestiary records as the underlying worldbuilding becomes sufficiently grounded.
