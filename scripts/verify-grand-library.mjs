@@ -6,10 +6,37 @@ import {bookPose,damp} from "../src/assets/js/grand-library/animation.mjs";
 import {archiveClearance,archiveZone,route as scholarRoute,cast,screenBarrier} from "../src/assets/js/grand-library/library-life.mjs";
 import {buildLeaves} from "../src/assets/js/grand-library/edition-reader.mjs";
 import {journalStore} from "../src/assets/js/grand-library/visitor.mjs";
+import {DEFAULT_CONTROLLER_BINDINGS,shapeStick,createControllerInput} from "../src/assets/js/grand-library/controller.mjs";
 
 const require=createRequire(import.meta.url);
 const {entries}=require("../src/_data/records.js");
 const read=path=>readFileSync(new URL(`../_site/${path}`,import.meta.url),"utf8");
+
+assert.equal(DEFAULT_CONTROLLER_BINDINGS.confirm,0);
+assert.deepEqual(shapeStick(.1,.1,.2),{x:0,y:0});
+assert.equal(shapeStick(1,0,.2).x,1);
+const controllerPrefs={controllerEnabled:true,controllerDeadzone:.2,controllerLook:1,controllerInvertY:false,controllerSwapSticks:false,controllerBindings:{...DEFAULT_CONTROLLER_BINDINGS}};
+const fakePad={index:0,id:"QA Standard Controller",mapping:"standard",connected:true,axes:[.65,0,.45,0],buttons:Array.from({length:17},()=>({pressed:false,value:0}))};
+let pads=[fakePad],actions=[],remapped=[],statuses=[];
+const controller=createControllerInput({preferences:controllerPrefs,getGamepads:()=>pads,onAction:(action,direction)=>actions.push([action,direction]),onRemap:index=>remapped.push(index),onStatus:status=>statuses.push(status)});
+const padMove=controller.poll(1/60,false);
+assert(padMove.moveX>.5&&padMove.lookX>.25);
+fakePad.buttons[0]={pressed:true,value:1};controller.poll(1/60,false);controller.poll(1/60,false);
+assert.equal(actions.filter(a=>a[0]==="confirm").length,1,"controller actions fire once per press");
+fakePad.buttons[0]={pressed:false,value:0};controller.poll(1/60,false);fakePad.buttons[0]={pressed:true,value:1};controller.poll(1/60,false);
+assert.equal(actions.filter(a=>a[0]==="confirm").length,2,"a new press fires again after release");
+fakePad.buttons[0]={pressed:false,value:0};fakePad.buttons[12]={pressed:true,value:1};controller.poll(1/60,true);
+assert(actions.some(a=>a[0]==="navigate"&&a[1]==="up"),"D-pad navigates open interfaces");
+fakePad.buttons[12]={pressed:false,value:0};controllerPrefs.remapAction="confirm";fakePad.buttons[7]={pressed:true,value:1};controller.poll(1/60,false);
+assert.equal(remapped.at(-1),7,"button remapping captures the next pressed control");
+controllerPrefs.remapAction=null;controllerPrefs.controllerBindings.confirm=7;fakePad.buttons[7]={pressed:false,value:0};controller.poll(1/60,false);
+fakePad.buttons[7]={pressed:true,value:1};controller.poll(1/60,false);
+assert.equal(actions.filter(a=>a[0]==="confirm").length,3,"remapped control triggers its new action");
+controllerPrefs.controllerSwapSticks=true;fakePad.axes=[0,0,.72,0];const swapped=controller.poll(1/60,false);
+assert(swapped.moveX>.6&&Math.abs(swapped.lookX)<.001,"stick swapping changes movement and camera axes");
+pads=[];controller.poll(1/60,false);assert.equal(controller.status().connected,false,"disconnect clears controller state");
+assert(statuses.some(s=>s.connected)&&statuses.some(s=>!s.connected),"connection changes are reported");
+
 const library=JSON.parse(read("grand-library/catalogue.json"));
 const exhibit=JSON.parse(read("assets/library/candidate-exhibit.json"));
 const field=JSON.parse(read("assets/maps/heightfield.json"));

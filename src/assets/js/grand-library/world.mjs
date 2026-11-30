@@ -5,10 +5,11 @@ import {furnish} from "./furnishings.mjs";
 import {canStep,spawn,zoneAt} from "./plan.mjs";
 import {bookPose,damp,interval} from "./animation.mjs";
 import {archiveZone,buildLife} from "./library-life.mjs";
+import {createControllerInput} from "./controller.mjs";
 
 const qualities = {low:[.83,false],medium:[1.15,false],high:[1.65,true]};
 
-export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,onPause,onDevice,onError,onStep}){
+export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,onPause,onDevice,onError,onStep,onControllerAction=()=>{},onControllerStatus=()=>{},onControllerRemap=()=>{}}){
   const renderer=new T.WebGLRenderer({antialias:true,powerPreference:"high-performance",alpha:false});
   renderer.setClearColor("#30241d");renderer.outputColorSpace=T.SRGBColorSpace;
   renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.24;
@@ -55,6 +56,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
   const keys=new Set(), canvas=renderer.domElement;
   const dragging=new Map();
   const controlKeys=new Set(["KeyW","KeyS","KeyA","KeyD","ShiftLeft","ShiftRight"]);
+  const controller=createControllerInput({preferences,onStatus:onControllerStatus,onAction:onControllerAction,onRemap:onControllerRemap});
   function clearInput(){keys.clear();joystick={x:0,y:0};lookPointer=null;lookActive=false;dragging.clear();vx=0;vz=0;
     const stick=document.querySelector("#joystick > div");if(stick)stick.style.translate="0px 0px";
   }
@@ -186,11 +188,15 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     bookMotion={book:held,direction:-1,elapsed:0,duration:preferences.reduce?.035:.83,done};
   }
   function update(dt){
+    const padInput=controller.poll(dt,mode!=="walk");
     time+=dt;
     if(isWalking()&&!seat){
-      const x=+keys.has("KeyD")-+keys.has("KeyA")+joystick.x;
-      const z=+keys.has("KeyS")-+keys.has("KeyW")+joystick.y;
-      const magnitude=Math.max(1,Math.hypot(x,z)),speed=(keys.has("ShiftLeft")||keys.has("ShiftRight")?4.5:3.05)*preferences.speed/magnitude;
+      const lookRate=dt*2.35*(preferences.controllerLook||1);
+      yaw-=padInput.lookX*lookRate;
+      pitch=T.MathUtils.clamp(pitch-padInput.lookY*lookRate*(preferences.controllerInvertY?-1:1),-1.46,1.46);
+      const x=+keys.has("KeyD")-+keys.has("KeyA")+joystick.x+padInput.moveX;
+      const z=+keys.has("KeyS")-+keys.has("KeyW")+joystick.y+padInput.moveY;
+      const magnitude=Math.max(1,Math.hypot(x,z)),speed=(keys.has("ShiftLeft")||keys.has("ShiftRight")||padInput.sprinting?4.5:3.05)*preferences.speed/magnitude;
       const c=Math.cos(yaw),s=Math.sin(yaw),doorOpen=door>.88;
       const dxGoal=(x*c+z*s)*speed,dzGoal=(z*c-x*s)*speed;
       vx=preferences.reduce?dxGoal:damp(vx,dxGoal,x||z?15:23,dt);
@@ -273,7 +279,7 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
     if(document.hidden||manualClock)return;
     // The title screen uses a fixed view. Leave the GPU idle until entry, while
     // still repainting if the browser changes size or the rendering quality.
-    if(mode==="intro"&&drawnMode==="intro"&&!needsRender)return;
+    if(mode==="intro"&&drawnMode==="intro"&&!needsRender){controller.poll(dt,true);return;}
     update(dt);render();
   }
   function reset(){
@@ -290,11 +296,12 @@ export function createWorld(mount,library,{preferences,onAim,onZone,onInteract,o
       volumes:volumes.size,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,
       actors:Object.fromEntries([...life.agents].map(([id,a])=>[id,[f(a.g.position.x),f(a.g.position.z),f(a.distance)]])),
       drawers:effects.links.filter(i=>i.type==="drawer").map(i=>[i.id,i.open]),lamp:effects.links.find(i=>i.type==="lamp").on,seated:!!seat,
-      screen:f(life.screen.position.y),orb:f(effects.orb.rotation.y),lampLevel:f(life.light.intensity),
+      screen:f(life.screen.position.y),orb:f(effects.orb.rotation.y),lampLevel:f(life.light.intensity),controller:controller.status(),
       home:held?false:[...volumes.values()].every(b=>b.group.position.equals(b.home))};
   }
   applyQuality();update(0);render();frame=requestAnimationFrame(loop);
   return {setMode,pick,returnBook,act,reset,applyQuality,pointerLock,state,release,
+    refreshController(){controller.refresh(0,mode!=="walk");},
     mark(id,point){markedBook=volumes.get(id)||null;landmark=point?new T.Vector3(...point):null;},
     sit(item){seat=item.pose;seatBlend=0;setMode("seated");life.desk(true);},
     stand(){life.desk(false);setMode("walk");},
