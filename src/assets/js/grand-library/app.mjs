@@ -111,6 +111,11 @@ function show(id){
   if(d.open)return;
   modalOrigin=document.activeElement;
   if(entered)world?.setMode("paused");d.showModal();
+  if(controllerInfo?.connected){
+    const preferred=id==="catalogue"?"#query":id==="settings"?"#controllerEnabled":id==="tutorial"?"[data-dismiss]":id==="parlour"?"#parlour-body .visitor-choice":null;
+    const target=preferred?d.querySelector(preferred):null;
+    target?.focus({preventScroll:true});target?.scrollIntoView?.({block:"nearest"});
+  }
 }
 function returnToWalk(lock=false){
   if(!entered || !world) return;
@@ -208,8 +213,12 @@ function controllerConfirm(root){
   }
   const active=document.activeElement;
   if(root?.id==="catalogue"&&active?.id==="query"){openControllerKeyboard();return;}
+  if(root&&root.contains(active)&&active instanceof HTMLInputElement&&active.type==="checkbox"){
+    active.checked=!active.checked;active.dispatchEvent(new Event("input",{bubbles:true}));return;
+  }
   if(root&&root.contains(active)&&active.matches("button:not(:disabled),a[href]")){active.click();return;}
-  const first=controllerFocusables(root||document.body)[0];
+  if(root&&root.contains(active)&&active instanceof HTMLSelectElement){active.click();return;}
+  const first=controllerFocusables(root||document.body).find(node=>node.id!=="query")||controllerFocusables(root||document.body)[0];
   if(first){first.focus({preventScroll:true});if(first.matches("button:not(:disabled),a[href]"))first.click();}
 }
 function handleControllerAction(action,direction){
