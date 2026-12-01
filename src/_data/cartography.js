@@ -44,6 +44,7 @@ const storyEntries = [
     id: storyMap.monster_zone.id, name: storyMap.monster_zone.name, category: "regional_territory",
     type: storyMap.monster_zone.type, status: storyMap.monster_zone.status,
     geometry_status: storyMap.monster_zone.geometry_status, summary: storyMap.monster_zone.summary,
+    at: storyMap.monster_zone.label_at,
     related: storyMap.monster_zone.related, storyMap: true
   }
 ];
