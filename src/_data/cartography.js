@@ -48,11 +48,9 @@ const list=[...registry.entries,
   {id:"shoma_ruin",name:"Shoma’s ruin",category:"landmark",status:"PROPOSAL",geometry_status:"OPEN",summary:"Recorded in the Interior Uplands within the Fringe subregions proposal. No exact location is established."}
 ].map(f=>{
   const p=places.get(f.id);
-  const entry=f.storyMap ? null : records.entries.find(e=>e.slug===(p?.record || f.record || references[f.id] || "fringe-subregions"));
-  if(!entry && !f.storyMap)throw new Error(`Missing Bible entry for ${f.id}`);
-  return {...f, ...p, type:p?.type || f.type || f.category.replaceAll("_"," "),
-    url:entry ? `/lore/${entry.category}/#${entry.slug}` : null,
-    related:f.related || connections[f.id] || []};
+  const entry=records.entries.find(e=>e.slug===(p?.record || f.record || references[f.id] || "fringe-subregions"));
+  if(!entry)throw new Error(`Missing Bible entry for ${f.id}`);
+  return {...f, ...p, type:p?.type || f.category.replaceAll("_"," "), url:`/lore/${entry.category}/#${entry.slug}`, related:connections[f.id] || []};
 });
 for(const f of list)if(f.related.some(id=>!list.some(v=>v.id===id)))throw new Error(`Missing related feature for ${f.id}`);
 const [xmin, ymin, xmax, ymax] = plate.bounds;
