@@ -1,4 +1,12 @@
-const plate = require("../../geography/candidate-plate.json");
+const plateSource = require("../../geography/candidate-plate.json");
+const storyMap = require("../assets/maps/story-map-locations.json");
+const plate = {
+  ...plateSource,
+  places: [...plateSource.places, {
+    id: storyMap.cave.id, name: storyMap.cave.name, type: storyMap.cave.type,
+    at: storyMap.cave.at, label: storyMap.cave.label, tier: storyMap.cave.tier, kind: storyMap.cave.kind
+  }]
+};
 const physical = require("../../geography/physical-profile.json");
 const registry = require("../../geography/feature_registry.json");
 const drainage = require("../../geography/DRAINAGE_TOPOLOGY_MODEL.json");
@@ -25,7 +33,21 @@ const connections={
   great_forest:["deepwater_harbor_stream"], deepwater_harbor_stream:["great_forest"], gulf_head_wetland:["gulf_head_terrain"]
 };
 const places = new Map(plate.places.map(p=>[p.id,p]));
-const list=[...registry.entries,
+const storyEntries = [
+  {
+    id: storyMap.cave.id, name: storyMap.cave.name, category: "story_location",
+    type: storyMap.cave.type, status: storyMap.cave.status,
+    geometry_status: storyMap.cave.geometry_status, summary: storyMap.cave.summary,
+    related: storyMap.cave.related, storyMap: true
+  },
+  {
+    id: storyMap.monster_zone.id, name: storyMap.monster_zone.name, category: "regional_territory",
+    type: storyMap.monster_zone.type, status: storyMap.monster_zone.status,
+    geometry_status: storyMap.monster_zone.geometry_status, summary: storyMap.monster_zone.summary,
+    related: storyMap.monster_zone.related, storyMap: true
+  }
+];
+const list=[...registry.entries, ...storyEntries,
   {id:"eastern_land_belt",name:"Eastern land belt",category:"region",status:"WORKING",geometry_status:"OPEN",summary:"Substantial and varied land east of the Eastern Gulf. Proposed widths are not approved measurements."},
   {id:"old_lands",name:"Old Lands",category:"region",status:"WORKING",geometry_status:"OPEN",record:"old-lands-and-the-gate-division",summary:"A broad designation spanning both sides of the Gate. The placement and complete route network are unresolved."},
   {id:"inner_sea_isles",name:"Inner Sea Isles",category:"islands",status:"OPEN",geometry_status:"OPEN",record:"inner-sea-isles",summary:"An island grouping is proposed; no location or outline has been established."},
@@ -34,9 +56,24 @@ const list=[...registry.entries,
   {id:"shoma_ruin",name:"Shoma’s ruin",category:"landmark",status:"PROPOSAL",geometry_status:"OPEN",summary:"Recorded in the Interior Uplands within the Fringe subregions proposal. No exact location is established."}
 ].map(f=>{
   const p=places.get(f.id);
-  const entry=records.entries.find(e=>e.slug===(p?.record || f.record || references[f.id] || "fringe-subregions"));
-  if(!entry)throw new Error(`Missing Bible entry for ${f.id}`);
-  return {...f, ...p, type:p?.type || f.category.replaceAll("_"," "), url:`/lore/${entry.category}/#${entry.slug}`, related:connections[f.id] || []};
+  const entry=f.storyMap ? null : records.entries.find(e=>e.slug===(p?.record || f.record || references[f.id] || "fringe-subregions"));
+  if(!entry && !f.storyMap)throw new Error(`Missing Bible entry for ${f.id}`);
+  return {...f, ...p, type:p?.type || f.type || f.category.replaceAll("_"," "),
+    url:entry ? `/lore/${entry.category}/#${entry.slug}` : null,
+    related:f.related || connections[f.id] || []};
 });
 for(const f of list)if(f.related.some(id=>!list.some(v=>v.id===id)))throw new Error(`Missing related feature for ${f.id}`);
-module.exports={plate,list,extentM:(plate.bounds[2]-plate.bounds[0])*physical.frame.horizontalMetersPerUnit,systems:drainage.major_drainage_systems};
+const [xmin, ymin, xmax, ymax] = plate.bounds;
+const project = ([x, y]) => [
+  1000 * (x - xmin) / (xmax - xmin),
+  1000 * (ymax - y) / (ymax - ymin)
+];
+const storyZone = {
+  ...storyMap.monster_zone,
+  path: storyMap.monster_zone.boundary.map((point, i) => {
+    const [x, y] = project(point);
+    return `${i ? "L" : "M"}${x.toFixed(2)},${y.toFixed(2)}`;
+  }).join(" ") + " Z",
+  labelPoint: project(storyMap.monster_zone.label_at)
+};
+module.exports={plate,list,storyZone,extentM:(plate.bounds[2]-plate.bounds[0])*physical.frame.horizontalMetersPerUnit,systems:drainage.major_drainage_systems};
