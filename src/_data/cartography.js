@@ -2,10 +2,16 @@ const plateSource = require("../../geography/candidate-plate.json");
 const storyMap = require("../assets/maps/story-map-locations.json");
 const plate = {
   ...plateSource,
-  places: [...plateSource.places, {
-    id: storyMap.cave.id, name: storyMap.cave.name, type: storyMap.cave.type,
-    at: storyMap.cave.at, label: storyMap.cave.label, tier: storyMap.cave.tier, kind: storyMap.cave.kind
-  }]
+  places: [...plateSource.places,
+    {
+      id: storyMap.cave.id, name: storyMap.cave.name, type: storyMap.cave.type,
+      at: storyMap.cave.at, label: storyMap.cave.label, tier: storyMap.cave.tier, kind: storyMap.cave.kind
+    },
+    {
+      id: storyMap.monster_zone.id, name: storyMap.monster_zone.name, type: storyMap.monster_zone.type,
+      at: storyMap.monster_zone.label_at, tier: 1, kind: "zone"
+    }
+  ]
 };
 const physical = require("../../geography/physical-profile.json");
 const registry = require("../../geography/feature_registry.json");
@@ -33,22 +39,7 @@ const connections={
   great_forest:["deepwater_harbor_stream"], deepwater_harbor_stream:["great_forest"], gulf_head_wetland:["gulf_head_terrain"]
 };
 const places = new Map(plate.places.map(p=>[p.id,p]));
-const storyEntries = [
-  {
-    id: storyMap.cave.id, name: storyMap.cave.name, category: "story_location",
-    type: storyMap.cave.type, status: storyMap.cave.status,
-    geometry_status: storyMap.cave.geometry_status, summary: storyMap.cave.summary,
-    related: storyMap.cave.related, storyMap: true
-  },
-  {
-    id: storyMap.monster_zone.id, name: storyMap.monster_zone.name, category: "regional_territory",
-    type: storyMap.monster_zone.type, status: storyMap.monster_zone.status,
-    geometry_status: storyMap.monster_zone.geometry_status, summary: storyMap.monster_zone.summary,
-    at: storyMap.monster_zone.label_at,
-    related: storyMap.monster_zone.related, storyMap: true
-  }
-];
-const list=[...registry.entries, ...storyEntries,
+const list=[...registry.entries,
   {id:"eastern_land_belt",name:"Eastern land belt",category:"region",status:"WORKING",geometry_status:"OPEN",summary:"Substantial and varied land east of the Eastern Gulf. Proposed widths are not approved measurements."},
   {id:"old_lands",name:"Old Lands",category:"region",status:"WORKING",geometry_status:"OPEN",record:"old-lands-and-the-gate-division",summary:"A broad designation spanning both sides of the Gate. The placement and complete route network are unresolved."},
   {id:"inner_sea_isles",name:"Inner Sea Isles",category:"islands",status:"OPEN",geometry_status:"OPEN",record:"inner-sea-isles",summary:"An island grouping is proposed; no location or outline has been established."},
