@@ -64,7 +64,7 @@ permalink: /maps/index.html
       <article data-detail="{{ f.id }}">
         <p class="eyebrow">{{ f.type }}</p><h3>{{ f.name }}</h3>
         <span class="status status-{{ f.status | lower }}">{{ f.status }}</span>
-        <p>{{ f.summary }}</p><p class="placement">{{ "Shown at a candidate position, not a verified location." if f.at else "Not placed on either plate." }} Record geometry: {{ f.geometry_status }}.</p>
+        <p>{{ f.summary }}</p><p class="placement">{% if f.storyMap %}Owner-confirmed story-map placement.{% else %}{{ "Shown at a candidate position, not a verified location." if f.at else "Not placed on either plate." }}{% endif %} Record geometry: {{ f.geometry_status }}.</p>
         {% if f.related | length %}<div class="related-features"><span>See also</span>{% for other in cartography.list %}{% if other.id in f.related %}<button type="button" data-feature="{{ other.id }}">{{ other.name }}</button>{% endif %}{% endfor %}</div>{% endif %}
         {% if f.url %}<a href="{{ f.url | url }}">Read the Bible entry →</a>
         {% else %}<p class="story-map-note">Owner-confirmed story-map placement; detailed local lore remains open.</p>{% endif %}
