@@ -9,7 +9,7 @@ permalink: /maps/index.html
     <div><p class="eyebrow">Cartographic collection / Plate I</p><h1 id="page-title">The Map Room</h1><p>Explore the Great Continent in plan and relief.</p></div>
     {% set mapMode = "plan" %}{% include "components/map-tabs.njk" %}
   </header>
-  <p class="map-notice"><strong>Owner-confirmed map reference.</strong> The existing landmass, Narrows, coastlines and waters are retained; story overlays mark Renji's starting cave and the Monster Zone.</p>
+  <p class="map-notice"><strong>Owner-confirmed map reference.</strong> The marked landmass and Narrows arrangement are retained. Exact engineering distances and elevations are not yet approved; story overlays mark Renji's cave and the Monster Zone.</p>
   <div class="map-layout" data-atlas data-bounds="{{ cartography.plate.bounds | join(',') }}">
     <section class="atlas-board" aria-label="Interactive plan view">
       <div class="map-tools" role="group" aria-label="Plan view controls">
@@ -28,7 +28,6 @@ permalink: /maps/index.html
             </defs>
             <path class="monster-zone-fill" d="{{ cartography.storyZone.path }}"/>
             <path class="monster-zone-hatch" d="{{ cartography.storyZone.path }}"/>
-            <text class="monster-zone-label" x="{{ cartography.storyZone.labelPoint[0] }}" y="{{ cartography.storyZone.labelPoint[1] }}">MONSTER ZONE</text>
           </svg>
           <img class="chart-model-layer" data-model-layer="bathymetry" data-src="{{ '/assets/maps/candidate-bathymetry.png' | url }}" width="1380" height="903" alt="Provisional continuous sea floor and shallow shelf." hidden>
           <img class="chart-model-layer" data-model-layer="drainage" data-src="{{ '/assets/maps/candidate-drainage.png' | url }}" width="1380" height="903" alt="Anonymous model catchments grouped by first receiving water." hidden>
@@ -57,6 +56,11 @@ permalink: /maps/index.html
       <div class="map-index-heading"><p class="eyebrow">Gazetteer</p><h2 id="inspector-heading">Find a feature</h2><label class="sr-only" for="feature-search">Search map features</label><input type="search" id="feature-search" placeholder="Try Eastern River…" autocomplete="off"></div>
       <p class="feature-empty" hidden>No matching features. Try a different name.</p>
       <ul class="map-results" aria-label="Geographic features">{% for f in cartography.list %}<li><button type="button" data-feature="{{ f.id }}">{{ f.name }} <span>{{ "On plate" if f.at else "Unplaced" }}</span></button></li>{% endfor %}</ul>
+      <section class="story-map-index" aria-label="Story locations">
+        <p class="eyebrow">Story locations</p>
+        <button type="button" data-feature="renji-awakening-cave">Awakening Cave <span>Renji's starting point</span></button>
+        <button type="button" data-feature="monster-zone">Monster Zone <span>Large regional area</span></button>
+      </section>
       <div class="feature-detail" aria-live="polite"><p>Select a feature to compare the drawing with the written record.</p></div>
       <noscript><p>JavaScript is needed to interact with the plate. Read the <a href="{{ '/lore/atlas/' | url }}">geography archive</a> instead.</p></noscript>
     </aside>
@@ -69,7 +73,24 @@ permalink: /maps/index.html
         {% if f.url %}<a href="{{ f.url | url }}">Read the Bible entry →</a>
         {% else %}<p class="story-map-note">Owner-confirmed story-map placement; detailed local lore remains open.</p>{% endif %}
       </article>
-    {% endfor %}</template>
+    {% endfor %}
+      <article data-detail="renji-awakening-cave">
+        <p class="eyebrow">Story location</p><h3>Awakening Cave</h3>
+        <span class="status status-working">WORKING</span>
+        <p>The cave where Renji awakens in Osmerra, placed at the Owner's MC? marker on the eastern side of the Narrows.</p>
+        <p class="placement">Owner-confirmed story placement; the cave's in-world name and detailed interior remain open.</p>
+        <div class="related-features"><span>Within</span><button type="button" data-feature="monster-zone">Monster Zone</button></div>
+        <p class="story-map-note">Story-map annotation; not a settlement or polity record.</p>
+      </article>
+      <article data-detail="monster-zone">
+        <p class="eyebrow">Story region</p><h3>Monster Zone</h3>
+        <span class="status status-working">WORKING</span>
+        <p>A large monster territory beyond the Narrows, covering the eastern stretch of the island. Renji's Awakening Cave sits inside its boundary.</p>
+        <p class="placement">Broad Owner-directed story boundary; exact ecology and species distributions remain open.</p>
+        <div class="related-features"><span>Story location</span><button type="button" data-feature="renji-awakening-cave">Awakening Cave</button></div>
+        <p class="story-map-note">Story-map annotation; not a new kingdom or settlement.</p>
+      </article>
+    </template>
   </div>
   {% include "components/foundation-tools.njk" %}
   <section class="map-register page-block" aria-labelledby="drainage-heading">
