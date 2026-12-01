@@ -1,4 +1,18 @@
-const plate = require("../../geography/candidate-plate.json");
+const plateSource = require("../../geography/candidate-plate.json");
+const storyMap = require("../assets/maps/story-map-locations.json");
+const plate = {
+  ...plateSource,
+  places: [...plateSource.places,
+    {
+      id: storyMap.cave.id, name: storyMap.cave.name, type: storyMap.cave.type,
+      at: storyMap.cave.at, label: storyMap.cave.label, tier: storyMap.cave.tier, kind: storyMap.cave.kind
+    },
+    {
+      id: storyMap.monster_zone.id, name: storyMap.monster_zone.name, type: storyMap.monster_zone.type,
+      at: storyMap.monster_zone.label_at, tier: 1, kind: "zone"
+    }
+  ]
+};
 const physical = require("../../geography/physical-profile.json");
 const registry = require("../../geography/feature_registry.json");
 const drainage = require("../../geography/DRAINAGE_TOPOLOGY_MODEL.json");
@@ -39,4 +53,17 @@ const list=[...registry.entries,
   return {...f, ...p, type:p?.type || f.category.replaceAll("_"," "), url:`/lore/${entry.category}/#${entry.slug}`, related:connections[f.id] || []};
 });
 for(const f of list)if(f.related.some(id=>!list.some(v=>v.id===id)))throw new Error(`Missing related feature for ${f.id}`);
-module.exports={plate,list,extentM:(plate.bounds[2]-plate.bounds[0])*physical.frame.horizontalMetersPerUnit,systems:drainage.major_drainage_systems};
+const [xmin, ymin, xmax, ymax] = plate.bounds;
+const project = ([x, y]) => [
+  1000 * (x - xmin) / (xmax - xmin),
+  1000 * (ymax - y) / (ymax - ymin)
+];
+const storyZone = {
+  ...storyMap.monster_zone,
+  path: storyMap.monster_zone.boundary.map((point, i) => {
+    const [x, y] = project(point);
+    return `${i ? "L" : "M"}${x.toFixed(2)},${y.toFixed(2)}`;
+  }).join(" ") + " Z",
+  labelPoint: project(storyMap.monster_zone.label_at)
+};
+module.exports={plate,list,storyZone,extentM:(plate.bounds[2]-plate.bounds[0])*physical.frame.horizontalMetersPerUnit,systems:drainage.major_drainage_systems};

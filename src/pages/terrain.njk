@@ -10,7 +10,7 @@ permalink: /maps/3d/index.html
     <div><p class="eyebrow">Cartographic collection / Plate II</p><h1 id="page-title">Osmerra in relief</h1><p>Orbit the same candidate land and water model used in the 2D plan.</p></div>
     {% set mapMode = "relief" %}{% include "components/map-tabs.njk" %}
   </header>
-  <p class="map-notice"><strong>Metric candidate · not yet approved.</strong> The continental relief is exaggerated 40×; the Alder Crossing tile uses true local relief at its world-space anchor. The survey readouts below continue to use the 5 km grid.</p>
+  <p class="map-notice"><strong>Owner-confirmed map reference.</strong> The marked landmass and Narrows arrangement are retained. Exact engineering distances and elevations are not yet approved; continental relief is vertically exaggerated 40× for visibility.</p>
   <section class="atlas-board" aria-label="3D map">
     <div class="map-tools">
       <div role="group" aria-label="Terrain display"><button type="button" data-terrain-view="relief" aria-pressed="true">Relief</button><button type="button" data-terrain-view="height" aria-pressed="false">Elevation</button><button type="button" data-terrain-view="bath" aria-pressed="false">Bathymetry</button><button type="button" data-terrain-view="wire" aria-pressed="false">Wireframe</button><button type="button" data-point-mode aria-pressed="false">Measure</button></div>
@@ -24,7 +24,11 @@ permalink: /maps/3d/index.html
       <noscript><p class="terrain-message">JavaScript is required for 3D. The plan is shown as a still plate.</p></noscript>
       <span class="chart-stamp" data-terrain-lod>CANDIDATE · 10 KM OVERVIEW</span>
     </div>
-    <div class="map-key"><span>Drag to orbit.</span><span>Pinch or scroll to reveal the 5 km grid.</span><span>Measure samples the bed; results appear below.</span></div>
+    <div class="map-key">
+      <span>Drag to orbit.</span><span>Pinch or scroll to reveal the 5 km grid.</span>
+      <span class="story-key-cave">Awakening Cave</span><span class="story-key-zone">Monster Zone</span>
+      <span>Measure samples the bed; results appear below.</span>
+    </div>
   </section>
   <section class="living-world-toolbar" aria-label="Living world controls" data-world3d data-base="{{ '/' | url }}">
     <button type="button" data-load-world>Load proposed places</button>

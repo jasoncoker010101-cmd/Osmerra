@@ -9,7 +9,7 @@ permalink: /maps/index.html
     <div><p class="eyebrow">Cartographic collection / Plate I</p><h1 id="page-title">The Map Room</h1><p>Explore the Great Continent in plan and relief.</p></div>
     {% set mapMode = "plan" %}{% include "components/map-tabs.njk" %}
   </header>
-  <p class="map-notice"><strong>Metric candidate · not yet approved.</strong> The bar measures this engineering grid, not approved world distances. Named rivers, the Gate and unsupported islands remain unplaced.</p>
+  <p class="map-notice"><strong>Owner-confirmed map reference.</strong> The marked landmass and Narrows arrangement are retained. Exact engineering distances and elevations are not yet approved; story overlays mark Renji's cave and the Monster Zone.</p>
   <div class="map-layout" data-atlas data-bounds="{{ cartography.plate.bounds | join(',') }}">
     <section class="atlas-board" aria-label="Interactive plan view">
       <div class="map-tools" role="group" aria-label="Plan view controls">
@@ -19,20 +19,36 @@ permalink: /maps/index.html
       <div class="chart-window" tabindex="0" data-extent="{{ cartography.extentM }}" aria-label="Map. Drag or use arrow keys to pan. Plus and minus zoom. In measure mode Enter samples the center.">
         <div class="chart-paper">
           <img class="chart-flat" data-image="{{ '/assets/maps/candidate-plan.png' | url }}" width="1380" height="903" alt="" hidden>
-          <img class="chart-relief" src="{{ '/assets/maps/candidate-relief.png' | url }}" width="1380" height="903" alt="Candidate relief showing the Inner Sea and Eastern Gulf connected through the Narrows within one continental landmass.">
+          <img class="chart-relief" src="{{ '/assets/maps/candidate-relief.png' | url }}" width="1380" height="903" alt="Relief map of the Great Continent, its Inner Sea, Eastern Gulf and Narrows.">
+          <svg class="chart-story-overlays" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-label="Monster Zone boundary">
+            <defs>
+              <pattern id="monster-zone-hatch" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+                <path d="M0 0V13" stroke="#f0c18b" stroke-opacity=".35" stroke-width="2"/>
+              </pattern>
+            </defs>
+            <path class="monster-zone-fill" d="{{ cartography.storyZone.path }}"/>
+            <path class="monster-zone-hatch" d="{{ cartography.storyZone.path }}"/>
+          </svg>
           <img class="chart-model-layer" data-model-layer="bathymetry" data-src="{{ '/assets/maps/candidate-bathymetry.png' | url }}" width="1380" height="903" alt="Provisional continuous sea floor and shallow shelf." hidden>
           <img class="chart-model-layer" data-model-layer="drainage" data-src="{{ '/assets/maps/candidate-drainage.png' | url }}" width="1380" height="903" alt="Anonymous model catchments grouped by first receiving water." hidden>
           <svg class="chart-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg>
           <svg class="chart-measures" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><polyline data-measure-line></polyline><circle data-measure-dot r="4" style="display:none"></circle><circle data-measure-dot r="4" style="display:none"></circle></svg>
           <div class="chart-marks">
             {% for p in cartography.plate.places %}
-            <button type="button" class="chart-marker" data-map-target="{{ p.id }}" data-tier="{{ p.tier }}" data-at="{{ p.at | join(',') }}" {% if p.label %}data-label="{{ p.label | join(',') }}"{% endif %} aria-label="Inspect {{ p.name }}"><span>{{ p.name }}</span></button>
+            <button type="button" class="chart-marker{% if p.kind %} chart-marker-story chart-marker-{{ p.kind }}{% endif %}" data-map-target="{{ p.id }}" data-tier="{{ p.tier }}" data-at="{{ p.at | join(',') }}" {% if p.kind %}data-kind="{{ p.kind }}"{% endif %} {% if p.label %}data-label="{{ p.label | join(',') }}"{% endif %} aria-label="Inspect {{ p.name }}">
+              {% if p.kind == "cave" %}<svg class="chart-marker-emblem" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V15C3 8 7 3 12 3S21 8 21 15V20H3Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20V15C9 12.5 10.2 10.5 12 10.5S15 12.5 15 15V20" fill="currentColor"/></svg>{% endif %}
+              <span>{{ p.name }}</span>
+            </button>
             {% endfor %}
           </div>
         </div>
         <span class="chart-north" aria-hidden="true">↑ N</span><span class="chart-scale" data-scale-bar></span>
       </div>
-      <div class="map-key"><span><i></i> Coastal edge</span><span><i></i> Candidate terrain</span><span><i></i> Water</span><span>Rivers and divides are unplotted.</span></div>
+      <div class="map-key">
+        <span><i></i> Coastal edge</span><span><i></i> Candidate terrain</span><span><i></i> Water</span>
+        <span class="story-key-cave">Awakening Cave</span><span class="story-key-zone">Monster Zone</span>
+        <span>Rivers and divides are unplotted.</span>
+      </div>
       <p class="chart-mode-note" data-chart-note hidden></p>
       <div class="catchment-key" data-catchment-key hidden><span>Inner Sea</span><span>Eastern Gulf</span><span>Eastern exterior</span><span>Other exterior</span><span>Narrows sidewalls</span></div>
     </section>
@@ -40,6 +56,11 @@ permalink: /maps/index.html
       <div class="map-index-heading"><p class="eyebrow">Gazetteer</p><h2 id="inspector-heading">Find a feature</h2><label class="sr-only" for="feature-search">Search map features</label><input type="search" id="feature-search" placeholder="Try Eastern River…" autocomplete="off"></div>
       <p class="feature-empty" hidden>No matching features. Try a different name.</p>
       <ul class="map-results" aria-label="Geographic features">{% for f in cartography.list %}<li><button type="button" data-feature="{{ f.id }}">{{ f.name }} <span>{{ "On plate" if f.at else "Unplaced" }}</span></button></li>{% endfor %}</ul>
+      <section class="story-map-index" aria-label="Story locations">
+        <p class="eyebrow">Story locations</p>
+        <button type="button" data-feature="renji-awakening-cave">Awakening Cave <span>Renji's starting point</span></button>
+        <button type="button" data-feature="monster-zone">Monster Zone <span>Large regional area</span></button>
+      </section>
       <div class="feature-detail" aria-live="polite"><p>Select a feature to compare the drawing with the written record.</p></div>
       <noscript><p>JavaScript is needed to interact with the plate. Read the <a href="{{ '/lore/atlas/' | url }}">geography archive</a> instead.</p></noscript>
     </aside>
@@ -47,11 +68,29 @@ permalink: /maps/index.html
       <article data-detail="{{ f.id }}">
         <p class="eyebrow">{{ f.type }}</p><h3>{{ f.name }}</h3>
         <span class="status status-{{ f.status | lower }}">{{ f.status }}</span>
-        <p>{{ f.summary }}</p><p class="placement">{{ "Shown at a candidate position, not a verified location." if f.at else "Not placed on either plate." }} Record geometry: {{ f.geometry_status }}.</p>
+        <p>{{ f.summary }}</p><p class="placement">{% if f.storyMap %}Owner-confirmed story-map placement.{% else %}{{ "Shown at a candidate position, not a verified location." if f.at else "Not placed on either plate." }}{% endif %} Record geometry: {{ f.geometry_status }}.</p>
         {% if f.related | length %}<div class="related-features"><span>See also</span>{% for other in cartography.list %}{% if other.id in f.related %}<button type="button" data-feature="{{ other.id }}">{{ other.name }}</button>{% endif %}{% endfor %}</div>{% endif %}
-        <a href="{{ f.url | url }}">Read the Bible entry →</a>
+        {% if f.url %}<a href="{{ f.url | url }}">Read the Bible entry →</a>
+        {% else %}<p class="story-map-note">Owner-confirmed story-map placement; detailed local lore remains open.</p>{% endif %}
       </article>
-    {% endfor %}</template>
+    {% endfor %}
+      <article data-detail="renji-awakening-cave">
+        <p class="eyebrow">Story location</p><h3>Awakening Cave</h3>
+        <span class="status status-working">WORKING</span>
+        <p>The cave where Renji awakens in Osmerra, placed at the Owner's MC? marker on the eastern side of the Narrows.</p>
+        <p class="placement">Owner-confirmed story placement; the cave's in-world name and detailed interior remain open.</p>
+        <div class="related-features"><span>Within</span><button type="button" data-feature="monster-zone">Monster Zone</button></div>
+        <p class="story-map-note">Story-map annotation; not a settlement or polity record.</p>
+      </article>
+      <article data-detail="monster-zone">
+        <p class="eyebrow">Story region</p><h3>Monster Zone</h3>
+        <span class="status status-working">WORKING</span>
+        <p>A large monster territory beyond the Narrows, covering the eastern stretch of the island. Renji's Awakening Cave sits inside its boundary.</p>
+        <p class="placement">Broad Owner-directed story boundary; exact ecology and species distributions remain open.</p>
+        <div class="related-features"><span>Story location</span><button type="button" data-feature="renji-awakening-cave">Awakening Cave</button></div>
+        <p class="story-map-note">Story-map annotation; not a new kingdom or settlement.</p>
+      </article>
+    </template>
   </div>
   {% include "components/foundation-tools.njk" %}
   <section class="map-register page-block" aria-labelledby="drainage-heading">

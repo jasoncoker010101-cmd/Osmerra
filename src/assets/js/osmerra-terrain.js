@@ -155,6 +155,16 @@ try {
   });
   if(!land||!water)throw new Error("Candidate terrain is missing bed or reference water.");
   scene.add(model);
+  try {
+    const { addStoryMap } = await import("./story-map-3d.mjs");
+    await addStoryMap({
+      THREE, scene,
+      terrainMesh: () => fine?.visible ? fine : land,
+      url: new URL("../maps/story-map-locations.json", import.meta.url)
+    });
+  } catch (error) {
+    console.warn("The story-location overlay could not be loaded; terrain remains available.", error);
+  }
   display();
   stage.classList.add("terrain-ready");
   loading.hidden=true;
