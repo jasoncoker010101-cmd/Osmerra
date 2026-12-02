@@ -195,7 +195,7 @@ function checkGeneratedLinks() {
     let match;
     while ((match = attributes.exec(html)) !== null) {
       const target = match[2].trim();
-      if (process.argv.includes("--static-only") && /^\/Osmerra\/assets\/models\/osmerra-terrain\.(?:glb|blend)$/.test(target)) continue;
+      if (process.argv.includes("--static-only") && /^\/(?:Osmerra\/)?assets\/models\/osmerra-terrain\.(?:glb|blend)$/.test(target)) continue;
       const result = resolveTarget(target, htmlFile);
       if (result === null) continue;
       checked += 1;
