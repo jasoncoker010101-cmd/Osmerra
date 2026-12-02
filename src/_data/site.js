@@ -17,6 +17,7 @@ module.exports = {
     { title: "Map Room", url: "/maps/" },
     { title: "Living Atlas", url: "/living/" },
     { title: "Lore Library", url: "/lore/" },
+    { title: "Bestiary", url: "/bestiary/" },
     { title: "Source Records", url: "/records/" }
   ],
   loreSections, additionalArchives, archiveSections: loreSections.concat(additionalArchives),

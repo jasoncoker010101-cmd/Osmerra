@@ -1,0 +1,172 @@
+---
+layout: layouts/base.njk
+title: Bestiary
+kicker: Field records & unusual beings
+intro: A growing naturalist's register of Osmerra's creatures and extraordinary beings. Records distinguish what is described from what remains unknown; an empty field is never an invitation to guess.
+permalink: /bestiary/index.html
+description: Explore the Osmerra Bestiary: evidence-led creature records, field observations, and clearly marked mysteries.
+---
+<style>
+  .bestiary-tools { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1.15rem; }
+  .bestiary-tools label { display: grid; gap: .3rem; color: var(--muted); font: .73rem/1.4 var(--mono); }
+  .bestiary-tools input, .bestiary-tools select { min-height: 44px; min-width: min(100%, 16rem); padding: .5rem .65rem; color: var(--ink); background: var(--night); border: 1px solid #526674; border-radius: 5px; }
+  .bestiary-tools select { min-width: 12rem; }
+  .bestiary-count { color: var(--muted); font: .75rem/1.5 var(--mono); }
+  .record-card { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  .record-hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(14rem, .7fr); gap: 1rem; padding: clamp(1.1rem, 3vw, 2rem); background: radial-gradient(ellipse at 90% 15%, #563d3e6b, transparent 62%), linear-gradient(130deg, #182938, #132231); border-bottom: 1px solid var(--line); }
+  .record-hero h2 { margin: .45rem 0 .65rem; font-size: clamp(2.4rem, 5vw, 4rem); }
+  .record-hero p { max-width: 46rem; }
+  .record-meta { display: grid; align-content: start; gap: .65rem; }
+  .record-meta > div { padding: .7rem .8rem; border: 1px solid #455562; border-radius: 6px; background: #0b152077; }
+  .record-meta dt { color: var(--muted); font: .67rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  .record-meta dd { margin-top: .2rem; color: var(--ink); font-size: .9rem; }
+  .record-label { display: inline-flex; min-height: 24px; align-items: center; padding: .15rem .5rem; border: 1px solid #d5a77d; border-radius: 4px; color: var(--bright); font: .7rem/1.4 var(--mono); letter-spacing: .035em; }
+  .record-content { display: grid; grid-template-columns: minmax(12rem, .38fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.4rem); padding: clamp(1rem, 3vw, 2rem); }
+  .record-content h3 { margin-bottom: .6rem; font-size: 1.45rem; }
+  .record-content h4 { margin: 1.15rem 0 .35rem; color: var(--copper); font-size: 1rem; }
+  .record-content p + p { margin-top: .65rem; }
+  .record-content ul { padding-left: 1.2rem; color: var(--text); }
+  .record-content li + li { margin-top: .35rem; }
+  .record-content a { overflow-wrap: anywhere; }
+  .field-list { display: grid; grid-template-columns: minmax(8rem, .34fr) minmax(0, 1fr); margin: 0; border-top: 1px solid var(--line); }
+  .field-list dt, .field-list dd { margin: 0; padding: .55rem .25rem; border-bottom: 1px solid var(--quiet-line); }
+  .field-list dt { color: var(--muted); font-size: .82rem; }
+  .field-list dd { color: var(--text); font-size: .88rem; }
+  .note-box { margin-top: 1rem; padding: .85rem 1rem; border-left: 3px solid var(--copper); background: #efbd8910; }
+  .note-box p { font-size: .88rem; }
+  .quote { margin: 1rem 0; padding: .2rem 0 .2rem 1rem; border-left: 2px solid var(--copper); color: var(--bright); font: italic 1.25rem/1.45 var(--serif); }
+  .schema-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .schema-card { padding: 1rem; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); }
+  .schema-card h3 { margin-bottom: .4rem; font-size: 1.15rem; }
+  .schema-card p, .schema-card li { color: var(--text); font-size: .88rem; }
+  .schema-card ul { margin: .45rem 0 0; padding-left: 1.15rem; }
+  .method-steps { counter-reset: method; list-style: none; padding: 0; }
+  .method-steps li { position: relative; min-height: 2.2rem; padding: .25rem 0 .55rem 2.5rem; color: var(--text); }
+  .method-steps li::before { counter-increment: method; content: counter(method, decimal-leading-zero); position: absolute; left: 0; top: .15rem; color: var(--copper); font: .78rem/1.5 var(--mono); }
+  .empty-state { padding: 1.2rem; border: 1px dashed var(--line); border-radius: 7px; color: var(--muted); }
+  @media (max-width: 740px) { .record-hero, .record-content { grid-template-columns: minmax(0, 1fr); } .record-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 500px) { .schema-grid, .record-meta { grid-template-columns: minmax(0, 1fr); } .field-list { grid-template-columns: minmax(0, 1fr); } .field-list dt { padding-bottom: .08rem; border-bottom: 0; } .field-list dd { padding-top: .1rem; } }
+</style>
+{% include "components/page-intro.njk" %}
+<div class="shell body-shell">
+  <section class="page-block" aria-labelledby="method-title">
+    <div class="section-heading"><div><p class="eyebrow">How to read these records</p><h2 id="method-title">Evidence before taxonomy</h2><p class="section-intro">The Bestiary is a reference, not a monster list. It can hold biological species, individual beings, transformation accounts, and disputed reports without pretending they are all the same kind of thing.</p></div></div>
+    <div class="schema-grid">
+      <article class="schema-card"><h3>Identity &amp; evidence</h3><p>Record the name, alternate names, record kind, classification (only when supported), evidence source, observer/date/place when known, and confidence or disagreement. A missing source stays missing.</p></article>
+      <article class="schema-card"><h3>Natural history</h3><p>Where applicable: appearance, anatomy, physiology, size and basis of measurement, habitat, range, behaviour, intelligence, communication, diet, life cycle, ecological relationships, and interactions with people.</p></article>
+      <article class="schema-card"><h3>Special properties</h3><p>Separate observed biological traits from supernatural claims. Record abilities alongside demonstrated limits; do not infer powers, weaknesses, or danger from a name or frightening appearance.</p></article>
+      <article class="schema-card"><h3>History &amp; memory</h3><p>Keep documented encounters, cultural accounts, competing interpretations, rumours, and open questions distinct. Mark reconstructions as reconstructions; an illustration is not proof.</p></article>
+    </div>
+    <div class="note-box"><p><strong>Editorial rule:</strong> “Unassigned” is not a new taxonomic rank. It means this record does not yet support a category. Biological ancestry across generations and an individual's transformation during life are separate subjects; neither implies the other.</p></div>
+  </section>
+
+  <section class="page-block" aria-labelledby="records-title">
+    <div class="section-heading"><div><p class="eyebrow">01 / Current register</p><h2 id="records-title">Recorded beings</h2><p class="section-intro">Only records with an identifiable source are included. Search the fields below; incomplete means the archive is incomplete, not that the missing lore has been decided.</p></div></div>
+    <div class="bestiary-tools" role="search">
+      <label for="bestiary-search">Search records<input id="bestiary-search" type="search" placeholder="Name, habitat, ability…" autocomplete="off"></label>
+      <label for="bestiary-status">Record basis<select id="bestiary-status"><option value="all">All records</option><option value="story">Story-established</option></select></label>
+      <p class="bestiary-count" id="bestiary-count" aria-live="polite">1 record</p>
+    </div>
+    <article class="record-card" id="medusa" data-record data-kind="story" data-search="medusa woman snakes hair statue cavern shallow pool reflection transformation admired beauty envy punishment tragedy unknown unassigned">
+      <header class="record-hero">
+        <div><p class="eyebrow">Individual account · source-limited record</p><h2>Medusa</h2><p class="lead">A woman remembered through the instant the world turned her into a monster—and through a statue that preserves the terror of that moment.</p></div>
+        <dl class="record-meta">
+          <div><dt>Record basis</dt><dd><span class="record-label">Story-established</span></dd></div>
+          <div><dt>Classification</dt><dd>Unassigned; no species claim</dd></div>
+          <div><dt>Evidence source</dt><dd>Owner-provided story description; no in-world witness or date supplied</dd></div>
+        </dl>
+      </header>
+      <div class="record-content">
+        <aside aria-labelledby="quick-facts-title">
+          <h3 id="quick-facts-title">Field index</h3>
+          <dl class="field-list">
+            <dt>Alternative names</dt><dd>None established.</dd>
+            <dt>Depicted form</dt><dd>A woman with snakes for hair, preserved as a stone statue.</dd>
+            <dt>Recorded setting</dt><dd>A cavern beside a shallow pool; this is where the statue was found, not a confirmed habitat.</dd>
+            <dt>Known range</dt><dd>Unknown.</dd>
+            <dt>Threat</dt><dd>Cannot be assessed from the available account. No hostile act or power is established.</dd>
+            <dt>Living status</dt><dd>Unknown. The statue's existence does not establish whether Medusa is dead, alive, immortal, or restorable.</dd>
+          </dl>
+          <div class="note-box"><p><strong>Image record:</strong> No illustration is supplied here. Any future image should be labelled as an interpretation of the described statue, not a direct observation of Medusa or evidence of additional traits.</p></div>
+        </aside>
+        <div>
+          <section aria-labelledby="description-title"><h3 id="description-title">The statue</h3>
+            <p>The statue depicts a woman recoiling beside a shallow pool, as if she has just seen her reflection. Her hands are raised near her chest, fingers curled inward. Her face carries terror and silent pleading.</p>
+            <p>The snakes in her hair are not shown attacking. They have twisted inward over her eyes and temples, seemingly trying to shield her from the reflection. They were too late. The statue is intended to preserve the moment of her transformation.</p>
+          </section>
+          <section aria-labelledby="history-title"><h3 id="history-title">The woman remembered</h3>
+            <p>The account remembers Medusa as once admired for her beauty. Her beauty was celebrated across kingdoms; poets and kings spoke of her and people admired her. That admiration eventually turned to envy.</p>
+            <p>She was punished for a crime that was not hers to bear. Her transformation made her something the world would call a monster, and her punishment was treated as justice. The full history is not established.</p>
+            <blockquote class="quote">“Oh, Medusa... If only the world had remembered the woman instead of the monster.”</blockquote>
+          </section>
+          <section aria-labelledby="unknowns-title"><h3 id="unknowns-title">Unrecorded, not assumed</h3>
+            <ul>
+              <li>The exact crime, who was responsible, the circumstances of the transformation, and who or what transformed her.</li>
+              <li>Whether the snakes are living beings, part of her transformed body, or a feature of the statue's depiction.</li>
+              <li>Any gaze effect, petrification ability, venom, magic, or other power; none is established by this account.</li>
+              <li>Her habitat, geographical distribution, behaviour outside the depicted instant, intelligence, speech, diet, reproduction, and ecological role.</li>
+              <li>Her present condition, whether she can be restored, and whether any other being shares her nature.</li>
+              <li>Which cultures tell her story, what names they use, and whether the statue has a known date, maker, finder, or location.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="page-block" aria-labelledby="method-in-practice-title">
+    <div class="section-heading"><div><p class="eyebrow">02 / Development method</p><h2 id="method-in-practice-title">From encounter to entry</h2><p class="section-intro">Use the same disciplined sequence for future records, adapting fields to the kind of being and evidence available.</p></div></div>
+    <ol class="method-steps">
+      <li><strong>Identify the record:</strong> state whether it concerns a species, population, individual, transformation, artefact, or disputed report. Do not make appearance into ancestry.</li>
+      <li><strong>Preserve provenance:</strong> identify the source, observer, time, place, and image basis where known; distinguish a source's claim from an independently established fact.</li>
+      <li><strong>Describe before explaining:</strong> record visible traits and observed conduct separately from interpretation, cultural memory, and supernatural attribution.</li>
+      <li><strong>Build natural history only when evidence permits:</strong> investigate ecology, anatomy, diet, life cycle, relationships, and regional variation without filling blanks for completeness.</li>
+      <li><strong>Assess risk from conduct and capability:</strong> cite demonstrated abilities, limits, and context. Do not equate unusual appearance with hostility.</li>
+      <li><strong>Keep uncertainty legible:</strong> mark unknown, conflicting, rumoured, proposed, and established details explicitly. Revisit entries when reliable new evidence appears.</li>
+    </ol>
+  </section>
+
+  <section class="page-block split-section" aria-labelledby="connections-title">
+    <div><p class="eyebrow">03 / Existing Osmerra records</p><h2 id="connections-title">Connections without forced explanations</h2><p class="section-intro">The World Bible offers useful methods and a separate creature record. None presently explains Medusa.</p></div>
+    <div>
+      <ul class="record-list">
+        <li><a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/CREATURE_ECOLOGY_BESTIARY_FRAMEWORK.md">Creature ecology &amp; bestiary framework <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/NORTHERN_RIVER_FIELD_NOTES.md">Northern River field notes <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/jasoncoker010101-cmd/Osmerra/blob/main/world-bible/Osmerra_World_Bible_Master.md#magic-creatures-and-evolution-system">Master Bible: magic, creatures &amp; evolution boundaries <span aria-hidden="true">↗</span></a></li>
+      </ul>
+      <div class="note-box"><p>The framework describes a naturalist record method and the Northern River notes concern a separate biological lineage. The Bible permits magic to have non-person bearers, but does not establish a magical explanation for Medusa. Shoma's individual evolution record is also separate and supplies no link to her.</p></div>
+    </div>
+  </section>
+
+  <section class="page-block" aria-labelledby="owner-review-title">
+    <div class="section-heading"><div><p class="eyebrow">Open lore decisions</p><h2 id="owner-review-title">Questions reserved for future development</h2><p class="section-intro">This first entry makes no major new lore decisions. These questions remain open for the Owner and future evidence; the page does not answer them by implication.</p></div></div>
+    <div class="schema-grid">
+      <article class="schema-card"><h3>Identity</h3><p>Is Medusa a unique individual, a transformation account applied to one person, or something else? Does any related population exist? No species-wide category is assigned.</p></article>
+      <article class="schema-card"><h3>History &amp; cause</h3><p>What happened, who bore responsibility, and what caused the transformation? The exact crime, responsible party, transforming agent, and circumstances remain unspecified.</p></article>
+      <article class="schema-card"><h3>Nature &amp; limits</h3><p>Are the snakes living, and does Medusa have any powers or vulnerabilities? No ability—including a petrifying gaze—or convenient weakness is inferred.</p></article>
+      <article class="schema-card"><h3>Place &amp; memory</h3><p>Where is the cavern, who made or found the statue, and how do particular societies remember Medusa? No region, deity, culture, date, or restoration outcome is assigned.</p></article>
+    </div>
+  </section>
+</div>
+<script>
+  (() => {
+    const search = document.getElementById("bestiary-search");
+    const status = document.getElementById("bestiary-status");
+    const count = document.getElementById("bestiary-count");
+    const cards = [...document.querySelectorAll("[data-record]")];
+    function update() {
+      const query = search.value.trim().toLocaleLowerCase();
+      const kind = status.value;
+      let visible = 0;
+      for (const card of cards) {
+        const matchesText = !query || (card.dataset.search + " " + card.textContent).toLocaleLowerCase().includes(query);
+        const matchesKind = kind === "all" || card.dataset.kind === kind;
+        card.hidden = !(matchesText && matchesKind);
+        if (!card.hidden) visible += 1;
+      }
+      count.textContent = `${visible} ${visible === 1 ? "record" : "records"}`;
+    }
+    search.addEventListener("input", update);
+    status.addEventListener("change", update);
+  })();
+</script>
